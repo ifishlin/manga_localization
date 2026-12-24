@@ -1,0 +1,80 @@
+{
+  "locale": "es-419",
+  "reviewer": "claude-subagent-review-es-419-R",
+  "cues": [
+    {
+      "cue_id": "016-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "其實呢，它是一顆小行星，叫做「希克蘇魯伯」 → 'En realidad, es un asteroide / llamado Chicxulub.' Sin cambios respecto a v1; 'Chicxulub' igual que en el resto del episodio. Corte 'asteroide / llamado' en frontera de frase. 28/18 chars."
+    },
+    {
+      "cue_id": "016-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 4,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "在馬雅語裡，有人說是「惡魔的尾巴」 → 'En maya, algunos dicen / que significa \"la cola del diablo\".' La reserva 有人說 se conserva ('algunos dicen'). 'En maya' es la forma normal en Latinoamérica para 'en lengua maya' (como 'en náhuatl', 'en quechua'); 'la cola del diablo' es exactamente la traducción que circula en prensa y divulgación mexicana para Chicxulub. Comillas rectas y punto fuera, como en 015-01.1. Corte 'dicen / que' separa verbo de su subordinada; funciona, pero sería algo más fluido 'En maya, algunos dicen que significa / \"la cola del diablo\".' (36/21), con la cita entera en la línea 2. Opcional, no bloquea. 22/35 chars; ~19 cps estimados sobre el audio inglés, bajo 20."
+    },
+    {
+      "cue_id": "017-01.1",
+      "fidelity": 4,
+      "naturalness": 3,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 4,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "Sentido correcto (斜斜地從東北邊衝下來，撞進一片淺海: ángulo, noreste, mar poco profundo), pero 'va a bajar en diagonal' suena a avión o a pendiente; para un asteroide o meteorito el verbo nativo es 'caer' ('el asteroide que cayó en Yucatán'). Además 衝下來 tiene fuerza que 'bajar' no tiene; al fundir 'en picada' con 'bajar' se perdió el impulso. 'Caer' lo recupera sin añadir caracteres (línea 1 pasa de 41 a 40). El final con coma y el arranque de 017-01.2 con 'lo que hoy es' se leen bien como una sola frase. 41/38 chars; ~18 cps estimados.",
+      "suggested_text": "Y va a caer en diagonal desde el noreste\ny estrellarse en un mar poco profundo,"
+    },
+    {
+      "cue_id": "017-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 4,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "就是今天墨西哥的猶加敦半島 → 'lo que hoy es / la península de Yucatán, en México.' Correcto: el mar poco profundo de 017-01.1 es lo que HOY es la península (el mapa de 017 dibuja la península actual con la X; la narración manda). 'la península de Yucatán' igual que en el resto del episodio. Corte 13/35 muy desigual pero en frontera de frase; la alternativa ('lo que hoy es la península / de Yucatán') separaría 'península' de su complemento, peor. No cabe en una línea (49). ~18–20 cps estimados sobre 'Today, that's the Yucatan Peninsula in Mexico.'; revisar cuando haya tiempos reales."
+    },
+    {
+      "cue_id": "130-03.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "REV3 (tiempo medido 6.69 s para 130-03): texto acortado a 'Las plantas no crecen. / Los herbívoros mueren de hambre primero,' (22/40, 63 chars). 植物長不出來 → 'Las plantas no crecen' es la forma natural; en este contexto (frío, sin sol) se entiende que ya no pueden crecer, 'pueden' no aporta nada. 吃植物的恐龍先餓死: 先 ('primero') y 餓死 ('mueren de hambre') conservados; la cadena causal sigue intacta. 'herbívoros/carnívoros' es vocabulario de primaria en toda Latinoamérica, condensación natural de 吃植物的／吃肉的 para público familiar. La imagen 130 (isla seca, palmera muerta) coincide. Corte en frontera de oración. Los dos cues suman 117 chars en 6.69 s ≈ 17.5 cps, bajo el límite de 20."
+    },
+    {
+      "cue_id": "130-03.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 4,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "REV3 (tiempo medido 6.69 s): texto acortado a 'y después los carnívoros / también se quedan sin comida.' (24/29, 54 chars). 吃肉的恐龍也跟著沒東西吃: 跟著 = 'después', 也 = 'también', 沒東西吃 = 'se quedan sin comida', todo presente. Con el recorte, la palabra 'dinosaurios' desaparece de 130-03 entero (el chino dice 恐龍 dos veces); completeness 4, no 5. Es aceptable: el episodio entero trata de dinosaurios, 'herbívoros/carnívoros' en este contexto solo puede referirse a ellos, y ningún espectador lo leería como otra cosa. Se descartó reinsertar 'dinosaurios' en 130-03.1 porque 'Los dinosaurios herbívoros mueren de hambre primero,' da 52 chars, y la única variante de 42 obliga a quitar 'de hambre' (餓死), que es más informativo que 'dinosaurios'. Corte en frontera de frase ('los carnívoros / también'). Sin ';' ni '?!'."
+    }
+  ],
+  "global_comments": "Revisión limitada a los 6 cues retraducidos (016-01.1/.2, 017-01.1/.2, 130-03.1/.2). Fidelidad al chino nuevo: la reserva 有人說 sobrevive ('algunos dicen'); 'mar poco profundo' = 'lo que hoy es la península de Yucatán' correcto; cadena plantas → herbívoros primero → carnívoros después intacta. Términos coherentes con los cues vecinos ya revisados: Chicxulub, la península de Yucatán, tú, comillas rectas con punto fuera, '80 %' con espacio no separable en 130-02.2 (no tocado). Sin ';' ni '?!'; ninguna línea pasa de 42 chars; máximo 2 líneas. Única REVISE: 017-01.1, 'bajar' → 'caer' (verbo nativo para un asteroide; recupera la fuerza de 衝下來). Lecturas estimadas con el audio inglés: 016-01.2 ~19, 017-01.1 ~18, 017-01.2 ~18–20, 130-03.1 ~20, 130-03.2 ~22–26 cps; solo 130-03.2 podría exigir condensación cuando haya tiempos reales (fallback indicado en el cue). Sin problemas en el texto chino."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "cue_id": "017-01.1",
+    "severity": "should",
+    "problem": "'va a bajar en diagonal' sounds like a plane or a slope; a native narrator says 'caer' for an asteroid/meteorite, and 'caer' also keeps the force of 衝下來 that was lost when 'en picada' was dropped. Same length, no other change.",
+    "current": "Y va a bajar en diagonal desde el noreste\ny estrellarse en un mar poco profundo,",
+    "suggested": "Y va a caer en diagonal desde el noreste\ny estrellarse en un mar poco profundo,"
+  }
+]

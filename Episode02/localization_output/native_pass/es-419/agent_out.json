@@ -1,0 +1,58 @@
+[
+ {
+  "cue_id": "004-03.1",
+  "severity": "should",
+  "problem": "Hero's inner question reads impersonal; first person is the natural phrasing",
+  "current": "¿cómo terminó todo así?",
+  "suggested": "¿cómo acabé en esto?"
+ },
+ {
+  "cue_id": "059-01.1",
+  "severity": "should",
+  "problem": "'rebota una columna' is an odd collocation; a column rises/springs up",
+  "current": "Después, en el centro, rebota una columna\nmás alta que el monte Everest.",
+  "suggested": "Después, en el centro, se alza una columna\nmás alta que el monte Everest."
+ },
+ {
+  "cue_id": "088-01.1",
+  "severity": "should",
+  "problem": "Chain of 'que... que... que' relative clauses is stiff",
+  "current": "Estas cuentas son roca que el choque\nlanzó al cielo, que se derritió",
+  "suggested": "Estas cuentas son roca que el choque\nlanzó al cielo. Se derritió"
+ },
+ {
+  "cue_id": "088-01.2",
+  "severity": "should",
+  "problem": "Continuation of the de-stiffened relative-clause chain",
+  "current": "y que volvió a endurecerse muy arriba.",
+  "suggested": "y volvió a endurecerse muy arriba."
+ },
+ {
+  "cue_id": "093-01.2",
+  "severity": "should",
+  "problem": "'Ver el episodio anterior' reads like a footnote instruction, not narration",
+  "current": "Ah, es tu sombrero.\nVer el episodio anterior.",
+  "suggested": "Ah, es tu sombrero\ndel episodio anterior."
+ },
+ {
+  "cue_id": "101-01.2",
+  "severity": "should",
+  "problem": "'anda en pánico' is an unusual collocation",
+  "current": "También anda en pánico\ny corre de un lado a otro.",
+  "suggested": "También está en pánico\ny corre de un lado a otro."
+ },
+ {
+  "cue_id": "110-01.1",
+  "severity": "must",
+  "problem": "Reads as if you actually press it and go home; source is hypothetical (just press it and you could go home), and next cues show you don't",
+  "current": "Lo presionas y vuelves a casa al instante:\naire acondicionado y papitas.",
+  "suggested": "Con solo presionarlo, estás en casa\nal instante: aire acondicionado y papitas."
+ },
+ {
+  "cue_id": "142-03.1",
+  "severity": "should",
+  "problem": "The Chicxulub ring of natural wells are cenotes, the word LatAm (esp. Mexican) viewers know",
+  "current": "Solo el borde del cráter lo delata:\nun círculo de pozos naturales.",
+  "suggested": "Solo el borde del cráter lo delata:\nun círculo de cenotes."
+ }
+]

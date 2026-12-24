@@ -1,0 +1,1102 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419-p2",
+  "terms": [
+    {
+      "zh": "你",
+      "en": "you",
+      "target": "tú"
+    },
+    {
+      "zh": "生存指南",
+      "en": "survival guide",
+      "target": "la guía de supervivencia"
+    },
+    {
+      "zh": "背包",
+      "en": "backpack",
+      "target": "mochila"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "asteroide"
+    },
+    {
+      "zh": "流星",
+      "en": "shooting star",
+      "target": "estrella fugaz"
+    },
+    {
+      "zh": "小玻璃珠",
+      "en": "tiny glass beads",
+      "target": "cuentas de vidrio"
+    },
+    {
+      "zh": "烤得像一台開到最強火的烤箱",
+      "en": "like an oven cranked all the way up",
+      "target": "como un horno al máximo"
+    },
+    {
+      "zh": "坑中間的小山",
+      "en": "a little peak in the middle",
+      "target": "montañita en el centro"
+    },
+    {
+      "zh": "環狀的山",
+      "en": "ring of mountains",
+      "target": "anillo de montañas"
+    },
+    {
+      "zh": "坑",
+      "en": "crater",
+      "target": "cráter"
+    },
+    {
+      "zh": "聖母峰",
+      "en": "Mount Everest",
+      "target": "el monte Everest"
+    },
+    {
+      "zh": "伽利略",
+      "en": "Galileo",
+      "target": "Galileo"
+    },
+    {
+      "zh": "莫洛佐夫",
+      "en": "Morozov",
+      "target": "Morózov"
+    },
+    {
+      "zh": "氫彈",
+      "en": "hydrogen bomb",
+      "target": "bomba de hidrógeno"
+    },
+    {
+      "zh": "衝擊波",
+      "en": "shock wave",
+      "target": "onda de choque"
+    },
+    {
+      "zh": "音爆",
+      "en": "sonic boom",
+      "target": "estampido sónico"
+    },
+    {
+      "zh": "不要待在水邊",
+      "en": "stay away from the water",
+      "target": "no te quedes cerca del agua"
+    },
+    {
+      "zh": "高的地方／山洞",
+      "en": "high ground / cave",
+      "target": "un lugar alto / una cueva"
+    },
+    {
+      "zh": "游泳池",
+      "en": "swimming pool",
+      "target": "piscina"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "037-01",
+      "full_translation": "Esperas y esperas. El sol empieza a caer hacia el oeste, y en el cielo asoma una tenue luna de día.",
+      "notes": ""
+    },
+    {
+      "line_id": "037-02",
+      "full_translation": "Como no tienes nada que hacer, usas el zoom de la cámara para ver la luna de cerca.",
+      "notes": ""
+    },
+    {
+      "line_id": "038-01",
+      "full_translation": "La luna está cubierta de cráteres redondos, y algunos tienen una montañita en el centro.",
+      "notes": "坑中間的小山 → 'una montañita en el centro'; 060-01 usa el mismo término. 'cubierta' en vez de 'llena' para evitar la lectura 'luna llena'."
+    },
+    {
+      "line_id": "039-01",
+      "full_translation": "Hace más de 400 años, Galileo también vio estos cráteres con un telescopio.",
+      "notes": ""
+    },
+    {
+      "line_id": "040-01",
+      "full_translation": "En los 300 años siguientes, casi todos los científicos decían que esos cráteres eran cráteres de volcanes en la luna.",
+      "notes": "火山口 → 'volcanes' (coincide con lo que se oye en inglés)."
+    },
+    {
+      "line_id": "041-01",
+      "full_translation": "Hubo incluso un astrónomo alemán que dijo que, dentro de un cráter, había visto vacas comiendo pasto de la luna.",
+      "notes": ""
+    },
+    {
+      "line_id": "041-02",
+      "full_translation": "Eso sí, eso nadie se lo creyó.",
+      "notes": ""
+    },
+    {
+      "line_id": "042-01",
+      "full_translation": "Tiempo después, hubo un ruso llamado Morózov. Pasó 25 años en prisión, y ahí dentro aprendió por su cuenta 11 idiomas.",
+      "notes": "莫洛佐夫 → Morózov (transliteración habitual en español de Морозов)."
+    },
+    {
+      "line_id": "042-02",
+      "full_translation": "Al salir de la cárcel, se puso a estudiar astronomía.",
+      "notes": ""
+    },
+    {
+      "line_id": "043-01",
+      "full_translation": "Fue a ver los cráteres que dejaban las bombas y descubrió que, sin importar de qué dirección llegara la bomba, el cráter siempre salía redondo.",
+      "notes": ""
+    },
+    {
+      "line_id": "043-02",
+      "full_translation": "Así que esos cráteres redondos de la luna seguramente los abrieron rocas caídas del cielo.",
+      "notes": "天上的石頭 → 'rocas del cielo' (roca común, no Rocky)."
+    },
+    {
+      "line_id": "044-01",
+      "full_translation": "Más o menos en la misma época, un decano de Harvard también escribió que bastaría con que cayera una roca de 16 km para acabar con la vida en la Tierra.",
+      "notes": "十六公里大 → 16 km de ancho (métrico, no se copian las millas del doblaje). Roca común, no Rocky."
+    },
+    {
+      "line_id": "045-01",
+      "full_translation": "Pero en ese entonces, casi todos los astrónomos pensaban que era imposible que a la Tierra le cayera una roca tan grande.",
+      "notes": ""
+    },
+    {
+      "line_id": "045-02",
+      "full_translation": "Fue hacia la Primera Guerra Mundial cuando, poco a poco, la gente empezó a creer que esto de verdad podía pasar.",
+      "notes": ""
+    },
+    {
+      "line_id": "046-01",
+      "full_translation": "Levantas la vista de la cámara.",
+      "notes": ""
+    },
+    {
+      "line_id": "046-02",
+      "full_translation": "Esa estrella allá arriba brilla todavía más.",
+      "notes": ""
+    },
+    {
+      "line_id": "047-01",
+      "full_translation": "Hace tres días, esta estrella era igual a todas las demás. Mientras huías para salvarte, ni siquiera te fijaste en ella.",
+      "notes": "逃命 → 'huías para salvarte' (sin adjetivo con género para 'tú')."
+    },
+    {
+      "line_id": "048-01",
+      "full_translation": "Pero ahora brilla cada vez más. Más que todas las estrellas, más que los planetas, más que la luna.",
+      "notes": "La triple repetición de 'más que' es la anáfora del original (比…比…比…), se mantiene a propósito."
+    },
+    {
+      "line_id": "049-01",
+      "full_translation": "Empiezas a sentir algo raro: ¿por qué brilla tanto esta estrella fugaz?",
+      "notes": "流星 → 'estrella fugaz' (debe coincidir con 018-01/018-02 de part_01)."
+    },
+    {
+      "line_id": "050-01",
+      "full_translation": "Al final, brilla más que el sol.",
+      "notes": ""
+    },
+    {
+      "line_id": "051-01",
+      "full_translation": "Una estrella fugaz normal es apenas del tamaño de una piedrita. Muy alto en el cielo, el aire la frena y se quema.",
+      "notes": ""
+    },
+    {
+      "line_id": "051-02",
+      "full_translation": "Pero esta recorre 20 km por segundo. Para ella, el aire es como agua: no la frena para nada.",
+      "notes": "一秒鐘二十公里 → 20 km por segundo (métrico)."
+    },
+    {
+      "line_id": "052-01",
+      "full_translation": "Entonces, en unos pocos segundos, cruza el cielo de punta a punta.",
+      "notes": ""
+    },
+    {
+      "line_id": "052-02",
+      "full_translation": "Presionas el obturador.",
+      "notes": "按下快門 → 'presionas el obturador' (es la foto que se retoma en 077-02 y 146-01)."
+    },
+    {
+      "line_id": "053-01",
+      "full_translation": "¿Eh?",
+      "notes": "欸 = sorpresa/desconcierto."
+    },
+    {
+      "line_id": "054-01",
+      "full_translation": "No pasa de largo.",
+      "notes": ""
+    },
+    {
+      "line_id": "054-02",
+      "full_translation": "Choca.",
+      "notes": "Seco, una sola palabra, como el original."
+    },
+    {
+      "line_id": "055-01",
+      "full_translation": "Del otro lado del horizonte, donde no alcanzas a ver, pasa esto.",
+      "notes": ""
+    },
+    {
+      "line_id": "055-02",
+      "full_translation": "Antes de que el asteroide toque el suelo, el aire que tiene enfrente queda tan comprimido que se calienta a miles de grados y, en un instante, convierte en vapor muchísima agua del mar que está debajo.",
+      "notes": "幾千度 → 'miles de grados' (sin unidad, como el original)."
+    },
+    {
+      "line_id": "056-01",
+      "full_translation": "Luego, a 16 km por segundo, se estrella contra la roca del fondo del mar.",
+      "notes": "一秒鐘十六公里 → 16 km por segundo."
+    },
+    {
+      "line_id": "056-02",
+      "full_translation": "El golpe es tan fuerte que la roca no solo se rompe: también se esparce fluyendo, como agua.",
+      "notes": "Roca común, no Rocky."
+    },
+    {
+      "line_id": "057-01",
+      "full_translation": "Es como tirar una bala de cañón a una piscina.",
+      "notes": "游泳池 → 'piscina' (más neutro en Latinoamérica que 'alberca' o 'pileta')."
+    },
+    {
+      "line_id": "058-01",
+      "full_translation": "Primero, la tierra salpica hacia todos lados y forma un muro en círculo, más alto de lo que vuelan los aviones.",
+      "notes": ""
+    },
+    {
+      "line_id": "059-01",
+      "full_translation": "Después, en el centro, rebota hacia arriba una columna más alta que el monte Everest.",
+      "notes": "聖母峰 → 'el monte Everest' (debe coincidir con 016-02 de part_01)."
+    },
+    {
+      "line_id": "059-02",
+      "full_translation": "En una piscina, esto tarda solo unos segundos. Aquí, tarda diez minutos enteros.",
+      "notes": ""
+    },
+    {
+      "line_id": "059-03",
+      "full_translation": "Unos minutos después, la columna se derrumba y solo queda un anillo de montañas.",
+      "notes": "一圈環狀的山 → 'un anillo de montañas'; 143-02 (part_04) debe usar 'ese anillo de montañas'."
+    },
+    {
+      "line_id": "060-01",
+      "full_translation": "Es la montañita en el centro que viste hace un rato en los cráteres de la luna.",
+      "notes": "Mismo término que 038-01: 'montañita en el centro'. Se traduce tal cual la lógica del original."
+    },
+    {
+      "line_id": "061-01",
+      "full_translation": "Y además, ahí hace un calor tremendo.",
+      "notes": ""
+    },
+    {
+      "line_id": "061-02",
+      "full_translation": "Si martillas un clavo y luego tocas el martillo, está caliente.",
+      "notes": ""
+    },
+    {
+      "line_id": "062-01",
+      "full_translation": "Este choque convierte en calor, de golpe, toda la velocidad de una cantidad de roca tan pesada como una montaña.",
+      "notes": "Roca común, no Rocky."
+    },
+    {
+      "line_id": "062-02",
+      "full_translation": "Ese lugar se pone más caliente que la superficie del sol, y hasta el aire arde y se convierte en una enorme bola de fuego que sale disparada hacia afuera.",
+      "notes": ""
+    },
+    {
+      "line_id": "063-01",
+      "full_translation": "Una onda de choque sale hacia todos lados a 1600 km por hora.",
+      "notes": "衝擊波 → 'onda de choque' (debe coincidir con 108-02 de part_03). 1600 km/h: cuatro cifras sin separador (regla es-419)."
+    },
+    {
+      "line_id": "063-02",
+      "full_translation": "Los científicos dicen que, en la Tierra, lo único que apenas se le puede comparar es la bomba de hidrógeno. Pero este choque es decenas de millones de veces más grande que una bomba de hidrógeno.",
+      "notes": ""
+    },
+    {
+      "line_id": "064-01",
+      "full_translation": "Algunas rocas incluso salen disparadas fuera de la Tierra.",
+      "notes": "Rocas comunes, no Rocky."
+    },
+    {
+      "line_id": "064-02",
+      "full_translation": "Los científicos calcularon que quizá miles terminaron cayendo en Marte. Y una o dos llegaron todavía más lejos y chocaron contra una luna de Júpiter.",
+      "notes": ""
+    },
+    {
+      "line_id": "065-01",
+      "full_translation": "Nunca en tu vida habías tenido tantas ganas de leer la guía de supervivencia.",
+      "notes": "這輩子第一次那麼想 → 'Nunca en tu vida habías querido tanto' (mismo sentido, cabe en 42 caracteres)."
+    },
+    {
+      "line_id": "065-02",
+      "full_translation": "Así que vuelves corriendo y la sacas de tu mochila.",
+      "notes": "背包 → 'mochila'."
+    },
+    {
+      "line_id": "066-01",
+      "full_translation": "La abres, y solo entonces te enteras: es este. El que acaba con los dinosaurios.",
+      "notes": ""
+    },
+    {
+      "line_id": "067-01",
+      "full_translation": "La guía tiene un dibujo: si hoy chocara en el mismo lugar, en Texas la explosión mataría a la gente, los neoyorquinos se quedarían sordos y hasta en Argentina se romperían las ventanas.",
+      "notes": ""
+    },
+    {
+      "line_id": "068-01",
+      "full_translation": "Si quieres sobrevivir, el mejor lugar es al otro lado de la Tierra.",
+      "notes": ""
+    },
+    {
+      "line_id": "069-01",
+      "full_translation": "Y justo donde estás tú, hay dibujadas unas llamas.",
+      "notes": ""
+    },
+    {
+      "line_id": "070-01",
+      "full_translation": "La guía dice lo que va a pasar después.",
+      "notes": ""
+    },
+    {
+      "line_id": "070-02",
+      "full_translation": "Uno: un terremoto.",
+      "notes": "第一～第五 → 'Uno: … Dos: … Cinco:' (lista numerada)."
+    },
+    {
+      "line_id": "071-01",
+      "full_translation": "Dos: del cielo van a caer pequeñas cuentas de vidrio.",
+      "notes": "小玻璃珠 → 'cuentas de vidrio' (término del brief; debe coincidir con 003, 087, 088, 117)."
+    },
+    {
+      "line_id": "072-01",
+      "full_translation": "Tres: calentarán el cielo como un horno al máximo, y los bosques se incendiarán.",
+      "notes": "烤得像一台開到最強火的烤箱 → 'calentarán el cielo como un horno al máximo'. 089-02 (part_03) debe usar exactamente 'como un horno al máximo'."
+    },
+    {
+      "line_id": "073-01",
+      "full_translation": "Cuatro: un enorme estampido sónico, que vas a oír estés donde estés en la Tierra.",
+      "notes": "音爆 → 'estampido sónico' (término estándar; debe coincidir con 108-02 de part_03)."
+    },
+    {
+      "line_id": "074-01",
+      "full_translation": "Cinco: no te quedes cerca del agua. Habrá olas enormes.",
+      "notes": "不要待在水邊 → 'no te quedes cerca del agua'; 099-01 (part_03) debe usar la misma frase."
+    },
+    {
+      "line_id": "074-02",
+      "full_translation": "Normalmente, el mar es el mejor aislante contra el calor, y la playa es el lugar más fresco. Pero están las olas. Así que es todo un dilema.",
+      "notes": "隔熱墊 → 'aislante contra el calor'."
+    },
+    {
+      "line_id": "075-01",
+      "full_translation": "Si quieres sobrevivir, sube rápido a un lugar alto y busca una cueva. Cuanto más profunda, mejor.",
+      "notes": "高的地方＋山洞 → 'un lugar alto' + 'una cueva'; 099-01 (part_03) debe usar los mismos términos."
+    },
+    {
+      "line_id": "076-01",
+      "full_translation": "El científico que escribió esta guía dice que, para sobrevivir, tienes que estar en el continente correcto, en el lugar indicado, a la altura adecuada y en el momento justo.",
+      "notes": "對的…（×4）: en subtítulos se varía el adjetivo (correcto/indicado/adecuada/justo) para no repetir palabra dentro de un cue; se mantiene el paralelismo."
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "037-01.1",
+      "source_line_ids": [
+        "037-01"
+      ],
+      "text": "Esperas y esperas,\ny el sol empieza a caer hacia el oeste.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "037-01.2",
+      "source_line_ids": [
+        "037-01"
+      ],
+      "text": "Y en el cielo asoma\nuna tenue luna de día.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "037-02.1",
+      "source_line_ids": [
+        "037-02"
+      ],
+      "text": "Como no tienes nada que hacer,\nusas la cámara para ver la luna de cerca.",
+      "condensation": "'zoom' implícito en 'ver de cerca'."
+    },
+    {
+      "cue_id": "038-01.1",
+      "source_line_ids": [
+        "038-01"
+      ],
+      "text": "La luna está cubierta\nde cráteres redondos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "038-01.2",
+      "source_line_ids": [
+        "038-01"
+      ],
+      "text": "Y algunos tienen\nuna montañita en el centro.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "039-01.1",
+      "source_line_ids": [
+        "039-01"
+      ],
+      "text": "Hace más de 400 años, Galileo también\nvio estos cráteres con un telescopio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "040-01.1",
+      "source_line_ids": [
+        "040-01"
+      ],
+      "text": "En los 300 años siguientes, casi todos\nlos científicos decían que eran volcanes.",
+      "condensation": "'cráteres de volcanes en la luna' → 'volcanes' (la luna está en contexto)."
+    },
+    {
+      "cue_id": "041-01.1",
+      "source_line_ids": [
+        "041-01"
+      ],
+      "text": "Un astrónomo alemán dijo que en un cráter\nvio vacas comiendo pasto de la luna.",
+      "condensation": "'incluso/también' omitido; el tono absurdo se mantiene."
+    },
+    {
+      "cue_id": "041-02.1",
+      "source_line_ids": [
+        "041-02"
+      ],
+      "text": "Eso sí, nadie se lo creyó.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-01.1",
+      "source_line_ids": [
+        "042-01"
+      ],
+      "text": "Tiempo después, hubo un ruso\nllamado Morózov.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-01.2",
+      "source_line_ids": [
+        "042-01"
+      ],
+      "text": "Pasó 25 años en prisión y, ahí dentro,\naprendió por su cuenta 11 idiomas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-02.1",
+      "source_line_ids": [
+        "042-02"
+      ],
+      "text": "Al salir, se puso a estudiar astronomía.",
+      "condensation": "'de la cárcel' implícito por el cue anterior."
+    },
+    {
+      "cue_id": "043-01.1",
+      "source_line_ids": [
+        "043-01"
+      ],
+      "text": "Fue a ver cráteres hechos por bombas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "043-01.2",
+      "source_line_ids": [
+        "043-01"
+      ],
+      "text": "y descubrió que, llegara de donde llegara,\nel cráter de la bomba siempre era redondo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "043-02.1",
+      "source_line_ids": [
+        "043-02"
+      ],
+      "text": "Así que esos cráteres redondos de la luna\nseguramente los abrieron rocas del cielo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "044-01.1",
+      "source_line_ids": [
+        "044-01"
+      ],
+      "text": "Más o menos en la misma época,\nun decano de Harvard escribió",
+      "condensation": ""
+    },
+    {
+      "cue_id": "044-01.2",
+      "source_line_ids": [
+        "044-01"
+      ],
+      "text": "que bastaría una roca de 16 km de ancho\npara acabar con la vida en la Tierra.",
+      "condensation": "掉下來 (que cayera) implícito; 'también' omitido."
+    },
+    {
+      "cue_id": "045-01.1",
+      "source_line_ids": [
+        "045-01"
+      ],
+      "text": "Pero antes, casi todos\nlos astrónomos creían imposible",
+      "condensation": "REV2-TIMING: 'en ese entonces'→'entonces', 'pensaban que era'→'creían' REV3: timing reviewer fix adopted"
+    },
+    {
+      "cue_id": "045-01.2",
+      "source_line_ids": [
+        "045-01"
+      ],
+      "text": "que a la Tierra le cayera\nuna roca tan grande.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "045-02.1",
+      "source_line_ids": [
+        "045-02"
+      ],
+      "text": "Fue hacia la Primera Guerra Mundial\ncuando poco a poco se empezó a creer",
+      "condensation": ""
+    },
+    {
+      "cue_id": "045-02.2",
+      "source_line_ids": [
+        "045-02"
+      ],
+      "text": "que de verdad podía pasar.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "046-01.1",
+      "source_line_ids": [
+        "046-01"
+      ],
+      "text": "Levantas la vista de la cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "046-02.1",
+      "source_line_ids": [
+        "046-02"
+      ],
+      "text": "Esa estrella allá arriba brilla aún más.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "047-01.1",
+      "source_line_ids": [
+        "047-01"
+      ],
+      "text": "Hace tres días, esta estrella era\nigual a todas las demás.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "047-01.2",
+      "source_line_ids": [
+        "047-01"
+      ],
+      "text": "Mientras huías para salvarte,\nni siquiera te fijaste en ella.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "048-01.1",
+      "source_line_ids": [
+        "048-01"
+      ],
+      "text": "Pero ahora brilla cada vez más.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "048-01.2",
+      "source_line_ids": [
+        "048-01"
+      ],
+      "text": "Más que todas las estrellas,\nmás que los planetas, más que la luna.",
+      "condensation": "Repetición intencional del original."
+    },
+    {
+      "cue_id": "049-01.1",
+      "source_line_ids": [
+        "049-01"
+      ],
+      "text": "Empiezas a sentir algo raro:\n¿por qué brilla tanto esta estrella fugaz?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "050-01.1",
+      "source_line_ids": [
+        "050-01"
+      ],
+      "text": "Al final, brilla más que el sol.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-01.1",
+      "source_line_ids": [
+        "051-01"
+      ],
+      "text": "Una estrella fugaz normal\nes del tamaño de una piedrita.",
+      "condensation": "'apenas' omitido."
+    },
+    {
+      "cue_id": "051-01.2",
+      "source_line_ids": [
+        "051-01"
+      ],
+      "text": "El aire la frena muy alto en el cielo\ny se quema.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-02.1",
+      "source_line_ids": [
+        "051-02"
+      ],
+      "text": "Pero esta recorre 20 km por segundo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-02.2",
+      "source_line_ids": [
+        "051-02"
+      ],
+      "text": "Para ella, el aire es como agua:\nno la frena para nada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "052-01.1",
+      "source_line_ids": [
+        "052-01"
+      ],
+      "text": "Entonces, en unos pocos segundos,\ncruza el cielo de punta a punta.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "052-02.1",
+      "source_line_ids": [
+        "052-02"
+      ],
+      "text": "Presionas el obturador.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "053-01.1",
+      "source_line_ids": [
+        "053-01"
+      ],
+      "text": "¿Eh?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "054-01.1",
+      "source_line_ids": [
+        "054-01"
+      ],
+      "text": "No pasa de largo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "054-02.1",
+      "source_line_ids": [
+        "054-02"
+      ],
+      "text": "Choca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-01.1",
+      "source_line_ids": [
+        "055-01"
+      ],
+      "text": "Esto es lo que pasa del otro lado\ndel horizonte, donde no alcanzas a ver.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-02.1",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "Antes de que el asteroide toque el suelo,\nel aire de enfrente queda tan comprimido",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-02.2",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "que se calienta a miles de grados",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-02.3",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "y en un instante convierte en vapor\nmuchísima agua del mar de abajo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "056-01.1",
+      "source_line_ids": [
+        "056-01"
+      ],
+      "text": "Luego, a 16 km por segundo, se estrella\ncontra la roca del fondo marino.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "056-02.1",
+      "source_line_ids": [
+        "056-02"
+      ],
+      "text": "Es un golpe tan fuerte que la roca\nno solo se rompe: fluye como agua.",
+      "condensation": "流了開來 (se esparce) resumido en 'fluye'."
+    },
+    {
+      "cue_id": "057-01.1",
+      "source_line_ids": [
+        "057-01"
+      ],
+      "text": "Es como tirar una bala de cañón\na una piscina.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "058-01.1",
+      "source_line_ids": [
+        "058-01"
+      ],
+      "text": "Primero salpica tierra hacia todos lados\ny se forma un muro en círculo",
+      "condensation": ""
+    },
+    {
+      "cue_id": "058-01.2",
+      "source_line_ids": [
+        "058-01"
+      ],
+      "text": "más alto de lo que vuelan los aviones.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "059-01.1",
+      "source_line_ids": [
+        "059-01"
+      ],
+      "text": "Después, en el centro, se alza una columna\nmás alta que el monte Everest.",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "059-02.1",
+      "source_line_ids": [
+        "059-02"
+      ],
+      "text": "En una piscina, esto tarda unos segundos.\nAquí, son diez minutos enteros.",
+      "condensation": "Segundo 'tarda' → 'son' para no repetir palabra."
+    },
+    {
+      "cue_id": "059-03.1",
+      "source_line_ids": [
+        "059-03"
+      ],
+      "text": "Minutos después, la columna se derrumba\ny solo queda un anillo de montañas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "060-01.1",
+      "source_line_ids": [
+        "060-01"
+      ],
+      "text": "Es la montañita en el centro que viste\nhace un rato en los cráteres de la luna.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "061-01.1",
+      "source_line_ids": [
+        "061-01"
+      ],
+      "text": "Además, ahí el calor es tremendo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "061-02.1",
+      "source_line_ids": [
+        "061-02"
+      ],
+      "text": "Si martillas un clavo y luego\ntocas el martillo, está caliente.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "062-01.1",
+      "source_line_ids": [
+        "062-01"
+      ],
+      "text": "Este choque convierte en calor, de golpe,\ntoda la velocidad de una montaña de roca.",
+      "condensation": "'tan pesada como una montaña' → 'una montaña de roca'."
+    },
+    {
+      "cue_id": "062-02.1",
+      "source_line_ids": [
+        "062-02"
+      ],
+      "text": "Ahí hace más calor\nque en la superficie del sol,",
+      "condensation": "REV2-TIMING: 'Ese lugar se pone más caliente'→'Ahí hace más calor'"
+    },
+    {
+      "cue_id": "062-02.2",
+      "source_line_ids": [
+        "062-02"
+      ],
+      "text": "y hasta el aire se vuelve\nuna gran bola de fuego",
+      "condensation": "REV2-TIMING: 'arde y se convierte en una enorme'→'se vuelve una gran'"
+    },
+    {
+      "cue_id": "062-02.3",
+      "source_line_ids": [
+        "062-02"
+      ],
+      "text": "que se dispara hacia afuera.",
+      "condensation": "REV2-TIMING: 'sale disparada'→'se dispara'"
+    },
+    {
+      "cue_id": "063-01.1",
+      "source_line_ids": [
+        "063-01"
+      ],
+      "text": "Una onda de choque sale hacia todos lados\na 1600 km por hora.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "063-02.1",
+      "source_line_ids": [
+        "063-02"
+      ],
+      "text": "Los científicos dicen que, en la Tierra,\nsolo la bomba de hidrógeno se le acerca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "063-02.2",
+      "source_line_ids": [
+        "063-02"
+      ],
+      "text": "Pero este choque es\ndecenas de millones de veces más grande.",
+      "condensation": "'que una bomba de hidrógeno' implícito por el cue anterior."
+    },
+    {
+      "cue_id": "064-01.1",
+      "source_line_ids": [
+        "064-01"
+      ],
+      "text": "Algunas rocas incluso salen disparadas\nfuera de la Tierra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "064-02.1",
+      "source_line_ids": [
+        "064-02"
+      ],
+      "text": "Los científicos calcularon que quizá miles\nterminaron cayendo en Marte.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "064-02.2",
+      "source_line_ids": [
+        "064-02"
+      ],
+      "text": "Y una o dos fueron aún más lejos\ny chocaron contra una luna de Júpiter.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "065-01.1",
+      "source_line_ids": [
+        "065-01"
+      ],
+      "text": "Nunca en tu vida habías querido tanto\nleer la guía de supervivencia.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "065-02.1",
+      "source_line_ids": [
+        "065-02"
+      ],
+      "text": "Así que vuelves corriendo\ny la sacas de la mochila.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "066-01.1",
+      "source_line_ids": [
+        "066-01"
+      ],
+      "text": "La abres, y solo entonces te enteras:",
+      "condensation": "REV2-TIMING: split cue >7s at colon"
+    },
+    {
+      "cue_id": "066-01.2",
+      "source_line_ids": [
+        "066-01"
+      ],
+      "text": "es esta. La que acaba con los dinosaurios.",
+      "condensation": "REV2-TIMING: split cue >7s at colon REV3: timing reviewer fix adopted"
+    },
+    {
+      "cue_id": "067-01.1",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "La guía tiene un dibujo:\nsi hoy chocara en el mismo lugar,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "067-01.2",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "en Texas la explosión mataría a la gente,\nlos neoyorquinos quedarían sordos",
+      "condensation": ""
+    },
+    {
+      "cue_id": "067-01.3",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "y hasta en Argentina\nse romperían las ventanas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "068-01.1",
+      "source_line_ids": [
+        "068-01"
+      ],
+      "text": "Si quieres sobrevivir, el mejor lugar\nes al otro lado de la Tierra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "069-01.1",
+      "source_line_ids": [
+        "069-01"
+      ],
+      "text": "Y justo donde estás tú,\nhay dibujadas unas llamas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "070-01.1",
+      "source_line_ids": [
+        "070-01"
+      ],
+      "text": "La guía dice lo que va a pasar.",
+      "condensation": "'después' implícito."
+    },
+    {
+      "cue_id": "070-02.1",
+      "source_line_ids": [
+        "070-02"
+      ],
+      "text": "Uno: terremoto.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "071-01.1",
+      "source_line_ids": [
+        "071-01"
+      ],
+      "text": "Dos: caerán del cielo\npequeñas cuentas de vidrio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "072-01.1",
+      "source_line_ids": [
+        "072-01"
+      ],
+      "text": "Tres: calentarán el cielo\ncomo un horno al máximo,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "072-01.2",
+      "source_line_ids": [
+        "072-01"
+      ],
+      "text": "y los bosques se incendiarán.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "073-01.1",
+      "source_line_ids": [
+        "073-01"
+      ],
+      "text": "Cuatro: un enorme estampido sónico\nque oirás estés donde estés en la Tierra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-01.1",
+      "source_line_ids": [
+        "074-01"
+      ],
+      "text": "Cinco: no te quedes cerca del agua.\nHabrá olas enormes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-02.1",
+      "source_line_ids": [
+        "074-02"
+      ],
+      "text": "Normalmente, el mar es\nel mejor aislante contra el calor,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-02.2",
+      "source_line_ids": [
+        "074-02"
+      ],
+      "text": "y la playa es el lugar más fresco.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-02.3",
+      "source_line_ids": [
+        "074-02"
+      ],
+      "text": "Pero están las olas.\nAsí que es todo un dilema.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "075-01.1",
+      "source_line_ids": [
+        "075-01"
+      ],
+      "text": "Si quieres sobrevivir, sube rápido\na un lugar alto y busca una cueva.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "075-01.2",
+      "source_line_ids": [
+        "075-01"
+      ],
+      "text": "Cuanto más profunda, mejor.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "076-01.1",
+      "source_line_ids": [
+        "076-01"
+      ],
+      "text": "El científico que escribió esta guía\ndice que, para sobrevivir,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "076-01.2",
+      "source_line_ids": [
+        "076-01"
+      ],
+      "text": "debes estar en el continente correcto,\nen el lugar indicado,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "076-01.3",
+      "source_line_ids": [
+        "076-01"
+      ],
+      "text": "a la altura adecuada\ny en el momento justo.",
+      "condensation": ""
+    }
+  ],
+  "omitted_line_ids": []
+}

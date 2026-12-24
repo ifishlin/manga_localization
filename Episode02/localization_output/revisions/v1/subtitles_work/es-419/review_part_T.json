@@ -1,0 +1,163 @@
+{
+  "locale": "es-419",
+  "reviewer": "claude-subagent-review-timing",
+  "cues": [
+    {
+      "cue_id": "045-01.1",
+      "fidelity": 4,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "單獨的 „Pero entonces“ 容易讀成「可是接著」而不是「可是當時」。換成同樣短的 „antes“ 避免歧義：„Pero antes, casi todos\\nlos astrónomos creían imposible“（不比原文長）。"
+    },
+    {
+      "cue_id": "062-02.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "sol 小寫與全集一致。"
+    },
+    {
+      "cue_id": "062-02.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 4,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「燒成」由 bola de fuego 承接。"
+    },
+    {
+      "cue_id": "062-02.3",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "因 7 秒上限拆出的尾句，可接受。"
+    },
+    {
+      "cue_id": "066-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "冒號後的揭露放到下一 cue，順序對。"
+    },
+    {
+      "cue_id": "066-01.2",
+      "fidelity": 4,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "„es este“ 陽性，但前面 046–049 一直叫它 „esta estrella“，觀眾此時對應的是陰性；陽性會讓人以為指 063 的 „este choque“。同長度改：„es esta. La que acaba con los dinosaurios.“"
+    },
+    {
+      "cue_id": "092-01.1",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 4,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "合併 ¡Pum! 可接受（原文「咚」前沒有（停）），但 „embiste cabeza gacha“ 少了介系詞，不自然。同長度改：„Un paquicefalosaurio carga a cabeza gacha\\ny se olvida de mirar por dónde va. ¡Pum!“（第一行 41 字元）。"
+    },
+    {
+      "cue_id": "121-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "比 „Nada.“ 更貼「沒反應」，（停）後的 „Así que le das un golpe.“ 仍獨立。"
+    },
+    {
+      "cue_id": "123-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "„Al irte“ 中性。"
+    },
+    {
+      "cue_id": "126-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "拆句點自然。"
+    },
+    {
+      "cue_id": "126-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "硫、石油都在。"
+    },
+    {
+      "cue_id": "141-01.1",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "1978 保留；主語延到下一 cue，閱讀上可接受。"
+    },
+    {
+      "cue_id": "141-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "墨西哥、找石油都在。"
+    }
+  ],
+  "global_comments": "13 個 REV2-TIMING cue 事實與數字（1978、硫、石油）完整；tú 中性。三處修改：045-01.1 歧義、066-01.2 陰陽性、092-01.1 介系詞。"
+}

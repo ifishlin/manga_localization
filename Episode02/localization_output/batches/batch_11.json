@@ -1,0 +1,109 @@
+{
+  "batch_id": "batch_11",
+  "episode": "Episode02",
+  "scene": "S10",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/080.png",
+    "images/081.png",
+    "images/082.png",
+    "images/083.png",
+    "images/084.png",
+    "images/085.png",
+    "images/086.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "077-02",
+      "source_zh": "（停）關我屁事，照片拍到了，可以回家了。"
+    },
+    {
+      "line_id": "078-01",
+      "source_zh": "於是你把指南塞回背包，正要翻出那顆按鈕。"
+    },
+    {
+      "line_id": "079-01",
+      "source_zh": "可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "080",
+      "line_id": "080-01",
+      "image_path": "images/080.png",
+      "speaker": "旁白",
+      "source_zh": "你在地獄溪。算一算，撞擊後大約十分鐘，",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "081",
+      "line_id": "081-01",
+      "image_path": "images/081.png",
+      "speaker": "旁白",
+      "source_zh": "地面開始搖了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "082",
+      "line_id": "082-01",
+      "image_path": "images/082.png",
+      "speaker": "旁白",
+      "source_zh": "石頭嚇了一大跳，轉身就跑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "082",
+      "line_id": "082-02",
+      "image_path": "images/082.png",
+      "speaker": "旁白",
+      "source_zh": "（停）帶著你的背包。還有，你的回家按鈕。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "083",
+      "line_id": "083-01",
+      "image_path": "images/083.png",
+      "speaker": "旁白",
+      "source_zh": "背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "084",
+      "line_id": "084-01",
+      "image_path": "images/084.png",
+      "speaker": "旁白",
+      "source_zh": "你只好追上去。地還在搖，你跑得東倒西歪。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "085",
+      "line_id": "085-01",
+      "image_path": "images/085.png",
+      "speaker": "旁白",
+      "source_zh": "博士上課說過，太大隻的，跑得越慢。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "086",
+      "line_id": "086-01",
+      "image_path": "images/086.png",
+      "speaker": "旁白",
+      "source_zh": "（停）可是你連一隻甲龍都追不上。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "087-01",
+      "source_zh": "撞擊後大約十五分鐘，"
+    },
+    {
+      "line_id": "087-02",
+      "source_zh": "天上，開始下起小玻璃珠。"
+    },
+    {
+      "line_id": "088-01",
+      "source_zh": "這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。"
+    }
+  ]
+}

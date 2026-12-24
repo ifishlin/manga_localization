@@ -1,0 +1,118 @@
+{
+  "batch_id": "batch_16",
+  "episode": "Episode01",
+  "scene": "EP1R-13",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/109.png",
+    "images/110.png",
+    "images/111.png",
+    "images/112.png",
+    "images/113.png",
+    "images/114.png",
+    "images/115.png",
+    "images/116.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "106-01",
+      "source_zh": "不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。"
+    },
+    {
+      "line_id": "107-01",
+      "source_zh": "但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。"
+    },
+    {
+      "line_id": "108-01",
+      "source_zh": "所以啊，剛剛那隻……不是不想追你，是追不動。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "109",
+      "line_id": "109-01",
+      "image_path": "images/109.png",
+      "speaker": "旁白",
+      "source_zh": "逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "110",
+      "line_id": "110-01",
+      "image_path": "images/110.png",
+      "speaker": "旁白",
+      "source_zh": "而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "111",
+      "line_id": "111-01",
+      "image_path": "images/111.png",
+      "speaker": "旁白",
+      "source_zh": "你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。",
+      "pause_count": "2"
+    },
+    {
+      "shot_id": "112",
+      "line_id": "112-01",
+      "image_path": "images/112.png",
+      "speaker": "旁白",
+      "source_zh": "你開心地自拍了一張。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "113",
+      "line_id": "113-01",
+      "image_path": "images/113.png",
+      "speaker": "旁白",
+      "source_zh": "這張照片，應該可以放進履歷了吧。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "114",
+      "line_id": "114-01",
+      "image_path": "images/114.png",
+      "speaker": "旁白",
+      "source_zh": "結果突然間，你的笑容僵住了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "115",
+      "line_id": "115-01",
+      "image_path": "images/115.png",
+      "speaker": "旁白",
+      "source_zh": "你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "116",
+      "line_id": "116-01",
+      "image_path": "images/116.png",
+      "speaker": "旁白",
+      "source_zh": "就在這時，你背後的蕨類，動了一下。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "116",
+      "line_id": "116-02",
+      "image_path": "images/116.png",
+      "speaker": "旁白",
+      "source_zh": "可是，今天根本沒有風啊。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "117-01",
+      "source_zh": "第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。"
+    },
+    {
+      "line_id": "118-01",
+      "source_zh": "牠時速大概二十四到三十二公里，跟你跑得差不多快。"
+    },
+    {
+      "line_id": "119-01",
+      "source_zh": "這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。"
+    }
+  ]
+}

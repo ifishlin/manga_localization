@@ -1,0 +1,38 @@
+{
+  "batch_id": "batch_24",
+  "reviewer": "claude-subagent-R4",
+  "lines": [
+    {
+      "line_id": "181-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "'bill' pays off 008; 'yet another' carries 又多了一張.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "182-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "'fully charged' audibly ties back to 011 (one charging cable) and 121 (100 percent). 還好 → 'But hey, at least' keeps the wry silver lining.",
+      "suggested_fix": ""
+    }
+  ]
+}

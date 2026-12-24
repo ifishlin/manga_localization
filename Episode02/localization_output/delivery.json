@@ -1,0 +1,8 @@
+{
+  "dest": "/Volumes/Fish/personal/stickman_pipeline/episodes/002_chicxulub/localization_en",
+  "storyboard": "/Volumes/Fish/personal/stickman_pipeline/studio/data/how_to_survive_history/EP2/storyboard.json",
+  "locales": ["ja-JP", "de-DE", "es-419"],
+  "fps": 25,
+  "ratio": 0,
+  "handoff_files": ["README.md", "VIDEO_HANDOFF.md"]
+}

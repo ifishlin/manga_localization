@@ -1,0 +1,546 @@
+cue_id,source_line_ids,source_zh,final_audio_text,subtitle_text,condensation,review_status
+001-01.1,001-01,此時此刻，你正在跑。,"Right now, you're running.","Ahora mismo, estás corriendo.",,PASS
+002-01.1,002-01,而你前面那隻甲龍，正帶著你的背包。,And the Ankylosaurus in front of you has your backpack.,"Y el anquilosaurio que va delante de ti
+lleva tu mochila.",,PASS
+003-01.1,003-01,至於天上掉下來的，是一顆顆小玻璃珠。,As for what's falling from the sky? Tiny glass beads.,"Y lo que cae del cielo
+son pequeñas cuentas de vidrio.",,PASS
+004-01.1,004-01,這時候你一定很想問：,"Right about now, you've got to be wondering:","A estas alturas,
+seguro te estás preguntando:",,PASS
+004-02.1,004-02,我只是回來拿個背包，,I just came back for my backpack.,"Solo volví por mi mochila,",,PASS
+004-03.1,004-03,怎麼會變成這樣？,How did it come to this?,¿cómo acabé en esto?,NATIVE-PASS 2026-12-21,PASS
+005-01.1,005-01,先把時間倒回去一點。你的書桌上，帳單又多了幾張。,Let's rewind a little. A few more bills have piled up on your desk.,Retrocedamos un poco.,,PASS
+005-01.2,005-01,先把時間倒回去一點。你的書桌上，帳單又多了幾張。,Let's rewind a little. A few more bills have piled up on your desk.,"En tu escritorio se acumularon
+más cuentas por pagar.",REV1: reviewer fix adopted,REVISE
+006-01.1,006-01,帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it.","Junto a ellas también hay
+un recibo del Doc,",,PASS
+006-01.2,006-01,帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it.",con el dibujo de una cámara rota.,,PASS
+007-01.1,007-01,到了中午，你到學校餐廳排隊。,"At noon, you get in line at the school cafeteria.","Al mediodía, haces fila
+en la cafetería de la universidad.",,PASS
+008-01.1,008-01,結果輪到你的時候，才發現學生證不見了。,"But when it's your turn, you realize your student ID is gone.","Pero cuando te toca, descubres
+que no está tu credencial de estudiante.",,PASS
+009-01.1,009-01,（停）這時你才想起來，它在你的背包裡。,(pause) That's when you remember: it's in your backpack.,"Entonces recuerdas:
+está en tu mochila.",,PASS
+010-01.1,010-01,而你的背包，還躺在三天前的白堊紀。,"And your backpack is still lying in the Cretaceous, where you left it three days ago.","Y tu mochila sigue tirada
+en el Cretácico de hace tres días.",,PASS
+011-01.1,011-01,就這樣，沒了學生證，你連學校餐廳的飯都吃不到。,"Just like that, without your student ID, you can't even get lunch at the school cafeteria.","Y así, sin credencial, ni siquiera puedes
+comer en la cafetería de la universidad.",,PASS
+012-01.1,012-01,所以你只好去找博士，想借時光機。,So you've got no choice but to go see the Doc and ask to borrow the time machine.,"No te queda otra que ir con el Doc
+a pedirle prestada la máquina del tiempo.",,PASS
+013-01.1,013-01,博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it.""","En cuanto el Doc lo oye,
+se le iluminan los ojos.",,PASS
+013-01.2,013-01,博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it.""","Y dice: ""Claro, pero de paso
+tienes que tomar una foto para mí"".",REV1: reviewer fix adopted,REVISE
+014-01.1,014-01,（停）不拍，就不借。,"(pause) No photo, no time machine.","Sin foto, no hay máquina del tiempo.",,PASS
+015-01.1,015-01,博士要你拍的，是天上那一顆所謂的「新星」。,"What the Doc wants a picture of is that so-called ""new star"" up in the sky.","El Doc quiere que le tomes una foto
+a esa supuesta ""estrella nueva"" del cielo.",,PASS
+016-01.1,016-01,其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。,"Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail.""","En realidad, es un asteroide
+llamado Chicxulub.",REV 2026-12-22: sin cambios en este cue; la frase nueva sobre el maya va en 016-01.2.,PASS
+016-01.2,016-01,其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。,"Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail.""","En maya, algunos dicen
+que significa ""la cola del diablo"".","REV 2026-12-22: cue nuevo con la parte añadida al chino (significado maya, con la reserva 'algunos dicen').",PASS
+016-02.1,016-02,它大概有十公里寬，比聖母峰還要高。,It's about 6 miles wide. That's bigger than Mount Everest is tall.,"Mide unos diez kilómetros de ancho:
+es más alto que el monte Everest.",,PASS
+017-01.1,017-01,而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。,"And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.","Y va a caer en diagonal desde el noreste
+y estrellarse en un mar poco profundo,",REV 2026-12-22: se reparte de nuevo la línea: el cue 1 lleva la caída y el mar poco profundo; 'en picada' se funde con 'bajar en diagonal' (斜斜地…衝下來). NATIVE-PASS 2026-12-22 | REV2: reviewer fix adopted (bajar→caer),REVISE
+017-01.2,017-01,而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。,"And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.","lo que hoy es
+la península de Yucatán, en México.",REV 2026-12-22: solo la identificación con el Yucatán actual (就是今天…).,PASS
+018-01.1,018-01,而你，只聽到兩個字：流星。,And all you hear is two words: shooting star.,"Y tú solo escuchas dos palabras:
+estrella fugaz.",,PASS
+018-02.1,018-02,（停）拍流星，這有什麼難的。,(pause) A shooting star? How hard can that be?,"Fotografiar una estrella fugaz,
+¿qué tan difícil puede ser?",,PASS
+019-01.1,019-01,說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.","Dicho esto, el Doc te vuelve a pasar
+la guía de supervivencia.",,PASS
+019-01.2,019-01,說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.","Y esta vez, sí la metes en la bolsa.",,PASS
+020-01.1,020-01,你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。,"You also pack chips, food, and water. But they're not for you. They're for an old friend.","También llevas papitas, comida y agua.",,PASS
+020-01.2,020-01,你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。,"You also pack chips, food, and water. But they're not for you. They're for an old friend.","Pero no son para ti.
+Se las llevas a un viejo amigo.",,PASS
+021-01.1,021-01,（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.","El libro dice que, para sobrevivir
+a este impacto,",,PASS
+021-01.2,021-01,（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.","tendrías que llevar ropa de abrigo
+y comida para al menos seis años.",,PASS
+021-02.1,021-02,而你，帶了一袋洋芋片。,And you? You brought a bag of chips.,¿Y tú? Trajiste una bolsa de papitas.,,PASS
+022-01.1,022-01,時間，回到三天後的白堊紀，還是同一片空地。,"Back to the Cretaceous, three days later. Same clearing as before.","De vuelta al Cretácico, tres días después.
+El mismo claro de antes.",,PASS
+022-02.1,022-02,這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。,These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.,Son los últimos días del Cretácico.,,PASS
+022-02.2,022-02,這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。,These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.,"También son los últimos días de vida
+de los dinosaurios gigantes más famosos.",,PASS
+023-01.1,023-01,這時候的地球很暖，暖到連北極都長棕櫚樹。,Earth is warm in this era. So warm that even the North Pole has palm trees.,"En esta época la Tierra es tan cálida
+que hasta en el Polo Norte hay palmeras.",,PASS
+023-02.1,023-02,而且這裡，很可能剛好是春天。,"And around here, it's most likely spring.","Y aquí, lo más probable
+es que sea primavera.",,PASS
+024-01.1,024-01,（停）三天沒見，石頭還是一顆石頭。,"(pause) It's been three days, and Rocky is still... a rock.","Tres días sin verlo,
+y Rocky sigue siendo… una roca.",,PASS
+025-01.1,025-01,你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.","Le sirves las papitas
+y se las come feliz.",,PASS
+025-01.2,025-01,你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.","Después de todo, es la segunda bolsa
+de papitas que come en su vida.",,PASS
+026-01.1,026-01,牠一開心，尾巴就甩來甩去。,"And when it's happy, its tail swings back and forth.","Y cuando está contento,
+mueve la cola de un lado a otro.",,PASS
+026-02.1,026-02,甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。,"The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp.","La maza de la cola de un anquilosaurio
+es como una bola de demolición.",,PASS
+026-02.2,026-02,甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。,"The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp.","En una pelea, puede hacer
+papilla a su rival.",,PASS
+027-01.1,027-01,（停）你往旁邊退了兩步。,(pause) You take two steps to the side.,Das dos pasos hacia un lado.,,PASS
+028-01.1,028-01,接著你把背包放在牠旁邊，只帶著相機出發。,Then you set your backpack down next to it and head off with just your camera.,"Luego dejas la mochila junto a él
+y te vas nada más con la cámara.",,PASS
+028-02.1,028-02,反正，拍完就回來拿嘛。,"Eh, you'll just come back for it after you get the shot.","Total, después de la foto
+vuelves por ella.",,PASS
+029-01.1,029-01,你爬上附近一塊比較高的地方，架好相機。,You climb up onto some higher ground nearby and set up your camera.,"Subes a un lugar más alto ahí cerca
+y montas la cámara.",,PASS
+030-01.1,030-01,從這裡看出去，整片白堊紀都在眼前。,"From up here, the whole Cretaceous is spread out in front of you.","Desde aquí, todo el Cretácico
+se extiende ante tus ojos.",,PASS
+031-01.1,031-01,有一群阿拉莫龍，正把脖子伸到樹頂上吃葉子。,There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.,"Una manada de alamosaurios estira
+el cuello hasta las copas a comer hojas.","RECONCILE: ""para comer""→""a comer"" for 42-char limit",PASS
+031-02.1,031-02,那些葉子，離地面差不多有四層樓高。,Those leaves are about four stories off the ground.,"Esas hojas están a unos
+cuatro pisos del suelo.",,PASS
+032-01.1,032-01,你想拍一張。往後退一步，再退一步。,You want to get a shot. You take a step back. Then another.,Quieres tomarles una foto.,,PASS
+032-01.2,032-01,你想拍一張。往後退一步，再退一步。,You want to get a shot. You take a step back. Then another.,Das un paso atrás. Y otro más.,,PASS
+033-01.1,033-01,（停）還是拍不進一整隻。,(pause) You still can't fit the whole thing in the frame.,"Y sigue sin caber uno entero
+en el encuadre.",,PASS
+034-01.1,034-01,另一邊，一隻恐龍正在跟三角龍打架。,"Over on the other side, a dinosaur is fighting a Triceratops.","Del otro lado, un dinosaurio
+está peleando con un triceratops.",,PASS
+035-01.1,035-01,牠長得像暴龍，卻小了好幾號，腿又細又長。,"It looks like a T. rex, only several sizes smaller, with long, skinny legs.","Parece un T. rex varias tallas más chico,
+con patas largas y delgadas.",,PASS
+035-02.1,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.",Pero no es un T. rex joven.,,PASS
+035-02.2,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.","Se llama nanotirano
+y es otro tipo de dinosaurio.",,PASS
+035-02.3,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.","Pesa apenas la décima parte que un T. rex
+y corre mucho más rápido.",,PASS
+036-01.1,036-01,你又舉起相機。,You raise your camera again.,Vuelves a levantar la cámara.,,PASS
+036-02.1,036-02,（停）不對，博士要的是天上那一顆。,"(pause) No, wait. The Doc wants the one in the sky.","No, espera.
+El Doc quiere la que está en el cielo.",,PASS
+037-01.1,037-01,等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。,"You wait and wait. The sun sinks toward the west, and a faint daytime moon hangs in the sky.","Esperas y esperas,
+y el sol empieza a caer hacia el oeste.",,PASS
+037-01.2,037-01,等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。,"You wait and wait. The sun sinks toward the west, and a faint daytime moon hangs in the sky.","Y en el cielo asoma
+una tenue luna de día.",,PASS
+037-02.1,037-02,你閒著沒事，用相機把月亮放大來看。,"With nothing better to do, you zoom in on the moon with your camera.","Como no tienes nada que hacer,
+usas la cámara para ver la luna de cerca.",'zoom' implícito en 'ver de cerca'.,PASS
+038-01.1,038-01,月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。,"The moon is covered in round craters, and some of them have a little peak in the middle.","La luna está cubierta
+de cráteres redondos.",,PASS
+038-01.2,038-01,月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。,"The moon is covered in round craters, and some of them have a little peak in the middle.","Y algunos tienen
+una montañita en el centro.",,PASS
+039-01.1,039-01,四百多年前，伽利略用望遠鏡，也看到了這些坑。,"Over 400 years ago, Galileo looked through a telescope and saw these craters too.","Hace más de 400 años, Galileo también
+vio estos cráteres con un telescopio.",,PASS
+040-01.1,040-01,接下來的三百年，大部分的科學家都說：這些坑，是月亮上的火山口。,"For the next 300 years, most scientists said these craters were volcanoes on the moon.","En los 300 años siguientes, casi todos
+los científicos decían que eran volcanes.",'cráteres de volcanes en la luna' → 'volcanes' (la luna está en contexto).,PASS
+041-01.1,041-01,也有一位德國天文學家說，他在坑裡面，看到牛在吃月亮上的草。,"One German astronomer even said he saw cows in a crater, grazing on moon grass.","Un astrónomo alemán dijo que en un cráter
+vio vacas comiendo pasto de la luna.",'incluso/también' omitido; el tono absurdo se mantiene.,PASS
+041-02.1,041-02,（停）這一點，大家倒是都不信。,"(pause) That one, nobody bought.","Eso sí, nadie se lo creyó.",,PASS
+042-01.1,042-01,後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。,"Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there.","Tiempo después, hubo un ruso
+llamado Morózov.",,PASS
+042-01.2,042-01,後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。,"Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there.","Pasó 25 años en prisión y, ahí dentro,
+aprendió por su cuenta 11 idiomas.",,PASS
+042-02.1,042-02,出獄以後，他開始研究天文。,"After he got out, he started studying astronomy.","Al salir, se puso a estudiar astronomía.",'de la cárcel' implícito por el cue anterior.,PASS
+043-01.1,043-01,他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。,"He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round.",Fue a ver cráteres hechos por bombas,,PASS
+043-01.2,043-01,他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。,"He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round.","y descubrió que, llegara de donde llegara,
+el cráter de la bomba siempre era redondo.",,PASS
+043-02.1,043-02,所以月亮上那些圓圓的坑，很可能是天上的石頭撞出來的。,So those round craters on the moon were probably made by rocks from space slamming into it.,"Así que esos cráteres redondos de la luna
+seguramente los abrieron rocas del cielo.",,PASS
+044-01.1,044-01,差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.","Más o menos en la misma época,
+un decano de Harvard escribió",,PASS
+044-01.2,044-01,差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.","que bastaría una roca de 16 km de ancho
+para acabar con la vida en la Tierra.",掉下來 (que cayera) implícito; 'también' omitido.,PASS
+045-01.1,045-01,可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。,"But back then, most astronomers thought there was no way Earth could get hit by a rock that big.","Pero antes, casi todos
+los astrónomos creían imposible","REV2-TIMING: 'en ese entonces'→'entonces', 'pensaban que era'→'creían' REV3: timing reviewer fix adopted",REVISE
+045-01.2,045-01,可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。,"But back then, most astronomers thought there was no way Earth could get hit by a rock that big.","que a la Tierra le cayera
+una roca tan grande.",,PASS
+045-02.1,045-02,一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。,It wasn't until around World War I that people slowly started to believe it could really happen.,"Fue hacia la Primera Guerra Mundial
+cuando poco a poco se empezó a creer",,PASS
+045-02.2,045-02,一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。,It wasn't until around World War I that people slowly started to believe it could really happen.,que de verdad podía pasar.,,PASS
+046-01.1,046-01,（停）你從相機裡抬起頭。,(pause) You look up from your camera.,Levantas la vista de la cámara.,,PASS
+046-02.1,046-02,天上那顆星，又更亮了。,That star up there is even brighter now.,Esa estrella allá arriba brilla aún más.,,PASS
+047-01.1,047-01,三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.","Hace tres días, esta estrella era
+igual a todas las demás.",,PASS
+047-01.2,047-01,三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.","Mientras huías para salvarte,
+ni siquiera te fijaste en ella.",,PASS
+048-01.1,048-01,可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.",Pero ahora brilla cada vez más.,,PASS
+048-01.2,048-01,可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.","Más que todas las estrellas,
+más que los planetas, más que la luna.",Repetición intencional del original.,PASS
+049-01.1,049-01,你開始覺得怪怪的：這顆流星，怎麼這麼亮？,You start to get a weird feeling: why is this shooting star so bright?,"Empiezas a sentir algo raro:
+¿por qué brilla tanto esta estrella fugaz?",,PASS
+050-01.1,050-01,最後，它比太陽還亮。,"In the end, it's brighter than the sun.","Al final, brilla más que el sol.",,PASS
+051-01.1,051-01,一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.","Una estrella fugaz normal
+es del tamaño de una piedrita.",'apenas' omitido.,PASS
+051-01.2,051-01,一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.","El aire la frena muy alto en el cielo
+y se quema.",,PASS
+051-02.1,051-02,可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。,"But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.",Pero esta recorre 20 km por segundo.,,PASS
+051-02.2,051-02,可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。,"But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.","Para ella, el aire es como agua:
+no la frena para nada.",,PASS
+052-01.1,052-01,然後，它用幾秒鐘的時間，劃過了整片天空。,"Then, in just a few seconds, it streaks across the whole sky.","Entonces, en unos pocos segundos,
+cruza el cielo de punta a punta.",,PASS
+052-02.1,052-02,你按下了快門。,You hit the shutter.,Presionas el obturador.,,PASS
+053-01.1,053-01,欸。,Huh?,¿Eh?,,PASS
+054-01.1,054-01,（停）它沒有飛過去。,(pause) It doesn't fly past.,No pasa de largo.,,PASS
+054-02.1,054-02,它撞上了。,It hits.,Choca.,,PASS
+055-01.1,055-01,在你看不到的地平線那一邊，發生了這些事。,"Over the horizon, where you can't see, here's what happens.","Esto es lo que pasa del otro lado
+del horizonte, donde no alcanzas a ver.",,PASS
+055-02.1,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.","Antes de que el asteroide toque el suelo,
+el aire de enfrente queda tan comprimido",,PASS
+055-02.2,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.",que se calienta a miles de grados,,PASS
+055-02.3,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.","y en un instante convierte en vapor
+muchísima agua del mar de abajo.",,PASS
+056-01.1,056-01,接著，它用一秒鐘十六公里的速度，撞進了海底的岩石。,Then it slams into the rock under the seafloor at 10 miles a second.,"Luego, a 16 km por segundo, se estrella
+contra la roca del fondo marino.",,PASS
+056-02.1,056-02,撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。,"It hits so hard that the rock doesn't just shatter. It flows outward, like water.","Es un golpe tan fuerte que la roca
+no solo se rompe: fluye como agua.",流了開來 (se esparce) resumido en 'fluye'.,PASS
+057-01.1,057-01,就像把一顆砲彈，丟進游泳池。,It's like dropping a cannonball into a swimming pool.,"Es como tirar una bala de cañón
+a una piscina.",,PASS
+058-01.1,058-01,先是往四面八方，濺起一圈土牆，比飛機飛得還要高。,"First, a wall of dirt splashes up all the way around, higher than airplanes fly.","Primero salpica tierra hacia todos lados
+y se forma un muro en círculo",,PASS
+058-01.2,058-01,先是往四面八方，濺起一圈土牆，比飛機飛得還要高。,"First, a wall of dirt splashes up all the way around, higher than airplanes fly.",más alto de lo que vuelan los aviones.,,PASS
+059-01.1,059-01,接著，中間又彈起一根柱子，比聖母峰還高。,"Next, a column shoots back up in the middle, taller than Mount Everest.","Después, en el centro, se alza una columna
+más alta que el monte Everest.",NATIVE-PASS 2026-12-21,PASS
+059-02.1,059-02,游泳池裡，這只要幾秒鐘；在這裡，要整整十分鐘。,"In a pool, this takes a few seconds. Here, it takes a full 10 minutes.","En una piscina, esto tarda unos segundos.
+Aquí, son diez minutos enteros.",Segundo 'tarda' → 'son' para no repetir palabra.,PASS
+059-03.1,059-03,幾分鐘後，柱子垮了下來，只剩下一圈環狀的山。,"A few minutes later, the column collapses, and all that's left is a ring of mountains.","Minutos después, la columna se derrumba
+y solo queda un anillo de montañas.",,PASS
+060-01.1,060-01,（停）就是你剛剛在月亮的坑中間，看到的那座小山。,(pause) That's the little peak in the middle of those craters you just saw on the moon.,"Es la montañita en el centro que viste
+hace un rato en los cráteres de la luna.",,PASS
+061-01.1,061-01,而且，那裡燙得不得了。,And it's incredibly hot there.,"Además, ahí el calor es tremendo.",,PASS
+061-02.1,061-02,你用槌子敲釘子，敲完摸一下槌子，會是熱的。,"When you hammer a nail and then touch the hammer, it's hot.","Si martillas un clavo y luego
+tocas el martillo, está caliente.",,PASS
+062-01.1,062-01,這一撞，等於把一座山那麼重的石頭的速度，一瞬間，全部變成熱。,"In an instant, this impact turns all the motion of a mountain's worth of rock into heat.","Este choque convierte en calor, de golpe,
+toda la velocidad de una montaña de roca.",'tan pesada como una montaña' → 'una montaña de roca'.,PASS
+062-02.1,062-02,那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.","Ahí hace más calor
+que en la superficie del sol,",REV2-TIMING: 'Ese lugar se pone más caliente'→'Ahí hace más calor',PASS
+062-02.2,062-02,那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.","y hasta el aire se vuelve
+una gran bola de fuego",REV2-TIMING: 'arde y se convierte en una enorme'→'se vuelve una gran',PASS
+062-02.3,062-02,那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.",que se dispara hacia afuera.,REV2-TIMING: 'sale disparada'→'se dispara',PASS
+063-01.1,063-01,一道衝擊波，用一小時一千六百公里的速度，往四面八方推出去。,"A shock wave pushes out in every direction at 1,000 miles an hour.","Una onda de choque sale hacia todos lados
+a 1600 km por hora.",,PASS
+063-02.1,063-02,科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。,Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.,"Los científicos dicen que, en la Tierra,
+solo la bomba de hidrógeno se le acerca.",,PASS
+063-02.2,063-02,科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。,Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.,"Pero este choque es
+decenas de millones de veces más grande.",'que una bomba de hidrógeno' implícito por el cue anterior.,PASS
+064-01.1,064-01,有些石頭，甚至被炸得飛出了地球。,Some of the rocks even get blasted right off the planet.,"Algunas rocas incluso salen disparadas
+fuera de la Tierra.",,PASS
+064-02.1,064-02,科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。,Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.,"Los científicos calcularon que quizá miles
+terminaron cayendo en Marte.",,PASS
+064-02.2,064-02,科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。,Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.,"Y una o dos fueron aún más lejos
+y chocaron contra una luna de Júpiter.",,PASS
+065-01.1,065-01,這是你這輩子，第一次那麼想看生存指南。,"For the first time in your life, you really, really want to read the survival guide.","Nunca en tu vida habías querido tanto
+leer la guía de supervivencia.",,PASS
+065-02.1,065-02,於是你跑回去，從背包裡把它翻出來。,So you run back and dig it out of your backpack.,"Así que vuelves corriendo
+y la sacas de la mochila.",,PASS
+066-01.1,066-01,翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs.","La abres, y solo entonces te enteras:",REV2-TIMING: split cue >7s at colon,PASS
+066-01.2,066-01,翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs.",es esta. La que acaba con los dinosaurios.,REV2-TIMING: split cue >7s at colon REV3: timing reviewer fix adopted,REVISE
+067-01.1,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","La guía tiene un dibujo:
+si hoy chocara en el mismo lugar,",,PASS
+067-01.2,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","en Texas la explosión mataría a la gente,
+los neoyorquinos quedarían sordos",,PASS
+067-01.3,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","y hasta en Argentina
+se romperían las ventanas.",,PASS
+068-01.1,068-01,想活下來，最好的位置，是在地球的另一邊。,"If you want to survive, the best place to be is on the other side of the planet.","Si quieres sobrevivir, el mejor lugar
+es al otro lado de la Tierra.",,PASS
+069-01.1,069-01,而你在的地方，正畫著一團火。,"And right where you are, the drawing just shows a big fire.","Y justo donde estás tú,
+hay dibujadas unas llamas.",,PASS
+070-01.1,070-01,指南上寫著，接下來會發生的事。,The guide lists what happens next.,La guía dice lo que va a pasar.,'después' implícito.,PASS
+070-02.1,070-02,第一，地震。,Number one: an earthquake.,Uno: terremoto.,,PASS
+071-01.1,071-01,第二，天上會掉下小玻璃珠。,Number two: tiny glass beads will fall from the sky.,"Dos: caerán del cielo
+pequeñas cuentas de vidrio.",,PASS
+072-01.1,072-01,第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.","Tres: calentarán el cielo
+como un horno al máximo,",,PASS
+072-01.2,072-01,第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.",y los bosques se incendiarán.,,PASS
+073-01.1,073-01,第四，一聲很大的音爆，不管你在地球的哪裡，都聽得到。,Number four: a huge sonic boom. You'll hear it no matter where on Earth you are.,"Cuatro: un enorme estampido sónico
+que oirás estés donde estés en la Tierra.",,PASS
+074-01.1,074-01,第五，不要待在水邊，會有大浪。,Number five: stay away from the water. There'll be giant waves.,"Cinco: no te quedes cerca del agua.
+Habrá olas enormes.",,PASS
+074-02.1,074-02,本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.","Normalmente, el mar es
+el mejor aislante contra el calor,",,PASS
+074-02.2,074-02,本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.",y la playa es el lugar más fresco.,,PASS
+074-02.3,074-02,本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.","Pero están las olas.
+Así que es todo un dilema.",,PASS
+075-01.1,075-01,想活下來，就快去高的地方，找一個山洞，越深越好。,"If you want to survive, get to high ground fast and find a cave. The deeper, the better.","Si quieres sobrevivir, sube rápido
+a un lugar alto y busca una cueva.",,PASS
+075-01.2,075-01,想活下來，就快去高的地方，找一個山洞，越深越好。,"If you want to survive, get to high ground fast and find a cave. The deeper, the better.","Cuanto más profunda, mejor.",,PASS
+076-01.1,076-01,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.","El científico que escribió esta guía
+dice que, para sobrevivir,",,PASS
+076-01.2,076-01,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.","debes estar en el continente correcto,
+en el lugar indicado,",,PASS
+076-01.3,076-01,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.","a la altura adecuada
+y en el momento justo.",,PASS
+077-01.1,077-01,你想了一下。,You think it over for a second.,Lo piensas un momento.,,PASS
+077-02.1,077-02,（停）關我屁事，照片拍到了，可以回家了。,(pause) Like I care. Got the photo. Time to go home.,"¿Y a mí qué me importa?
+La foto ya está. Hora de volver a casa.",,PASS
+078-01.1,078-01,於是你把指南塞回背包，正要翻出那顆按鈕。,"So you stuff the guide back in your backpack, and you're just about to dig out the button.","Así que guardas la guía en la mochila
+y estás a punto de sacar el botón.",,PASS
+079-01.1,079-01,可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。,"But Rocky still wants more chips, and it shoves its head right into your backpack.","Pero Rocky todavía quiere papitas
+y mete la cabeza en tu mochila.",'más' omitido.,PASS
+080-01.1,080-01,你在地獄溪。算一算，撞擊後大約十分鐘，,"You're in Hell Creek. Do the math, and about 10 minutes after the impact,","Estás en Hell Creek. Según tus cálculos,
+unos diez minutos después del impacto,",,PASS
+081-01.1,081-01,地面開始搖了。,the ground starts shaking.,la tierra empieza a temblar.,,PASS
+082-01.1,082-01,石頭嚇了一大跳，轉身就跑。,"Rocky nearly jumps out of its skin, turns, and runs.","Rocky se lleva un susto tremendo,
+se da la vuelta y sale corriendo.",,PASS
+082-02.1,082-02,（停）帶著你的背包。還有，你的回家按鈕。,(pause) With your backpack. And your home button.,"Con tu mochila.
+Y con tu botón para volver a casa.",,PASS
+083-01.1,083-01,背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close.","Tu mochila está enganchada en esa maza
+y se balancea de un lado a otro.",,PASS
+083-01.2,083-01,背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close.","Quieres recuperarla,
+pero no te atreves a acercarte demasiado.",REV1: reviewer fix adopted,REVISE
+084-01.1,084-01,你只好追上去。地還在搖，你跑得東倒西歪。,"So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.",No te queda otra que perseguirlo.,,PASS
+084-01.2,084-01,你只好追上去。地還在搖，你跑得東倒西歪。,"So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.","La tierra sigue temblando
+y corres tambaleándote.",,PASS
+085-01.1,085-01,博士上課說過，太大隻的，跑得越慢。,"The Doc told you in class: The bigger the animal, the slower it runs.","En clase, el Doc dijo: cuanto más grande
+es el animal, más lento corre.",,PASS
+086-01.1,086-01,（停）可是你連一隻甲龍都追不上。,(pause) But you can't even keep up with an Ankylosaurus.,"Pero tú ni siquiera puedes
+alcanzar a un anquilosaurio.",,PASS
+087-01.1,087-01,撞擊後大約十五分鐘，,"About 15 minutes after the impact,","Unos 15 minutos después del impacto,",,PASS
+087-02.1,087-02,天上，開始下起小玻璃珠。,the sky starts raining tiny glass beads.,"del cielo empiezan a llover
+pequeñas cuentas de vidrio.",,PASS
+088-01.1,088-01,這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high.","Estas cuentas son roca que el choque
+lanzó al cielo. Se derritió",NATIVE-PASS 2026-12-21,PASS
+088-01.2,088-01,這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high.",y volvió a endurecerse muy arriba.,NATIVE-PASS 2026-12-21,PASS
+089-01.1,089-01,它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。,"On the way back down, way, way up high, friction with the air makes every single one glow hot.","Al caer, allá muy arriba, el roce del aire
+hace que cada una brille y se caliente.","'de vuelta' y 'muy, muy' reducidos.",PASS
+089-02.1,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","Cuando llegan al suelo, ya no queman.",,PASS
+089-02.2,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","Pero hay cientos de millones
+brillando a la vez allá arriba,",,PASS
+089-02.3,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","y calientan el cielo entero
+como un horno al máximo.",,PASS
+089-03.1,089-03,樹林，就這樣一片一片燒了起來。,"And just like that, the forests catch fire, one patch after another.","Y así, los bosques se van incendiando,
+uno tras otro.",,PASS
+089-04.1,089-04,不過，是不是全世界的森林都一起燒，科學家到現在還在吵。,But did every forest in the world burn at once? Scientists are still arguing about that.,"Eso sí, los científicos todavía discuten
+si todos los bosques ardieron a la vez.",'a la vez' omitido (implícito en 'todos'). REV1: reviewer fix adopted,REVISE
+090-01.1,090-01,所有的恐龍都在逃。,All the dinosaurs are on the run.,Todos los dinosaurios están huyendo.,,PASS
+091-01.1,091-01,連三角龍都在逃。牠那對角，對火一點用也沒有。,Even the Triceratops is on the run. Those horns of its are no use at all against fire.,Hasta el triceratops huye.,REV1: split per reviewer,REVISE
+091-01.2,091-01,連三角龍都在逃。牠那對角，對火一點用也沒有。,Even the Triceratops is on the run. Those horns of its are no use at all against fire.,"Sus cuernos no le sirven
+de nada contra el fuego.",REV1: split per reviewer,NOT_REVIEWED
+092-01.1,092-01,腫頭龍低著頭猛衝，忘了看路。咚。,A Pachycephalosaurus charges with its head down and forgets to watch where it's going. Bonk.,"Un paquicefalosaurio carga a cabeza gacha
+y se olvida de mirar por dónde va. ¡Pum!",REV1: reviewer fix adopted REV2-TIMING: merged short cue '¡Pum!' into .1 REV3: timing reviewer fix adopted,REVISE
+093-01.1,093-01,一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.","Un Struthiomimus pasa corriendo a tu lado
+con un sombrero en el pico.",,PASS
+093-01.2,093-01,一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.","Ah, es tu sombrero.
+Ver el episodio anterior.",,PASS
+094-01.1,094-01,還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。,"There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground.",También hay un ave corriendo con ustedes.,,PASS
+094-01.2,094-01,還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。,"There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground.","No vuela muy alto
+y casi siempre vive en el suelo.",,PASS
+094-02.1,094-02,樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。,"With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground.","Con todos los árboles quemados,",,PASS
+094-02.2,094-02,樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。,"With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground.","sobrevivirán las aves como esta:
+las que viven en el suelo.",,PASS
+095-01.1,095-01,大傢伙拚命跑。,The big guys run for their lives.,Los grandes corren para salvarse.,,PASS
+095-02.1,095-02,小傢伙呢，一鑽就沒事了。,"The little guys? They just burrow in, and they're fine.","¿Y los pequeños?
+Se meten en una madriguera y listo.",,PASS
+096-01.1,096-01,牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。,"It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.","Come insectos y se mete en madrigueras
+para esconderse del calor.",,PASS
+096-01.2,096-01,牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。,"It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.","Y tiene pelaje, así que no le importa
+cuánto frío haga después.",,PASS
+097-01.1,097-01,（停）而這個小傢伙，就是你的祖先。,(pause) And this little guy? That's your ancestor.,¿Y este pequeño? Es tu antepasado.,,PASS
+098-01.1,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.",Te detienes y miras a tu alrededor.,,PASS
+098-01.2,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.","A la izquierda, un sendero angosto
+lleva a esa cueva grande.",,PASS
+098-01.3,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.",A la derecha hay un camino ancho.,,PASS
+099-01.1,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","La guía dice:
+no te quedes cerca del agua.",,PASS
+099-01.2,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","Y en la llanura tampoco hay forma
+de escapar del calor del cielo.",,PASS
+099-01.3,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","Si quieres sobrevivir,
+sube a un lugar alto y busca una cueva.",REV1: reviewer fix adopted,REVISE
+100-01.1,100-01,你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,"Agarras a Rocky de la cola
+y tratas de arrastrarlo hacia el sendero.",REV1: reviewer fix adopted,REVISE
+100-01.2,100-01,你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,"Rocky pesa cinco toneladas.
+No se mueve ni un centímetro.",,PASS
+101-01.1,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","Justo entonces, un T. rex sale del humo.",,PASS
+101-01.2,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","También está en pánico
+y corre de un lado a otro.",NATIVE-PASS 2026-12-21,PASS
+101-01.3,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","Te mira, como preguntando:
+""¿Para dónde corro?"".",,PASS
+102-01.1,102-01,地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way.",La tierra vuelve a temblar.,,PASS
+102-01.2,102-01,地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way.","Es aquella manada de alamosaurios,
+que viene corriendo hacia acá.",,PASS
+103-01.1,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.","Sus patas son como columnas
+y pasan pisando junto a ustedes.",,PASS
+103-01.2,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.",Y justo quedan entre ustedes y el T. rex.,,PASS
+103-01.3,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.","Al T. rex no le queda más
+que dar media vuelta e irse.",,PASS
+104-01.1,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.","Es la primera vez que ves
+un alamosaurio de cerca.",,PASS
+104-01.2,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.","¡Guau, es enorme!",,PASS
+104-01.3,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.","Lástima que esta vez
+no tienes tiempo para fotos.",,PASS
+105-01.1,105-01,你蹲下來，看著石頭的眼睛，跟牠說：走這邊。,"You crouch down, look Rocky in the eye, and tell it, ""This way.""","Te agachas, miras a Rocky a los ojos
+y le dices: ""Por aquí"".",,PASS
+106-01.1,106-01,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.","Se queda inmóvil un momento,",,PASS
+106-01.2,106-01,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.","y por fin te sigue.
+Hubiera bastado con pedírselo.",,PASS
+107-01.1,107-01,你們終於爬到了那個大山洞。,You two finally make it up to the big cave.,"Por fin los dos llegan
+a esa cueva grande.",,PASS
+108-01.1,108-01,這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。,"Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.","En ese momento, un estruendo enorme
+llega desde el horizonte, al sur.",,PASS
+108-01.2,108-01,這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。,"Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.","Te zumban los oídos
+y hasta el aire vibra.",,PASS
+108-02.1,108-02,是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。,"It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek.","Es la onda de choque del impacto:
+el estampido sónico.",,PASS
+108-02.2,108-02,是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。,"It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek.","Por fin llega a Hell Creek,
+unas dos horas y media tras el impacto.",,PASS
+108-03.1,108-03,（停）聲音在空氣裡，走得最慢。,(pause) Sound moving through the air is the slowest of them all.,"En el aire, el sonido
+es lo más lento de todo.",,PASS
+109-01.1,109-01,你終於拿回了背包。回家按鈕，就在裡面。,You finally get your backpack back. The home button is right inside.,"Por fin recuperas tu mochila.
+Adentro está el botón para volver a casa.",,PASS
+110-01.1,110-01,只要按下去，你馬上就能回家，吹冷氣、吃洋芋片。,"Just press it, and you're home in a flash, kicking back with the AC on, eating chips.","Con solo presionarlo, estás en casa
+al instante: aire acondicionado y papitas.",NATIVE-PASS 2026-12-21,PASS
+111-01.1,111-01,可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire.","Pero Rocky sigue temblando
+a la entrada de la cueva.",,PASS
+111-01.2,111-01,可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire.","Detrás de él, arde el bosque entero.",,PASS
+112-01.1,112-01,你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.,"Miras el botón. Luego, a Rocky.",,PASS
+112-01.2,112-01,你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.,"Y vuelves a meter el botón
+en la mochila.",,PASS
+113-01.1,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,Luego lo llevas contigo hacia adentro.,,PASS
+113-01.2,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,Y no son los únicos en la cueva:,,PASS
+113-01.3,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,"triceratops y edmontosaurios
+también entraron apretujados.",,PASS
+114-01.1,114-01,洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it.","El viento que entra a la cueva
+quema como un secador de pelo.",,PASS
+114-01.2,114-01,洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it.","Rocky se enrosca, y tú te sientas
+apoyándote en él.",,PASS
+115-01.1,115-01,你拆開最後一包洋芋片，一人一半。,You tear open your last bag of chips and split it fifty-fifty.,"Abres tu última bolsa de papitas
+y la comparten mitad y mitad.",,PASS
+116-01.1,116-01,你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.","Sacas tu celular
+y le pones música a Rocky.",,PASS
+116-01.2,116-01,你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.","Afuera es el fin del mundo.
+Adentro, un concierto.",,PASS
+117-01.1,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.",Pasan toda la noche en la cueva.,,PASS
+117-01.2,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","Afuera, la lluvia de cuentas de vidrio
+poco a poco se detiene.",,PASS
+117-01.3,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.",El cielo pierde su brillo rojo.,,PASS
+117-01.4,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","Solo en los bosques lejanos
+se ve todavía un poco de fuego.",,PASS
+117-01.5,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","Al final, ya no se oye nada.",,PASS
+117-01.6,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.",Excepto los ronquidos del triceratops.,,PASS
+118-01.1,118-01,這個洞，好深。,This cave is really deep.,Esta cueva es muy profunda.,,PASS
+118-02.1,118-02,（停）深到能通到地心嗎？,(pause) Deep enough to reach the center of the Earth?,"¿Tanto como para llegar
+al centro de la Tierra?",,PASS
+119-01.1,119-01,石頭用頭，頂了頂你的手。,Rocky nudges your hand with its head.,Rocky te empuja la mano con la cabeza.,,PASS
+120-01.1,120-01,你跟石頭說再見，按下按鈕。,You say goodbye to Rocky and press the button.,"Te despides de Rocky
+y presionas el botón.",,PASS
+121-01.1,121-01,沒反應。（停）你只好拍了它一下。,Nothing. (pause) So you give it a smack.,No reacciona.,"REV2-TIMING: 'Nada.' (0.57 s) → 'No reacciona.' (closer to 沒反應, long enough), kept split at （停）",PASS
+121-01.2,121-01,沒反應。（停）你只好拍了它一下。,Nothing. (pause) So you give it a smack.,Así que le das un golpe.,,PASS
+122-01.1,122-01,這一次，你總算帶著背包回家了。,"This time, you finally make it home with your backpack.","Esta vez, por fin vuelves a casa
+con tu mochila.",,PASS
+123-01.1,123-01,你走了之後，地球是這樣的。,Here's what Earth is like after you leave.,"Al irte, esto es lo que
+le pasa a la Tierra.",REV1: reviewer fix adopted REV2-TIMING: 'Cuando te vas'→'Al irte',PASS
+123-02.1,123-02,一開始，是熱。,First comes the heat.,"Primero, el calor.",,PASS
+124-01.1,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.","En menos de una hora, varias olas
+más altas que un rascacielos",,PASS
+124-01.2,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.",golpean la costa del golfo de México,,PASS
+124-01.3,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.","y entran en lo que hoy es México
+y el sur de Estados Unidos.",,PASS
+125-01.1,125-01,很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way.","Muy tierra adentro, el terremoto
+hace que los ríos corran hacia atrás:","'empuja el agua corriente arriba ... avanza al revés' → 'hace que los ríos corran hacia atrás' (misma idea, sin repetir 'agua')",PASS
+125-01.2,125-01,很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way.","un muro de agua más alto
+que un edificio de dos pisos.",,PASS
+126-01.1,126-01,更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil.","Para colmo, justo bajo la zona del impacto",'埋著' (enterrado) implícito en 'bajo' REV1: reviewer fix adopted REV2-TIMING: split cue >7s,PASS
+126-01.2,126-01,更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil.",hay mucho azufre y mucho petróleo.,REV2-TIMING: split cue >7s,PASS
+127-01.1,127-01,硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain.","El azufre sale disparado al cielo
+y se convierte en ácido sulfúrico.",,PASS
+127-01.2,127-01,硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain.","Durante varios años,
+sigue cayendo como lluvia ácida.",,PASS
+128-01.1,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.","El petróleo arde y suelta un humo negro,
+espeso, que sube más alto que las nubes.",,PASS
+128-01.2,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.",Allí ni la lluvia puede lavarlo.,,PASS
+128-01.3,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.","Es como cubrir la Tierra
+con una capa de pintura negra.",,PASS
+128-02.1,128-02,再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。,"Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years.","Súmale el humo de los bosques en llamas,",,PASS
+128-02.2,128-02,再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。,"Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years.","y la mayor parte de la luz del sol
+queda bloqueada durante años.",,PASS
+129-01.1,129-01,然後，是冷。,Then comes the cold.,"Luego, el frío.",,PASS
+129-02.1,129-02,地球變得又黑又冷，平均降了快三十度。,"Earth turns dark and cold. On average, temperatures drop by about 50 degrees Fahrenheit.","La Tierra se vuelve oscura y fría.
+La temperatura promedio baja casi 30 °C.",,PASS
+130-01.1,130-01,連熱帶的島嶼，都只剩下平常一成的陽光。,Even tropical islands get only a tenth of the usual sunlight.,"Hasta las islas tropicales reciben solo
+una décima parte de la luz solar normal.",,PASS
+130-02.1,130-02,天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。,"When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert.","Con el frío, el agua casi no se evapora.",,PASS
+130-02.2,130-02,天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。,"When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert.","Llueve un 80 % menos, y la mayoría
+de los lugares se vuelven desiertos.",,PASS
+130-03.1,130-03,植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。,"Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too.","Las plantas no crecen.
+Los herbívoros mueren de hambre primero,","REV 2026-12-22: línea nueva, repartida en dos cues. En este cue 'los herbívoros' sin 'dinosaurios' para que la frase quepa en una línea de 42; 130-03.2 dice 'dinosaurios carnívoros', así que queda claro de qué animales se habla. | REV3 2026-12-22: shortened for measured timing (6.69 s, was 20.5 cps > 20)",PASS
+130-03.2,130-03,植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。,"Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too.","y después los carnívoros
+también se quedan sin comida.","REV 2026-12-22: segunda mitad de la línea nueva (也跟著沒東西吃). | REV3 2026-12-22: shortened for measured timing (6.69 s, was 20.5 cps > 20)",PASS
+131-01.1,131-01,所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.","Por eso, ahora lo mejor es ir
+a una isla tropical con montañas",,PASS
+131-01.2,131-01,所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.","cerca del ecuador, donde todavía
+llueve un poco y hay agua limpia.",,PASS
+132-01.1,132-01,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.",Y mejor aún si te quedas junto a un río.,,PASS
+132-01.2,132-01,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.","Hay tortugas, cocodrilos, peces,
+almejas y caracoles: así aguantas más.",'En los ríos hay' → 'Hay' (el río ya se nombró en .1),PASS
+133-01.1,133-01,最後，地球上大概四分之三的生物消失了。,"In the end, about three-quarters of all life on Earth disappears.","Al final, la Tierra pierde unas
+tres cuartas partes de sus seres vivos.","reformulado: 'desaparecen ... de la Tierra' → 'la Tierra pierde ... sus seres vivos' (mismo dato, cabe en 42)",PASS
+133-02.1,133-02,在陸地上，比浣熊還大的哺乳動物，全部死光。,"On land, every mammal bigger than a raccoon dies out.","En tierra firme, mueren todos
+los mamíferos más grandes que un mapache.",,PASS
+133-03.1,133-03,恐龍全部滅絕了。只剩在地上築巢的鳥。鳥，就是恐龍的後代。,"All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.","Todos los dinosaurios se extinguen.
+Solo quedan las aves que anidan en tierra.",,PASS
+133-03.2,133-03,恐龍全部滅絕了。只剩在地上築巢的鳥。鳥，就是恐龍的後代。,"All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.","Las aves descienden
+de los dinosaurios.",,PASS
+134-01.1,134-01,這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.","Este es el momento más importante
+en la historia de la vida en la Tierra:",,PASS
+134-01.2,134-01,這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.","termina la era de los dinosaurios
+y empieza la de los mamíferos.",,PASS
+135-01.1,135-01,而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.",Y la capa de tierra que dejó este día,,PASS
+135-01.2,135-01,而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.","todavía se ve hoy en Hell Creek,
+en lo más alto de las rocas.",,PASS
+136-01.1,136-01,對了，還記得那隻矮暴龍跟三角龍嗎？,"Oh, and remember that Nanotyrannus and the Triceratops?","Por cierto, ¿te acuerdas del nanotirano
+y el triceratops?",,PASS
+137-01.1,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.","Mucho, mucho tiempo después,
+en Hell Creek desentierran un fósil:",,PASS
+137-01.2,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.","un nanotirano y un triceratops
+enredados el uno con el otro,",,PASS
+137-01.3,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.",enterrados en el mismo bloque de roca.,,PASS
+137-02.1,137-02,三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。,"There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""","El triceratops aún tiene clavado
+un diente de nanotirano,",,PASS
+137-02.2,137-02,三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。,"There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""","por eso los científicos les dicen
+""Dinosaurios en duelo"".",,PASS
+138-01.1,138-01,（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。,"(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.","Ah, y el libro también dice:
+si en esa época te da hambre,",,PASS
+138-01.2,138-01,（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。,"(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.","ni se te ocurra comerte uno de esos
+animalitos parecidos a una musaraña.",,PASS
+138-02.1,138-02,吃錯一隻，說不定就沒有你了。,"Eat the wrong one, and there might not be a you.","Si te comes al que no es,
+quizá tú no llegues a existir.",,PASS
+139-01.1,139-01,六千六百萬年後，科學家是怎麼知道這件事的？,"So 66 million years later, how did scientists figure this out?","¿Cómo lo descubrieron los científicos
+66 millones de años después?",REV1: reviewer fix adopted,REVISE
+139-02.1,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","En 1980, dos científicos, padre e hijo,
+hallaron mucho iridio, raro en la Tierra,",REV1: reviewer fix adopted,REVISE
+139-02.2,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","en una capa delgada de tierra
+que hay en todo el mundo.",'un elemento muy raro' → 'muy raro' REV1: reviewer fix adopted,REVISE
+139-02.3,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","Y dijeron: ""Esto lo trajo un asteroide"".",,PASS
+140-01.1,140-01,可是，撞出來的坑在哪裡？,But where was the crater?,Pero ¿dónde estaba el cráter?,,PASS
+141-01.1,141-01,其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it.","En realidad, ya en 1978 lo había hallado",'先' (primero) implícito en 'ya en 1978 ... había hallado' REV2-TIMING: split cue >7s,PASS
+141-01.2,141-01,其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it.",un grupo que buscaba petróleo en México.,REV2-TIMING: split cue >7s,PASS
+142-01.1,142-01,它有一百八十公里寬。一半在陸地底下，一半在海底，,"It's about 110 miles wide, half under land and half under the sea,","Mide 180 km de ancho: mitad bajo tierra
+y mitad bajo el mar,",,PASS
+142-02.1,142-02,還被埋在一公里厚的石頭下面，站在上面根本看不出來。,"and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know.","y además está enterrado
+bajo un kilómetro de roca.",,PASS
+142-02.2,142-02,還被埋在一公里厚的石頭下面，站在上面根本看不出來。,"and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know.","Aunque te pararas justo encima,
+no te darías cuenta.",,PASS
+142-03.1,142-03,只有坑的邊緣，排著一圈天然的水井。,The only sign is a ring of natural wells along the crater's edge.,"Solo el borde del cráter lo delata:
+un círculo de pozos naturales.",localización: se añade el nombre local 'cenotes' junto a 'pozos naturales' REV1: reviewer fix adopted,REVISE
+143-01.1,143-01,到了一九九一年，大家才確定，就是它。,It wasn't until 1991 that everyone was sure: this was the one.,"No fue sino hasta 1991
+que todos estuvieron seguros: era ese.",,PASS
+143-02.1,143-02,二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。,"In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look.","En 2016, unos científicos perforaron
+desde el mar hasta ese anillo de montañas",,PASS
+143-02.2,143-02,二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。,"In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look.",y sacaron la roca para estudiarla.,,PASS
+144-01.1,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.","Luego analizaron la roca del impacto
+y descubrieron que el asteroide era",'la roca que dejó el impacto' → 'la roca del impacto',PASS
+144-01.2,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.","de un tipo oscuro llamado
+""asteroide carbonáceo"",",,PASS
+144-01.3,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.",y que venía de más allá de Júpiter.,'原本' (originalmente) implícito en 'venía',PASS
+145-01.1,145-01,（停）不過，故事還沒完。,(pause) But the story's not over yet.,Pero la historia todavía no termina.,,PASS
+145-02.1,145-02,差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。,"Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.","Por la misma época, en la India también
+hubo una erupción volcánica gigantesca.",,PASS
+145-02.2,145-02,差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。,"Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.","Algunos científicos creen que también
+ayudó a acabar con los dinosaurios.",,PASS
+146-01.1,146-01,回來以後，你把照片交給博士，博士開心得不得了。,"Once you're back, you hand the photo to the Doc, and he's absolutely thrilled.","Ya de vuelta, le das la foto al Doc,
+y él está feliz de la vida.",,PASS
+147-01.1,147-01,當然，你也翻出了你的學生證。,"And of course, you dig out your student ID.","Y claro, también sacas
+tu credencial de estudiante.",,PASS
+148-01.1,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.","En cuanto a la paga, el Doc dice
+que esta vez no fue un trabajo:",,PASS
+148-01.2,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.","era el trato a cambio
+de prestarte la máquina del tiempo.",,PASS
+148-01.3,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.",Así que no hay dinero.,,PASS
+149-01.1,149-01,不過，他送你一本書，叫《地心冒險》。,"He does give you a book, though. It's called Journey to the Center of the Earth.","Eso sí, te regala un libro:
+""Viaje al centro de la Tierra"".",'叫' (llamado) implícito,PASS
+150-01.1,150-01,下一集。地球變冷了，冷到整片大陸都是冰。,Next time: Earth gets cold. So cold that whole continents are covered in ice.,"Próximo episodio: la Tierra se enfría
+tanto que continentes enteros se congelan.",'quedan cubiertos de hielo' → 'se congelan',PASS
+150-02.1,150-02,你要怎麼在冰河時期，活過一個冬天呢？,So how do you survive one winter in the Ice Age?,"¿Cómo vas a sobrevivir a un invierno
+en la Edad de Hielo?",,PASS
+151-01.1,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.","Oye, un espectador nos preguntó:",'拍照' implícito en 'basta con el celular' REV1: split per reviewer,REVISE
+151-01.2,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.","¿para qué llevar cámara
+si basta con el celular?",REV1: split per reviewer,PASS
+151-01.3,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.",Mmm… mejor voy a preguntarle al guionista.,REV1: renumbered from 151-01.2,NOT_REVIEWED

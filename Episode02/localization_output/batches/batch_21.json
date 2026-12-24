@@ -1,0 +1,34 @@
+{
+  "batch_id": "batch_21",
+  "episode": "Episode02",
+  "scene": "EGG",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/151.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "149-01",
+      "source_zh": "不過，他送你一本書，叫《地心冒險》。"
+    },
+    {
+      "line_id": "150-01",
+      "source_zh": "下一集。地球變冷了，冷到整片大陸都是冰。"
+    },
+    {
+      "line_id": "150-02",
+      "source_zh": "你要怎麼在冰河時期，活過一個冬天呢？"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "151",
+      "line_id": "151-01",
+      "image_path": "images/151.png",
+      "speaker": "旁白",
+      "source_zh": "欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": []
+}

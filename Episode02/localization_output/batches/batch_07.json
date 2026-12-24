@@ -1,0 +1,134 @@
+{
+  "batch_id": "batch_07",
+  "episode": "Episode02",
+  "scene": "S06",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/047.png",
+    "images/048.png",
+    "images/049.png",
+    "images/050.png",
+    "images/051.png",
+    "images/052.png",
+    "images/053.png",
+    "images/054.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "045-02",
+      "source_zh": "一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。"
+    },
+    {
+      "line_id": "046-01",
+      "source_zh": "（停）你從相機裡抬起頭。"
+    },
+    {
+      "line_id": "046-02",
+      "source_zh": "天上那顆星，又更亮了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "047",
+      "line_id": "047-01",
+      "image_path": "images/047.png",
+      "speaker": "旁白",
+      "source_zh": "三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "048",
+      "line_id": "048-01",
+      "image_path": "images/048.png",
+      "speaker": "旁白",
+      "source_zh": "可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "049",
+      "line_id": "049-01",
+      "image_path": "images/049.png",
+      "speaker": "旁白",
+      "source_zh": "你開始覺得怪怪的：這顆流星，怎麼這麼亮？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "050",
+      "line_id": "050-01",
+      "image_path": "images/050.png",
+      "speaker": "旁白",
+      "source_zh": "最後，它比太陽還亮。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "051",
+      "line_id": "051-01",
+      "image_path": "images/051.png",
+      "speaker": "旁白",
+      "source_zh": "一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "051",
+      "line_id": "051-02",
+      "image_path": "images/051.png",
+      "speaker": "旁白",
+      "source_zh": "可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "052",
+      "line_id": "052-01",
+      "image_path": "images/052.png",
+      "speaker": "旁白",
+      "source_zh": "然後，它用幾秒鐘的時間，劃過了整片天空。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "052",
+      "line_id": "052-02",
+      "image_path": "images/052.png",
+      "speaker": "旁白",
+      "source_zh": "你按下了快門。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "053",
+      "line_id": "053-01",
+      "image_path": "images/053.png",
+      "speaker": "旁白",
+      "source_zh": "欸。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "054",
+      "line_id": "054-01",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "（停）它沒有飛過去。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "054",
+      "line_id": "054-02",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "它撞上了。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "055-01",
+      "source_zh": "在你看不到的地平線那一邊，發生了這些事。"
+    },
+    {
+      "line_id": "055-02",
+      "source_zh": "小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。"
+    },
+    {
+      "line_id": "056-01",
+      "source_zh": "接著，它用一秒鐘十六公里的速度，撞進了海底的岩石。"
+    }
+  ]
+}

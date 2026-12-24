@@ -1,0 +1,60 @@
+{
+  "locale": "ja-JP",
+  "reviewer": "claude-reviewer-ja-R2",
+  "scope": "REV-ZH 2026-12-21: 083-01 only",
+  "global_comments": [
+    "嗅球 は .2 .3 で表記統一、ティラノサウルス は terms 通り。句読点なし、全行 13 字以内。",
+    "est_audio_seconds は旧英語のまま；cps は評価対象外。",
+    "問題は .4 の文末のみ：主語ティラノサウルス（一種）＝「グループだ」はやや不自然。"
+  ],
+  "cues": [
+    {
+      "cue_id": "083-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "鼻子就更厲害了 → 「鼻はもっとすごい」正確、8 字。"
+    },
+    {
+      "cue_id": "083-01.2",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「脳でにおいを担う部分を／嗅球という」忠實。「脳で」「担う」略硬，可選「脳の中で」，但不影響理解，不強制修改。11/5 字。"
+    },
+    {
+      "cue_id": "083-01.3",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "暴龍的嗅球特別發達 → 「嗅球が特に発達していて」正確，以「ていて」接到 .4 合理。9/12 字。"
+    },
+    {
+      "cue_id": "083-01.4",
+      "fidelity": 5,
+      "naturalness": 3,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「ティラノサウルスは…最も鼻が利くグループだ」把一個物種說成「是一個群體」，日文不自然；中文「成為…那一群」、英文 'among the dinosaurs' 都是「屬於」。full_translation 本身寫的是「グループに入る」。建議：\"恐竜の中でも\\n最も鼻が利くグループに入る\"（6/13 字） | 2026-12-21: suggested text applied verbatim; marked PASS."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "batch_id": "batch_01",
+  "translator": "claude-subagent-T1",
+  "lines": [
+    {
+      "shot_id": "001",
+      "line_id": "001-01",
+      "source_zh": "此時此刻，你正在跑。",
+      "draft_en": "At this very moment, you are running.",
+      "target_en_us": "Right now, you're running.",
+      "visual_checked": true,
+      "image_reasoning": "Image 001: you sprint along a dirt path past a burning forest under a red sky. Tense cold open; short, urgent sentence.",
+      "change_reason": "Tightened 'At this very moment' to 'Right now' for a punchy cold open.",
+      "delivery_notes": "Tense, urgent.",
+      "notes": "Cold open; replays events of 080-087.",
+      "alternatives": [
+        "This very second, you're running."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Punchy cold open; 此時此刻 -> 'Right now' keeps urgency. Image 001 running past fire matches.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "002",
+      "line_id": "002-01",
+      "source_zh": "而你前面那隻甲龍，正帶著你的背包。",
+      "draft_en": "And that Ankylosaurus in front of you is carrying your backpack.",
+      "target_en_us": "And the Ankylosaurus in front of you has your backpack.",
+      "visual_checked": true,
+      "image_reasoning": "Image 002: the Ankylosaurus runs ahead with the backpack hooked on its tail club while you reach for it. Confirms 'has your backpack' (it is carrying it away).",
+      "change_reason": "'is carrying' -> 'has' for punch.",
+      "delivery_notes": "Tense, slight exasperation.",
+      "notes": "backpack / the Ankylosaurus per style sheet; must match 080-087.",
+      "alternatives": [
+        "And the Ankylosaurus up ahead? It's got your backpack."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "'has your backpack' fits image 002 (pack hooked on the club). Locked terms backpack / the Ankylosaurus used.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "003",
+      "line_id": "003-01",
+      "source_zh": "至於天上掉下來的，是一顆顆小玻璃珠。",
+      "draft_en": "As for what is falling from the sky, it is tiny glass beads.",
+      "target_en_us": "As for what's falling from the sky? Tiny glass beads.",
+      "visual_checked": true,
+      "image_reasoning": "Image 003: close-up of your palm holding a few small greenish glass beads; fires behind. Confirms literal glass beads, not a metaphor.",
+      "change_reason": "Recast as question + fragment for a tense cold-open rhythm; locked term 'tiny glass beads'.",
+      "delivery_notes": "Ominous beat on 'Tiny glass beads.'",
+      "notes": "Locked term shared with 071, 087, 088, 117.",
+      "alternatives": [
+        "And what's falling out of the sky? Tiny glass beads."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Question + fragment mirrors 至於...是 reveal; locked term 'tiny glass beads'. Image 003 beads in palm.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-01",
+      "source_zh": "這時候你一定很想問：",
+      "draft_en": "At this moment, you must really want to ask:",
+      "target_en_us": "Right about now, you've got to be wondering:",
+      "visual_checked": true,
+      "image_reasoning": "Image 004: you stand with arms raised in despair as glass beads rain down. Sets up the exasperated question.",
+      "change_reason": "Reused EP1 006-01 phrasing ('Right about now, you've got to be wondering:') for series consistency.",
+      "delivery_notes": "",
+      "notes": "Kept as its own line; 004-01..03 are three lines of one question.",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Reuses EP1 006-01 wording; good series consistency.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-02",
+      "source_zh": "我只是回來拿個背包，",
+      "draft_en": "I only came back to get my backpack,",
+      "target_en_us": "I just came back for my backpack.",
+      "visual_checked": true,
+      "image_reasoning": "Image 004: same despairing pose; the question is the protagonist's inner thought.",
+      "change_reason": "Style-sheet phrase 'I just came back for my backpack'. Ended with a period so each TTS line reads cleanly on its own.",
+      "delivery_notes": "Exasperated, inner voice.",
+      "notes": "Set up for 028-02 ('come back for it'). Narrator voices the thought; protagonist still silent.",
+      "alternatives": [
+        "I just came back for my backpack,"
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Locked phrase 'I just came back for my backpack'; it is the wondered thought, not the hero speaking. Echoed by 028-02.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-03",
+      "source_zh": "怎麼會變成這樣？",
+      "draft_en": "How did it turn into this?",
+      "target_en_us": "How did it come to this?",
+      "visual_checked": true,
+      "image_reasoning": "Image 004: chaos around you (fire, falling beads) is the 'this'.",
+      "change_reason": "Idiomatic 'How did it come to this?'.",
+      "delivery_notes": "Exasperated.",
+      "notes": "",
+      "alternatives": [
+        "How did it turn into this?",
+        "How did it end up like this?"
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Idiomatic; same function as 怎麼會變成這樣.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    }
+  ]
+}

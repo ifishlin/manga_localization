@@ -1,0 +1,150 @@
+{
+  "batch_id": "batch_16",
+  "episode": "Episode02",
+  "scene": "S13",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/123.png",
+    "images/124.png",
+    "images/125.png",
+    "images/126.png",
+    "images/127.png",
+    "images/128.png",
+    "images/129.png",
+    "images/130.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "120-01",
+      "source_zh": "你跟石頭說再見，按下按鈕。"
+    },
+    {
+      "line_id": "121-01",
+      "source_zh": "沒反應。（停）你只好拍了它一下。"
+    },
+    {
+      "line_id": "122-01",
+      "source_zh": "這一次，你總算帶著背包回家了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "123",
+      "line_id": "123-01",
+      "image_path": "images/123.png",
+      "speaker": "旁白",
+      "source_zh": "你走了之後，地球是這樣的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "123",
+      "line_id": "123-02",
+      "image_path": "images/123.png",
+      "speaker": "旁白",
+      "source_zh": "一開始，是熱。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "124",
+      "line_id": "124-01",
+      "image_path": "images/124.png",
+      "speaker": "旁白",
+      "source_zh": "不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "125",
+      "line_id": "125-01",
+      "image_path": "images/125.png",
+      "speaker": "旁白",
+      "source_zh": "很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "126",
+      "line_id": "126-01",
+      "image_path": "images/126.png",
+      "speaker": "旁白",
+      "source_zh": "更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "127",
+      "line_id": "127-01",
+      "image_path": "images/127.png",
+      "speaker": "旁白",
+      "source_zh": "硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "128",
+      "line_id": "128-01",
+      "image_path": "images/128.png",
+      "speaker": "旁白",
+      "source_zh": "石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "128",
+      "line_id": "128-02",
+      "image_path": "images/128.png",
+      "speaker": "旁白",
+      "source_zh": "再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "129",
+      "line_id": "129-01",
+      "image_path": "images/129.png",
+      "speaker": "旁白",
+      "source_zh": "然後，是冷。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "129",
+      "line_id": "129-02",
+      "image_path": "images/129.png",
+      "speaker": "旁白",
+      "source_zh": "地球變得又黑又冷，平均降了快三十度。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "130",
+      "line_id": "130-01",
+      "image_path": "images/130.png",
+      "speaker": "旁白",
+      "source_zh": "連熱帶的島嶼，都只剩下平常一成的陽光。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "130",
+      "line_id": "130-02",
+      "image_path": "images/130.png",
+      "speaker": "旁白",
+      "source_zh": "天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "130",
+      "line_id": "130-03",
+      "image_path": "images/130.png",
+      "speaker": "旁白",
+      "source_zh": "植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "131-01",
+      "source_zh": "所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。"
+    },
+    {
+      "line_id": "132-01",
+      "source_zh": "最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。"
+    },
+    {
+      "line_id": "133-01",
+      "source_zh": "最後，地球上大概四分之三的生物消失了。"
+    }
+  ]
+}

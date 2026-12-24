@@ -1,0 +1,35 @@
+{
+  "batch_id": "batch_21",
+  "translator": "claude-subagent-T4",
+  "lines": [
+    {
+      "shot_id": "151",
+      "line_id": "151-01",
+      "source_zh": "欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。",
+      "draft_en": "Hey, a viewer asked us: you can just take photos with your phone, so why bring a camera? (pause) Hmm... I'll go ask the writer.",
+      "target_en_us": "Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.",
+      "visual_checked": true,
+      "image_reasoning": "Post-credits: Doc holding the camera looking startled, you holding a phone; supports the camera vs phone question.",
+      "change_reason": "Reused the production-side English as given (no changes). 嗯…… → 'Hmm...' per style sheet ellipsis.",
+      "delivery_notes": "Casual, breaking the fourth wall; sheepish on the last clause.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": 4,
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Post-credits egg; production English reused. (pause) count 1 = 1. Joke (asking the writer) kept, nothing added. Image: HERO holding phone, Doc with camera.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "locale": "de-DE",
+  "reviewer": "claude-subagent-review-de-DE-R",
+  "cues": [
+    {
+      "cue_id": "016-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 其實呢 → „Eigentlich“, 小行星 → Asteroid, Name Chicxulub wie in 015/016-Terminologie. Umbruch vor der Apposition „namens Chicxulub“ liegt an einer Phrasengrenze. 30/17 Zeichen. Zusammen mit 016-01.2 ca. 103 Zeichen auf geschätzte 6,2 s ≈ 16,6 Z./s, unter 20."
+    },
+    {
+      "cue_id": "016-01.2",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "Vorbehalt 有人說 bleibt als „Manche sagen“ am Satzanfang erhalten und ist nicht zu überhören. „auf Maya“ ist als umgangssprachliche Kurzform für „in der Maya-Sprache“ in Sachtexten und Doku-Sprache geläufig (vgl. „auf Deutsch“, „auf Nahuatl“) und passt zum spielerischen Erzähler; die Vollform würde 2×42 sprengen. „Was heißt das auf …?“ ist die normale Idiomatik für Wortbedeutungen, daher ist „das heißt auf Maya“ nicht mit „d. h.“ zu verwechseln. „Schwanz des Teufels“ ist die in deutschen Medien übliche Wiedergabe für 惡魔的尾巴 (neben „Teufelsschwanz“); als zitierter Name in „…“ für ein Familienpublikum unproblematisch. Anführungszeichen „…“ wie 015-01.1. 32/22 Zeichen, Umbruch vor dem Zitat. Naturalness 4 nur wegen der leichten Umgangssprachlichkeit von „auf Maya“, kein Änderungsbedarf."
+    },
+    {
+      "cue_id": "017-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "斜斜地 → „schräg“, 從東北邊 → „aus Nordosten“, 撞進一片淺海 → „in ein flaches Meer einschlagen“ – alle drei Elemente da. Das Zusammenziehen von 衝下來 + 撞進 zu „einschlagen“ verliert nichts, Absturz ist im Einschlag enthalten. Bild (Pfeil von oben rechts/Nordost auf Yucatán) stimmt mit „aus Nordosten“ überein; das Meer ist auf der Karte nicht gezeichnet, Erzählung gewinnt. Satz läuft ohne Gedankenstrich weiter (Regel). 32/32 Zeichen; ganzer Satz 124 Zeichen auf geschätzte 9,6 s ≈ 13 Z./s."
+    },
+    {
+      "cue_id": "017-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "就是今天墨西哥的猶加敦半島 korrekt als Gegenwartsangabe: „wo heute … die Halbinsel Yucatán liegt“ macht klar, dass damals Meer war und heute dort die Halbinsel ist. „Halbinsel Yucatán“ wie festgelegt, mit Akzent. „genau dort, wo“ ist idiomatisches gesprochenes Deutsch für 就是. Wortstellung „wo heute in Mexiko die Halbinsel Yucatán liegt“ ist natürlich; der Umbruch trennt Adverbiale und Subjekt sauber. 30/28 Zeichen."
+    },
+    {
+      "cue_id": "130-03.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 4,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "Kausalkette Schritt 1–2 stimmt: 植物長不出來 → „Pflanzen wachsen nicht mehr.“, 吃植物的恐龍先餓死 → „Die Pflanzenfresser verhungern zuerst,“. „Pflanzenfresser“/„Fleischfresser“ sind die Standardwörter jedes deutschen Dinosaurierbuchs; 90+ Zeilen in einer Dinosaurier-Folge und nach 128–130 (Rauch, Kälte, Wüste) versteht jeder Zuschauer, welche Tiere gemeint sind. Die Vollform „Die pflanzenfressenden Dinosaurier verhungern zuerst,“ (34+18) passt nicht in 2×42, nur mit Dreiteilung (130-03.1 „Pflanzen wachsen nicht mehr.“ allein, ca. 1,5 s). Nicht nötig; Completeness 4 wegen des weggelassenen „Dinosaurier“, aber keine Informationslücke. Zeilenumbruch an der Satzgrenze. 28/38 Zeichen. Beide Cues zusammen ca. 129 Zeichen auf geschätzte 7,3 s ≈ 17,7 Z./s – unter 20, aber die dichteste der sechs Cues; bei der späteren Zeitsetzung sollte 130-03 die volle Audiolänge bekommen."
+    },
+    {
+      "cue_id": "130-03.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "吃肉的恐龍也跟著沒東西吃 → „und dann haben auch die Fleischfresser nichts mehr zu fressen.“ – 跟著 als „und dann … auch“, Reihenfolge der Kette bleibt (Pflanzen → Pflanzenfresser → Fleischfresser). „nichts mehr zu fressen“ ist die richtige Tierform (nicht „essen“) und völlig idiomatisch; der Anklang Fleischfresser/fressen stört beim Lesen nicht. Satzfortsetzung ohne Gedankenstrich, Umbruch vor der Infinitivgruppe. 38/23 Zeichen."
+    }
+  ],
+  "global_comments": "Alle sechs Cues PASS, keine Textänderung nötig. Die drei neuen chinesischen Aussagen sind vollständig: (1) 016-01 Vorbehalt 有人說 als „Manche sagen“ erhalten, Maya-Sprache und „Schwanz des Teufels“ korrekt; (2) 017-01 Einschlag in ein flaches Meer, das HEUTE die Halbinsel Yucatán in Mexiko ist – Zeitebene durch „wo heute … liegt“ richtig; (3) 130-03 Kausalkette Pflanzen → Pflanzenfresser verhungern zuerst → Fleischfresser ohne Futter in der richtigen Reihenfolge. Terminologie konsistent mit den Nachbar-Cues (Chicxulub, Halbinsel Yucatán, Asteroid, du, „…“, Dinosaurier/Pflanzenfresser statt Dinos). Keine verbotenen Zeichen, keine Zeile über 42, max. 2 Zeilen, Satzfortsetzungen ohne Gedankenstrich. Lesegeschwindigkeit (nur Schätzung, Timing PENDING, est_audio_seconds aus subtitle_master.csv): 016-01 ≈ 16,6 Z./s, 017-01 ≈ 13 Z./s, 130-03 ≈ 17,7 Z./s – alle unter 20; 130-03 ist die dichteste und sollte beim Timing die volle Audiolänge erhalten. Optional, nicht erforderlich: Wer „Dinosaurier“ in 130-03 ausdrücklich haben will, müsste auf drei Cues gehen („Pflanzen wachsen nicht mehr.“ / „Die pflanzenfressenden Dinosaurier\\nverhungern zuerst,“ / unverändert 130-03.2)."
+}

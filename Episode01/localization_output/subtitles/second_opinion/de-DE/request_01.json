@@ -1,0 +1,126 @@
+{
+ "locale": "de-DE",
+ "cues": [
+  {
+   "cue_id": "009-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "039-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "042-01.4",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "055-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "058-01.3",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "070-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "075-01.3",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "079-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "085-01.3",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "086-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "090-01.1",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "091-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "096-01.2",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "097-01.1",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "099-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "100-01.2",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "101-01.1",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "107-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "122-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "123-01.1",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "138-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "139-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "142-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "142-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "150-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "150-02.2",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "153-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "160-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "160-01.2",
+   "why": "not reviewed, changed after review, localization note"
+  },
+  {
+   "cue_id": "161-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  }
+ ],
+ "sent": {}
+}

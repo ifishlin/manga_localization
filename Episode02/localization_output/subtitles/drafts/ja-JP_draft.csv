@@ -1,0 +1,587 @@
+cue_id,source_line_ids,source_zh,final_audio_text,subtitle_text,condensation,review_status
+001-01.1,001-01,此時此刻，你正在跑。,"Right now, you're running.",今 君は走っている,「此時此刻」を「今」に圧縮。,PASS
+002-01.1,002-01,而你前面那隻甲龍，正帶著你的背包。,And the Ankylosaurus in front of you has your backpack.,"アンキロサウルスが
+君のリュックを持ってる", REV2-TIMING: 「前の」を削除,PASS
+003-01.1,003-01,至於天上掉下來的，是一顆顆小玻璃珠。,As for what's falling from the sky? Tiny glass beads.,"そして空から降ってくるのは
+小さなガラス玉",「一顆顆」（一粒一粒）を省略。,PASS
+004-01.1,004-01,這時候你一定很想問：,"Right about now, you've got to be wondering:","きっと君は
+こう聞きたいはずだ",,PASS
+004-02.1,004-02,我只是回來拿個背包，,I just came back for my backpack.,"リュック
+取りに来ただけ", REV2-TIMING: 「を」「戻った→来た」「なのに」を削って圧縮,PASS
+004-03.1,004-03,怎麼會變成這樣？,How did it come to this?,どうしてこうなった？,,PASS
+005-01.1,005-01,先把時間倒回去一點。你的書桌上，帳單又多了幾張。,Let's rewind a little. A few more bills have piled up on your desk.,"少し時間を巻き戻そう
+机には 請求書がまた数枚",「君の」を省略（机の主は明らか）。,PASS
+006-01.1,006-01,帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it.","請求書の横に 博士の領収書
+壊れたカメラが描いてある",「給的」（くれた）を「博士の」に圧縮。,PASS
+007-01.1,007-01,到了中午，你到學校餐廳排隊。,"At noon, you get in line at the school cafeteria.",昼になり 学食の列に並ぶ,,PASS
+008-01.1,008-01,結果輪到你的時候，才發現學生證不見了。,"But when it's your turn, you realize your student ID is gone.","ところが自分の番で
+学生証がないと気づく",,PASS
+009-01.1,009-01,（停）這時你才想起來，它在你的背包裡。,(pause) That's when you remember: it's in your backpack.,"そこで思い出す
+学生証はリュックの中",,PASS
+010-01.1,010-01,而你的背包，還躺在三天前的白堊紀。,"And your backpack is still lying in the Cretaceous, where you left it three days ago.","そしてリュックは
+３日前の白亜紀に置いたまま",,PASS
+011-01.1,011-01,就這樣，沒了學生證，你連學校餐廳的飯都吃不到。,"Just like that, without your student ID, you can't even get lunch at the school cafeteria.","こうして学生証がないせいで
+学食のご飯にもありつけない",,PASS
+012-01.1,012-01,所以你只好去找博士，想借時光機。,So you've got no choice but to go see the Doc and ask to borrow the time machine.,"仕方なく博士のところへ
+タイムマシンを借りに行く",,PASS
+013-01.1,013-01,博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it.""","話を聞くなり
+博士の目が輝く",,PASS
+013-01.2,013-01,博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it.""","「いいとも ついでに
+写真を１枚撮ってきてくれ」",「不過」（ただし）を省略。条件の意味は「ついでに」と次の 014-01 で伝わる。,PASS
+014-01.1,014-01,（停）不拍，就不借。,"(pause) No photo, no time machine.",撮らないなら 貸さない,,PASS
+015-01.1,015-01,博士要你拍的，是天上那一顆所謂的「新星」。,"What the Doc wants a picture of is that so-called ""new star"" up in the sky.","博士が撮ってほしいのは
+空のいわゆる「新星」",,PASS
+016-01.1,016-01,其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。,"Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail.""","実はそれは小惑星
+名前はチクシュルーブ",改訂版：マヤ語の意味は 016-01.2 に分割。,PASS
+016-01.2,016-01,其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。,"Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail.""","マヤ語で「悪魔の尻尾」
+という説もある",「有人說」＝「という説もある」（意味は諸説ありのニュアンスを保持）。,PASS
+016-02.1,016-02,它大概有十公里寬，比聖母峰還要高。,It's about 6 miles wide. That's bigger than Mount Everest is tall.,"幅は約10キロ
+エベレストの高さを超える",,PASS
+017-01.1,017-01,而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。,"And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.","それは北東から
+斜めに突っ込んでくる",,PASS
+017-01.2,017-01,而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。,"And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.","落ちる先は浅い海
+今のメキシコ ユカタン半島",「撞進」を「落ちる先は」に。文末の「だ」は13字制限のため省略（半角スペースで「メキシコ」と「ユカタン半島」を区切る）。,PASS
+018-01.1,018-01,而你，只聽到兩個字：流星。,And all you hear is two words: shooting star.,"でも君の耳に入ったのは
+「流れ星」の一言だけ",「兩個字」（２文字）を「一言」に。,PASS
+018-02.1,018-02,（停）拍流星，這有什麼難的。,(pause) A shooting star? How hard can that be?,"流れ星の撮影なんて
+楽勝だ",,PASS
+019-01.1,019-01,說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.","博士は またあの
+サバイバルガイドを差し出す", REV2-TIMING: 「そして」を削除,PASS
+019-01.2,019-01,說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.","今回は珍しく
+カバンに入れる", REV2-TIMING: 「ちゃんと」を削除,PASS
+020-01.1,020-01,你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。,"You also pack chips, food, and water. But they're not for you. They're for an old friend.","ポテチと食べ物と
+水も持っていく",,PASS
+020-01.2,020-01,你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。,"You also pack chips, food, and water. But they're not for you. They're for an old friend.","でも自分用じゃない
+旧友への差し入れだ",NATIVE-PASS 2026-12-21,PASS
+021-01.1,021-01,（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.","本によると この衝突を
+生き延びるには",,PASS
+021-01.2,021-01,（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.","防寒着と 最低６年分の
+食料が必要だ",,PASS
+021-02.1,021-02,而你，帶了一袋洋芋片。,And you? You brought a bag of chips.,"君が持ってきたのは
+ポテチ１袋", REV2-TIMING: 「そして」を削除,PASS
+022-01.1,022-01,時間，回到三天後的白堊紀，還是同一片空地。,"Back to the Cretaceous, three days later. Same clearing as before.","場面は ３日後の白亜紀
+前と同じ空き地だ",「時間，回到」を「場面は」に。,PASS
+022-02.1,022-02,這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。,These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.,今は白亜紀の最後の数日,,PASS
+022-02.2,022-02,這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。,These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.,"有名な大恐竜たちが
+生きていられる最後の数日だ",「那些」「也是」を省略。,PASS
+023-01.1,023-01,這時候的地球很暖，暖到連北極都長棕櫚樹。,Earth is warm in this era. So warm that even the North Pole has palm trees.,"この頃の地球は暖かく
+北極にもヤシの木が生える",「暖到連」の強調を「にも」で表現。,PASS
+023-02.1,023-02,而且這裡，很可能剛好是春天。,"And around here, it's most likely spring.","しかも ここは
+ちょうど春らしい",,PASS
+024-01.1,024-01,（停）三天沒見，石頭還是一顆石頭。,"(pause) It's been three days, and Rocky is still... a rock.","３日ぶりでも ロッキーは
+相変わらず岩そのもの",,PASS
+025-01.1,025-01,你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.","ポテチを出してやると
+うれしそうに食べる",主語（ロッキー）は前の cue から明らかなので省略。,PASS
+025-01.2,025-01,你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.","なにしろ これが生涯で
+２袋目のポテチなのだ",,PASS
+026-01.1,026-01,牠一開心，尾巴就甩來甩去。,"And when it's happy, its tail swings back and forth.","機嫌がいいと
+尻尾をブンブン振る",,PASS
+026-02.1,026-02,甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。,"The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp.","アンキロサウルスの尻尾の
+ハンマーは解体用の鉄球並み",「拆房子用的」を「解体の」に。 REV1: reviewer fix adopted,REVISE
+026-02.2,026-02,甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。,"The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp.","ケンカになれば
+相手を粉砕できる",,PASS
+027-01.1,027-01,（停）你往旁邊退了兩步。,(pause) You take two steps to the side.,君は２歩 横に下がる,,PASS
+028-01.1,028-01,接著你把背包放在牠旁邊，只帶著相機出發。,Then you set your backpack down next to it and head off with just your camera.,"リュックはロッキーの横に
+カメラだけ持って出発",「接著」を省略。「放」（置く）は字数のため省略（意味は文脈で明らか）。,PASS
+028-02.1,028-02,反正，拍完就回來拿嘛。,"Eh, you'll just come back for it after you get the shot.","どうせ撮ったら
+取りに戻るんだし",,PASS
+029-01.1,029-01,你爬上附近一塊比較高的地方，架好相機。,You climb up onto some higher ground nearby and set up your camera.,"近くの少し高い場所に登り
+カメラをセットする",,PASS
+030-01.1,030-01,從這裡看出去，整片白堊紀都在眼前。,"From up here, the whole Cretaceous is spread out in front of you.","ここからだと
+白亜紀が一望できる",,PASS
+031-01.1,031-01,有一群阿拉莫龍，正把脖子伸到樹頂上吃葉子。,There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.,"アラモサウルスの群れが
+首を伸ばして梢の葉を食べる",,PASS
+031-02.1,031-02,那些葉子，離地面差不多有四層樓高。,Those leaves are about four stories off the ground.,"その葉は 地上から
+４階建てほどの高さ",,PASS
+032-01.1,032-01,你想拍一張。往後退一步，再退一步。,You want to get a shot. You take a step back. Then another.,"撮ろうとして後ずさり
+さらにもう１歩",,PASS
+033-01.1,033-01,（停）還是拍不進一整隻。,(pause) You still can't fit the whole thing in the frame.,"それでも全身は
+フレームに収まらない",,PASS
+034-01.1,034-01,另一邊，一隻恐龍正在跟三角龍打架。,"Over on the other side, a dinosaur is fighting a Triceratops.","反対側では ある恐竜が
+トリケラトプスと戦っている",,PASS
+035-01.1,035-01,牠長得像暴龍，卻小了好幾號，腿又細又長。,"It looks like a T. rex, only several sizes smaller, with long, skinny legs.","ティラノサウルス似だが
+何回りも小さく 脚が細長い",,PASS
+035-02.1,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.","でも 若いティラノサウルス
+ではない",,PASS
+035-02.2,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.","ナノティラヌスという
+別の種類の恐竜だ",,PASS
+035-02.3,035-02,但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。,"But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.","体重はティラノサウルスの
+10分の１ 足ははるかに速い",「跑得比暴龍快」の比較対象を省略（文脈で明らか）。,PASS
+036-01.1,036-01,你又舉起相機。,You raise your camera again.,またカメラを構える,,PASS
+036-02.1,036-02,（停）不對，博士要的是天上那一顆。,"(pause) No, wait. The Doc wants the one in the sky.","いや 博士が欲しいのは
+空のあの星だ",「不對」を「いや」に。,PASS
+037-01.1,037-01,等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。,"You wait and wait. The sun sinks toward the west, and a faint daytime moon hangs in the sky.","待つうちに日が西へ傾き
+空には淡い昼間の月",「白く」を省略。,PASS
+037-02.1,037-02,你閒著沒事，用相機把月亮放大來看。,"With nothing better to do, you zoom in on the moon with your camera.","暇なので カメラで
+月をズームしてみる",,PASS
+038-01.1,038-01,月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。,"The moon is covered in round craters, and some of them have a little peak in the middle.","月面は
+丸いクレーターだらけ",,PASS
+038-01.2,038-01,月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。,"The moon is covered in round craters, and some of them have a little peak in the middle.","中には中央に
+小さな山があるものも",,PASS
+039-01.1,039-01,四百多年前，伽利略用望遠鏡，也看到了這些坑。,"Over 400 years ago, Galileo looked through a telescope and saw these craters too.","400年以上前 ガリレオも
+望遠鏡でこれを見た",「このクレーター」→「これ」（字数）。,PASS
+040-01.1,040-01,接下來的三百年，大部分的科學家都說：這些坑，是月亮上的火山口。,"For the next 300 years, most scientists said these craters were volcanoes on the moon.","その後300年 科学者の多くは
+月の火山の噴火口だと言った",,PASS
+041-01.1,041-01,也有一位德國天文學家說，他在坑裡面，看到牛在吃月亮上的草。,"One German astronomer even said he saw cows in a crater, grazing on moon grass.","あるドイツの天文学者は
+クレーターの中に――",NATIVE-PASS 2026-12-21,PASS
+041-01.2,041-01,也有一位德國天文學家說，他在坑裡面，看到牛在吃月亮上的草。,"One German astronomer even said he saw cows in a crater, grazing on moon grass.","月の草を食べる牛を
+見たと言った",,PASS
+041-02.1,041-02,（停）這一點，大家倒是都不信。,"(pause) That one, nobody bought.",これは誰も信じなかった,,PASS
+042-01.1,042-01,後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。,"Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there.","その後 モロゾフという
+ロシア人が現れる",,PASS
+042-01.2,042-01,後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。,"Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there.","25年間 刑務所に入り
+獄中で11の言語を独学",,PASS
+042-02.1,042-02,出獄以後，他開始研究天文。,"After he got out, he started studying astronomy.","出所後は
+天文学を研究し始めた",,PASS
+043-01.1,043-01,他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。,"He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round.","彼は爆弾が開けた穴を
+見に行った",,PASS
+043-01.2,043-01,他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。,"He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round.","どの方向から落ちても
+穴は必ず丸かった",「飛んできても」→「落ちても」。,PASS
+043-02.1,043-02,所以月亮上那些圓圓的坑，很可能是天上的石頭撞出來的。,So those round craters on the moon were probably made by rocks from space slamming into it.,"なら月の丸いクレーターも
+宇宙の石がぶつかった跡かも",「很可能」を「かも」で表現。,PASS
+044-01.1,044-01,差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.","同じ頃 ハーバード大学の
+ある学部長もこう書いた",,PASS
+044-01.2,044-01,差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.","直径16キロの石１つで
+地球の生命は全滅する",「掉下來」は「石１つで」に含めた。,PASS
+045-01.1,045-01,可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。,"But back then, most astronomers thought there was no way Earth could get hit by a rock that big.","でも当時の天文学者の
+大半はこう考えた", REV2-TIMING: 「ほとんどが」→「大半は」,PASS
+045-01.2,045-01,可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。,"But back then, most astronomers thought there was no way Earth could get hit by a rock that big.","地球に巨石が
+当たるはずがない", REV2-TIMING: 「そんな」を削除（巨石で大きさは残る）、「わけがない」→「はずがない」,PASS
+045-02.1,045-02,一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。,It wasn't until around World War I that people slowly started to believe it could really happen.,"第一次大戦の頃
+ようやく人々は――",「前後」を「頃」に。 REV2-TIMING: 「第一次世界大戦」→「第一次大戦」,PASS
+045-02.2,045-02,一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。,It wasn't until around World War I that people slowly started to believe it could really happen.,"本当に起こりうると
+信じ始めた", REV2-TIMING: 「少しずつ」を削除,PASS
+046-01.1,046-01,（停）你從相機裡抬起頭。,(pause) You look up from your camera.,カメラから顔を上げる, REV2-TIMING: 「君は」を削除,PASS
+046-02.1,046-02,天上那顆星，又更亮了。,That star up there is even brighter now.,"あの星が
+さらに明るくなった", REV2-TIMING: 「空の」を削除,PASS
+047-01.1,047-01,三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.","３日前 この星は
+ほかの星と変わらなかった",,PASS
+047-01.2,047-01,三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.","逃げるのに必死で
+気づきもしなかった",,PASS
+048-01.1,048-01,可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.","でも今は
+どんどん明るくなる",,PASS
+048-01.2,048-01,可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.","どの星よりも 惑星よりも
+月よりもまぶしい",直前のキューと語の重複を避け「まぶしい」。,PASS
+049-01.1,049-01,你開始覺得怪怪的：這顆流星，怎麼這麼亮？,You start to get a weird feeling: why is this shooting star so bright?,"何だか変だ
+流れ星にしては明るすぎる",疑問文「怎麼這麼亮？」を「明るすぎる」で表現。,PASS
+050-01.1,050-01,最後，它比太陽還亮。,"In the end, it's brighter than the sun.","ついには
+太陽より明るくなった",,PASS
+051-01.1,051-01,一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.","普通の流れ星は
+小石ほどの大きさ",,PASS
+051-01.2,051-01,一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.","空の高い所で
+空気に阻まれ燃え尽きる",,PASS
+051-02.1,051-02,可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。,"But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.","でもこれは
+秒速20キロで飛んでくる",,PASS
+051-02.2,051-02,可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。,"But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.","空気なんて水も同然
+まるで止められない",,PASS
+052-01.1,052-01,然後，它用幾秒鐘的時間，劃過了整片天空。,"Then, in just a few seconds, it streaks across the whole sky.","そして数秒で
+空全体を横切る",,PASS
+052-02.1,052-02,你按下了快門。,You hit the shutter.,シャッターを切る,主語「君は」を省略（ほかに人物なし）。,PASS
+053-01.1,053-01,欸。,Huh?,え？,,PASS
+054-01.1,054-01,（停）它沒有飛過去。,(pause) It doesn't fly past.,通り過ぎない,,PASS
+054-02.1,054-02,它撞上了。,It hits.,衝突した,,PASS
+055-01.1,055-01,在你看不到的地平線那一邊，發生了這些事。,"Over the horizon, where you can't see, here's what happens.","君に見えない地平線の先で
+こんなことが起きる",,PASS
+055-02.1,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.","小惑星が地面に届く前に
+前方の空気が圧縮され――",NATIVE-PASS 2026-12-21,PASS
+055-02.2,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.",数千度まで熱くなる,,PASS
+055-02.3,055-02,小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.","その熱で下の大量の海水が
+一瞬で水蒸気に",「その熱で」は因果をつなぐための補い（原文の内容の範囲内）。,PASS
+056-01.1,056-01,接著，它用一秒鐘十六公里的速度，撞進了海底的岩石。,Then it slams into the rock under the seafloor at 10 miles a second.,"そして秒速16キロで
+海底の岩盤に激突する",,PASS
+056-02.1,056-02,撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。,"It hits so hard that the rock doesn't just shatter. It flows outward, like water.","衝撃が強すぎて
+岩は砕けるどころか",,PASS
+056-02.2,056-02,撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。,"It hits so hard that the rock doesn't just shatter. It flows outward, like water.",水のように流れ出す,,PASS
+057-01.1,057-01,就像把一顆砲彈，丟進游泳池。,It's like dropping a cannonball into a swimming pool.,"プールに砲弾を
+投げ込んだみたいに",,PASS
+058-01.1,058-01,先是往四面八方，濺起一圈土牆，比飛機飛得還要高。,"First, a wall of dirt splashes up all the way around, higher than airplanes fly.","まず四方に土の壁が
+ぐるりと跳ね上がる",,PASS
+058-01.2,058-01,先是往四面八方，濺起一圈土牆，比飛機飛得還要高。,"First, a wall of dirt splashes up all the way around, higher than airplanes fly.",飛行機が飛ぶより高く,,PASS
+059-01.1,059-01,接著，中間又彈起一根柱子，比聖母峰還高。,"Next, a column shoots back up in the middle, taller than Mount Everest.","次はエベレストより高い柱が
+真ん中から跳ね上がる",,PASS
+059-02.1,059-02,游泳池裡，這只要幾秒鐘；在這裡，要整整十分鐘。,"In a pool, this takes a few seconds. Here, it takes a full 10 minutes.","プールなら数秒のこと
+ここでは まる10分かかる",,PASS
+059-03.1,059-03,幾分鐘後，柱子垮了下來，只剩下一圈環狀的山。,"A few minutes later, the column collapses, and all that's left is a ring of mountains.","数分後 柱は崩れ落ち
+環状の山だけが残る",,PASS
+060-01.1,060-01,（停）就是你剛剛在月亮的坑中間，看到的那座小山。,(pause) That's the little peak in the middle of those craters you just saw on the moon.,"これが さっき月で見た
+クレーター中央の小さな山",主語「君が」を省略（文脈で明らか）。,PASS
+061-01.1,061-01,而且，那裡燙得不得了。,And it's incredibly hot there.,しかも そこは灼熱だ,,PASS
+061-02.1,061-02,你用槌子敲釘子，敲完摸一下槌子，會是熱的。,"When you hammer a nail and then touch the hammer, it's hot.","釘を打った後の金づちに
+触ると熱いだろう",,PASS
+062-01.1,062-01,這一撞，等於把一座山那麼重的石頭的速度，一瞬間，全部變成熱。,"In an instant, this impact turns all the motion of a mountain's worth of rock into heat.","衝突で 山ひとつ分の岩の
+勢いが一瞬で全部熱に変わる",REV1: reviewer fix adopted,REVISE
+062-02.1,062-02,那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.",そこは太陽表面より熱くなり,,PASS
+062-02.2,062-02,那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.","空気まで巨大な火の玉となり
+外へ突き進む",,PASS
+063-01.1,063-01,一道衝擊波，用一小時一千六百公里的速度，往四面八方推出去。,"A shock wave pushes out in every direction at 1,000 miles an hour.","衝撃波が時速1600キロで
+四方八方へ広がる",,PASS
+063-02.1,063-02,科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。,Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.,"科学者いわく かろうじて
+比べられるのは水爆だけ",「地球上で」を省略（字数）。,PASS
+063-02.2,063-02,科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。,Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.,"でもこの衝突は
+水爆の数千万倍も大きい",,PASS
+064-01.1,064-01,有些石頭，甚至被炸得飛出了地球。,Some of the rocks even get blasted right off the planet.,"地球の外まで
+吹き飛ばされた岩もある",,PASS
+064-02.1,064-02,科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。,Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.,"科学者の計算では
+数千個が火星に落ちたかも",,PASS
+064-02.2,064-02,科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。,Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.,"１つ２つは さらに遠くへ
+木星の衛星にぶつかった",,PASS
+065-01.1,065-01,這是你這輩子，第一次那麼想看生存指南。,"For the first time in your life, you really, really want to read the survival guide.","人生で初めて
+サバイバルガイドが読みたい",,PASS
+065-02.1,065-02,於是你跑回去，從背包裡把它翻出來。,So you run back and dig it out of your backpack.,"走って戻り
+リュックから引っぱり出す",,PASS
+066-01.1,066-01,翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs.",開いてみて 初めて知る,,PASS
+066-01.2,066-01,翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs.","これこそ恐竜を絶滅させた
+あの小惑星だと",,PASS
+067-01.1,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","ガイドにはこんな図がある
+もし今 同じ所に落ちたら",,PASS
+067-01.2,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","テキサスでは人が爆風で死に
+ニューヨークでは耳がやられ",「耳が聞こえなくなる」→「耳がやられ」（字数）。,PASS
+067-01.3,067-01,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.","アルゼンチンの窓ガラスまで
+割れてしまう",,PASS
+068-01.1,068-01,想活下來，最好的位置，是在地球的另一邊。,"If you want to survive, the best place to be is on the other side of the planet.","生き残るなら
+地球の反対側が一番いい",,PASS
+069-01.1,069-01,而你在的地方，正畫著一團火。,"And right where you are, the drawing just shows a big fire.","そして君がいる場所には
+炎が描かれている",,PASS
+070-01.1,070-01,指南上寫著，接下來會發生的事。,The guide lists what happens next.,"次に起きることも
+書いてある",「ガイドには」を省略（直前から明らか）。,PASS
+070-02.1,070-02,第一，地震。,Number one: an earthquake.,その１ 地震,,PASS
+071-01.1,071-01,第二，天上會掉下小玻璃珠。,Number two: tiny glass beads will fall from the sky.,"その２ 空から
+小さなガラス玉が降る",,PASS
+072-01.1,072-01,第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.","その３ ガラス玉で空は
+まるで火力最大のオーブン",「烤」の動詞は比喩に含めた（089-02.3 と同じ処理）。,PASS
+072-01.2,072-01,第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.",森が燃え上がる,,PASS
+073-01.1,073-01,第四，一聲很大的音爆，不管你在地球的哪裡，都聽得到。,Number four: a huge sonic boom. You'll hear it no matter where on Earth you are.,"その４
+巨大なソニックブーム",,PASS
+073-01.2,073-01,第四，一聲很大的音爆，不管你在地球的哪裡，都聽得到。,Number four: a huge sonic boom. You'll hear it no matter where on Earth you are.,"地球のどこにいても
+聞こえる",,PASS
+074-01.1,074-01,第五，不要待在水邊，會有大浪。,Number five: stay away from the water. There'll be giant waves.,"その５ 水辺には近づくな
+大波が来る",,PASS
+074-02.1,074-02,本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.","本来 海は最高の断熱材
+海辺が一番涼しい",,PASS
+074-02.2,074-02,本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.","でも大波が来る
+悩ましいところだ",,PASS
+075-01.1,075-01,想活下來，就快去高的地方，找一個山洞，越深越好。,"If you want to survive, get to high ground fast and find a cave. The deeper, the better.","生き残りたいなら
+急いで高い所へ",,PASS
+075-01.2,075-01,想活下來，就快去高的地方，找一個山洞，越深越好。,"If you want to survive, get to high ground fast and find a cave. The deeper, the better.",なるべく深い洞窟を探せ,「越深越好」を「なるべく深い」に。,PASS
+076-01.1,076-01,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.","ガイドを書いた科学者いわく
+生き残るのに必要なのは――",,PASS
+076-01.2,076-01,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.","正しい大陸 正しい場所
+正しい高さ 正しい時間",「正しい」の繰り返しは原文の修辞として意図的に残す。主語「君」は一般論として省略。,PASS
+077-01.1,077-01,你想了一下。,You think it over for a second.,君は少し考える,,PASS
+077-02.1,077-02,（停）關我屁事，照片拍到了，可以回家了。,(pause) Like I care. Got the photo. Time to go home.,"どうでもいい 写真は撮れた
+もう帰ろう",「可以回家了」→「もう帰ろう」（意味同じ、短く）。 REV1: reviewer fix adopted,REVISE
+078-01.1,078-01,於是你把指南塞回背包，正要翻出那顆按鈕。,"So you stuff the guide back in your backpack, and you're just about to dig out the button.","ガイドをリュックに戻し
+帰還ボタンを出そうとする",主語「君」を省略（文脈で明らか）。,PASS
+079-01.1,079-01,可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。,"But Rocky still wants more chips, and it shoves its head right into your backpack.","でもロッキーは
+まだポテチが欲しくて",,PASS
+079-01.2,079-01,可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。,"But Rocky still wants more chips, and it shoves its head right into your backpack.","君のリュックに
+頭を突っ込む",,PASS
+080-01.1,080-01,你在地獄溪。算一算，撞擊後大約十分鐘，,"You're in Hell Creek. Do the math, and about 10 minutes after the impact,",ここはヘルクリーク, REV2-TIMING: 「君がいるのは」→「ここは」,PASS
+080-01.2,080-01,你在地獄溪。算一算，撞擊後大約十分鐘，,"You're in Hell Creek. Do the math, and about 10 minutes after the impact,","計算では
+衝突から約10分後――", REV2-TIMING: 「計算すると」→「計算では」,PASS
+081-01.1,081-01,地面開始搖了。,the ground starts shaking.,地面が揺れ始める,,PASS
+082-01.1,082-01,石頭嚇了一大跳，轉身就跑。,"Rocky nearly jumps out of its skin, turns, and runs.","ロッキーはびっくり仰天
+向きを変えて走り出す",,PASS
+082-02.1,082-02,（停）帶著你的背包。還有，你的回家按鈕。,(pause) With your backpack. And your home button.,"リュックごとだ
+帰還ボタンもだ",二つ目の「你的」を省略（直前の「君の」で明らか）。 REV2-TIMING: 「君の」「持ったまま」→「ごとだ」,PASS
+083-01.1,083-01,背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close.","リュックは尻尾のハンマーに
+引っかかって揺れている",「甩來甩去」→「揺れている」。,PASS
+083-01.2,083-01,背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close.","取り返したいけど
+怖くて近づけない",,PASS
+084-01.1,084-01,你只好追上去。地還在搖，你跑得東倒西歪。,"So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.",追いかけるしかない,,PASS
+084-01.2,084-01,你只好追上去。地還在搖，你跑得東倒西歪。,"So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.","地面はまだ揺れていて
+よろよろとしか走れない",,PASS
+085-01.1,085-01,博士上課說過，太大隻的，跑得越慢。,"The Doc told you in class: The bigger the animal, the slower it runs.","博士が講義で言っていた
+大きいほど足が遅い",Episode01 023-01.1 の文言を再使用。,PASS
+086-01.1,086-01,（停）可是你連一隻甲龍都追不上。,(pause) But you can't even keep up with an Ankylosaurus.,"アンキロサウルスにすら
+追いつけない",行長制限のため倒置。意味は同じ。 REV2-TIMING: 「なのに君は」を削除,PASS
+087-01.1,087-01 087-02,撞擊後大約十五分鐘， / 天上，開始下起小玻璃珠。,"About 15 minutes after the impact, / the sky starts raining tiny glass beads.","衝突から約15分後
+小さなガラス玉が降りだす",087-01 と 087-02（同ショットの一文）を結合。「天上」は「降る」に含めて省略。,PASS
+088-01.1,088-01,這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high.","このガラス玉の正体は
+衝突で舞い上がった岩が",REV1: reviewer fix adopted,REVISE
+088-01.2,088-01,這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high.","溶けたあと 上空で
+また固まったものだ",,PASS
+089-01.1,089-01,它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。,"On the way back down, way, way up high, friction with the air makes every single one glow hot.","落ちてくる途中
+はるか上空で空気とこすれ",,PASS
+089-01.2,089-01,它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。,"On the way back down, way, way up high, friction with the air makes every single one glow hot.","一粒一粒が
+熱く光る",,PASS
+089-02.1,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","地面に着く頃には
+もう熱くない",,PASS
+089-02.2,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","でも何億粒もが
+空で一斉に熱を放つと――",,PASS
+089-02.3,089-02,等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.","空全体が まるで
+火力最大のオーブンだ",072-01 と同じ固定句（まるで火力最大のオーブン）。「烤」の動詞は比喩に含めた。,PASS
+089-03.1,089-03,樹林，就這樣一片一片燒了起來。,"And just like that, the forests catch fire, one patch after another.","こうして森が
+次々と燃え上がる",,PASS
+089-04.1,089-04,不過，是不是全世界的森林都一起燒，科學家到現在還在吵。,But did every forest in the world burn at once? Scientists are still arguing about that.,"でも世界中の森が
+一斉に燃えたのか？",,PASS
+089-04.2,089-04,不過，是不是全世界的森林都一起燒，科學家到現在還在吵。,But did every forest in the world burn at once? Scientists are still arguing about that.,"科学者たちは
+今も議論している",,PASS
+090-01.1,090-01,所有的恐龍都在逃。,All the dinosaurs are on the run.,どの恐竜も逃げている,,PASS
+091-01.1,091-01,連三角龍都在逃。牠那對角，對火一點用也沒有。,Even the Triceratops is on the run. Those horns of its are no use at all against fire.,"トリケラトプスまで
+逃げている",,PASS
+091-01.2,091-01,連三角龍都在逃。牠那對角，對火一點用也沒有。,Even the Triceratops is on the run. Those horns of its are no use at all against fire.,"あの角も
+火にはまったく役立たない",,PASS
+092-01.1,092-01,腫頭龍低著頭猛衝，忘了看路。咚。,A Pachycephalosaurus charges with its head down and forgets to watch where it's going. Bonk.,"パキケファロサウルスが
+頭を下げて突進し",,PASS
+092-01.2,092-01,腫頭龍低著頭猛衝，忘了看路。咚。,A Pachycephalosaurus charges with its head down and forgets to watch where it's going. Bonk.,"前を見るのを忘れて
+ゴツン",,PASS
+093-01.1,093-01,一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.","ストルティオミムスが
+帽子をくわえて走り過ぎる",「從你身邊」は「走り過ぎる」に含めて省略。,PASS
+093-01.2,093-01,一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.","あっ 君の帽子だ
+詳しくは前回を見てね",,PASS
+094-01.1,094-01,還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。,"There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground.","一羽の鳥も
+一緒に走っている",,PASS
+094-01.2,094-01,還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。,"There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground.","高くは飛べず
+ふだんは地上で暮らす鳥だ",,PASS
+094-02.1,094-02,樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。,"With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground.","木が燃え尽きたあと
+生き残るのは",,PASS
+094-02.2,094-02,樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。,"With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground.","この鳥のように
+地上で暮らす鳥だ",,PASS
+095-01.1,095-01,大傢伙拚命跑。,The big guys run for their lives.,大きいやつらは必死に走る,,PASS
+095-02.1,095-02,小傢伙呢，一鑽就沒事了。,"The little guys? They just burrow in, and they're fine.","小さいやつらは
+穴に潜ればへっちゃら",,PASS
+096-01.1,096-01,牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。,"It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.","こいつは虫を食べ
+穴に潜って暑さをしのぐ",,PASS
+096-01.2,096-01,牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。,"It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.","しかも毛皮があるから
+この先どんなに寒くても平気",,PASS
+097-01.1,097-01,（停）而這個小傢伙，就是你的祖先。,(pause) And this little guy? That's your ancestor.,"そしてこの小さいやつこそ
+君の祖先だ",,PASS
+098-01.1,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.","君は立ち止まり
+あたりを見回す",,PASS
+098-01.2,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.","左には
+あの大きな洞窟へ続く細い道",,PASS
+098-01.3,098-01,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.",右には広い道,,PASS
+099-01.1,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","ガイドによると
+水辺には近づくな",,PASS
+099-01.2,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","平原にいても
+空からの熱は防げない",,PASS
+099-01.3,099-01,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.","生き残りたければ
+高い所へ 洞窟へ向かえ",,PASS
+100-01.1,100-01,你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,"君はロッキーの尻尾をつかみ
+細い道へ無理やり引っぱる",,PASS
+100-01.2,100-01,你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,"ロッキーは５トン
+１センチも動かない",「體重」を省略（５トンで重さと分かる）。,PASS
+101-01.1,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","そのとき煙の中から
+ティラノサウルスが飛び出す",,PASS
+101-01.2,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","向こうも慌てていて
+あちこち逃げ惑う",,PASS
+101-01.3,101-01,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""","「どっちへ逃げる？」とでも
+言いたげに君を見る",「好像在問」を「まるで」に圧縮。 NATIVE-PASS 2026-12-21,PASS
+102-01.1,102-01,地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way.",また地面が揺れだす,,PASS
+102-01.2,102-01,地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way.","あのアラモサウルスの群れが
+こっちへ突進してくる",「整群」は「群れ」に含めた。,PASS
+103-01.1,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.","柱のような脚が
+すぐ横を踏みしめ", REV2-TIMING: 「君たちの」を削除,PASS
+103-01.2,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.","君たちと
+ティラノサウルスの間に入る", REV2-TIMING: 「ちょうど」を削除,PASS
+103-01.3,103-01,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.","ティラノサウルスは
+仕方なく引き返す", REV2-TIMING: 「しかたなく」を漢字表記に,PASS
+104-01.1,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.","初めて間近で見る
+アラモサウルス",,PASS
+104-01.2,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.",うわ とんでもなくデカい,,PASS
+104-01.3,104-01,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.","残念 今回は
+撮っている暇がない",,PASS
+105-01.1,105-01,你蹲下來，看著石頭的眼睛，跟牠說：走這邊。,"You crouch down, look Rocky in the eye, and tell it, ""This way.""","君はしゃがみ
+ロッキーの目を見て", REV2-TIMING: 「しゃがんで」→「しゃがみ」、「見つめ」→「見て」,PASS
+105-01.2,105-01,你蹲下來，看著石頭的眼睛，跟牠說：走這邊。,"You crouch down, look Rocky in the eye, and tell it, ""This way.""",「こっちだよ」と言う,,PASS
+106-01.1,106-01,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.",ロッキーは一瞬固まり――,,PASS
+106-01.2,106-01,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.",ついに君について来る,,PASS
+106-01.3,106-01,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.","最初から
+言えばよかった",,PASS
+107-01.1,107-01,你們終於爬到了那個大山洞。,You two finally make it up to the big cave.,"君たちはついに
+あの大きな洞窟に着く",,PASS
+108-01.1,108-01,這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。,"Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.","そのとき南の地平線から
+ものすごい轟音が響く",,PASS
+108-01.2,108-01,這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。,"Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.","耳がキーンと鳴り
+空気まで震えている",,PASS
+108-02.1,108-02,是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。,"It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek.","衝突の衝撃波だ
+つまりソニックブーム",,PASS
+108-02.2,108-02,是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。,"It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek.","衝突から約２時間半
+やっとヘルクリークに届く",,PASS
+108-03.1,108-03,（停）聲音在空氣裡，走得最慢。,(pause) Sound moving through the air is the slowest of them all.,"空気を伝わる音が
+いちばん遅いのだ",,PASS
+109-01.1,109-01,你終於拿回了背包。回家按鈕，就在裡面。,You finally get your backpack back. The home button is right inside.,"やっとリュックを取り戻す
+帰還ボタンはこの中だ",,PASS
+110-01.1,110-01,只要按下去，你馬上就能回家，吹冷氣、吃洋芋片。,"Just press it, and you're home in a flash, kicking back with the AC on, eating chips.","押せばすぐ家に帰って
+エアコンの下でポテチだ",,PASS
+111-01.1,111-01,可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire.","でもロッキーは
+洞窟の入口で震えている",「還」を省略。,PASS
+111-01.2,111-01,可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire.","その後ろの森は
+一面 燃えている",,PASS
+112-01.1,112-01,你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.,"君はボタンを見て
+またロッキーを見る",,PASS
+112-01.2,112-01,你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.,"そしてボタンを
+リュックに戻す",,PASS
+113-01.1,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,"ロッキーを連れて
+一緒に中へ入る", REV2-TIMING: 「そして」を削除,PASS
+113-01.2,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,君たちだけじゃない, REV2-TIMING: 「中にいるのは」を削除（前の cue で中へ入る）,PASS
+113-01.3,113-01,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,"トリケラトプスや
+エドモントサウルスも",「擠了進來」を省略（「中にいるのは…だけじゃない」で居ることは伝わる、ぎゅうぎゅう感は画面で補う）。,PASS
+114-01.1,114-01,洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it.","入口から吹き込む風は
+ドライヤーみたいに熱い",,PASS
+114-01.2,114-01,洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it.","ロッキーは体を丸め
+君はその体にもたれて座る",,PASS
+115-01.1,115-01,你拆開最後一包洋芋片，一人一半。,You tear open your last bag of chips and split it fifty-fifty.,"最後のポテチの袋を開けて
+ロッキーと半分こ",主語「君」を省略。,PASS
+116-01.1,116-01,你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.","君はスマホを出して
+ロッキーに音楽を聴かせる",,PASS
+116-01.2,116-01,你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.","外は世界の終わり
+洞窟の中はライブ中",,PASS
+117-01.1,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","君たちは洞窟で
+一晩を過ごす",,PASS
+117-01.2,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","外のガラス玉の雨は
+だんだんやんでいく",,PASS
+117-01.3,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","空の赤い光も消え
+遠くの森に火が少し残るだけ",,PASS
+117-01.4,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.",やがて何の音もしなくなる,,PASS
+117-01.5,117-01,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.","トリケラトプスの
+いびき以外は",NATIVE-PASS 2026-12-21,PASS
+118-01.1,118-01,這個洞，好深。,This cave is really deep.,この洞窟 すごく深い,,PASS
+118-02.1,118-02,（停）深到能通到地心嗎？,(pause) Deep enough to reach the center of the Earth?,"地球の中心まで
+届くほど深い？", REV2-TIMING: 「地底深く…続いてる」→「届くほど深い」,PASS
+119-01.1,119-01,石頭用頭，頂了頂你的手。,Rocky nudges your hand with its head.,"ロッキーが頭で
+君の手をつつく",,PASS
+120-01.1,120-01,你跟石頭說再見，按下按鈕。,You say goodbye to Rocky and press the button.,"ロッキーに別れを告げ
+ボタンを押す", REV2-TIMING: 「さよならを言い」→「別れを告げ」,PASS
+121-01.1,121-01,沒反應。（停）你只好拍了它一下。,Nothing. (pause) So you give it a smack.,反応なし,,PASS
+121-01.2,121-01,沒反應。（停）你只好拍了它一下。,Nothing. (pause) So you give it a smack.,しかたなく一発たたく,,PASS
+122-01.1,122-01,這一次，你總算帶著背包回家了。,"This time, you finally make it home with your backpack.","今度こそ
+リュックと一緒に帰宅だ",,PASS
+123-01.1,123-01,你走了之後，地球是這樣的。,Here's what Earth is like after you leave.,"君が去ったあと
+地球はこうなる",,PASS
+123-02.1,123-02,一開始，是熱。,First comes the heat.,まずは熱だ,,PASS
+124-01.1,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.","１時間もたたずに
+高層ビルより高い大波が",,PASS
+124-01.2,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.",次々とメキシコ湾岸を襲い,,PASS
+124-01.3,124-01,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.","今のメキシコと
+アメリカ南部へなだれ込む",,PASS
+125-01.1,125-01,很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way.","はるか内陸では
+地震が川を上流へ押し戻す",,PASS
+125-01.2,125-01,很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way.","２階建ての家より高い
+水の壁が逆流していく",,PASS
+126-01.1,126-01,更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil.",さらに運の悪いことに,,PASS
+126-01.2,126-01,更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil.","衝突地点の地下には
+硫黄と石油がたっぷり",「剛好」（たまたま）を省略。,PASS
+127-01.1,127-01,硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain.","硫黄は空へ吹き飛び
+硫酸に変わる",,PASS
+127-01.2,127-01,硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain.","それから何年も
+酸っぱい雨となって降り続く",,PASS
+128-01.1,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.","石油は燃えて
+分厚い黒煙になる",,PASS
+128-01.2,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.","雲より高く昇り
+雨でも洗い流せない",,PASS
+128-01.3,128-01,石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.","まるで地球を
+黒いペンキで塗ったよう",,PASS
+128-02.1,128-02,再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。,"Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years.","森の火事の煙も加わり
+日光はほぼさえぎられる",,PASS
+128-02.2,128-02,再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。,"Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years.",それが何年も続く,,PASS
+129-01.1,129-01,然後，是冷。,Then comes the cold.,次は寒さだ,,PASS
+129-02.1,129-02,地球變得又黑又冷，平均降了快三十度。,"Earth turns dark and cold. On average, temperatures drop by about 50 degrees Fahrenheit.","地球は暗く寒くなり
+平均気温は30度近く下がる",,PASS
+130-01.1,130-01,連熱帶的島嶼，都只剩下平常一成的陽光。,Even tropical islands get only a tenth of the usual sunlight.,"熱帯の島でさえ
+日の光はふだんの１割",「しか届かない」を省略。,PASS
+130-02.1,130-02,天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。,"When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert.","寒いと水が蒸発しにくく
+雨は８割も減る",,PASS
+130-02.2,130-02,天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。,"When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert.","ほとんどの土地が
+干上がって砂漠になる",,PASS
+130-03.1,130-03,植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。,"Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too.","植物は育たず
+草食恐竜がまず餓死",「吃植物的恐龍」→「草食恐竜」に圧縮。肉食恐竜の部分は 130-03.2 に分割。,PASS
+130-03.2,130-03,植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。,"Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too.","肉食恐竜も
+食べ物がなくなる",「吃肉的恐龍」→「肉食恐竜」。「跟著」は「も」で表現。,PASS
+131-01.1,131-01,所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.","だから一番の避難先は
+赤道近くの山がある熱帯の島",,PASS
+131-01.2,131-01,所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.","まだ少し雨が降るし
+きれいな水もある",,PASS
+132-01.1,132-01,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.",さらに川辺にいれば最高,,PASS
+132-01.2,132-01,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.","カメ ワニ 魚
+貝やカタツムリもいて",,PASS
+132-01.3,132-01,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.",長く食いつなげる,,PASS
+133-01.1,133-01,最後，地球上大概四分之三的生物消失了。,"In the end, about three-quarters of all life on Earth disappears.","最終的に地球の生き物の
+約４分の３が消える",,PASS
+133-02.1,133-02,在陸地上，比浣熊還大的哺乳動物，全部死光。,"On land, every mammal bigger than a raccoon dies out.","陸では アライグマより
+大きな哺乳類が全滅",,PASS
+133-03.1,133-03,恐龍全部滅絕了。只剩在地上築巢的鳥。鳥，就是恐龍的後代。,"All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.","恐竜は絶滅 残ったのは
+地上に巣を作る鳥だけ",,PASS
+133-03.2,133-03,恐龍全部滅絕了。只剩在地上築巢的鳥。鳥，就是恐龍的後代。,"All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.",鳥は恐竜の子孫なのだ,,PASS
+134-01.1,134-01,這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.","地球の生命史で
+最も重要な瞬間だ",,PASS
+134-01.2,134-01,這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.","恐竜の時代が終わり
+哺乳類の時代が始まる",,PASS
+135-01.1,135-01,而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.",この日に残された土の層は,冒頭の「而」（そして）を省略。,PASS
+135-01.2,135-01,而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.","今もヘルクリークの
+岩のいちばん上に見える",,PASS
+136-01.1,136-01,對了，還記得那隻矮暴龍跟三角龍嗎？,"Oh, and remember that Nanotyrannus and the Triceratops?","ナノティラヌスと
+トリケラトプス 覚えてる？",「對了」（そういえば）と「あの」を省略。それでも推定約 6.6 字／秒で上限 6 をわずかに超える。恐竜名２つは削れないため残した（実測タイミングで再確認）。,PASS
+137-01.1,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.","ずっとずっと後
+ヘルクリークで化石が出た",,PASS
+137-01.2,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.","ナノティラヌスと
+トリケラトプスが絡み合い",,PASS
+137-01.3,137-01,很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.",同じ岩に埋まっていた,,PASS
+137-02.1,137-02,三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。,"There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""","トリケラトプスには
+ナノティラヌスの歯が刺さり",,PASS
+137-02.2,137-02,三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。,"There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""","科学者は
+「決闘恐竜」と呼ぶ",「だから」を省略。,PASS
+138-01.1,138-01,（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。,"(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.","それと 本によると
+あの時代に お腹がすいても",,PASS
+138-01.2,138-01,（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。,"(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.","トガリネズミみたいな
+小さな動物は食べるな",「千萬」（絶対に）は命令形「食べるな」に吸収。,PASS
+138-02.1,138-02,吃錯一隻，說不定就沒有你了。,"Eat the wrong one, and there might not be a you.","うっかり１匹食べたら
+君は存在しないかも",,PASS
+139-01.1,139-01,六千六百萬年後，科學家是怎麼知道這件事的？,"So 66 million years later, how did scientists figure this out?","6600万年後の科学者は
+どうやって知ったのか？",「這件事」（このこと）を省略。,PASS
+139-02.1,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""",1980年 科学者の親子が,,PASS
+139-02.2,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","世界中にある
+薄い土の層から",「どこにでもある」→「世界中にある」。,PASS
+139-02.3,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","地球では珍しいイリジウムを
+大量に発見した",,PASS
+139-02.4,139-02,一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""","２人いわく
+「小惑星が運んできた物だ」",,PASS
+140-01.1,140-01,可是，撞出來的坑在哪裡？,But where was the crater?,クレーターはどこ？,1.9 秒しかないため「可是」と「撞出來的」を省略。,PASS
+141-01.1,141-01,其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it.","実は1978年に
+メキシコで石油を探す人々が",,PASS
+141-01.2,141-01,其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it.",先に見つけていた,,PASS
+142-01.1,142-01,它有一百八十公里寬。一半在陸地底下，一半在海底，,"It's about 110 miles wide, half under land and half under the sea,","幅は180キロ
+半分は陸の下 半分は海底",,PASS
+142-02.1,142-02,還被埋在一公里厚的石頭下面，站在上面根本看不出來。,"and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know.","しかも厚さ１キロの
+岩の下に埋まっている",,PASS
+142-02.2,142-02,還被埋在一公里厚的石頭下面，站在上面根本看不出來。,"and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know.","真上に立っても
+まったく気づかない",,PASS
+142-03.1,142-03,只有坑的邊緣，排著一圈天然的水井。,The only sign is a ring of natural wells along the crater's edge.,"地上に見えるのは
+縁を囲む天然の井戸だけ",「坑的邊緣」は「縁」とだけ書いた（前の字幕からクレーターの縁とわかる）。,PASS
+143-01.1,143-01,到了一九九一年，大家才確定，就是它。,It wasn't until 1991 that everyone was sure: this was the one.,"1991年 ようやく
+「これだ」と確定",「大家」（みんな）を省略。,PASS
+143-02.1,143-02,二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。,"In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look.","2016年 科学者たちは
+海上から掘り進め",,PASS
+143-02.2,143-02,二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。,"In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look.","あの環状の山まで達し
+岩を取り出して調べた",,PASS
+144-01.1,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.","衝突が残した岩を
+分析してわかったのは",冒頭の「再」（さらに）を省略。,PASS
+144-01.2,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.","この小惑星は黒っぽい
+「炭素質小惑星」で",,PASS
+144-01.3,144-01,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.","もとは木星より
+さらに遠くから来た",,PASS
+145-01.1,145-01,（停）不過，故事還沒完。,(pause) But the story's not over yet.,話はまだ終わらない, REV2-TIMING: 「でも」を削除,PASS
+145-02.1,145-02,差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。,"Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.","ほぼ同じころ インドでも
+超巨大な火山噴火があった",,PASS
+145-02.2,145-02,差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。,"Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.","恐竜絶滅に これも
+関わったと見る科学者もいる",,PASS
+146-01.1,146-01,回來以後，你把照片交給博士，博士開心得不得了。,"Once you're back, you hand the photo to the Doc, and he's absolutely thrilled.","帰って写真を渡すと
+博士は大喜び",渡す相手の「博士に」は２行目の主語から明らかなので省略。,PASS
+147-01.1,147-01,當然，你也翻出了你的學生證。,"And of course, you dig out your student ID.","もちろん
+学生証も取り戻した",主語「君」は文脈から明らかなので省略。,PASS
+148-01.1,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.",肝心のお金は 博士いわく,,PASS
+148-01.2,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.","今回はバイトじゃなく
+タイムマシンを貸す条件",「交換条件」→「条件」（文字数）。,PASS
+148-01.3,148-01,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.",だから お金はなし,,PASS
+149-01.1,149-01,不過，他送你一本書，叫《地心冒險》。,"He does give you a book, though. It's called Journey to the Center of the Earth.",代わりに 本を１冊くれた,,PASS
+149-01.2,149-01,不過，他送你一本書，叫《地心冒險》。,"He does give you a book, though. It's called Journey to the Center of the Earth.",タイトルは『地底旅行』,,PASS
+150-01.1,150-01,下一集。地球變冷了，冷到整片大陸都是冰。,Next time: Earth gets cold. So cold that whole continents are covered in ice.,"次回 地球が冷えきって
+大陸が丸ごと氷に覆われる",,PASS
+150-02.1,150-02,你要怎麼在冰河時期，活過一個冬天呢？,So how do you survive one winter in the Ice Age?,"氷河期で ひと冬を
+どう生き延びる？",,PASS
+151-01.1,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.",あ 視聴者から質問です,,PASS
+151-01.2,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.","「スマホで撮ればいいのに
+なぜカメラを？」", REV2-TIMING: 「持ってくの」を削除,PASS
+151-01.3,151-01,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.","うーん…
+脚本家に聞いてきます",（停）後の締めを独立した字幕にした。「ちょっと」を省略。,PASS

@@ -1,0 +1,79 @@
+{
+  "locale": "ja-JP",
+  "reviewer": "claude-subagent-review-ja-JP-R",
+  "cues": [
+    {
+      "cue_id": "016-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "新中文「其實呢，它是一顆小行星，叫做『希克蘇魯伯』」完整對應。チクシュルーブ 與 terms 表及 015「新星」→016 揭曉的順序一致。8／10 字，無句讀禁用字。"
+    },
+    {
+      "cue_id": "016-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 4,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「有人說」的保留語氣以「という説もある」保住，沒有把「惡魔的尾巴」講成定論，符合要求。「悪魔の尻尾」用「」引號、與 尻尾のハンマー 的「尻尾」用字一致。11／7 字。讀速：016-01 兩個 cue 合計 36 字，依 est 6.2 s 約 5.8 字／秒，低於放寬後的 6 但已接近上限；正式時間軸出來後若此行音訊短於 6 s，可考慮把 016-01.1 的「名前は」刪成「実はそれは小惑星\\nチクシュルーブ」。目前不需改。"
+    },
+    {
+      "cue_id": "017-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「斜斜地，從東北邊衝下來」→「北東から斜めに突っ込んでくる」，方向與圖 017 右上往左下的箭頭一致；「會」的未來語氣在日文以現在形自然表達。7／10 字。"
+    },
+    {
+      "cue_id": "017-01.2",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「撞進一片淺海，就是今天墨西哥的猶加敦半島」：落點＝當時的淺海＝今日的猶加敦半島，這個「當時 vs 今天」的對比靠「今の」保住，意思正確。圖 017 畫的是今日地圖沒有海，以旁白為準。第 2 行以半形空格代「、」做同位語「今のメキシコ ユカタン半島」（12.5 字）是 Netflix 規則允許的寫法，母語觀眾讀得順；若主代理偏好更口語，「今のメキシコのユカタン半島」剛好 13 字也可用，純屬口味，不列 REVISE。"
+    },
+    {
+      "cue_id": "130-03.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "因果鏈第一、二段（植物長不出來→吃植物的恐龍先餓死）完整，「まず」保住「先」。「吃植物的恐龍」壓成「草食恐竜」是好的濃縮：日本小孩從圖鑑就學「草食恐竜／肉食恐竜」這一對詞，比直譯「植物を食べる恐竜」更自然也更短。「餓死」雖直接，但中文原文就是「餓死」，且是日常用詞，家庭向可接受。「〜がまず餓死」體言止め是字幕常見收尾。6／9 字。圖 130 沒有恐龍，以旁白為準。"
+    },
+    {
+      "cue_id": "130-03.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「吃肉的恐龍也跟著沒東西吃」→「肉食恐竜も食べ物がなくなる」。「跟著」的先後順序由上一 cue 的「まず」與本 cue 的「も」共同承接，母語讀者會自然讀出「接著輪到肉食恐龍」；若想更明示可用「続いて肉食恐竜も\\n食べ物がなくなる」（8／8 字），非必要。「肉食恐竜」與 130-03.1 的「草食恐竜」成對，terms 表已登錄。5／8 字。"
+    }
+  ],
+  "global_comments": "六個 cue 全數 PASS。三處修訂的要點都有守住：016-01「有人說」的保留語氣（という説もある）、017-01「撞進淺海＝今天的猶加敦半島」的今昔對比（今の）、130-03 植物→草食→肉食的因果順序（まず／も）。用語與本集既定一致：チクシュルーブ、ユカタン半島、「」引號、半形空格代「、」、無「。」「、」；本次 6 個 cue 沒有數字和「君」，無相關問題。每行皆 ≤13 字、≤2 行。時間軸 PENDING：依 est_audio_seconds 估算，017-01 約 3.9 字／秒、130-03 約 3.8 字／秒；016-01 約 5.8 字／秒，貼近放寬後的 6 字／秒上限，正式錄音後若音訊變短需再看 016-01.1（可刪「名前は」）。無需重審。"
+}

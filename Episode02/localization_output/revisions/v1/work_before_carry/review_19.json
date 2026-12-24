@@ -1,0 +1,70 @@
+{
+ "batch_id": "batch_19",
+ "reviewer": "claude-subagent-R4",
+ "lines": [
+  {
+   "line_id": "146-01",
+   "fidelity": 5,
+   "naturalness": 5,
+   "humor": "N/A",
+   "visual_fit": 5,
+   "structure": 5,
+   "speakability": 5,
+   "consistency": 5,
+   "intent_pass": "PASS",
+   "register_pass": "PASS",
+   "terminology_status": "OK",
+   "status": "PASS",
+   "comments": "Photo callback (013) intact. Image: Doc grinning with camera.",
+   "suggested_fix": ""
+  },
+  {
+   "line_id": "147-01",
+   "fidelity": 5,
+   "naturalness": 5,
+   "humor": "N/A",
+   "visual_fit": 5,
+   "structure": 5,
+   "speakability": 5,
+   "consistency": 5,
+   "intent_pass": "PASS",
+   "register_pass": "PASS",
+   "terminology_status": "OK",
+   "status": "PASS",
+   "comments": "student ID callback (009–010). Image: HERO holding ID.",
+   "suggested_fix": ""
+  },
+  {
+   "line_id": "148-01",
+   "fidelity": 5,
+   "naturalness": 5,
+   "humor": "N/A",
+   "visual_fit": 5,
+   "structure": 5,
+   "speakability": 5,
+   "consistency": 5,
+   "intent_pass": "PASS",
+   "register_pass": "PASS",
+   "terminology_status": "OK",
+   "status": "PASS",
+   "comments": "Deal wording ties to 013–014 'No photo, no time machine'. Deadpan 'So, no money.' kept short as source.",
+   "suggested_fix": ""
+  },
+  {
+   "line_id": "149-01",
+   "fidelity": 5,
+   "naturalness": 5,
+   "humor": "N/A",
+   "visual_fit": 5,
+   "structure": 5,
+   "speakability": 5,
+   "consistency": 5,
+   "intent_pass": "PASS",
+   "register_pass": "PASS",
+   "terminology_status": "OK",
+   "status": "PASS",
+   "comments": "Title matches 118-02 'the center of the Earth' callback.",
+   "suggested_fix": ""
+  }
+ ]
+}

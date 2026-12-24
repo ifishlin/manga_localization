@@ -1,0 +1,83 @@
+{
+  "target": "ja-JP",
+  "created": "2026-12-21",
+  "reviewers": [
+    "claude-subagent-review-ja-JP-R (6 cues, 2026-12-22)"
+  ],
+  "status": "done",
+  "findings": [
+    {
+      "id": "020-01.2",
+      "severity": "should",
+      "problem": "'古い友達' is a literal calque of 老朋友; '旧友' is the natural word",
+      "current": "でも自分用じゃない\n古い友達への差し入れだ",
+      "suggested": "でも自分用じゃない\n旧友への差し入れだ",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "028-01.1",
+      "severity": "should",
+      "problem": "First line lacks a verb ('リュックは…横に' dangles); reads as broken",
+      "current": "リュックはロッキーの横に\nカメラだけ持って出発",
+      "suggested": "リュックをそばに置いて\nカメラだけ持って出発",
+      "full_line": "",
+      "decision": "reject",
+      "reason": "建議版拿掉「ロッキーの」，原文「放在牠旁邊」是之後甲龍帶走背包的伏筆，意思變弱",
+      "applied": false,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "041-01.1",
+      "severity": "should",
+      "problem": "Without 'ある' it reads as German astronomers in general, not one particular astronomer",
+      "current": "ドイツの天文学者は\nクレーターの中に――",
+      "suggested": "あるドイツの天文学者は\nクレーターの中に――",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "055-02.1",
+      "severity": "should",
+      "problem": "'前の空気' is ambiguous (previous/front); '前方の空気' is clear",
+      "current": "小惑星が地面に届く前に\n前の空気が圧縮され――",
+      "suggested": "小惑星が地面に届く前に\n前方の空気が圧縮され――",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "101-01.3",
+      "severity": "should",
+      "problem": "'まるで「…」' left hanging without a verb sounds unfinished/awkward",
+      "current": "君をちらりと見る\nまるで「どっちへ逃げる？」",
+      "suggested": "「どっちへ逃げる？」とでも\n言いたげに君を見る",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "117-01.5",
+      "severity": "should",
+      "problem": "'いびきを除いて' is stiff/written; natural punchline is 'いびき以外は'",
+      "current": "トリケラトプスの\nいびきを除いて",
+      "suggested": "トリケラトプスの\nいびき以外は",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    }
+  ],
+  "decided_by": "claude (使用者授權：意思不變的採用、改變意思的不採用)"
+}

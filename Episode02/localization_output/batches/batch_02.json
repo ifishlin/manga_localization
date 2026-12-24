@@ -1,0 +1,128 @@
+{
+  "batch_id": "batch_02",
+  "episode": "Episode02",
+  "scene": "S01",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/005.png",
+    "images/006.png",
+    "images/007.png",
+    "images/008.png",
+    "images/009.png",
+    "images/010.png",
+    "images/011.png",
+    "images/012.png",
+    "images/013.png",
+    "images/014.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "004-01",
+      "source_zh": "這時候你一定很想問："
+    },
+    {
+      "line_id": "004-02",
+      "source_zh": "我只是回來拿個背包，"
+    },
+    {
+      "line_id": "004-03",
+      "source_zh": "怎麼會變成這樣？"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "005",
+      "line_id": "005-01",
+      "image_path": "images/005.png",
+      "speaker": "旁白",
+      "source_zh": "先把時間倒回去一點。你的書桌上，帳單又多了幾張。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "006",
+      "line_id": "006-01",
+      "image_path": "images/006.png",
+      "speaker": "旁白",
+      "source_zh": "帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "007",
+      "line_id": "007-01",
+      "image_path": "images/007.png",
+      "speaker": "旁白",
+      "source_zh": "到了中午，你到學校餐廳排隊。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "008",
+      "line_id": "008-01",
+      "image_path": "images/008.png",
+      "speaker": "旁白",
+      "source_zh": "結果輪到你的時候，才發現學生證不見了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "009",
+      "line_id": "009-01",
+      "image_path": "images/009.png",
+      "speaker": "旁白",
+      "source_zh": "（停）這時你才想起來，它在你的背包裡。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "010",
+      "line_id": "010-01",
+      "image_path": "images/010.png",
+      "speaker": "旁白",
+      "source_zh": "而你的背包，還躺在三天前的白堊紀。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "011",
+      "line_id": "011-01",
+      "image_path": "images/011.png",
+      "speaker": "旁白",
+      "source_zh": "就這樣，沒了學生證，你連學校餐廳的飯都吃不到。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "012",
+      "line_id": "012-01",
+      "image_path": "images/012.png",
+      "speaker": "旁白",
+      "source_zh": "所以你只好去找博士，想借時光機。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "013",
+      "line_id": "013-01",
+      "image_path": "images/013.png",
+      "speaker": "旁白",
+      "source_zh": "博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "014",
+      "line_id": "014-01",
+      "image_path": "images/014.png",
+      "speaker": "旁白",
+      "source_zh": "（停）不拍，就不借。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "015-01",
+      "source_zh": "博士要你拍的，是天上那一顆所謂的「新星」。"
+    },
+    {
+      "line_id": "016-01",
+      "source_zh": "其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。"
+    },
+    {
+      "line_id": "016-02",
+      "source_zh": "它大概有十公里寬，比聖母峰還要高。"
+    }
+  ]
+}

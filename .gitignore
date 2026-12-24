@@ -1,0 +1,18 @@
+# 原始圖片（每集約 200 MB，使用者自己保存，不進版控）
+Episode*/images/
+
+# Claude Code 本機設定
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# 音訊、影片（本資料夾原則上沒有，防呆）
+*.mp3
+*.wav
+*.mp4
+*.mov

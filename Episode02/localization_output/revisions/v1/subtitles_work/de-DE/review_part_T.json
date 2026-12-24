@@ -1,0 +1,91 @@
+{
+  "locale": "de-DE",
+  "reviewer": "claude-subagent-review-timing",
+  "cues": [
+    {
+      "cue_id": "005-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "„kurz“ = 一點，自然。"
+    },
+    {
+      "cue_id": "005-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "„liegen … wieder ein paar Rechnungen mehr“ 自然，又多了幾張的意思完整。"
+    },
+    {
+      "cue_id": "018-02.1",
+      "fidelity": 4,
+      "naturalness": 3,
+      "humor": 3,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "„Was ist daran schwer?“ 讀起來像真的在問，失去「這有什麼難的」的自信口氣（原本 „Was soll daran schwer sein?“ 才是慣用反問）。建議改成更短更有語氣：„Eine Sternschnuppe fotografieren?\\nKinderspiel.“"
+    },
+    {
+      "cue_id": "123-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "„Nach deiner Abreise“ 中性、自然。"
+    },
+    {
+      "cue_id": "142-02.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "一公里厚保留（kilometerdicke），接 142-01 的 „und“ 順。"
+    },
+    {
+      "cue_id": "142-02.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "看不出來＝siehst du gar nichts，準確。"
+    },
+    {
+      "cue_id": "145-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK"
+    }
+  ],
+  "global_comments": "7 個 REV2-TIMING cue 事實與數字（180 km、kilometerdick）完整；du 中性。只有 018-02 語氣需要修。"
+}

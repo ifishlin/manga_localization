@@ -1,0 +1,266 @@
+cid,zh,en_ref,budget_sec,budget_chars,clip,ja,chars
+S00-1,此時此刻，你正在跑。,"Right now, you're running.",2.73,15,,今まさに、君は走っている。,13
+S00-2,而你前面那隻甲龍，正帶著你的背包。,And the Ankylosaurus in front of you has your backpack.,3.83,21,,リュックは前のアンキロサウルスの上。,18
+S00-3,至於天上掉下來的，是一顆顆小玻璃珠。,As for what's falling from the sky? Tiny glass beads.,4.4,24,,空から降ってくるのは、小さなガラス玉。,19
+S00-4,"這時候你一定很想問：
+我只是回來拿個背包，
+怎麼會變成這樣？","Right about now, you've got to be wondering:
+I just came back for my backpack.
+How did it come to this?",5.1,28,,リュックを取りに来ただけで、なんでこうなった？,23
+S01-1a,先把時間倒回去一點。你的書桌上，帳單又多了幾張。,Let's rewind a little. A few more bills have piled up on your desk.,5.61,30,,少し時間を戻そう。机の請求書が、また増えた。,22
+S01-1b,帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it.",6.53,35,,その横には、博士がくれた領収書。壊れたカメラの絵入りだ。,28
+S01-2a,到了中午，你到學校餐廳排隊。,"At noon, you get in line at the school cafeteria.",3.52,19,,昼になり、学食の列に並ぶ。,13
+S01-2b,結果輪到你的時候，才發現學生證不見了。,"But when it's your turn, you realize your student ID is gone.",4.98,27,,でも自分の番になって、学生証がないと気づく。,22
+S01-3a,（停）這時你才想起來，它在你的背包裡。,(pause) That's when you remember: it's in your backpack.,3.3,18,,(pause) そこで思い出す。リュックの中だ。,16
+S01-3b,而你的背包，還躺在三天前的白堊紀。,"And your backpack is still lying in the Cretaceous, where you left it three days ago.",3.91,21,,そのリュックは、三日前の白亜紀だ。,17
+S01-4,就這樣，沒了學生證，你連學校餐廳的飯都吃不到。,"Just like that, without your student ID, you can't even get lunch at the school cafeteria.",4.67,25,,学生証がないと、学食のご飯も食べられない。,21
+S01-5,所以你只好去找博士，想借時光機。,So you've got no choice but to go see the Doc and ask to borrow the time machine.,4.06,22,,仕方なく博士へ、タイムマシンを借りに。,19
+S01-6,博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it.""",7.0,38,,博士は目を輝かせる。「いいとも。ただし、ついでに写真を一枚」,30
+S01-7,（停）不拍，就不借。,"(pause) No photo, no time machine.",1.94,10,,(pause) 撮らなきゃ貸さん。,9
+S02-1,博士要你拍的，是天上那一顆所謂的「新星」。,"What the Doc wants a picture of is that so-called ""new star"" up in the sky.",4.73,25,,撮ってほしいのは、空のいわゆる「新星」。,20
+S02-2,"其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。
+它大概有十公里寬，比聖母峰還要高。","Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail.""
+It's about 6 miles wide. That's bigger than Mount Everest is tall.",11.37,62,,実は小惑星で、名前はチクシュルーブ。マヤ語で「悪魔の尻尾」という説もある。幅は約10キロ、エベレストより高い。,55
+S02-3,而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。,"And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.",8.02,44,,北東から斜めに突っ込んで、浅い海に激突。今のメキシコ、ユカタン半島だ。,35
+S02-4,"而你，只聽到兩個字：流星。
+（停）拍流星，這有什麼難的。","And all you hear is two words: shooting star.
+(pause) A shooting star? How hard can that be?",7.82,43,,でも君の耳に入ったのは、二文字だけ。「流星」。(pause) 流れ星を撮る？楽勝だ。,34
+S02-5,說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.",7.3,40,,博士はまた、サバイバルガイドを差し出す。今回はちゃんと、リュックへ。,34
+S02-6,你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。,"You also pack chips, food, and water. But they're not for you. They're for an old friend.",8.2,45,,ポテチと食べ物と水も持っていく。自分用じゃなく、古い友達への差し入れだ。,36
+S02-8,"（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。
+而你，帶了一袋洋芋片。","(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.
+And you? You brought a bag of chips.",9.86,54,,(pause) 本によると、この衝突を生き延びるには、防寒着と6年分以上の食料。君の持ち物は、ポテチ一袋。,45
+S03-1,"時間，回到三天後的白堊紀，還是同一片空地。
+這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。","Back to the Cretaceous, three days later. Same clearing as before.
+These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.",10.86,59,,時は三日後の白亜紀、同じ空き地だ。白亜紀最後の数日。有名な大恐竜たちが生きる、最後の数日でもある。,49
+S03-2,"這時候的地球很暖，暖到連北極都長棕櫚樹。
+而且這裡，很可能剛好是春天。","Earth is warm in this era. So warm that even the North Pole has palm trees.
+And around here, it's most likely spring.",8.56,47,,この頃の地球は暖かい。北極にさえヤシが生えるほどだ。それに、ちょうど春らしい。,39
+S03-3,（停）三天沒見，石頭還是一顆石頭。,"(pause) It's been three days, and Rocky is still... a rock.",3.12,17,,(pause) 三日ぶり。ロッキーはただの岩。,15
+S03-4,你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.",7.41,40,,ポテチをあげると、うれしそうに食べる。なにせ生まれて二袋目のポテチだ。,35
+S03-5,"牠一開心，尾巴就甩來甩去。
+甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。","And when it's happy, its tail swings back and forth.
+The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp.",11.55,63,,うれしいと、尻尾をブンブン振り回す。あの尻尾のハンマーは、解体用の鉄球と同じ。ケンカなら、相手を叩き潰せる。,54
+S03-6,（停）你往旁邊退了兩步。,(pause) You take two steps to the side.,2.41,13,,(pause) 君は横へ二歩下がる。,10
+S03-7b,"接著你把背包放在牠旁邊，只帶著相機出發。
+反正，拍完就回來拿嘛。","Then you set your backpack down next to it and head off with just your camera.
+Eh, you'll just come back for it after you get the shot.",7.35,40,,リュックはロッキーの横に置き、カメラだけで出発。どうせ撮ったら戻る。,34
+S04-1,你爬上附近一塊比較高的地方，架好相機。,You climb up onto some higher ground nearby and set up your camera.,4.18,23,,近くの高い所に登って、カメラをセット。,19
+S04-2,從這裡看出去，整片白堊紀都在眼前。,"From up here, the whole Cretaceous is spread out in front of you.",5.26,28,,ここからは、白亜紀がまるごと見渡せる。,19
+S04-3,"有一群阿拉莫龍，正把脖子伸到樹頂上吃葉子。
+那些葉子，離地面差不多有四層樓高。","There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.
+Those leaves are about four stories off the ground.",8.43,46,,アラモサウルスの群れが首を伸ばし、木のてっぺんの葉を食べている。4階建ての高さだ。,41
+S04-4,你想拍一張。往後退一步，再退一步。,You want to get a shot. You take a step back. Then another.,5.13,28,,一枚撮りたい。一歩下がる。もう一歩。,18
+S04-5,（停）還是拍不進一整隻。,(pause) You still can't fit the whole thing in the frame.,2.32,12,,(pause) まだ、入りきらない。,10
+S04-6,另一邊，一隻恐龍正在跟三角龍打架。,"Over on the other side, a dinosaur is fighting a Triceratops.",4.01,22,,トリケラトプスとケンカ中の恐竜もいる。,19
+S04-7,"牠長得像暴龍，卻小了好幾號，腿又細又長。
+但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。","It looks like a T. rex, only several sizes smaller, with long, skinny legs.
+But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.",13.74,75,,ティラノサウルスに似ているが、ずっと小さく脚は細長い。でも子供じゃない。ナノティラヌスという別の恐竜で、体重は10分の1、ずっと速い。,67
+S04-8,"你又舉起相機。
+（停）不對，博士要的是天上那一顆。","You raise your camera again.
+(pause) No, wait. The Doc wants the one in the sky.",6.12,33,,またカメラを構える。(pause) いや、博士が欲しいのは空の星だ。,26
+S05-1,"等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。
+你閒著沒事，用相機把月亮放大來看。","You wait and wait. The sun sinks toward the west, and a faint daytime moon hangs in the sky.
+With nothing better to do, you zoom in on the moon with your camera.",9.5,52,,待つうちに日は西へ傾き、空には白く淡い昼の月。暇な君は、カメラで月をズームしてみる。,42
+S05-2,月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。,"The moon is covered in round craters, and some of them have a little peak in the middle.",6.52,35,,月は丸いクレーターだらけ。真ん中に小さな山があるものもある。,30
+S05-3,四百多年前，伽利略用望遠鏡，也看到了這些坑。,"Over 400 years ago, Galileo looked through a telescope and saw these craters too.",5.03,27,,400年以上前、ガリレオも望遠鏡でこれを見た。,23
+S05-4,接下來的三百年，大部分的科學家都說：這些坑，是月亮上的火山口。,"For the next 300 years, most scientists said these craters were volcanoes on the moon.",6.55,36,,それから300年、科学者の多くは「月の火口だ」と言っていた。,30
+S05-5,"也有一位德國天文學家說，他在坑裡面，看到牛在吃月亮上的草。
+（停）這一點，大家倒是都不信。","One German astronomer even said he saw cows in a crater, grazing on moon grass.
+(pause) That one, nobody bought.",9.8,53,,ドイツの天文学者は、クレーターの中で牛が草を食べるのを見たと言う。(pause) これは誰も信じなかった。,45
+S05-6,"後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。
+出獄以後，他開始研究天文。","Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there.
+After he got out, he started studying astronomy.",11.05,60,,その後、モロゾフというロシア人。25年の獄中で、11の言語を独学。出所後、天文学を始めた。,45
+S05-7,"他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。
+所以月亮上那些圓圓的坑，很可能是天上的石頭撞出來的。","He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round.
+So those round craters on the moon were probably made by rocks from space slamming into it.",12.46,68,yes,爆弾の穴を見に行って、気づいた。爆弾がどこから来ても、穴は丸い。だから月の丸い穴も、空の石がぶつかった跡だろう。,56
+S05-8,差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.",10.06,55,,同じ頃、ハーバード大学の学部長も書いている。16キロの石が落ちるだけで、地球の生命は滅びる、と。,48
+S05-9,"可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。
+一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。","But back then, most astronomers thought there was no way Earth could get hit by a rock that big.
+It wasn't until around World War I that people slowly started to believe it could really happen.",14.17,77,,でも当時の天文学者の多くは、そんな大きな石がぶつかるはずがないと考えた。第一次世界大戦の頃、ようやく少しずつ、本当に起こると信じ始めた。,68
+S05-10,"（停）你從相機裡抬起頭。
+天上那顆星，又更亮了。","(pause) You look up from your camera.
+That star up there is even brighter now.",4.46,24,,(pause) 顔を上げると、あの星がさらに明るい。,18
+S06-1,三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.",7.23,39,,三日前はただの星だった。逃げるのに必死で、気づきもしなかった。,31
+S06-2,可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.",7.31,40,,でも今は、どんどん明るくなる。どの星より、惑星より、月より明るい。,33
+S06-3,你開始覺得怪怪的：這顆流星，怎麼這麼亮？,You start to get a weird feeling: why is this shooting star so bright?,4.03,22,,なんだか変だ。この流れ星、明るすぎる。,19
+S06-4,最後，它比太陽還亮。,"In the end, it's brighter than the sun.",2.87,15,,ついに太陽より明るくなる。,13
+S06-5,"一般的流星，只有小石子那麼大，在天空很高的地方，就被空氣擋下來，燒掉了。
+可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。","A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.
+But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.",15.36,84,,普通の流れ星は小石くらいで、空の高い所で空気に止められて燃え尽きる。でもこれは秒速20キロ。空気なんて水も同然、まったく止められない。,67
+S06-6,"然後，它用幾秒鐘的時間，劃過了整片天空。
+你按下了快門。","Then, in just a few seconds, it streaks across the whole sky.
+You hit the shutter.",6.36,34,,ほんの数秒で、空を横切っていく。君はシャッターを切った。,28
+S06-7,欸。,Huh?,4.02,22,,え？,2
+S06-8,"（停）它沒有飛過去。
+它撞上了。","(pause) It doesn't fly past.
+It hits.",3.01,16,,(pause) 通り過ぎない。衝突した。,12
+S07-1,"在你看不到的地平線那一邊，發生了這些事。
+小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。","Over the horizon, where you can't see, here's what happens.
+Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.",14.98,82,,君に見えない地平線の向こうでは、こうなっている。小惑星が届く前に、その前の空気が押し縮められて数千度になり、下の大量の海水を一瞬で水蒸気にする。,72
+S07-2,"接著，它用一秒鐘十六公里的速度，撞進了海底的岩石。
+撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。","Then it slams into the rock under the seafloor at 10 miles a second.
+It hits so hard that the rock doesn't just shatter. It flows outward, like water.",10.32,56,,次に秒速16キロで、海底の岩に突っ込む。衝撃が強すぎて、岩は砕けるどころか、水のように流れ出す。,48
+S07-3,就像把一顆砲彈，丟進游泳池。,It's like dropping a cannonball into a swimming pool.,3.57,19,,砲弾をプールに投げたようなものだ。,17
+S07-4,先是往四面八方，濺起一圈土牆，比飛機飛得還要高。,"First, a wall of dirt splashes up all the way around, higher than airplanes fly.",5.7,31,yes,まず四方八方に、土の壁が跳ね上がる。飛行機より高く。,26
+S07-5,"接著，中間又彈起一根柱子，比聖母峰還高。
+游泳池裡，這只要幾秒鐘；在這裡，要整整十分鐘。
+幾分鐘後，柱子垮了下來，只剩下一圈環狀的山。","Next, a column shoots back up in the middle, taller than Mount Everest.
+In a pool, this takes a few seconds. Here, it takes a full 10 minutes.
+A few minutes later, the column collapses, and all that's left is a ring of mountains.",15.02,82,yes,次に真ん中から、柱が跳ね上がる。エベレストより高い。プールなら数秒。ここでは丸々10分。数分後、柱は崩れ、環状の山だけが残る。,63
+S07-7,（停）就是你剛剛在月亮的坑中間，看到的那座小山。,(pause) That's the little peak in the middle of those craters you just saw on the moon.,4.6,25,,(pause) さっき月の穴の真ん中に見た、あの小さな山だ。,22
+S07-8,"而且，那裡燙得不得了。
+你用槌子敲釘子，敲完摸一下槌子，會是熱的。","And it's incredibly hot there.
+When you hammer a nail and then touch the hammer, it's hot.",6.4,35,,しかもそこは、猛烈に熱い。釘を打ったあとの金づちは、熱い。,29
+S07-9,"這一撞，等於把一座山那麼重的石頭的速度，一瞬間，全部變成熱。
+那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。","In an instant, this impact turns all the motion of a mountain's worth of rock into heat.
+It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.",12.78,70,,この衝突は、山ほど重い岩の速さを、一瞬で全部熱に変える。そこは太陽の表面より熱く、空気まで燃えて火の玉となり、外へ突き進む。,62
+S07-10,"一道衝擊波，用一小時一千六百公里的速度，往四面八方推出去。
+科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。","A shock wave pushes out in every direction at 1,000 miles an hour.
+Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.",16.32,89,,衝撃波が時速1600キロで、四方八方へ広がる。科学者いわく、地球上でかろうじて比べられるのは水爆くらい。でもこの衝突は、水爆の数千万倍も大きい。,72
+S07-11,"有些石頭，甚至被炸得飛出了地球。
+科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。","Some of the rocks even get blasted right off the planet.
+Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.",12.12,66,yes,地球の外へ飛び出した岩もある。科学者の計算では、数千個は火星へ落ちたかも。一つ二つは、もっと遠くの木星の衛星に。,56
+S08-1,"這是你這輩子，第一次那麼想看生存指南。
+於是你跑回去，從背包裡把它翻出來。","For the first time in your life, you really, really want to read the survival guide.
+So you run back and dig it out of your backpack.",7.71,42,,生まれて初めて、サバイバルガイドが読みたい。走って戻り、リュックから出す。,37
+S08-2,翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs.",5.38,29,,開いて、初めて知る。恐竜を絶滅させたのは、これだ。,25
+S08-3,指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.",12.25,67,,ガイドの図では、今同じ場所に落ちたら、テキサスの人は爆風で死に、ニューヨークは耳をやられ、アルゼンチンの窓まで割れる。,59
+S08-4,想活下來，最好的位置，是在地球的另一邊。,"If you want to survive, the best place to be is on the other side of the planet.",4.25,23,,生き残るには、地球の反対側が一番だ。,18
+S08-5,而你在的地方，正畫著一團火。,"And right where you are, the drawing just shows a big fire.",3.25,17,,君がいる場所には、炎の絵。,13
+S08-6,"指南上寫著，接下來會發生的事。
+第一，地震。","The guide lists what happens next.
+Number one: an earthquake.",5.11,28,,このあと起きることも書いてある。その1、地震。,23
+S08-7,第二，天上會掉下小玻璃珠。,Number two: tiny glass beads will fall from the sky.,3.41,18,,その2、空からガラス玉が降る。,15
+S08-8,第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.",6.84,37,,その3、それが空を火力最大のオーブンみたいに焼き、森が燃える。,31
+S08-9,第四，一聲很大的音爆，不管你在地球的哪裡，都聽得到。,Number four: a huge sonic boom. You'll hear it no matter where on Earth you are.,5.19,28,,その4、ソニックブーム。地球のどこでも聞こえる。,24
+S08-10,"第五，不要待在水邊，會有大浪。
+本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。","Number five: stay away from the water. There'll be giant waves.
+Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call.",10.43,57,,その5、水辺にいるな。大波が来る。本当は海が最高の断熱材で、海辺が一番涼しい。でも大波。悩ましい。,49
+S08-11,想活下來，就快去高的地方，找一個山洞，越深越好。,"If you want to survive, get to high ground fast and find a cave. The deeper, the better.",5.31,29,,急いで高い所へ。洞窟を探せ、深いほどいい。,21
+S08-12,寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time.",8.56,47,,ガイドいわく、生き残るには、正しい大陸、正しい場所、正しい高さ、正しいタイミング。,41
+S09-1,"你想了一下。
+（停）關我屁事，照片拍到了，可以回家了。","You think it over for a second.
+(pause) Like I care. Got the photo. Time to go home.",6.23,34,,君は少し考える。(pause) 知るかよ。写真は撮れた、もう帰れる。,26
+S09-2a,於是你把指南塞回背包，正要翻出那顆按鈕。,"So you stuff the guide back in your backpack, and you're just about to dig out the button.",4.62,25,,ガイドをしまって、帰還ボタンを出そうとする。,22
+S09-2b,可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。,"But Rocky still wants more chips, and it shoves its head right into your backpack.",4.81,26,,ロッキーはポテチ欲しさに、リュックに頭を。,21
+S10-1a,你在地獄溪。算一算，撞擊後大約十分鐘，,"You're in Hell Creek. Do the math, and about 10 minutes after the impact,",4.12,22,,ここはヘルクリーク。衝突の約10分後、,19
+S10-1b,地面開始搖了。,the ground starts shaking.,2.87,15,,地面が揺れ始めた。,9
+S10-2,"石頭嚇了一大跳，轉身就跑。
+（停）帶著你的背包。還有，你的回家按鈕。","Rocky nearly jumps out of its skin, turns, and runs.
+(pause) With your backpack. And your home button.",7.37,40,,ロッキーは驚いて、走り出す。(pause) 君のリュックごと。帰還ボタンも一緒に。,33
+S10-3,背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close.",6.61,36,,リュックはハンマーでぶらぶら。取り返したいが、怖い。,26
+S10-4,你只好追上去。地還在搖，你跑得東倒西歪。,"So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.",5.18,28,,追うしかない。地面はまだ揺れて、君はよろよろ走る。,25
+S10-5,博士上課說過，太大隻的，跑得越慢。,"The Doc told you in class: The bigger the animal, the slower it runs.",4.77,26,,博士の講義。大きい動物ほど、走るのが遅い。,21
+S10-6,（停）可是你連一隻甲龍都追不上。,(pause) But you can't even keep up with an Ankylosaurus.,2.68,14,,(pause) なのに、追いつけない。,11
+S11-1,"撞擊後大約十五分鐘，
+天上，開始下起小玻璃珠。","About 15 minutes after the impact,
+the sky starts raining tiny glass beads.",5.2,28,,衝突から約15分後、空からガラス玉が降り始める。,24
+S11-2,這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high.",6.3,34,,正体は、衝突で飛んだ岩が溶けて、上空で固まったものだ。,27
+c4fa9da,"它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。
+等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。
+樹林，就這樣一片一片燒了起來。
+不過，是不是全世界的森林都一起燒，科學家到現在還在吵。","On the way back down, way, way up high, friction with the air makes every single one glow hot.
+By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up.
+And just like that, the forests catch fire, one patch after another.
+But did every forest in the world burn at once? Scientists are still arguing about that.",25.73,141,yes,落ちてくる途中、はるか上空で空気とこすれ、一粒一粒が熱く光る。地上に着く頃にはもう熱くない。でも何億粒もが一斉に熱を出すと、空全体が火力最大のオーブンになる。こうして森が次々燃える。ただ、世界中の森が一斉に燃えたかどうかは、科学者が今も議論中だ。,123
+S11-3,所有的恐龍都在逃。,All the dinosaurs are on the run.,2.86,15,,どの恐竜も逃げている。,11
+S11-4,連三角龍都在逃。牠那對角，對火一點用也沒有。,Even the Triceratops is on the run. Those horns of its are no use at all against fire.,4.97,27,,トリケラトプスも逃げる。角は火には無力だ。,21
+S11-5,腫頭龍低著頭猛衝，忘了看路。咚。,A Pachycephalosaurus charges with its head down and forgets to watch where it's going. Bonk.,4.12,22,,パキケファロサウルスが突進。ゴツン。,18
+S11-6,一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.",7.24,39,,ストルティオミムスが帽子をくわえて走り過ぎる。君の帽子だ。前回参照。,34
+S11-7,"還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。
+樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。","There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground.
+With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground.",10.7,58,,鳥も一羽、一緒に走っている。高く飛べず、地上で暮らす鳥だ。木が燃え尽きて生き残るのは、こういう地上の鳥。,52
+S11-8b,"大傢伙拚命跑。
+小傢伙呢，一鑽就沒事了。","The big guys run for their lives.
+The little guys? They just burrow in, and they're fine.",4.21,23,,大きいのは必死、小さいのは潜れば平気。,19
+S11-9,牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。,"It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.",7.17,39,,虫を食べ、穴に潜って暑さをしのぐ。毛もあるから、この先の寒さも平気だ。,35
+S11-10,（停）而這個小傢伙，就是你的祖先。,(pause) And this little guy? That's your ancestor.,3.1,17,,(pause) この小さいやつが、君の祖先だ。,15
+ca5fadb,你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road.",7.61,41,,立ち止まって見回す。左はあの大きな洞窟への細い道、右は広い道。,31
+c8c24dd,指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。,"The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.",9.3,51,,ガイドによると、水辺はダメ。平原でも空の熱は防げない。生き残るには、高い所へ、洞窟へ。,43
+c48bb30,你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,8.56,47,,尻尾をつかんで、細い道へ無理やり引っぱる。(pause) ロッキーは5トン。1センチも動かない。,40
+cbf5500,就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?""",10.37,57,,煙からティラノサウルスが飛び出す。向こうも慌てて右往左往。(pause) 君を見る。「どっちへ逃げる？」と言いたげだ。,51
+c2e8c86,地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way.",5.65,31,,また地面が揺れる。アラモサウルスの群れがこっちへ突進。,27
+c4f8673,牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.",9.72,53,yes,柱のような脚がすぐ横を踏んでいき、ちょうどティラノサウルスとの間に。ヤツは引き返すしかない。,46
+c112af3,第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.",8.07,44,,初めて間近で見るアラモサウルス。うわ、超デカい。残念、今回は撮る暇がない。,37
+c734114,你蹲下來，看著石頭的眼睛，跟牠說：走這邊。,"You crouch down, look Rocky in the eye, and tell it, ""This way.""",4.51,24,,しゃがんで目を見て言う。「こっちだよ」,19
+c3dd0ea,牠愣了一下，（停）終於跟著你走了。早知道用講的就好。,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.",6.35,34,,ロッキーは一瞬固まり、(pause) ついて来た。最初から言えばよかった。,29
+S12-1,你們終於爬到了那個大山洞。,You two finally make it up to the big cave.,2.98,16,,やっと、あの洞窟に着いた。,13
+S12-2,"這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。
+（停）聲音在空氣裡，走得最慢。","Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.
+It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek.
+(pause) Sound moving through the air is the slowest of them all.",17.27,94,,南の地平線から轟音。耳がキーンと鳴り、空気まで震える。衝突の衝撃波、ソニックブームだ。約2時間半かけて、やっとヘルクリークに届いた。(pause) 空気を伝わる音が、一番遅い。,80
+S12-4,你終於拿回了背包。回家按鈕，就在裡面。,You finally get your backpack back. The home button is right inside.,4.05,22,,リュックを取り戻した。ボタンも中だ。,18
+c87222e,只要按下去，你馬上就能回家，吹冷氣、吃洋芋片。,"Just press it, and you're home in a flash, kicking back with the AC on, eating chips.",5.4,29,,押せばすぐ帰って、エアコンの部屋でポテチ。,21
+c2370cf,可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire.",5.94,32,,でもロッキーは入口で震えている。後ろの森は一面、火の海。,28
+c773c12,你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.,6.22,34,,ボタンを見て、ロッキーを見る。(pause) 君はボタンを、リュックに戻す。,30
+S12-5,然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.,7.25,39,,ロッキーと一緒に中へ。トリケラトプスやカモノハシ竜も、ぎゅうぎゅうだ。,35
+c18b633,洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it.",6.86,37,,入口の風はドライヤー並みに熱い。丸まったロッキーに、君はもたれる。,33
+c85f1de,你拆開最後一包洋芋片，一人一半。,You tear open your last bag of chips and split it fifty-fifty.,3.42,18,,最後のポテチを開けて、半分こ。,15
+c003539,你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.",8.06,44,,スマホで、ロッキーに音楽を聴かせる。(pause) 外は世界の終わり、中はライブ会場。,35
+c629344,你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring.",15.45,84,yes,洞窟で一晩を過ごす。ガラス玉の雨はだんだんやみ、空の赤い光も消え、遠くの森に火が残るだけ。最後は、何の音もしなくなった。(pause) トリケラトプスのいびき以外は。,75
+S12-6,"這個洞，好深。
+（停）深到能通到地心嗎？","This cave is really deep.
+(pause) Deep enough to reach the center of the Earth?",5.03,27,,この洞窟、すごく深い。(pause) 地球の中心まで続くのかな？,24
+cd89b40,石頭用頭，頂了頂你的手。,Rocky nudges your hand with its head.,2.96,16,,ロッキーが、頭で手をつつく。,14
+S12-7,你跟石頭說再見，按下按鈕。,You say goodbye to Rocky and press the button.,3.04,16,,さよならして、ボタンを押す。,14
+S12-8b,沒反應。（停）你只好拍了它一下。,Nothing. (pause) So you give it a smack.,4.23,23,,反応なし。(pause) しかたなく、バシッとたたく。,19
+S12-9,這一次，你總算帶著背包回家了。,"This time, you finally make it home with your backpack.",3.37,18,,今度こそ、リュックと一緒に帰る。,16
+S13-1,"你走了之後，地球是這樣的。
+一開始，是熱。","Here's what Earth is like after you leave.
+First comes the heat.",4.46,24,,君が帰ったあと、地球はこうなる。まずは熱。,21
+S13-2,不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States.",9.12,50,,1時間以内に、ビルより高い大波が次々とメキシコ湾の岸を襲い、今のメキシコとアメリカ南部へ。,45
+S13-3,很遠的內陸，地震把河水往上游推，像一道比兩層樓還高的水牆，倒著衝回去。,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way.",7.88,43,,はるか内陸でも、地震が川を逆流させる。2階建てより高い水の壁が、上流へ。,36
+S13-4,更倒楣的是，撞擊的地方，底下剛好埋著很多硫，還有很多石油。,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil.",6.6,36,yes,さらに運悪く、衝突地点の地下には、硫黄と石油がたっぷり。,28
+S13-5,硫被炸上天，變成硫酸，接下來好幾年，像酸酸的雨一樣，一直下。,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain.",6.87,37,,硫黄は空へ飛んで硫酸になり、何年も、酸っぱい雨として降り続ける。,32
+S13-6,"石油燒成了厚厚的黑煙，飄到比雲還高的地方，連雨都洗不掉，就像替地球漆上了一層黑漆。
+再加上森林燒出來的黑煙，大部分的陽光都被擋住，一擋就是好幾年。","The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint.
+Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years.",15.47,85,,石油は燃えて黒煙になり、雲より高く、雨でも落ちない。地球に黒いペンキを塗ったようだ。そこに森の火事の煙も加わり、日光のほとんどが何年もさえぎられる。,74
+S13-7,"然後，是冷。
+地球變得又黑又冷，平均降了快三十度。","Then comes the cold.
+Earth turns dark and cold. On average, temperatures drop by about 50 degrees Fahrenheit.",6.06,33,,次は、寒さ。地球は暗く寒くなり、平均で30度近く下がる。,28
+S13-8,連熱帶的島嶼，都只剩下平常一成的陽光。天氣冷，水就不太蒸發，雨少了八成，大部分的地方，都乾成了沙漠。植物長不出來，吃植物的恐龍先餓死，吃肉的恐龍也跟著沒東西吃。,"Even tropical islands get only a tenth of the usual sunlight.
+When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert.
+Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too.",17.68,97,,熱帯の島でさえ、日の光はふだんの1割。寒いと水はあまり蒸発せず、雨は8割減って、大半の土地が砂漠になる。植物は育たず、草食恐竜がまず餓死し、肉食恐竜も食べ物を失う。,82
+S13-9,所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.",8.82,48,,今一番の避難先は、赤道近くの山のある熱帯の島。まだ少し雨が降り、きれいな水もある。,41
+S13-10,最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer.",7.46,41,,川のそばなら最高。カメ、ワニ、魚、貝やカタツムリで、長く食いつなげる。,35
+S13-11,"最後，地球上大概四分之三的生物消失了。
+在陸地上，比浣熊還大的哺乳動物，全部死光。
+恐龍全部滅絕了。只剩在地上築巢的鳥。鳥，就是恐龍的後代。","In the end, about three-quarters of all life on Earth disappears.
+On land, every mammal bigger than a raccoon dies out.
+All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.",15.36,84,yes,最終的に、地球の生き物の約4分の3が消えた。陸では、アライグマより大きな哺乳類は全滅。恐竜は全滅。残ったのは地上に巣を作る鳥だけ。鳥は、恐竜の子孫だ。,75
+S13-12,這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.",8.5,46,yes,地球の生命史で、一番大事な瞬間だ。恐竜の時代が終わり、哺乳類の時代が始まる。,38
+S13-13,而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.",6.46,35,,この日の土の層は、今もヘルクリークの岩の一番上に残っている。,30
+S13-14,對了，還記得那隻矮暴龍跟三角龍嗎？,"Oh, and remember that Nanotyrannus and the Triceratops?",3.76,20,,ナノティラヌスとトリケラトプス、覚えてる？,21
+S13-15a,"很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。
+三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。","A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""",17.91,98,,ずっと後、ヘルクリークで化石が出た。ナノティラヌスとトリケラトプスが絡み合って、同じ岩の中に。トリケラトプスには、ナノティラヌスの歯も刺さっていた。名前は「決闘恐竜」。,84
+S13-16,"（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+吃錯一隻，說不定就沒有你了。","(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.
+Eat the wrong one, and there might not be a you.",10.96,60,,(pause) それと、本によると、お腹がすいてもトガリネズミみたいな小動物は絶対食べるな。一匹食べたら、君が消えるかも。,53
+S14-1,"六千六百萬年後，科學家是怎麼知道這件事的？
+一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。","So 66 million years later, how did scientists figure this out?
+In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""",16.3,89,,6600万年後、科学者はどう知ったのか？1980年、科学者の親子が世界中の薄い土の層から、地球では珍しいイリジウムを大量に見つけた。小惑星が運んできた、と二人。,80
+S14-2,可是，撞出來的坑在哪裡？,But where was the crater?,2.82,15,,でも、クレーターはどこ？,12
+S14-3,其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it.",6.41,35,,実は1978年、メキシコの石油探しの人たちが先に見つけていた。,31
+S14-4,"它有一百八十公里寬。一半在陸地底下，一半在海底，
+還被埋在一公里厚的石頭下面，站在上面根本看不出來。
+只有坑的邊緣，排著一圈天然的水井。","It's about 110 miles wide, half under land and half under the sea,
+and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know.
+The only sign is a ring of natural wells along the crater's edge.",14.37,79,,幅は180キロ。半分は陸の下、半分は海の底。しかも厚さ1キロの岩の下で、上に立っても分からない。縁に沿って、天然の井戸が並ぶだけ。,65
+S14-5,"到了一九九一年，大家才確定，就是它。
+二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。","It wasn't until 1991 that everyone was sure: this was the one.
+In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look.",12.0,66,,1991年、ようやく「これだ」と確定した。2016年には海の上から掘って、あの環状の山まで届かせ、岩を取り出した。,57
+S14-6,再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。,"Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter.",11.35,62,,さらに衝突の岩を調べて分かった。この小惑星は黒っぽい「炭素質小惑星」で、もとは木星より遠くから来たのだ。,52
+S14-7,"（停）不過，故事還沒完。
+差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。","(pause) But the story's not over yet.
+Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.",11.05,60,,(pause) 話はまだ終わらない。同じ頃、インドでも巨大な噴火があった。恐竜絶滅にはこれも一役買った、という科学者もいる。,54
+S15-1,回來以後，你把照片交給博士，博士開心得不得了。,"Once you're back, you hand the photo to the Doc, and he's absolutely thrilled.",4.85,26,,帰って写真を博士に渡すと、博士は大喜び。,20
+S15-2,當然，你也翻出了你的學生證。,"And of course, you dig out your student ID.",3.15,17,,もちろん、学生証も取り戻した。,15
+S15-3,至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money.",7.38,40,,お金は？今回はバイトじゃない、タイムマシンを貸す条件だ。だから、なし。,35
+S15-4,不過，他送你一本書，叫《地心冒險》。,"He does give you a book, though. It's called Journey to the Center of the Earth.",4.12,22,,博士が本を一冊くれた。『地底旅行』。,18
+S16-1,"下一集。地球變冷了，冷到整片大陸都是冰。
+你要怎麼在冰河時期，活過一個冬天呢？","Next time: Earth gets cold. So cold that whole continents are covered in ice.
+So how do you survive one winter in the Ice Age?",8.11,44,,次回。地球が冷えて、大陸まるごと氷。氷河期で、ひと冬をどう生き延びる？,35
+c1bb824,欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.",8.68,47,,視聴者から質問。「スマホでいいのに、なんでカメラ？」(pause) うーん、脚本家に聞いてきます。,41

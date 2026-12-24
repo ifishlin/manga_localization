@@ -1,0 +1,870 @@
+{
+  "locale": "de-DE",
+  "translator": "claude-subagent-de-DE-p1",
+  "terms": [
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "der Doc"
+    },
+    {
+      "zh": "石頭（甲龍）",
+      "en": "Rocky",
+      "target": "Rocky"
+    },
+    {
+      "zh": "甲龍",
+      "en": "Ankylosaurus",
+      "target": "Ankylosaurus"
+    },
+    {
+      "zh": "尾錘",
+      "en": "tail club",
+      "target": "Schwanzkeule"
+    },
+    {
+      "zh": "背包",
+      "en": "backpack",
+      "target": "Rucksack"
+    },
+    {
+      "zh": "小玻璃珠",
+      "en": "tiny glass beads",
+      "target": "Glasperlen"
+    },
+    {
+      "zh": "帳單",
+      "en": "bill",
+      "target": "Rechnung"
+    },
+    {
+      "zh": "收據",
+      "en": "receipt",
+      "target": "Quittung"
+    },
+    {
+      "zh": "學生證",
+      "en": "student ID",
+      "target": "Studentenausweis"
+    },
+    {
+      "zh": "學校餐廳",
+      "en": "school cafeteria",
+      "target": "Mensa"
+    },
+    {
+      "zh": "時光機",
+      "en": "time machine",
+      "target": "Zeitmaschine"
+    },
+    {
+      "zh": "新星",
+      "en": "\"new star\"",
+      "target": "„neuer Stern“"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "Asteroid"
+    },
+    {
+      "zh": "流星",
+      "en": "shooting star",
+      "target": "Sternschnuppe"
+    },
+    {
+      "zh": "生存指南",
+      "en": "survival guide",
+      "target": "Überlebenshandbuch"
+    },
+    {
+      "zh": "洋芋片",
+      "en": "chips",
+      "target": "Chips"
+    },
+    {
+      "zh": "白堊紀",
+      "en": "Cretaceous",
+      "target": "Kreidezeit"
+    },
+    {
+      "zh": "聖母峰",
+      "en": "Mount Everest",
+      "target": "Mount Everest"
+    },
+    {
+      "zh": "猶加敦半島",
+      "en": "Yucatan Peninsula",
+      "target": "Halbinsel Yucatán"
+    },
+    {
+      "zh": "阿拉莫龍",
+      "en": "Alamosaurus",
+      "target": "Alamosaurus"
+    },
+    {
+      "zh": "三角龍",
+      "en": "Triceratops",
+      "target": "Triceratops"
+    },
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "T. rex"
+    },
+    {
+      "zh": "矮暴龍",
+      "en": "Nanotyrannus",
+      "target": "Nanotyrannus"
+    },
+    {
+      "zh": "馬雅語",
+      "en": "Mayan (language)",
+      "target": "Sprache der Maya / auf Maya"
+    },
+    {
+      "zh": "惡魔的尾巴",
+      "en": "the devil's tail",
+      "target": "„Schwanz des Teufels“"
+    },
+    {
+      "zh": "淺海",
+      "en": "shallow sea",
+      "target": "flaches Meer"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "001-01",
+      "full_translation": "In diesem Moment rennst du.",
+      "notes": ""
+    },
+    {
+      "line_id": "002-01",
+      "full_translation": "Und der Ankylosaurus vor dir schleppt gerade deinen Rucksack mit.",
+      "notes": "帶著 = mitschleppen; passt zu 082-02 (mit deinem Rucksack)."
+    },
+    {
+      "line_id": "003-01",
+      "full_translation": "Und was da vom Himmel fällt? Lauter kleine Glasperlen.",
+      "notes": "Begriff 小玻璃珠 = (kleine) Glasperlen; gleich in 071, 087, 088, 117."
+    },
+    {
+      "line_id": "004-01",
+      "full_translation": "Jetzt fragst du dich bestimmt:",
+      "notes": ""
+    },
+    {
+      "line_id": "004-02",
+      "full_translation": "„Ich wollte doch nur meinen Rucksack holen.",
+      "notes": "Gedanke des Protagonisten als Zitat; 回來拿 → „holen“, Echo in 028-02 („holst du ihn ab“). 004-02 und 004-03 in einem Cue (gleiche Einstellung, eine Frage)."
+    },
+    {
+      "line_id": "004-03",
+      "full_translation": "Wie ist es bloß so weit gekommen?“",
+      "notes": ""
+    },
+    {
+      "line_id": "005-01",
+      "full_translation": "Spulen wir ein bisschen zurück. Auf deinem Schreibtisch sind wieder ein paar Rechnungen dazugekommen.",
+      "notes": ""
+    },
+    {
+      "line_id": "006-01",
+      "full_translation": "Neben den Rechnungen liegt außerdem eine Quittung vom Doc, auf der eine kaputte Kamera gezeichnet ist.",
+      "notes": "Quittung = EP1-Begriff; kaputte Kamera = Rückgriff auf EP1. Elektroschocker auf dem Bild nicht erwähnt (Erzählung hat Vorrang)."
+    },
+    {
+      "line_id": "007-01",
+      "full_translation": "Mittags stellst du dich in der Mensa an.",
+      "notes": "學校餐廳 → Mensa (Uni-Kantine in Deutschland; Protagonist ist Student)."
+    },
+    {
+      "line_id": "008-01",
+      "full_translation": "Doch als du dran bist, merkst du, dass dein Studentenausweis weg ist.",
+      "notes": ""
+    },
+    {
+      "line_id": "009-01",
+      "full_translation": "Erst jetzt fällt dir ein: Er ist in deinem Rucksack.",
+      "notes": ""
+    },
+    {
+      "line_id": "010-01",
+      "full_translation": "Und dein Rucksack liegt noch immer in der Kreidezeit, wo du ihn vor drei Tagen gelassen hast.",
+      "notes": ""
+    },
+    {
+      "line_id": "011-01",
+      "full_translation": "Und so bekommst du ohne Studentenausweis nicht mal ein Essen in der Mensa.",
+      "notes": ""
+    },
+    {
+      "line_id": "012-01",
+      "full_translation": "Also bleibt dir nichts anderes übrig, als zum Doc zu gehen und ihn zu fragen, ob du dir die Zeitmaschine leihen kannst.",
+      "notes": ""
+    },
+    {
+      "line_id": "013-01",
+      "full_translation": "Als der Doc das hört, leuchten seine Augen auf. „Klar“, sagt er, „aber dann machst du nebenbei ein Foto für mich.“",
+      "notes": ""
+    },
+    {
+      "line_id": "014-01",
+      "full_translation": "Kein Foto, keine Zeitmaschine.",
+      "notes": ""
+    },
+    {
+      "line_id": "015-01",
+      "full_translation": "Der Doc will ein Foto von dem sogenannten „neuen Stern“ da oben am Himmel.",
+      "notes": "新星 in Anführungszeichen (Begriff des Docs); Auflösung erst in 016."
+    },
+    {
+      "line_id": "016-01",
+      "full_translation": "Eigentlich ist es ein Asteroid namens Chicxulub. In der Sprache der Maya bedeutet das, sagen manche, „Schwanz des Teufels“.",
+      "notes": "REV 2026-12-22: Aussprachehinweis gestrichen (Quelle geändert). Neu: Bedeutung in der Maya-Sprache mit Vorbehalt „sagen manche“ (有人說 – die Deutung ist umstritten). „Schwanz des Teufels“ als Genitivfügung, wie in deutschen Sachtexten üblich; Anführungszeichen „…“ wie im Rest der Datei."
+    },
+    {
+      "line_id": "016-02",
+      "full_translation": "Er ist etwa zehn Kilometer breit und damit höher als der Mount Everest.",
+      "notes": "Metrisch (10 km), Zahl ausgeschrieben (1–12)."
+    },
+    {
+      "line_id": "017-01",
+      "full_translation": "Und er wird schräg aus Nordosten herabstürzen und in ein flaches Meer einschlagen, genau dort, wo heute die Halbinsel Yucatán in Mexiko liegt.",
+      "notes": "REV 2026-12-22: Einschlag jetzt in ein flaches Meer (淺海); die Halbinsel Yucatán ist ausdrücklich das heutige Festland („wo heute … liegt“), damals war dort Meer. Yucatán mit Akzent (deutsche Standardschreibung). Die Karte zeigt kein Meer; Erzählung gewinnt."
+    },
+    {
+      "line_id": "018-01",
+      "full_translation": "Und bei dir kommt nur ein Wort an: Sternschnuppe.",
+      "notes": "兩個字 (zwei Schriftzeichen) → „ein Wort“, weil 流星 im Deutschen ein Wort ist. 流星 = Sternschnuppe, auch in 049."
+    },
+    {
+      "line_id": "018-02",
+      "full_translation": "Eine Sternschnuppe fotografieren? Was soll daran schon schwer sein?",
+      "notes": ""
+    },
+    {
+      "line_id": "019-01",
+      "full_translation": "Danach schiebt dir der Doc wieder das Überlebenshandbuch hin. Und diesmal steckst du es tatsächlich in deine Tüte.",
+      "notes": "袋子 = Tüte (auf dem Bild eine Plastiktüte), nicht Rucksack. 065-02/078 holen es später aus dem Rucksack: Quelle so, nicht angeglichen."
+    },
+    {
+      "line_id": "020-01",
+      "full_translation": "Außerdem packst du Chips, Essen und Wasser ein. Aber das ist nicht für dich, sondern für einen alten Freund.",
+      "notes": "Rocky hier noch nicht genannt."
+    },
+    {
+      "line_id": "021-01",
+      "full_translation": "Laut dem Buch bräuchtest du, um diesen Einschlag zu überleben, warme Kleidung und Vorräte für mindestens sechs Jahre.",
+      "notes": "書上說 = das Buch (Cassidys Vorlage), nicht das Überlebenshandbuch; deshalb „dem Buch“."
+    },
+    {
+      "line_id": "021-02",
+      "full_translation": "Und du? Du hast eine Tüte Chips dabei.",
+      "notes": ""
+    },
+    {
+      "line_id": "022-01",
+      "full_translation": "Zurück in der Kreidezeit, drei Tage später. Immer noch dieselbe Lichtung.",
+      "notes": "Drei Tage nach EP1 (passt zu 010-01)."
+    },
+    {
+      "line_id": "022-02",
+      "full_translation": "Das sind die letzten Tage der Kreidezeit. Die letzten Tage, die diese berühmten großen Dinosaurier noch leben.",
+      "notes": ""
+    },
+    {
+      "line_id": "023-01",
+      "full_translation": "Die Erde ist zu dieser Zeit so warm, dass sogar am Nordpol Palmen wachsen.",
+      "notes": ""
+    },
+    {
+      "line_id": "023-02",
+      "full_translation": "Und hier ist sehr wahrscheinlich gerade Frühling.",
+      "notes": ""
+    },
+    {
+      "line_id": "024-01",
+      "full_translation": "Drei Tage sind vergangen, und Rocky ist immer noch … ein Stein.",
+      "notes": "石頭 ist in EP2 ein Name: Rocky (Vorgabe). Witz Name vs. Ding: „Rocky … ein Stein“; Ellipse markiert die Pause (（停） steht am Zeilenanfang, keine eigene Pointe-Zeile nötig). Pronomen für Rocky: er."
+    },
+    {
+      "line_id": "025-01",
+      "full_translation": "Du schüttest ihm die Chips hin, und er frisst sie glücklich auf. Schließlich ist das erst die zweite Tüte Chips in seinem ganzen Leben.",
+      "notes": "Rückgriff auf EP1 (erste Tüte Chips seit 66 Millionen Jahren)."
+    },
+    {
+      "line_id": "026-01",
+      "full_translation": "Und wenn er sich freut, schwingt sein Schwanz hin und her.",
+      "notes": ""
+    },
+    {
+      "line_id": "026-02",
+      "full_translation": "Die große Keule am Schwanz eines Ankylosaurus ist wie eine Abrissbirne. Im Kampf kann sie einen Gegner zu Brei schlagen.",
+      "notes": "大錘子 = Schwanzkeule (EP1-Begriff). 拆房子用的大鐵球 = Abrissbirne."
+    },
+    {
+      "line_id": "027-01",
+      "full_translation": "Du gehst zwei Schritte zur Seite.",
+      "notes": ""
+    },
+    {
+      "line_id": "028-01",
+      "full_translation": "Dann legst du den Rucksack neben ihm ab und ziehst nur mit der Kamera los.",
+      "notes": ""
+    },
+    {
+      "line_id": "028-02",
+      "full_translation": "Ach was, nach dem Foto holst du ihn einfach wieder ab.",
+      "notes": "Echo zu 004-02 („Rucksack holen“)."
+    },
+    {
+      "line_id": "029-01",
+      "full_translation": "Du kletterst auf eine Anhöhe in der Nähe und baust deine Kamera auf.",
+      "notes": ""
+    },
+    {
+      "line_id": "030-01",
+      "full_translation": "Von hier oben liegt dir die ganze Kreidezeit zu Füßen.",
+      "notes": ""
+    },
+    {
+      "line_id": "031-01",
+      "full_translation": "Eine Herde Alamosaurus reckt ihre Hälse bis in die Baumwipfel, um Blätter zu fressen.",
+      "notes": "Alamosaurus Singular und Plural gleich; dieselbe Schreibung für 阿拉摩龍 in 102-01."
+    },
+    {
+      "line_id": "031-02",
+      "full_translation": "Diese Blätter hängen etwa vier Stockwerke über dem Boden.",
+      "notes": ""
+    },
+    {
+      "line_id": "032-01",
+      "full_translation": "Du willst ein Foto machen. Einen Schritt zurück. Und noch einen.",
+      "notes": ""
+    },
+    {
+      "line_id": "033-01",
+      "full_translation": "Und immer noch passt keiner komplett aufs Bild.",
+      "notes": "一整隻 = ein ganzes Tier → „keiner komplett“ (bezogen auf die Herde)."
+    },
+    {
+      "line_id": "034-01",
+      "full_translation": "Auf der anderen Seite kämpft gerade ein Dinosaurier mit einem Triceratops.",
+      "notes": ""
+    },
+    {
+      "line_id": "035-01",
+      "full_translation": "Er sieht aus wie ein T. rex, nur ein paar Nummern kleiner, und seine Beine sind lang und dünn.",
+      "notes": ""
+    },
+    {
+      "line_id": "035-02",
+      "full_translation": "Aber er ist kein junger T. rex. Er heißt Nanotyrannus und ist eine eigene Dinosaurierart. Er wiegt nur ein Zehntel eines T. rex und rennt viel schneller.",
+      "notes": "矮暴龍 = Nanotyrannus (Gattungsname, wie in deutschen Medien). Fakt wie im Original (eigene Gattung), nicht „korrigiert“."
+    },
+    {
+      "line_id": "036-01",
+      "full_translation": "Du hebst wieder die Kamera.",
+      "notes": ""
+    },
+    {
+      "line_id": "036-02",
+      "full_translation": "Nein, falsch. Der Doc will doch den da oben am Himmel.",
+      "notes": "天上那一顆 → „den Stern da oben“, Rückbezug auf den „neuen Stern“ (015)."
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "001-01.1",
+      "source_line_ids": [
+        "001-01"
+      ],
+      "text": "In diesem Moment rennst du.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "002-01.1",
+      "source_line_ids": [
+        "002-01"
+      ],
+      "text": "Und der Ankylosaurus vor dir\nschleppt deinen Rucksack mit.",
+      "condensation": "„gerade“ weggelassen (Präsens reicht)"
+    },
+    {
+      "cue_id": "003-01.1",
+      "source_line_ids": [
+        "003-01"
+      ],
+      "text": "Und was da vom Himmel fällt?\nLauter kleine Glasperlen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "004-01.1",
+      "source_line_ids": [
+        "004-01"
+      ],
+      "text": "Jetzt fragst du dich bestimmt:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "004-02.1",
+      "source_line_ids": [
+        "004-02",
+        "004-03"
+      ],
+      "text": "„Ich wollte nur meinen Rucksack holen.\nWie ist es bloß so weit gekommen?“",
+      "condensation": "„doch“ weggelassen; 004-02 und 004-03 zusammengelegt (gleiche Einstellung)"
+    },
+    {
+      "cue_id": "005-01.1",
+      "source_line_ids": [
+        "005-01"
+      ],
+      "text": "Spulen wir kurz zurück.",
+      "condensation": "REV2-TIMING: „ein bisschen“ → „kurz“"
+    },
+    {
+      "cue_id": "005-01.2",
+      "source_line_ids": [
+        "005-01"
+      ],
+      "text": "Auf deinem Schreibtisch liegen\nwieder ein paar Rechnungen mehr.",
+      "condensation": "REV2-TIMING: „sind … dazugekommen“ → „liegen … mehr“ (kürzer)"
+    },
+    {
+      "cue_id": "006-01.1",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "Neben den Rechnungen liegt außerdem\neine Quittung vom Doc.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "006-01.2",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "Darauf ist eine kaputte Kamera gezeichnet.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "007-01.1",
+      "source_line_ids": [
+        "007-01"
+      ],
+      "text": "Mittags stellst du dich\nin der Mensa an.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "008-01.1",
+      "source_line_ids": [
+        "008-01"
+      ],
+      "text": "Doch als du dran bist, merkst du:\nDein Studentenausweis ist weg.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "009-01.1",
+      "source_line_ids": [
+        "009-01"
+      ],
+      "text": "Erst jetzt fällt dir ein:\nEr ist in deinem Rucksack.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "010-01.1",
+      "source_line_ids": [
+        "010-01"
+      ],
+      "text": "Und dein Rucksack liegt seit drei Tagen\nin der Kreidezeit herum.",
+      "condensation": "„三天前的白堊紀“ als „seit drei Tagen … in der Kreidezeit“ verdichtet"
+    },
+    {
+      "cue_id": "011-01.1",
+      "source_line_ids": [
+        "011-01"
+      ],
+      "text": "Und so bekommst du ohne Studentenausweis\nnicht mal ein Essen in der Mensa.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "012-01.1",
+      "source_line_ids": [
+        "012-01"
+      ],
+      "text": "Also musst du wohl oder übel zum Doc,\num dir die Zeitmaschine zu leihen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "013-01.1",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "Als der Doc das hört,\nleuchten seine Augen auf.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "013-01.2",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "„Klar“, sagt er, „aber dann machst du\nmir nebenbei ein Foto.“",
+      "condensation": ""
+    },
+    {
+      "cue_id": "014-01.1",
+      "source_line_ids": [
+        "014-01"
+      ],
+      "text": "Kein Foto, keine Zeitmaschine.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "015-01.1",
+      "source_line_ids": [
+        "015-01"
+      ],
+      "text": "Der Doc will ein Foto vom sogenannten\n„neuen Stern“ da oben am Himmel.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "016-01.1",
+      "source_line_ids": [
+        "016-01"
+      ],
+      "text": "Eigentlich ist es ein Asteroid\nnamens Chicxulub.",
+      "condensation": "REV 2026-12-22: Zeile in zwei Cues geteilt (Name / Bedeutung), eine Cue würde 2×42 sprengen. Keine Inhaltskürzung."
+    },
+    {
+      "cue_id": "016-01.2",
+      "source_line_ids": [
+        "016-01"
+      ],
+      "text": "Manche sagen, das heißt auf Maya\n„Schwanz des Teufels“.",
+      "condensation": "REV 2026-12-22: zweite Cue zu 016-01. „in der Sprache der Maya“ → „auf Maya“ (kürzer, gleiche Bedeutung); Vorbehalt „manche sagen“ behalten."
+    },
+    {
+      "cue_id": "016-02.1",
+      "source_line_ids": [
+        "016-02"
+      ],
+      "text": "Er ist etwa zehn Kilometer breit.\nDamit überragt er sogar den Mount Everest.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "017-01.1",
+      "source_line_ids": [
+        "017-01"
+      ],
+      "text": "Und er wird schräg aus Nordosten\nin ein flaches Meer einschlagen,",
+      "condensation": "REV 2026-12-22: „herabstürzen und einschlagen“ zu „einschlagen“ zusammengezogen (Richtung und Aufprall bleiben); Satz läuft ohne Gedankenstrich in 017-01.2 weiter."
+    },
+    {
+      "cue_id": "017-01.2",
+      "source_line_ids": [
+        "017-01"
+      ],
+      "text": "genau dort, wo heute in Mexiko\ndie Halbinsel Yucatán liegt.",
+      "condensation": "REV 2026-12-22: „heute“ trägt die neue Aussage (damals Meer, heute Halbinsel)."
+    },
+    {
+      "cue_id": "018-01.1",
+      "source_line_ids": [
+        "018-01"
+      ],
+      "text": "Und bei dir kommt nur ein Wort an:\nSternschnuppe.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "018-02.1",
+      "source_line_ids": [
+        "018-02"
+      ],
+      "text": "Eine Sternschnuppe fotografieren?\nKinderspiel.",
+      "condensation": "„schon“ weggelassen; REV2-TIMING: „soll … sein“ → „ist“ REV3: timing reviewer fix adopted"
+    },
+    {
+      "cue_id": "019-01.1",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Danach schiebt dir der Doc wieder\ndas Überlebenshandbuch hin.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "019-01.2",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Und diesmal steckst du es\ntatsächlich in deine Tüte.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "020-01.1",
+      "source_line_ids": [
+        "020-01"
+      ],
+      "text": "Außerdem packst du Chips,\nEssen und Wasser ein.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "020-01.2",
+      "source_line_ids": [
+        "020-01"
+      ],
+      "text": "Aber das ist nicht für dich,\nsondern für einen alten Freund.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-01.1",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "Um diesen Einschlag zu überleben,\nbrauchst du laut dem Buch warme Kleidung",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "021-01.2",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "und Essen für mindestens sechs Jahre.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-02.1",
+      "source_line_ids": [
+        "021-02"
+      ],
+      "text": "Und du? Du hast eine Tüte Chips dabei.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-01.1",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "Kreidezeit, drei Tage später.\nImmer noch dieselbe Lichtung.",
+      "condensation": "„Zurück in der“ weggelassen"
+    },
+    {
+      "cue_id": "022-02.1",
+      "source_line_ids": [
+        "022-02"
+      ],
+      "text": "Das sind die letzten Tage der Kreidezeit.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-02.2",
+      "source_line_ids": [
+        "022-02"
+      ],
+      "text": "Und die letzten Tage\nder berühmten großen Dinosaurier.",
+      "condensation": "REV1: reviewer fix adopted NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "023-01.1",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "Die Erde ist zu dieser Zeit so warm,\ndass sogar am Nordpol Palmen wachsen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "023-02.1",
+      "source_line_ids": [
+        "023-02"
+      ],
+      "text": "Und hier ist wahrscheinlich\ngerade Frühling.",
+      "condensation": "„sehr“ weggelassen"
+    },
+    {
+      "cue_id": "024-01.1",
+      "source_line_ids": [
+        "024-01"
+      ],
+      "text": "Drei Tage sind vergangen,\nund Rocky ist immer noch … ein Stein.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "025-01.1",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "Du schüttest ihm die Chips hin,\nund er frisst sie glücklich auf.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "025-01.2",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "Schließlich ist das die zweite Tüte Chips\nin seinem ganzen Leben.",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "026-01.1",
+      "source_line_ids": [
+        "026-01"
+      ],
+      "text": "Und wenn er sich freut,\nschwingt sein Schwanz hin und her.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "026-02.1",
+      "source_line_ids": [
+        "026-02"
+      ],
+      "text": "Die große Schwanzkeule eines Ankylosaurus\nist wie eine Abrissbirne.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "026-02.2",
+      "source_line_ids": [
+        "026-02"
+      ],
+      "text": "Im Kampf kann sie einen Gegner\nzu Brei schlagen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "027-01.1",
+      "source_line_ids": [
+        "027-01"
+      ],
+      "text": "Du gehst zwei Schritte zur Seite.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "028-01.1",
+      "source_line_ids": [
+        "028-01"
+      ],
+      "text": "Dann legst du den Rucksack neben ihm ab\nund ziehst nur mit der Kamera los.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "028-02.1",
+      "source_line_ids": [
+        "028-02"
+      ],
+      "text": "Ach was, nach dem Foto\nholst du ihn einfach wieder ab.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "029-01.1",
+      "source_line_ids": [
+        "029-01"
+      ],
+      "text": "Du kletterst auf eine Anhöhe in der Nähe\nund baust deine Kamera auf.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "030-01.1",
+      "source_line_ids": [
+        "030-01"
+      ],
+      "text": "Von hier oben liegt dir\ndie ganze Kreidezeit zu Füßen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "031-01.1",
+      "source_line_ids": [
+        "031-01"
+      ],
+      "text": "Eine Herde Alamosaurus reckt die Hälse\nin die Baumwipfel, um Blätter zu fressen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "031-02.1",
+      "source_line_ids": [
+        "031-02"
+      ],
+      "text": "Diese Blätter hängen etwa\nvier Stockwerke über dem Boden.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "032-01.1",
+      "source_line_ids": [
+        "032-01"
+      ],
+      "text": "Du willst ein Foto machen.\nEinen Schritt zurück. Und noch einen.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "033-01.1",
+      "source_line_ids": [
+        "033-01"
+      ],
+      "text": "Und immer noch passt keiner\nkomplett aufs Bild.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "034-01.1",
+      "source_line_ids": [
+        "034-01"
+      ],
+      "text": "Auf der anderen Seite kämpft gerade\nein Dinosaurier mit einem Triceratops.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-01.1",
+      "source_line_ids": [
+        "035-01"
+      ],
+      "text": "Er sieht aus wie ein T. rex,\nnur ein paar Nummern kleiner,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-01.2",
+      "source_line_ids": [
+        "035-01"
+      ],
+      "text": "und seine Beine sind lang und dünn.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.1",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Aber er ist kein junger T. rex.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.2",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Er heißt Nanotyrannus\nund ist eine eigene Dinosaurierart.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.3",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Er wiegt nur ein Zehntel eines T. rex\nund rennt viel schneller.",
+      "condensation": "„als ein T. rex“ weggelassen (aus dem Satz klar)"
+    },
+    {
+      "cue_id": "036-01.1",
+      "source_line_ids": [
+        "036-01"
+      ],
+      "text": "Du hebst wieder die Kamera.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "036-02.1",
+      "source_line_ids": [
+        "036-02"
+      ],
+      "text": "Nein, falsch. Der Doc will doch\nden Stern da oben am Himmel.",
+      "condensation": ""
+    }
+  ],
+  "omitted_line_ids": []
+}

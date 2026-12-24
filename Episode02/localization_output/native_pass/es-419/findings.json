@@ -1,0 +1,119 @@
+{
+  "target": "es-419",
+  "created": "2026-12-21",
+  "reviewers": [
+    "claude-subagent-review-es-419-R (6 cues, 2026-12-22)"
+  ],
+  "status": "done",
+  "findings": [
+    {
+      "id": "004-03.1",
+      "severity": "should",
+      "problem": "Hero's inner question reads impersonal; first person is the natural phrasing",
+      "current": "¿cómo terminó todo así?",
+      "suggested": "¿cómo acabé en esto?",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "059-01.1",
+      "severity": "should",
+      "problem": "'rebota una columna' is an odd collocation; a column rises/springs up",
+      "current": "Después, en el centro, rebota una columna\nmás alta que el monte Everest.",
+      "suggested": "Después, en el centro, se alza una columna\nmás alta que el monte Everest.",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "088-01.1",
+      "severity": "should",
+      "problem": "Chain of 'que... que... que' relative clauses is stiff",
+      "current": "Estas cuentas son roca que el choque\nlanzó al cielo, que se derritió",
+      "suggested": "Estas cuentas son roca que el choque\nlanzó al cielo. Se derritió",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "088-01.2",
+      "severity": "should",
+      "problem": "Continuation of the de-stiffened relative-clause chain",
+      "current": "y que volvió a endurecerse muy arriba.",
+      "suggested": "y volvió a endurecerse muy arriba.",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "093-01.2",
+      "severity": "should",
+      "problem": "'Ver el episodio anterior' reads like a footnote instruction, not narration",
+      "current": "Ah, es tu sombrero.\nVer el episodio anterior.",
+      "suggested": "Ah, es tu sombrero\ndel episodio anterior.",
+      "full_line": "",
+      "decision": "reject",
+      "reason": "把「（見上集）」對觀眾的旁白註記改成帽子的修飾語，意思改變",
+      "applied": false,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "101-01.2",
+      "severity": "should",
+      "problem": "'anda en pánico' is an unusual collocation",
+      "current": "También anda en pánico\ny corre de un lado a otro.",
+      "suggested": "También está en pánico\ny corre de un lado a otro.",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "110-01.1",
+      "severity": "must",
+      "problem": "Reads as if you actually press it and go home; source is hypothetical (just press it and you could go home), and next cues show you don't",
+      "current": "Lo presionas y vuelves a casa al instante:\naire acondicionado y papitas.",
+      "suggested": "Con solo presionarlo, estás en casa\nal instante: aire acondicionado y papitas.",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "142-03.1",
+      "severity": "should",
+      "problem": "The Chicxulub ring of natural wells are cenotes, the word LatAm (esp. Mexican) viewers know",
+      "current": "Solo el borde del cráter lo delata:\nun círculo de pozos naturales.",
+      "suggested": "Solo el borde del cráter lo delata:\nun círculo de cenotes.",
+      "full_line": "",
+      "decision": "reject",
+      "reason": "加入原文和配音都沒有的 cenotes（審查已要求拿掉）",
+      "applied": false,
+      "source": "agent_out.json"
+    },
+    {
+      "id": "017-01.1",
+      "severity": "should",
+      "problem": "'va a bajar en diagonal' sounds like a plane or a slope; a native narrator says 'caer' for an asteroid/meteorite, and 'caer' also keeps the force of 衝下來 that was lost when 'en picada' was dropped. Same length, no other change.",
+      "current": "Y va a bajar en diagonal desde el noreste\ny estrellarse en un mar poco profundo,",
+      "suggested": "Y va a caer en diagonal desde el noreste\ny estrellarse en un mar poco profundo,",
+      "full_line": "",
+      "decision": "accept",
+      "reason": "accepted",
+      "applied": true,
+      "source": "findings_rev_20261222.json"
+    }
+  ],
+  "decided_by": "claude (reviewer REVISE and native-ear agree: bajar→caer, meaning unchanged; user delegated 12-21)"
+}

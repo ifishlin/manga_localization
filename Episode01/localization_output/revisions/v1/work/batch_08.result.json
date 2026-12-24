@@ -1,0 +1,66 @@
+{
+  "batch_id": "batch_08",
+  "translator": "claude-subagent-T1",
+  "lines": [
+    {
+      "shot_id": "052",
+      "line_id": "052-01",
+      "source_zh": "河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。",
+      "draft_en": "On the other side of the river, a group of duck-billed dinosaurs is drinking water; each one is about as big as an elephant, and they look good-tempered.",
+      "target_en_us": "On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing.",
+      "visual_checked": true,
+      "image_reasoning": "Herd of green hadrosaurs drinking along the opposite bank, protagonist watching from this side. Confirms a herd, calm.",
+      "change_reason": "鴨嘴龍 → 'duck-billed dinosaurs' (style sheet allows this or Edmontosaurus; chosen because the narration uses the general 鴨嘴龍). 脾氣很好 → 'pretty easygoing'. | Reconcile: glossary.csv fixes 鴨嘴龍 = Edmontosaurus (user's glossary overrides the style sheet's either/or). First mention adds 'duck-billed dinosaurs' so viewers know what they are; 鴨嘴龍 literally means duck-billed dinosaur. | Reviewer claude-subagent-R1 fix applied verbatim: Uses glossary 'Edmontosaurus' (overrides style sheet either/or) and consistent with 064. The extra sentence 'They're duck-billed dinosaurs' is a gloss of 鴨嘴龍, n",
+      "delivery_notes": "",
+      "notes": "Glossary: 鴨嘴龍 = Edmontosaurus (user glossary.csv); 052 first mention says 'duck-billed Edmontosaurus'.",
+      "alternatives": [
+        "a herd of Edmontosaurus"
+      ],
+      "review": {
+        "fidelity": 4,
+        "naturalness": 4,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 4,
+        "consistency": 4,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Uses glossary 'Edmontosaurus' (overrides style sheet either/or) and consistent with 064. The extra sentence 'They're duck-billed dinosaurs' is a gloss of 鴨嘴龍, not new content, but it reads documentary-ish. Fold it into the noun. Also: the translator's notes field still says the episode decision is 'duck-billed dinosaurs' for 064, which contradicts the reconciled target and 064; clean up the stale note. [Fix applied verbatim from reviewer suggestion.]",
+        "rounds": 2,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "053",
+      "line_id": "053-01",
+      "source_zh": "你拍了一張照片。（停）可惜不是暴龍，不算數。",
+      "draft_en": "You took a photo. (pause) Too bad it's not a T. rex; it doesn't count.",
+      "target_en_us": "You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.",
+      "visual_checked": true,
+      "image_reasoning": "Protagonist smiling, taking a photo at the riverbank.",
+      "change_reason": "可惜不是暴龍，不算數 → 'Too bad it's not a T. rex. Doesn't count.' (refers back to the deal in 035-01).",
+      "delivery_notes": "Deadpan on 'Doesn't count.'",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": 5,
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "(pause) kept; 'Doesn't count.' is a clean deadpan tied to the 035 deal.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    }
+  ]
+}

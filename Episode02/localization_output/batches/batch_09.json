@@ -1,0 +1,170 @@
+{
+  "batch_id": "batch_09",
+  "episode": "Episode02",
+  "scene": "S08",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/065.png",
+    "images/066.png",
+    "images/067.png",
+    "images/068.png",
+    "images/069.png",
+    "images/070.png",
+    "images/071.png",
+    "images/072.png",
+    "images/073.png",
+    "images/074.png",
+    "images/075.png",
+    "images/076.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "063-02",
+      "source_zh": "科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。"
+    },
+    {
+      "line_id": "064-01",
+      "source_zh": "有些石頭，甚至被炸得飛出了地球。"
+    },
+    {
+      "line_id": "064-02",
+      "source_zh": "科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "065",
+      "line_id": "065-01",
+      "image_path": "images/065.png",
+      "speaker": "旁白",
+      "source_zh": "這是你這輩子，第一次那麼想看生存指南。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "065",
+      "line_id": "065-02",
+      "image_path": "images/065.png",
+      "speaker": "旁白",
+      "source_zh": "於是你跑回去，從背包裡把它翻出來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "066",
+      "line_id": "066-01",
+      "image_path": "images/066.png",
+      "speaker": "旁白",
+      "source_zh": "翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "067",
+      "line_id": "067-01",
+      "image_path": "images/067.png",
+      "speaker": "旁白",
+      "source_zh": "指南上畫著一張圖：如果今天撞在同一個地方，德州的人會被炸死，紐約的人會被震聾，連阿根廷的窗戶，都會被震碎。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "068",
+      "line_id": "068-01",
+      "image_path": "images/068.png",
+      "speaker": "旁白",
+      "source_zh": "想活下來，最好的位置，是在地球的另一邊。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "069",
+      "line_id": "069-01",
+      "image_path": "images/069.png",
+      "speaker": "旁白",
+      "source_zh": "而你在的地方，正畫著一團火。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "070",
+      "line_id": "070-01",
+      "image_path": "images/070.png",
+      "speaker": "旁白",
+      "source_zh": "指南上寫著，接下來會發生的事。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "070",
+      "line_id": "070-02",
+      "image_path": "images/070.png",
+      "speaker": "旁白",
+      "source_zh": "第一，地震。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "071",
+      "line_id": "071-01",
+      "image_path": "images/071.png",
+      "speaker": "旁白",
+      "source_zh": "第二，天上會掉下小玻璃珠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "072",
+      "line_id": "072-01",
+      "image_path": "images/072.png",
+      "speaker": "旁白",
+      "source_zh": "第三，它們會把天空烤得像一台開到最強火的烤箱，森林會燒起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "073",
+      "line_id": "073-01",
+      "image_path": "images/073.png",
+      "speaker": "旁白",
+      "source_zh": "第四，一聲很大的音爆，不管你在地球的哪裡，都聽得到。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "074",
+      "line_id": "074-01",
+      "image_path": "images/074.png",
+      "speaker": "旁白",
+      "source_zh": "第五，不要待在水邊，會有大浪。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "074",
+      "line_id": "074-02",
+      "image_path": "images/074.png",
+      "speaker": "旁白",
+      "source_zh": "本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "075",
+      "line_id": "075-01",
+      "image_path": "images/075.png",
+      "speaker": "旁白",
+      "source_zh": "想活下來，就快去高的地方，找一個山洞，越深越好。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "076",
+      "line_id": "076-01",
+      "image_path": "images/076.png",
+      "speaker": "旁白",
+      "source_zh": "寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "077-01",
+      "source_zh": "你想了一下。"
+    },
+    {
+      "line_id": "077-02",
+      "source_zh": "（停）關我屁事，照片拍到了，可以回家了。"
+    },
+    {
+      "line_id": "078-01",
+      "source_zh": "於是你把指南塞回背包，正要翻出那顆按鈕。"
+    }
+  ]
+}

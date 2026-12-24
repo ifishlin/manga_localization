@@ -1,0 +1,134 @@
+{
+  "batch_id": "batch_05",
+  "episode": "Episode02",
+  "scene": "S04",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/029.png",
+    "images/030.png",
+    "images/031.png",
+    "images/032.png",
+    "images/033.png",
+    "images/034.png",
+    "images/035.png",
+    "images/036.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "027-01",
+      "source_zh": "（停）你往旁邊退了兩步。"
+    },
+    {
+      "line_id": "028-01",
+      "source_zh": "接著你把背包放在牠旁邊，只帶著相機出發。"
+    },
+    {
+      "line_id": "028-02",
+      "source_zh": "反正，拍完就回來拿嘛。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "029",
+      "line_id": "029-01",
+      "image_path": "images/029.png",
+      "speaker": "旁白",
+      "source_zh": "你爬上附近一塊比較高的地方，架好相機。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "030",
+      "line_id": "030-01",
+      "image_path": "images/030.png",
+      "speaker": "旁白",
+      "source_zh": "從這裡看出去，整片白堊紀都在眼前。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "031",
+      "line_id": "031-01",
+      "image_path": "images/031.png",
+      "speaker": "旁白",
+      "source_zh": "有一群阿拉莫龍，正把脖子伸到樹頂上吃葉子。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "031",
+      "line_id": "031-02",
+      "image_path": "images/031.png",
+      "speaker": "旁白",
+      "source_zh": "那些葉子，離地面差不多有四層樓高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "032",
+      "line_id": "032-01",
+      "image_path": "images/032.png",
+      "speaker": "旁白",
+      "source_zh": "你想拍一張。往後退一步，再退一步。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "033",
+      "line_id": "033-01",
+      "image_path": "images/033.png",
+      "speaker": "旁白",
+      "source_zh": "（停）還是拍不進一整隻。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "034",
+      "line_id": "034-01",
+      "image_path": "images/034.png",
+      "speaker": "旁白",
+      "source_zh": "另一邊，一隻恐龍正在跟三角龍打架。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "035",
+      "line_id": "035-01",
+      "image_path": "images/035.png",
+      "speaker": "旁白",
+      "source_zh": "牠長得像暴龍，卻小了好幾號，腿又細又長。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "035",
+      "line_id": "035-02",
+      "image_path": "images/035.png",
+      "speaker": "旁白",
+      "source_zh": "但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "036",
+      "line_id": "036-01",
+      "image_path": "images/036.png",
+      "speaker": "旁白",
+      "source_zh": "你又舉起相機。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "036",
+      "line_id": "036-02",
+      "image_path": "images/036.png",
+      "speaker": "旁白",
+      "source_zh": "（停）不對，博士要的是天上那一顆。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "037-01",
+      "source_zh": "等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。"
+    },
+    {
+      "line_id": "037-02",
+      "source_zh": "你閒著沒事，用相機把月亮放大來看。"
+    },
+    {
+      "line_id": "038-01",
+      "source_zh": "月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。"
+    }
+  ]
+}

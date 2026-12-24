@@ -1,0 +1,1099 @@
+{
+  "locale": "ja-JP",
+  "translator": "claude-subagent-ja-JP-p2",
+  "terms": [
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "博士"
+    },
+    {
+      "zh": "生存指南",
+      "en": "the survival guide",
+      "target": "サバイバルガイド"
+    },
+    {
+      "zh": "背包",
+      "en": "backpack",
+      "target": "リュック"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "小惑星"
+    },
+    {
+      "zh": "小玻璃珠",
+      "en": "tiny glass beads",
+      "target": "小さなガラス玉"
+    },
+    {
+      "zh": "流星",
+      "en": "shooting star",
+      "target": "流れ星"
+    },
+    {
+      "zh": "坑",
+      "en": "crater",
+      "target": "クレーター"
+    },
+    {
+      "zh": "坑中間的小山",
+      "en": "a little peak in the middle",
+      "target": "中央の小さな山"
+    },
+    {
+      "zh": "環狀的山",
+      "en": "a ring of mountains",
+      "target": "環状の山"
+    },
+    {
+      "zh": "烤得像一台開到最強火的烤箱",
+      "en": "like an oven cranked all the way up",
+      "target": "まるで火力最大のオーブン"
+    },
+    {
+      "zh": "衝擊波",
+      "en": "shock wave",
+      "target": "衝撃波"
+    },
+    {
+      "zh": "音爆",
+      "en": "sonic boom",
+      "target": "ソニックブーム"
+    },
+    {
+      "zh": "不要待在水邊",
+      "en": "stay away from the water",
+      "target": "水辺には近づくな"
+    },
+    {
+      "zh": "高的地方",
+      "en": "high ground",
+      "target": "高い所"
+    },
+    {
+      "zh": "山洞",
+      "en": "cave",
+      "target": "洞窟"
+    },
+    {
+      "zh": "聖母峰",
+      "en": "Mount Everest",
+      "target": "エベレスト"
+    },
+    {
+      "zh": "氫彈",
+      "en": "hydrogen bomb",
+      "target": "水爆"
+    },
+    {
+      "zh": "伽利略",
+      "en": "Galileo",
+      "target": "ガリレオ"
+    },
+    {
+      "zh": "莫洛佐夫",
+      "en": "Morozov",
+      "target": "モロゾフ"
+    },
+    {
+      "zh": "第一～第五",
+      "en": "Number one … Number five",
+      "target": "その１～その５"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "037-01",
+      "full_translation": "待っているうちに、日は西に傾き、空には白く淡い昼間の月が浮かんでいる。",
+      "notes": ""
+    },
+    {
+      "line_id": "037-02",
+      "full_translation": "暇を持て余した君は、カメラで月をズームしてみる。",
+      "notes": ""
+    },
+    {
+      "line_id": "038-01",
+      "full_translation": "月面は丸いクレーターだらけ。中には、真ん中に小さな山があるものもある。",
+      "notes": "坑＝クレーター。坑中間的小山は「中央に小さな山」とし、060-01「クレーター中央の小さな山」と同じ語（中央・小さな山）でつなぐ。"
+    },
+    {
+      "line_id": "039-01",
+      "full_translation": "400年以上前、ガリレオも望遠鏡でこのクレーターを見ていた。",
+      "notes": ""
+    },
+    {
+      "line_id": "040-01",
+      "full_translation": "それから300年、科学者の多くは「これは月の火山の噴火口だ」と言っていた。",
+      "notes": ""
+    },
+    {
+      "line_id": "041-01",
+      "full_translation": "あるドイツの天文学者なんて、クレーターの中で牛が月の草を食べているのを見たと言った。",
+      "notes": ""
+    },
+    {
+      "line_id": "041-02",
+      "full_translation": "さすがにこれは、誰も信じなかった。",
+      "notes": "（停）はタイミング指示のみ。"
+    },
+    {
+      "line_id": "042-01",
+      "full_translation": "その後、モロゾフというロシア人が現れる。彼は25年間刑務所に入れられ、獄中で11の言語を独学した。",
+      "notes": "「坐牢」は刑務所／獄中で言い分け、同じ語の重複を避けた。"
+    },
+    {
+      "line_id": "042-02",
+      "full_translation": "出所すると、彼は天文学の研究を始めた。",
+      "notes": ""
+    },
+    {
+      "line_id": "043-01",
+      "full_translation": "彼は爆弾が開けた穴を見に行き、爆弾がどの方向から飛んできても、できる穴は必ず丸いことに気づいた。",
+      "notes": "爆弾の坑は「穴」、月の坑は「クレーター」で訳し分け（字数のため）。"
+    },
+    {
+      "line_id": "043-02",
+      "full_translation": "だから月の丸いクレーターも、宇宙から来た石がぶつかってできた可能性が高い。",
+      "notes": "天上的石頭＝宇宙の石。"
+    },
+    {
+      "line_id": "044-01",
+      "full_translation": "ほぼ同じ頃、ハーバード大学のある学部長もこう書いている。直径16キロの石が１つ落ちてくるだけで、地球の生命は滅びる、と。",
+      "notes": "院長＝学部長（名前は出さない）。十六公里大＝直径16キロ（メートル法のまま）。"
+    },
+    {
+      "line_id": "045-01",
+      "full_translation": "でも当時の天文学者のほとんどは、地球にそんな大きな石がぶつかるはずがないと考えていた。",
+      "notes": ""
+    },
+    {
+      "line_id": "045-02",
+      "full_translation": "第一次世界大戦の頃になって、人々はようやく、それが本当に起こりうると少しずつ信じ始めた。",
+      "notes": ""
+    },
+    {
+      "line_id": "046-01",
+      "full_translation": "君はカメラから顔を上げる。",
+      "notes": "（停）はタイミング指示のみ。"
+    },
+    {
+      "line_id": "046-02",
+      "full_translation": "空のあの星が、さらに明るくなっている。",
+      "notes": ""
+    },
+    {
+      "line_id": "047-01",
+      "full_translation": "３日前、この星はほかの星と何も変わらなかった。逃げるのに必死だった君は、気づきもしなかった。",
+      "notes": ""
+    },
+    {
+      "line_id": "048-01",
+      "full_translation": "でも今は、どんどん明るくなっていく。どの星よりも、惑星よりも、月よりも明るい。",
+      "notes": "三段の比較（星・惑星・月）を残す。"
+    },
+    {
+      "line_id": "049-01",
+      "full_translation": "なんだか変だ。この流れ星、どうしてこんなに明るいんだ？",
+      "notes": "流星＝流れ星（018 の「流星」と同じ語にすること：part_01 と要確認）。"
+    },
+    {
+      "line_id": "050-01",
+      "full_translation": "ついには、太陽よりも明るくなる。",
+      "notes": ""
+    },
+    {
+      "line_id": "051-01",
+      "full_translation": "普通の流れ星は小石くらいの大きさしかなく、空のずっと高い所で空気に阻まれて燃え尽きてしまう。",
+      "notes": ""
+    },
+    {
+      "line_id": "051-02",
+      "full_translation": "でもこれは、秒速20キロで飛んでくる。これにとって空気なんて水も同然で、まったく止められない。",
+      "notes": ""
+    },
+    {
+      "line_id": "052-01",
+      "full_translation": "そして、ほんの数秒で空全体を横切っていく。",
+      "notes": ""
+    },
+    {
+      "line_id": "052-02",
+      "full_translation": "君はシャッターを切った。",
+      "notes": "077-02・146 の「写真」につながる。"
+    },
+    {
+      "line_id": "053-01",
+      "full_translation": "え？",
+      "notes": ""
+    },
+    {
+      "line_id": "054-01",
+      "full_translation": "それは通り過ぎない。",
+      "notes": "（停）はタイミング指示のみ。"
+    },
+    {
+      "line_id": "054-02",
+      "full_translation": "衝突したのだ。",
+      "notes": ""
+    },
+    {
+      "line_id": "055-01",
+      "full_translation": "君には見えない地平線の向こうで、こんなことが起きている。",
+      "notes": ""
+    },
+    {
+      "line_id": "055-02",
+      "full_translation": "小惑星が地面に触れる前に、その前方の空気が押し縮められて数千度まで熱くなり、下にある大量の海水を一瞬で水蒸気に変えてしまう。",
+      "notes": ""
+    },
+    {
+      "line_id": "056-01",
+      "full_translation": "続いて小惑星は秒速16キロで、海底の岩盤に突っ込む。",
+      "notes": "海底的岩石＝海底の岩盤。"
+    },
+    {
+      "line_id": "056-02",
+      "full_translation": "衝撃があまりに強くて、岩は砕けるだけでなく、水のように流れ出す。",
+      "notes": ""
+    },
+    {
+      "line_id": "057-01",
+      "full_translation": "プールに砲弾を投げ込んだようなものだ。",
+      "notes": ""
+    },
+    {
+      "line_id": "058-01",
+      "full_translation": "まず四方八方に、土の壁がぐるりと跳ね上がる。飛行機が飛ぶ高さよりも高く。",
+      "notes": ""
+    },
+    {
+      "line_id": "059-01",
+      "full_translation": "次に、真ん中から柱が跳ね上がる。エベレストより高い柱だ。",
+      "notes": ""
+    },
+    {
+      "line_id": "059-02",
+      "full_translation": "プールならほんの数秒のことだが、ここでは丸々10分かかる。",
+      "notes": ""
+    },
+    {
+      "line_id": "059-03",
+      "full_translation": "数分後、柱は崩れ落ち、環状の山だけが残る。",
+      "notes": "一圈環狀的山＝環状の山。143-02「那圈環狀的山」（part_04）も「あの環状の山」とすること。"
+    },
+    {
+      "line_id": "060-01",
+      "full_translation": "これが、君がさっき月のクレーターの中央に見た、あの小さな山だ。",
+      "notes": "038-01 と同じ「中央」「小さな山」。原文の論理（環状の山の直後に中央の山を指す）はそのまま訳した。（停）はタイミング指示のみ。"
+    },
+    {
+      "line_id": "061-01",
+      "full_translation": "しかも、そこは猛烈に熱い。",
+      "notes": ""
+    },
+    {
+      "line_id": "061-02",
+      "full_translation": "金づちで釘を打ったあと、金づちに触ってみると、熱くなっている。",
+      "notes": ""
+    },
+    {
+      "line_id": "062-01",
+      "full_translation": "この衝突は、山ひとつ分の重さの岩の勢いを、一瞬ですべて熱に変えてしまう。",
+      "notes": ""
+    },
+    {
+      "line_id": "062-02",
+      "full_translation": "そこは太陽の表面よりも熱くなり、空気まで燃えて巨大な火の玉となり、外へ突き進んでいく。",
+      "notes": ""
+    },
+    {
+      "line_id": "063-01",
+      "full_translation": "衝撃波が時速1600キロで、四方八方へ押し広がっていく。",
+      "notes": "衝擊波＝衝撃波（108-02 と同じ語）。"
+    },
+    {
+      "line_id": "063-02",
+      "full_translation": "科学者によると、地球上でかろうじて比べられるものは水爆くらいしかない。でもこの衝突は、水爆の数千万倍も大きい。",
+      "notes": ""
+    },
+    {
+      "line_id": "064-01",
+      "full_translation": "地球の外まで吹き飛ばされた岩さえある。",
+      "notes": ""
+    },
+    {
+      "line_id": "064-02",
+      "full_translation": "科学者の計算では、数千個が最終的に火星に落ちたかもしれない。さらに１つか２つは、もっと遠くまで飛んで、木星の衛星にぶつかった。",
+      "notes": "木星的月亮＝木星の衛星。"
+    },
+    {
+      "line_id": "065-01",
+      "full_translation": "サバイバルガイドをこんなに読みたいと思ったのは、生まれて初めてだ。",
+      "notes": ""
+    },
+    {
+      "line_id": "065-02",
+      "full_translation": "そこで君は走って戻り、リュックからガイドを引っぱり出す。",
+      "notes": ""
+    },
+    {
+      "line_id": "066-01",
+      "full_translation": "開いてみて、初めて知る。これこそが、恐竜を絶滅させたあの小惑星なのだと。",
+      "notes": ""
+    },
+    {
+      "line_id": "067-01",
+      "full_translation": "ガイドには図が描いてある。もし今、同じ場所に落ちたら、テキサスの人は爆風で死に、ニューヨークの人は耳が聞こえなくなり、アルゼンチンの窓ガラスまで割れてしまう。",
+      "notes": "今天＝もし今（現代に置き換えた仮定）。"
+    },
+    {
+      "line_id": "068-01",
+      "full_translation": "生き残りたいなら、いちばんいい場所は地球の反対側だ。",
+      "notes": ""
+    },
+    {
+      "line_id": "069-01",
+      "full_translation": "そして君がいる場所には、炎が描かれている。",
+      "notes": ""
+    },
+    {
+      "line_id": "070-01",
+      "full_translation": "ガイドには、このあと起きることも書いてある。",
+      "notes": ""
+    },
+    {
+      "line_id": "070-02",
+      "full_translation": "その１、地震。",
+      "notes": "第一～第五は EP1 の「その１」形式に合わせた。"
+    },
+    {
+      "line_id": "071-01",
+      "full_translation": "その２、空から小さなガラス玉が降ってくる。",
+      "notes": "小玻璃珠＝小さなガラス玉（003・087・088・117 と統一）。"
+    },
+    {
+      "line_id": "072-01",
+      "full_translation": "その３、ガラス玉のせいで、空はまるで火力最大のオーブンのように焼かれ、森が燃え上がる。",
+      "notes": "「它們」はガラス玉と明示。比喩は 089-02（part_03）の固定句「まるで火力最大のオーブン」に合わせた。"
+    },
+    {
+      "line_id": "073-01",
+      "full_translation": "その４、ものすごいソニックブーム。地球のどこにいても聞こえる。",
+      "notes": "音爆＝ソニックブーム（108-02 と統一）。"
+    },
+    {
+      "line_id": "074-01",
+      "full_translation": "その５、水辺には近づくな。大波が来る。",
+      "notes": "「水辺には近づくな」で固定（099-01・part_03 と同じ文言）。"
+    },
+    {
+      "line_id": "074-02",
+      "full_translation": "本来、海は最高の断熱材で、海辺がいちばん涼しい。でも大波が来るから、悩ましいところだ。",
+      "notes": ""
+    },
+    {
+      "line_id": "075-01",
+      "full_translation": "生き残りたいなら、急いで高い所へ行き、洞窟を探せ。深ければ深いほどいい。",
+      "notes": "「高い所」「洞窟」で固定。099-01・107-01（part_03）と統一すること。"
+    },
+    {
+      "line_id": "076-01",
+      "full_translation": "このガイドを書いた科学者いわく、生き残るには、正しい大陸の、正しい場所の、正しい高さに、正しいタイミングでいなければならない。",
+      "notes": "「對的」の４回の繰り返しは原文の修辞なので字幕でも残す（同一キュー内の語の重複ルールの意図的な例外）。"
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "037-01.1",
+      "source_line_ids": [
+        "037-01"
+      ],
+      "text": "待つうちに日が西へ傾き\n空には淡い昼間の月",
+      "condensation": "「白く」を省略。"
+    },
+    {
+      "cue_id": "037-02.1",
+      "source_line_ids": [
+        "037-02"
+      ],
+      "text": "暇なので カメラで\n月をズームしてみる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "038-01.1",
+      "source_line_ids": [
+        "038-01"
+      ],
+      "text": "月面は\n丸いクレーターだらけ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "038-01.2",
+      "source_line_ids": [
+        "038-01"
+      ],
+      "text": "中には中央に\n小さな山があるものも",
+      "condensation": ""
+    },
+    {
+      "cue_id": "039-01.1",
+      "source_line_ids": [
+        "039-01"
+      ],
+      "text": "400年以上前 ガリレオも\n望遠鏡でこれを見た",
+      "condensation": "「このクレーター」→「これ」（字数）。"
+    },
+    {
+      "cue_id": "040-01.1",
+      "source_line_ids": [
+        "040-01"
+      ],
+      "text": "その後300年 科学者の多くは\n月の火山の噴火口だと言った",
+      "condensation": ""
+    },
+    {
+      "cue_id": "041-01.1",
+      "source_line_ids": [
+        "041-01"
+      ],
+      "text": "あるドイツの天文学者は\nクレーターの中に――",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "041-01.2",
+      "source_line_ids": [
+        "041-01"
+      ],
+      "text": "月の草を食べる牛を\n見たと言った",
+      "condensation": ""
+    },
+    {
+      "cue_id": "041-02.1",
+      "source_line_ids": [
+        "041-02"
+      ],
+      "text": "これは誰も信じなかった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-01.1",
+      "source_line_ids": [
+        "042-01"
+      ],
+      "text": "その後 モロゾフという\nロシア人が現れる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-01.2",
+      "source_line_ids": [
+        "042-01"
+      ],
+      "text": "25年間 刑務所に入り\n獄中で11の言語を独学",
+      "condensation": ""
+    },
+    {
+      "cue_id": "042-02.1",
+      "source_line_ids": [
+        "042-02"
+      ],
+      "text": "出所後は\n天文学を研究し始めた",
+      "condensation": ""
+    },
+    {
+      "cue_id": "043-01.1",
+      "source_line_ids": [
+        "043-01"
+      ],
+      "text": "彼は爆弾が開けた穴を\n見に行った",
+      "condensation": ""
+    },
+    {
+      "cue_id": "043-01.2",
+      "source_line_ids": [
+        "043-01"
+      ],
+      "text": "どの方向から落ちても\n穴は必ず丸かった",
+      "condensation": "「飛んできても」→「落ちても」。"
+    },
+    {
+      "cue_id": "043-02.1",
+      "source_line_ids": [
+        "043-02"
+      ],
+      "text": "なら月の丸いクレーターも\n宇宙の石がぶつかった跡かも",
+      "condensation": "「很可能」を「かも」で表現。"
+    },
+    {
+      "cue_id": "044-01.1",
+      "source_line_ids": [
+        "044-01"
+      ],
+      "text": "同じ頃 ハーバード大学の\nある学部長もこう書いた",
+      "condensation": ""
+    },
+    {
+      "cue_id": "044-01.2",
+      "source_line_ids": [
+        "044-01"
+      ],
+      "text": "直径16キロの石１つで\n地球の生命は全滅する",
+      "condensation": "「掉下來」は「石１つで」に含めた。"
+    },
+    {
+      "cue_id": "045-01.1",
+      "source_line_ids": [
+        "045-01"
+      ],
+      "text": "でも当時の天文学者の\n大半はこう考えた",
+      "condensation": " REV2-TIMING: 「ほとんどが」→「大半は」"
+    },
+    {
+      "cue_id": "045-01.2",
+      "source_line_ids": [
+        "045-01"
+      ],
+      "text": "地球に巨石が\n当たるはずがない",
+      "condensation": " REV2-TIMING: 「そんな」を削除（巨石で大きさは残る）、「わけがない」→「はずがない」"
+    },
+    {
+      "cue_id": "045-02.1",
+      "source_line_ids": [
+        "045-02"
+      ],
+      "text": "第一次大戦の頃\nようやく人々は――",
+      "condensation": "「前後」を「頃」に。 REV2-TIMING: 「第一次世界大戦」→「第一次大戦」"
+    },
+    {
+      "cue_id": "045-02.2",
+      "source_line_ids": [
+        "045-02"
+      ],
+      "text": "本当に起こりうると\n信じ始めた",
+      "condensation": " REV2-TIMING: 「少しずつ」を削除"
+    },
+    {
+      "cue_id": "046-01.1",
+      "source_line_ids": [
+        "046-01"
+      ],
+      "text": "カメラから顔を上げる",
+      "condensation": " REV2-TIMING: 「君は」を削除"
+    },
+    {
+      "cue_id": "046-02.1",
+      "source_line_ids": [
+        "046-02"
+      ],
+      "text": "あの星が\nさらに明るくなった",
+      "condensation": " REV2-TIMING: 「空の」を削除"
+    },
+    {
+      "cue_id": "047-01.1",
+      "source_line_ids": [
+        "047-01"
+      ],
+      "text": "３日前 この星は\nほかの星と変わらなかった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "047-01.2",
+      "source_line_ids": [
+        "047-01"
+      ],
+      "text": "逃げるのに必死で\n気づきもしなかった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "048-01.1",
+      "source_line_ids": [
+        "048-01"
+      ],
+      "text": "でも今は\nどんどん明るくなる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "048-01.2",
+      "source_line_ids": [
+        "048-01"
+      ],
+      "text": "どの星よりも 惑星よりも\n月よりもまぶしい",
+      "condensation": "直前のキューと語の重複を避け「まぶしい」。"
+    },
+    {
+      "cue_id": "049-01.1",
+      "source_line_ids": [
+        "049-01"
+      ],
+      "text": "何だか変だ\n流れ星にしては明るすぎる",
+      "condensation": "疑問文「怎麼這麼亮？」を「明るすぎる」で表現。"
+    },
+    {
+      "cue_id": "050-01.1",
+      "source_line_ids": [
+        "050-01"
+      ],
+      "text": "ついには\n太陽より明るくなった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-01.1",
+      "source_line_ids": [
+        "051-01"
+      ],
+      "text": "普通の流れ星は\n小石ほどの大きさ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-01.2",
+      "source_line_ids": [
+        "051-01"
+      ],
+      "text": "空の高い所で\n空気に阻まれ燃え尽きる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-02.1",
+      "source_line_ids": [
+        "051-02"
+      ],
+      "text": "でもこれは\n秒速20キロで飛んでくる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "051-02.2",
+      "source_line_ids": [
+        "051-02"
+      ],
+      "text": "空気なんて水も同然\nまるで止められない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "052-01.1",
+      "source_line_ids": [
+        "052-01"
+      ],
+      "text": "そして数秒で\n空全体を横切る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "052-02.1",
+      "source_line_ids": [
+        "052-02"
+      ],
+      "text": "シャッターを切る",
+      "condensation": "主語「君は」を省略（ほかに人物なし）。"
+    },
+    {
+      "cue_id": "053-01.1",
+      "source_line_ids": [
+        "053-01"
+      ],
+      "text": "え？",
+      "condensation": ""
+    },
+    {
+      "cue_id": "054-01.1",
+      "source_line_ids": [
+        "054-01"
+      ],
+      "text": "通り過ぎない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "054-02.1",
+      "source_line_ids": [
+        "054-02"
+      ],
+      "text": "衝突した",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-01.1",
+      "source_line_ids": [
+        "055-01"
+      ],
+      "text": "君に見えない地平線の先で\nこんなことが起きる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-02.1",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "小惑星が地面に届く前に\n前方の空気が圧縮され――",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "055-02.2",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "数千度まで熱くなる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "055-02.3",
+      "source_line_ids": [
+        "055-02"
+      ],
+      "text": "その熱で下の大量の海水が\n一瞬で水蒸気に",
+      "condensation": "「その熱で」は因果をつなぐための補い（原文の内容の範囲内）。"
+    },
+    {
+      "cue_id": "056-01.1",
+      "source_line_ids": [
+        "056-01"
+      ],
+      "text": "そして秒速16キロで\n海底の岩盤に激突する",
+      "condensation": ""
+    },
+    {
+      "cue_id": "056-02.1",
+      "source_line_ids": [
+        "056-02"
+      ],
+      "text": "衝撃が強すぎて\n岩は砕けるどころか",
+      "condensation": ""
+    },
+    {
+      "cue_id": "056-02.2",
+      "source_line_ids": [
+        "056-02"
+      ],
+      "text": "水のように流れ出す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "057-01.1",
+      "source_line_ids": [
+        "057-01"
+      ],
+      "text": "プールに砲弾を\n投げ込んだみたいに",
+      "condensation": ""
+    },
+    {
+      "cue_id": "058-01.1",
+      "source_line_ids": [
+        "058-01"
+      ],
+      "text": "まず四方に土の壁が\nぐるりと跳ね上がる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "058-01.2",
+      "source_line_ids": [
+        "058-01"
+      ],
+      "text": "飛行機が飛ぶより高く",
+      "condensation": ""
+    },
+    {
+      "cue_id": "059-01.1",
+      "source_line_ids": [
+        "059-01"
+      ],
+      "text": "次はエベレストより高い柱が\n真ん中から跳ね上がる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "059-02.1",
+      "source_line_ids": [
+        "059-02"
+      ],
+      "text": "プールなら数秒のこと\nここでは まる10分かかる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "059-03.1",
+      "source_line_ids": [
+        "059-03"
+      ],
+      "text": "数分後 柱は崩れ落ち\n環状の山だけが残る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "060-01.1",
+      "source_line_ids": [
+        "060-01"
+      ],
+      "text": "これが さっき月で見た\nクレーター中央の小さな山",
+      "condensation": "主語「君が」を省略（文脈で明らか）。"
+    },
+    {
+      "cue_id": "061-01.1",
+      "source_line_ids": [
+        "061-01"
+      ],
+      "text": "しかも そこは灼熱だ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "061-02.1",
+      "source_line_ids": [
+        "061-02"
+      ],
+      "text": "釘を打った後の金づちに\n触ると熱いだろう",
+      "condensation": ""
+    },
+    {
+      "cue_id": "062-01.1",
+      "source_line_ids": [
+        "062-01"
+      ],
+      "text": "衝突で 山ひとつ分の岩の\n勢いが一瞬で全部熱に変わる",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "062-02.1",
+      "source_line_ids": [
+        "062-02"
+      ],
+      "text": "そこは太陽表面より熱くなり",
+      "condensation": ""
+    },
+    {
+      "cue_id": "062-02.2",
+      "source_line_ids": [
+        "062-02"
+      ],
+      "text": "空気まで巨大な火の玉となり\n外へ突き進む",
+      "condensation": ""
+    },
+    {
+      "cue_id": "063-01.1",
+      "source_line_ids": [
+        "063-01"
+      ],
+      "text": "衝撃波が時速1600キロで\n四方八方へ広がる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "063-02.1",
+      "source_line_ids": [
+        "063-02"
+      ],
+      "text": "科学者いわく かろうじて\n比べられるのは水爆だけ",
+      "condensation": "「地球上で」を省略（字数）。"
+    },
+    {
+      "cue_id": "063-02.2",
+      "source_line_ids": [
+        "063-02"
+      ],
+      "text": "でもこの衝突は\n水爆の数千万倍も大きい",
+      "condensation": ""
+    },
+    {
+      "cue_id": "064-01.1",
+      "source_line_ids": [
+        "064-01"
+      ],
+      "text": "地球の外まで\n吹き飛ばされた岩もある",
+      "condensation": ""
+    },
+    {
+      "cue_id": "064-02.1",
+      "source_line_ids": [
+        "064-02"
+      ],
+      "text": "科学者の計算では\n数千個が火星に落ちたかも",
+      "condensation": ""
+    },
+    {
+      "cue_id": "064-02.2",
+      "source_line_ids": [
+        "064-02"
+      ],
+      "text": "１つ２つは さらに遠くへ\n木星の衛星にぶつかった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "065-01.1",
+      "source_line_ids": [
+        "065-01"
+      ],
+      "text": "人生で初めて\nサバイバルガイドが読みたい",
+      "condensation": ""
+    },
+    {
+      "cue_id": "065-02.1",
+      "source_line_ids": [
+        "065-02"
+      ],
+      "text": "走って戻り\nリュックから引っぱり出す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "066-01.1",
+      "source_line_ids": [
+        "066-01"
+      ],
+      "text": "開いてみて 初めて知る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "066-01.2",
+      "source_line_ids": [
+        "066-01"
+      ],
+      "text": "これこそ恐竜を絶滅させた\nあの小惑星だと",
+      "condensation": ""
+    },
+    {
+      "cue_id": "067-01.1",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "ガイドにはこんな図がある\nもし今 同じ所に落ちたら",
+      "condensation": ""
+    },
+    {
+      "cue_id": "067-01.2",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "テキサスでは人が爆風で死に\nニューヨークでは耳がやられ",
+      "condensation": "「耳が聞こえなくなる」→「耳がやられ」（字数）。"
+    },
+    {
+      "cue_id": "067-01.3",
+      "source_line_ids": [
+        "067-01"
+      ],
+      "text": "アルゼンチンの窓ガラスまで\n割れてしまう",
+      "condensation": ""
+    },
+    {
+      "cue_id": "068-01.1",
+      "source_line_ids": [
+        "068-01"
+      ],
+      "text": "生き残るなら\n地球の反対側が一番いい",
+      "condensation": ""
+    },
+    {
+      "cue_id": "069-01.1",
+      "source_line_ids": [
+        "069-01"
+      ],
+      "text": "そして君がいる場所には\n炎が描かれている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "070-01.1",
+      "source_line_ids": [
+        "070-01"
+      ],
+      "text": "次に起きることも\n書いてある",
+      "condensation": "「ガイドには」を省略（直前から明らか）。"
+    },
+    {
+      "cue_id": "070-02.1",
+      "source_line_ids": [
+        "070-02"
+      ],
+      "text": "その１ 地震",
+      "condensation": ""
+    },
+    {
+      "cue_id": "071-01.1",
+      "source_line_ids": [
+        "071-01"
+      ],
+      "text": "その２ 空から\n小さなガラス玉が降る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "072-01.1",
+      "source_line_ids": [
+        "072-01"
+      ],
+      "text": "その３ ガラス玉で空は\nまるで火力最大のオーブン",
+      "condensation": "「烤」の動詞は比喩に含めた（089-02.3 と同じ処理）。"
+    },
+    {
+      "cue_id": "072-01.2",
+      "source_line_ids": [
+        "072-01"
+      ],
+      "text": "森が燃え上がる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "073-01.1",
+      "source_line_ids": [
+        "073-01"
+      ],
+      "text": "その４\n巨大なソニックブーム",
+      "condensation": ""
+    },
+    {
+      "cue_id": "073-01.2",
+      "source_line_ids": [
+        "073-01"
+      ],
+      "text": "地球のどこにいても\n聞こえる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-01.1",
+      "source_line_ids": [
+        "074-01"
+      ],
+      "text": "その５ 水辺には近づくな\n大波が来る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-02.1",
+      "source_line_ids": [
+        "074-02"
+      ],
+      "text": "本来 海は最高の断熱材\n海辺が一番涼しい",
+      "condensation": ""
+    },
+    {
+      "cue_id": "074-02.2",
+      "source_line_ids": [
+        "074-02"
+      ],
+      "text": "でも大波が来る\n悩ましいところだ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "075-01.1",
+      "source_line_ids": [
+        "075-01"
+      ],
+      "text": "生き残りたいなら\n急いで高い所へ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "075-01.2",
+      "source_line_ids": [
+        "075-01"
+      ],
+      "text": "なるべく深い洞窟を探せ",
+      "condensation": "「越深越好」を「なるべく深い」に。"
+    },
+    {
+      "cue_id": "076-01.1",
+      "source_line_ids": [
+        "076-01"
+      ],
+      "text": "ガイドを書いた科学者いわく\n生き残るのに必要なのは――",
+      "condensation": ""
+    },
+    {
+      "cue_id": "076-01.2",
+      "source_line_ids": [
+        "076-01"
+      ],
+      "text": "正しい大陸 正しい場所\n正しい高さ 正しい時間",
+      "condensation": "「正しい」の繰り返しは原文の修辞として意図的に残す。主語「君」は一般論として省略。"
+    }
+  ],
+  "omitted_line_ids": []
+}

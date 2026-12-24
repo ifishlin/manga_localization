@@ -1,0 +1,208 @@
+cid,en,changed,words,budget_words,note
+S00-1,"Right now, you're running.",no,4,8,
+S00-2,And the Ankylosaurus in front of you has your backpack.,no,10,11,
+S00-3,As for what's falling from the sky? Tiny glass beads.,no,10,13,
+S00-4,"Bet you're thinking:
+I just came back for my backpack.
+How did this happen?",yes,14,15,縮短：21→14 字（over 1.28）
+S01-1a,Let's rewind a little. A few more bills have piled up on your desk.,no,14,16,
+S01-1b,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it.",no,18,19,
+S01-2a,"At noon, you get in line at the school cafeteria.",no,10,10,
+S01-2b,"But when it's your turn, you realize your student ID is gone.",no,12,11,字數 12>11，但 12-21 實測音檔 2.72s < 上限 4.09s
+S01-3a,(pause) That's when you remember: it's in your backpack.,no,9,12,
+S01-3b,And your backpack? Left in the Cretaceous three days ago.,yes,10,11,縮短：16→10 字（over 1.18）
+S01-4,"Just like that, no student ID means no cafeteria food.",yes,10,14,縮短：16→10 字（over 1.17）
+S01-5,So you have to go borrow the Doc's time machine.,yes,10,12,縮短：18→10 字（over 1.12）
+S01-6,"The Doc's eyes light up. ""Sure! But take a photo for me while you're there.""",yes,15,18,縮短：26→15 字（over 1.22）
+S01-7,"(pause) No photo, no time machine.",no,6,8,
+S02-1,"What the Doc wants a picture of is that so-called ""new star"" up in the sky.",no,16,14,字數 16>14，但 12-21 實測音檔 3.36s < 上限 3.89s
+S02-2,"Actually, it's an asteroid called Chicxulub. You say it cheek-shoo-loob.
+It's about 6 miles wide. That's bigger than Mount Everest is tall.",no,22,30,
+S02-3,And it's going to come in at an angle from the northeast and slam into what's now the Yucatan Peninsula in Mexico.,no,22,20,字數 22>20，但 12-21 實測音檔 4.78s < 上限 5.45s
+S02-4,"And all you hear is two words: shooting star.
+(pause) A shooting star? How hard can that be?",no,18,23,
+S02-5,"Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.",no,21,22,
+S02-6,"You also pack chips, food, and water. But they're not for you. They're for an old friend.",no,17,21,
+S02-8,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.
+And you? You brought a bag of chips.",no,29,32,
+S03-1,"Back to the Cretaceous, three days later. Same clearing.
+These are the last days of the Cretaceous, and the last days of those famous big dinosaurs.",yes,26,32,縮短：31→26 字（over 1.05）
+S03-2,"Earth's so warm that even the North Pole has palm trees.
+And here, it's most likely spring.",yes,17,22,縮短：23→17 字（over 1.01）
+S03-3,"(pause) Three days on, Rocky's still... a rock.",yes,8,12,縮短：11→8 字（over 1.04）
+S03-4,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten.",no,24,22,字數 24>22，但 12-21 實測音檔 5.38s < 上限 5.97s
+S03-5,"When it's happy, its tail swings back and forth.
+An Ankylosaurus's tail club is like a wrecking ball. In a fight, it can crush an opponent.",yes,26,31,縮短：36→26 字（over 1.05）
+S03-6,(pause) You take two steps to the side.,no,8,10,
+S03-7b,"Then you set your backpack down next to it and head off with just your camera.
+Eh, you'll just come back for it after you get the shot.",no,28,22,字數 28>22，但 12-21 實測音檔 4.94s < 上限 5.88s
+S04-1,You climb up onto some higher ground nearby and set up your camera.,no,13,12,字數 13>12，但 12-21 實測音檔 2.58s < 上限 3.45s
+S04-2,"From up here, the whole Cretaceous spreads out before you.",yes,10,12,縮短：13→10 字（over 1.03）
+S04-3,"There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.
+Those leaves are about four stories off the ground.",no,25,25,
+S04-4,You want a shot. One step back. Then another.,yes,9,11,縮短：13→9 字（over 1.06）
+S04-5,(pause) You still can't fit the whole thing in the frame.,no,11,10,字數 11>10，但 12-21 實測音檔 1.73s < 上限 1.85s
+S04-6,"Over on the other side, a dinosaur is fighting a Triceratops.",no,11,12,
+S04-7,"It looks like a mini T. rex with long, skinny legs.
+But it's not a young T. rex. It's Nanotyrannus, a different dinosaur: a tenth the weight, and way faster.",yes,30,41,縮短：48→30 字（over 1.16）
+S04-8,"You raise your camera again.
+(pause) No, wait. The Doc wants the one in the sky.",no,16,18,
+S05-1,"You wait and wait. The sun sinks west, and a faint daytime moon hangs in the sky.
+Bored, you zoom your camera in on it.",yes,25,28,縮短：33→25 字（over 1.1）
+S05-2,"The moon is covered in round craters, and some of them have a little peak in the middle.",no,18,19,
+S05-3,"Galileo's telescope found these craters too, over 400 years ago.",yes,10,15,縮短：14→10 字（over 1.08）
+S05-4,"For the next 300 years, most scientists said these craters were volcanoes on the moon.",no,15,19,
+S05-5,"One German astronomer even said he saw cows in a crater, grazing on moon grass.
+(pause) That one, nobody bought.",no,20,29,
+S05-6,"Later, a Russian named Morozov spent 25 years in prison, and taught himself 11 languages there.
+Once out, he took up astronomy.",yes,22,33,縮短：32→22 字（over 1.02）
+S05-7,"He studied bomb craters and found that whatever direction a bomb came from, the crater was always round.
+So the moon's round craters were probably made by space rocks crashing in.",yes,31,37,縮短：41→31 字（over 1.05）
+S05-8,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across.",no,26,30,
+S05-9,"But back then, most astronomers thought there was no way Earth could get hit by a rock that big.
+It wasn't until around World War I that people slowly started to believe it could really happen.",no,36,39,
+S05-10,"(pause) You look up from your camera.
+That star up there is even brighter now.",no,15,16,
+S06-1,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it.",no,23,21,字數 23>21，但 12-21 實測音檔 4.68s < 上限 5.85s
+S06-2,"But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.",no,19,22,
+S06-3,Something feels off: why is this shooting star so bright?,yes,10,12,縮短：14→10 字（over 1.08）
+S06-4,"In the end, it's brighter than the sun.",no,8,8,
+S06-5,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up.
+But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.",no,50,46,字數 50>46，但 12-21 實測音檔 11.59s < 上限 12.37s
+S06-6,"Then, in just a few seconds, it streaks across the whole sky.
+You hit the shutter.",no,16,19,
+S06-7,Huh?,no,1,8,
+S06-8,"(pause) It doesn't fly past.
+It hits.",no,7,12,
+S07-1,"Over the horizon, where you can't see, here's what happens.
+Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.",no,47,45,字數 47>45，但 12-21 實測音檔 11.46s < 上限 12.09s
+S07-2,"Then it slams into the rock under the seafloor at 10 miles a second.
+It hits so hard that the rock doesn't just shatter. It flows outward, like water.",no,29,31,
+S07-3,It's like dropping a cannonball into a swimming pool.,no,9,10,
+S07-4,"First, a wall of dirt splashes up all around, higher than airplanes fly.",yes,13,17,動畫同步：濺起 = splashes；沒有指定秒數。文字與 12-21 量過的版本逐字相同，不要改
+S07-5,"Next, in the middle, taller than Mount Everest, a column shoots up.
+In a pool, this takes a few seconds. Here, a full 10 minutes.
+A few minutes later, the column collapses, leaving just a ring of mountains.",yes,38,45,動畫同步：彈起 = shoots up 對 3.2s，垮 = collapses 對 8.6s。文字與 12-21 量過、調過停頓的版本逐字相同，不要改
+S07-7,(pause) That's the little peak in the middle of those craters you just saw on the moon.,no,17,17,
+S07-8,"And it's incredibly hot there.
+When you hammer a nail and then touch the hammer, it's hot.",no,17,19,
+S07-9,"In an instant, this impact turns all the motion of a mountain's worth of rock into heat.
+It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.",no,38,38,
+S07-10,"A shock wave pushes out in every direction at 1,000 miles an hour.
+Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.",no,42,49,
+S07-11,"Some of the rocks even get blasted right off the planet.
+Scientists calculate maybe thousands of them will land on Mars. And one or two will go even farther and hit a moon of Jupiter.",yes,35,36,動畫同步：飛出地球 = off the planet 對 2.32s，火星 = Mars 對 5.6s，撞上 = hit 對 8.92s。文字與 12-21 量過的版本逐字相同，不要改
+S08-1,"For the first time ever, you really want to read the survival guide.
+You run back and pull it from your backpack.",yes,22,23,縮短：27→22 字（over 1.02）
+S08-2,You flip it open. This is the one that wipes out the dinosaurs.,yes,13,16,縮短：21→13 字（over 1.28）
+S08-3,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter.",no,36,33,字數 36>33，但 12-21 實測音檔 8.26s < 上限 9.89s
+S08-4,"To survive, the best place is the other side of the planet.",yes,12,12,縮短：18→12 字（over 1.12）
+S08-5,And your spot? Just a drawing of fire.,yes,8,9,縮短：12→8 字（over 1.28）
+S08-6,"The guide lists what happens next.
+Number one: an earthquake.",no,10,15,
+S08-7,Number two: tiny glass beads rain down.,yes,7,10,縮短：10→7 字（over 1.1）
+S08-8,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire.",no,20,20,
+S08-9,Number four: a huge sonic boom. You'll hear it anywhere on Earth.,yes,12,15,縮短：16→12 字（over 1.04）
+S08-10,"Number five: stay away from the water. Giant waves.
+The sea's usually the best heat shield, so the beach is coolest. But those waves... tough call.",yes,26,31,縮短：41→26 字（over 1.27）
+S08-11,"Get to high ground fast and find a cave. The deeper, the better.",yes,13,16,縮短：18→13 字（over 1.11）
+S08-12,"The scientist who wrote it says survival takes the right continent, the right place, the right elevation, and the right time.",yes,21,25,縮短：30→21 字（over 1.13）
+S09-1,"You think it over for a second.
+(pause) Like I care. Got the photo. Time to go home.",no,18,18,
+S09-2a,"Guide back in the backpack, you're about to dig out the button.",yes,12,14,縮短：18→12 字（over 1.03）
+S09-2b,"But Rocky wants more chips, and shoves its head into your backpack.",yes,12,14,縮短：15→12 字（over 1.04）
+S10-1a,"In Hell Creek, do the math: about 10 minutes after impact,",yes,11,12,縮短：14→11 字（over 1.04）
+S10-1b,the ground starts shaking.,no,4,8,
+S10-2,"Rocky jumps out of its skin and bolts.
+(pause) With your backpack. And your home button.",yes,16,22,縮短：18→16 字（over 1.02）
+S10-3,"Your backpack's caught on its club, swinging. You want it back, but you don't dare get close.",yes,17,20,縮短：24→17 字（over 1.17）
+S10-4,So you chase after it. The ground's still shaking; you stagger all over.,yes,13,15,縮短：20→13 字（over 1.18）
+S10-5,"The Doc taught you: the bigger the animal, the slower it runs.",yes,12,11,"回收 EP1 Lesson one 原句「The bigger the animal, the slower it runs.」；本次改字，請重量；12 字 > 預算 11，但依 12-21 實測語速估 3.45s / 上限 3.93s"
+S10-6,(pause) But you can't even keep up with an Ankylosaurus.,no,10,10,
+S11-1,"About 15 minutes after the impact,
+the sky starts raining tiny glass beads.",no,13,16,
+S11-2,"These beads are rock blasted into the sky, melted, then hardened again way up high.",yes,15,19,縮短：19→15 字（over 1.02）
+c4fa9da,"Falling back, way up high, friction with the air makes each one glow hot.
+They're cool by the time they land. But hundreds of millions glowing at once heat the whole sky like an oven cranked all the way up.
+And the forests catch fire, one patch after another.
+Did every forest on Earth burn at once? Scientists are still arguing.",yes,61,79,縮短：84→61 字（over 1.04）
+S11-3,All the dinosaurs are on the run.,no,7,8,
+S11-4,Even the Triceratops runs. Its horns are no help against fire.,yes,11,15,縮短：18→11 字（over 1.18）
+S11-5,"A Pachycephalosaurus charges blind, head down. Bonk.",yes,7,12,縮短：15→7 字（over 1.38）
+S11-6,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode.",no,19,21,
+S11-7,"A bird is running with you, too. It can't fly high; it lives on the ground.
+With the trees gone, the survivors will be ground birds like this.",yes,28,32,縮短：44→28 字（over 1.16）
+S11-8b,"Big guys run for their lives.
+Little guys burrow in, safe.",yes,11,12,縮短：17→11 字（over 1.26）
+S11-9,"It eats bugs, burrows to dodge the heat, and has fur for the cold to come.",yes,16,18,縮短：28→16 字（over 1.31）
+S11-10,(pause) And this little guy? That's your ancestor.,no,8,12,
+ca5fadb,"You stop and look around. Left, a narrow path to the big cave. Right, a wide road.",yes,17,23,縮短：25→17 字（over 1.06）
+c8c24dd,"The guide says: stay away from the water, and the plains won't save you from the heat above. To live, get to high ground and a cave.",yes,27,28,縮短：36→27 字（over 1.12）
+c48bb30,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.,no,23,26,
+cbf5500,"Then a T. rex bursts out of the smoke, panicking too, darting every which way. (pause) It glances at you, like, ""Which way do I run?""",yes,26,31,縮短：30→26 字（over 1.03）
+c2e8c86,The ground shakes again. That herd of Alamosaurus is stampeding this way.,yes,12,17,縮短：14→12 字（over 1.04）
+c4f8673,"Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.",no,30,29,字數 30>29，但 12-21 實測音檔 6.68s < 上限 7.85s
+c112af3,"Your first up-close Alamosaurus. Whoa, it's huge. Too bad there's no time for a photo this time.",yes,17,20,縮短：22→17 字（over 1.13）
+c734114,"You crouch down, look Rocky in the eye, and tell it, ""This way.""",no,13,13,
+c3dd0ea,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.",no,17,19,
+S12-1,You two finally make it up to the big cave.,no,10,8,字數 10>8，但 12-21 實測音檔 1.72s < 上限 2.49s
+S12-2,"A huge boom rolls in from the southern horizon. Your ears ring, and the air shakes.
+It's the impact's shock wave, a sonic boom. About two and a half hours after impact, it finally reaches Hell Creek.
+(pause) Sound through air travels slowest of all.",yes,45,52,縮短：57→45 字（over 1.15）
+S12-4,You finally get your backpack back. The home button is right inside.,no,12,12,
+c87222e,"Just press it, and you're home in a flash, kicking back with the AC on, eating chips.",no,17,16,字數 17>16，但 12-21 實測音檔 3.87s < 上限 4.45s
+c2370cf,"But Rocky's still shaking at the cave mouth. Behind it, the whole forest burns.",yes,14,18,縮短：20→14 字（over 1.19）
+c773c12,"You look at the button, then Rocky. (pause) Back in the backpack it goes.",yes,14,18,縮短：18→14 字（over 1.05）
+S12-5,Then you lead it in. And you're not alone: Triceratops and duck-billed Edmontosaurus have squeezed in too.,yes,17,21,縮短：24→17 字（over 1.07）
+c18b633,"Wind from outside blows hot as a hair dryer. Rocky curls up, and you sit against it.",yes,17,20,縮短：27→17 字（over 1.16）
+c85f1de,You open your last bag of chips. Half each.,yes,9,10,縮短：13→9 字（over 1.17）
+c003539,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert.",no,24,24,
+c629344,"You two spend the night in the cave. Outside, the glass-bead rain slowly stops. The red sky fades; only far-off forests still glow. Then, total silence. (pause) Except the Triceratops snoring.",yes,31,47,縮短：46→31 字（over 1.2）
+S12-6,"This cave's deep.
+(pause) Deep enough to reach the center of the Earth?",yes,13,15,縮短：15→13 字（over 1.03）
+cd89b40,Rocky nudges your hand with its head.,no,7,8,
+S12-7,You say goodbye to Rocky and press the button.,no,9,9,
+S12-8b,Nothing. (pause) So you give it a smack.,no,8,12,
+S12-9,"This time, you finally bring your backpack home.",yes,8,10,縮短：10→8 字（over 1.02）
+S13-1,"Here's what Earth is like after you leave.
+First comes the heat.",no,12,13,
+S13-2,"In under an hour, waves taller than high-rises hit the Gulf of Mexico coast, surging into today's Mexico and the southern United States.",yes,23,27,固定用語 the Gulf of Mexico（原稿 Gulf Coast）；本次改字，請重量；估 6.59s / 上限 7.37s
+S13-3,"Far inland, the quake pushes rivers upstream, a wall of water over two stories tall, charging the wrong way.",yes,19,23,縮短：24→19 字（over 1.14）
+S13-4,"Worse, the impact site happens to sit on lots of sulfur. And lots of oil.",yes,15,18,縮短：22→15 字（over 1.11）
+S13-5,"Sulfur blasts skyward, turns into sulfuric acid, and falls as acid rain for years.",yes,14,20,縮短：23→14 字（over 1.3）
+S13-6,"The oil burns into thick black smoke that rises above the clouds, where rain can't wash it out. It's like painting the Earth black.
+Add the forest-fire smoke, and most sunlight is blocked. For years.",yes,35,47,縮短：50→35 字（over 1.02）
+S13-7,"Then, the cold.
+Earth goes dark, and about 50 degrees Fahrenheit colder.",yes,12,18,「averaging … colder」改成口語；數字念得慢，只加 1 字；本次改字，請重量；估 4.6s / 上限 4.93s
+S13-8,"Even tropical islands get a tenth of normal sunlight.
+With the cold, little water evaporates. Rain drops 80 percent, and most places turn to desert.",yes,25,34,縮短：30→25 字（over 1.07）
+S13-9,"So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.",no,25,26,
+S13-10,"Better yet, stay near a river: turtles, crocodiles, fish, clams, and snails. That'll last you longer.",yes,16,22,縮短：21→16 字（over 1.11）
+S13-11,"In the end, about three-quarters of all life on Earth disappears.
+On land, every mammal bigger than a raccoon dies out.
+All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants.",no,39,46,
+S13-12,"This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.",no,24,26,
+S13-13,"And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.",no,25,19,字數 25>19，但 12-21 實測音檔 4.51s < 上限 5.25s
+S13-14,"Oh, and remember that Nanotyrannus and the Triceratops?",no,8,11,
+S13-15a,"A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs.""",no,43,50,
+S13-16,"(pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.
+Eat the wrong one, and there might not be a you.",no,33,36,
+S14-1,"So how did scientists figure this out 66 million years later?
+In 1980, a father-and-son team found a thin, worldwide layer of dirt packed with iridium, which is rare on Earth. They said, ""An asteroid brought this.""",yes,37,49,縮短：51→37 字（over 1.07）
+S14-2,But where was the crater?,no,5,8,
+S14-3,"Turns out, back in 1978, an oil crew in Mexico had already found it.",yes,14,19,縮短：18→14 字（over 1.08）
+S14-4,"It's about 110 miles wide, half under land, half under the sea,
+buried under over half a mile of rock, so standing on it, you'd never know.
+The only sign: a ring of natural wells along its edge.",yes,38,43,縮短：49→38 字（over 1.05）
+S14-5,"Not until 1991 was everyone sure: this was the one.
+In 2016, scientists drilled at sea, down into that ring of mountains, and brought up the rock.",yes,27,36,縮短：36→27 字（over 1.08）
+S14-6,"Testing the rock the impact left behind, they found the asteroid was a dark kind called a ""carbonaceous asteroid,"" originally from beyond Jupiter.",yes,23,31,縮短：31→23 字（over 1.09）
+S14-7,"(pause) But the story's not over yet.
+Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.",no,33,36,
+S15-1,"Once you're back, you hand the photo to the Doc, and he's absolutely thrilled.",no,14,14,
+S15-2,"And of course, you dig out your student ID.",no,9,9,
+S15-3,"As for money, the Doc says this wasn't a job. It was the price of borrowing the time machine. So, no money.",yes,22,22,「交換條件」用 the price of borrowing，不用 rent（rent 暗示付錢，和「沒有錢」衝突）；本次改字，請重量；估 5.17s / 上限 6.01s
+S15-4,He gives you a book: Journey to the Center of the Earth.,yes,12,12,縮短：16→12 字（over 1.06）
+S16-1,"Next time: Earth gets so cold, whole continents are covered in ice. How do you survive one Ice Age winter?",yes,20,24,縮短：25→20 字（over 1.11）
+c1bb824,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer.",no,25,26,

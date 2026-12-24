@@ -1,0 +1,64 @@
+{
+ "022-01": {
+  "pieces": [
+   "So the Doc draws a long timeline on the chalkboard.",
+   "The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived.",
+   "After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end."
+  ],
+  "confirmed": true,
+  "cells": [
+   "EP1R-04-04f",
+   "cffdb77",
+   "c884cfa"
+  ],
+  "note": "confirmed by coordinator 2026-12-15: each piece ends at a complete clause"
+ },
+ "023-01": {
+  "pieces": [
+   "Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.",
+   "But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast."
+  ],
+  "confirmed": true,
+  "cells": [
+   "EP1R-04-N05",
+   "c47d2a5"
+  ],
+  "note": "confirmed 2026-12-21: pieces = studio dub narration_en.json per cell"
+ },
+ "095-01": {
+  "pieces": [
+   "Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier.",
+   "But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load."
+  ],
+  "confirmed": true,
+  "cells": [
+   "EP1R-12-06d",
+   "c7ef3d7"
+  ],
+  "note": "confirmed by coordinator 2026-12-15: each piece ends at a complete clause"
+ },
+ "101-02": {
+  "pieces": [
+   "Back in the 1970s, a British zoologist named Alexander,",
+   "noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes."
+  ],
+  "confirmed": true,
+  "cells": [
+   "EP1R-12-18d",
+   "ce76e78"
+  ],
+  "note": "confirmed 2026-12-21: pieces = studio dub narration_en.json per cell"
+ },
+ "111-01": {
+  "pieces": [
+   "You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)",
+   "So you head into the woods. Well, at least the woods look a little less like a restaurant."
+  ],
+  "confirmed": true,
+  "cells": [
+   "EP1R-13-02b",
+   "c0a31e6"
+  ],
+  "note": "confirmed 2026-12-21: pieces = studio dub narration_en.json per cell"
+ }
+}

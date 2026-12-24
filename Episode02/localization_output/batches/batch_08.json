@@ -1,0 +1,192 @@
+{
+  "batch_id": "batch_08",
+  "episode": "Episode02",
+  "scene": "S07",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/055.png",
+    "images/056.png",
+    "images/057.png",
+    "images/058.png",
+    "images/059.png",
+    "images/060.png",
+    "images/061.png",
+    "images/062.png",
+    "images/063.png",
+    "images/064.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "053-01",
+      "source_zh": "欸。"
+    },
+    {
+      "line_id": "054-01",
+      "source_zh": "（停）它沒有飛過去。"
+    },
+    {
+      "line_id": "054-02",
+      "source_zh": "它撞上了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "055",
+      "line_id": "055-01",
+      "image_path": "images/055.png",
+      "speaker": "旁白",
+      "source_zh": "在你看不到的地平線那一邊，發生了這些事。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "055",
+      "line_id": "055-02",
+      "image_path": "images/055.png",
+      "speaker": "旁白",
+      "source_zh": "小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "056",
+      "line_id": "056-01",
+      "image_path": "images/056.png",
+      "speaker": "旁白",
+      "source_zh": "接著，它用一秒鐘十六公里的速度，撞進了海底的岩石。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "056",
+      "line_id": "056-02",
+      "image_path": "images/056.png",
+      "speaker": "旁白",
+      "source_zh": "撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "057",
+      "line_id": "057-01",
+      "image_path": "images/057.png",
+      "speaker": "旁白",
+      "source_zh": "就像把一顆砲彈，丟進游泳池。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "058",
+      "line_id": "058-01",
+      "image_path": "images/058.png",
+      "speaker": "旁白",
+      "source_zh": "先是往四面八方，濺起一圈土牆，比飛機飛得還要高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "059",
+      "line_id": "059-01",
+      "image_path": "images/059.png",
+      "speaker": "旁白",
+      "source_zh": "接著，中間又彈起一根柱子，比聖母峰還高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "059",
+      "line_id": "059-02",
+      "image_path": "images/059.png",
+      "speaker": "旁白",
+      "source_zh": "游泳池裡，這只要幾秒鐘；在這裡，要整整十分鐘。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "059",
+      "line_id": "059-03",
+      "image_path": "images/059.png",
+      "speaker": "旁白",
+      "source_zh": "幾分鐘後，柱子垮了下來，只剩下一圈環狀的山。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "060",
+      "line_id": "060-01",
+      "image_path": "images/060.png",
+      "speaker": "旁白",
+      "source_zh": "（停）就是你剛剛在月亮的坑中間，看到的那座小山。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "061",
+      "line_id": "061-01",
+      "image_path": "images/061.png",
+      "speaker": "旁白",
+      "source_zh": "而且，那裡燙得不得了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "061",
+      "line_id": "061-02",
+      "image_path": "images/061.png",
+      "speaker": "旁白",
+      "source_zh": "你用槌子敲釘子，敲完摸一下槌子，會是熱的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "062",
+      "line_id": "062-01",
+      "image_path": "images/062.png",
+      "speaker": "旁白",
+      "source_zh": "這一撞，等於把一座山那麼重的石頭的速度，一瞬間，全部變成熱。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "062",
+      "line_id": "062-02",
+      "image_path": "images/062.png",
+      "speaker": "旁白",
+      "source_zh": "那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "063",
+      "line_id": "063-01",
+      "image_path": "images/063.png",
+      "speaker": "旁白",
+      "source_zh": "一道衝擊波，用一小時一千六百公里的速度，往四面八方推出去。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "063",
+      "line_id": "063-02",
+      "image_path": "images/063.png",
+      "speaker": "旁白",
+      "source_zh": "科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "064",
+      "line_id": "064-01",
+      "image_path": "images/064.png",
+      "speaker": "旁白",
+      "source_zh": "有些石頭，甚至被炸得飛出了地球。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "064",
+      "line_id": "064-02",
+      "image_path": "images/064.png",
+      "speaker": "旁白",
+      "source_zh": "科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "065-01",
+      "source_zh": "這是你這輩子，第一次那麼想看生存指南。"
+    },
+    {
+      "line_id": "065-02",
+      "source_zh": "於是你跑回去，從背包裡把它翻出來。"
+    },
+    {
+      "line_id": "066-01",
+      "source_zh": "翻開一看，你才知道，這一顆，就是讓恐龍滅絕的那一顆。"
+    }
+  ]
+}

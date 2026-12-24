@@ -1,0 +1,101 @@
+{
+  "batch_id": "batch_22",
+  "episode": "Episode01",
+  "scene": "EP1R-17",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/165.png",
+    "images/166.png",
+    "images/167.png",
+    "images/168.png",
+    "images/169.png",
+    "images/170.png",
+    "images/171.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "162-01",
+      "source_zh": "你早就不記得那顆石頭了，（停）但是石頭，還記得你喔。"
+    },
+    {
+      "line_id": "163-01",
+      "source_zh": "這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。"
+    },
+    {
+      "line_id": "164-01",
+      "source_zh": "牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "165",
+      "line_id": "165-01",
+      "image_path": "images/165.png",
+      "speaker": "旁白",
+      "source_zh": "你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "166",
+      "line_id": "166-01",
+      "image_path": "images/166.png",
+      "speaker": "旁白",
+      "source_zh": "牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "167",
+      "line_id": "167-01",
+      "image_path": "images/167.png",
+      "speaker": "旁白",
+      "source_zh": "好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "168",
+      "line_id": "168-01",
+      "image_path": "images/168.png",
+      "speaker": "旁白",
+      "source_zh": "這時候，你想起博士修東西的那一招，往膠帶上用力拍了一下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "169",
+      "line_id": "169-01",
+      "image_path": "images/169.png",
+      "speaker": "旁白",
+      "source_zh": "按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "170",
+      "line_id": "170-01",
+      "image_path": "images/170.png",
+      "speaker": "旁白",
+      "source_zh": "然後，隧道關了起來。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "171",
+      "line_id": "171-01",
+      "image_path": "images/171.png",
+      "speaker": "旁白",
+      "source_zh": "可是你的背包，還留在地上，裡面有你的錢包，還有學生證。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "172-01",
+      "source_zh": "你終於回來了，全身是泥巴，躺在實驗室的地上。"
+    },
+    {
+      "line_id": "172-02",
+      "source_zh": "你把牙齒跟照片交給博士，博士開心得不得了。"
+    },
+    {
+      "line_id": "173-01",
+      "source_zh": "接著，博士把相機翻過來看。"
+    }
+  ]
+}

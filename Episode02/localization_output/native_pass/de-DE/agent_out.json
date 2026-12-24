@@ -1,0 +1,6 @@
+[
+{"cue_id":"022-02.2","severity":"should","problem":"'Tage, in denen diese Dinosaurier leben' is stiff and lacks 'noch'; a plain genitive phrase reads naturally","current":"Die letzten Tage, in denen\ndiese berühmten großen Dinosaurier leben.","suggested":"Und die letzten Tage\nder berühmten großen Dinosaurier."},
+{"cue_id":"025-01.2","severity":"should","problem":"'die zweite Tüte Chips seines ganzen Lebens' is unidiomatic; German says 'in seinem ganzen Leben'","current":"Schließlich ist das die zweite Tüte Chips\nseines ganzen Lebens.","suggested":"Schließlich ist das die zweite Tüte Chips\nin seinem ganzen Leben."},
+{"cue_id":"067-01.1","severity":"should","problem":"'Im Handbuch ist eine Zeichnung' is stiff; natural phrasing is 'gibt es'","current":"Im Handbuch ist eine Zeichnung:\nSchlüge er heute an derselben Stelle ein,","suggested":"Im Handbuch gibt es eine Zeichnung:\nSchlüge er heute an derselben Stelle ein,"},
+{"cue_id":"106-01.2","severity":"should","problem":"Source joke is 'should have just told him' (you said 'Hier lang'); 'gefragt' shifts the meaning","current":"dann läuft er dir endlich hinterher.\nHättest du ihn bloß gleich gefragt.","suggested":"dann läuft er dir endlich hinterher.\nHättest du's ihm bloß gleich gesagt."}
+]

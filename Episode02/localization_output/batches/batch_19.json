@@ -1,0 +1,74 @@
+{
+  "batch_id": "batch_19",
+  "episode": "Episode02",
+  "scene": "S15",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/146.png",
+    "images/147.png",
+    "images/148.png",
+    "images/149.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "144-01",
+      "source_zh": "再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。"
+    },
+    {
+      "line_id": "145-01",
+      "source_zh": "（停）不過，故事還沒完。"
+    },
+    {
+      "line_id": "145-02",
+      "source_zh": "差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "146",
+      "line_id": "146-01",
+      "image_path": "images/146.png",
+      "speaker": "旁白",
+      "source_zh": "回來以後，你把照片交給博士，博士開心得不得了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "147",
+      "line_id": "147-01",
+      "image_path": "images/147.png",
+      "speaker": "旁白",
+      "source_zh": "當然，你也翻出了你的學生證。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "148",
+      "line_id": "148-01",
+      "image_path": "images/148.png",
+      "speaker": "旁白",
+      "source_zh": "至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "149",
+      "line_id": "149-01",
+      "image_path": "images/149.png",
+      "speaker": "旁白",
+      "source_zh": "不過，他送你一本書，叫《地心冒險》。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "150-01",
+      "source_zh": "下一集。地球變冷了，冷到整片大陸都是冰。"
+    },
+    {
+      "line_id": "150-02",
+      "source_zh": "你要怎麼在冰河時期，活過一個冬天呢？"
+    },
+    {
+      "line_id": "151-01",
+      "source_zh": "欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。"
+    }
+  ]
+}

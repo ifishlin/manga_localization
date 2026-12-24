@@ -1,0 +1,1115 @@
+{
+ "locale": "de-DE",
+ "translator": "claude-subagent-de-DE-p2",
+ "terms": [
+  {
+   "zh": "博士",
+   "en": "the Doc",
+   "target": "der Doc"
+  },
+  {
+   "zh": "小行星",
+   "en": "asteroid",
+   "target": "Asteroid"
+  },
+  {
+   "zh": "生存指南",
+   "en": "survival guide",
+   "target": "Überlebenshandbuch"
+  },
+  {
+   "zh": "背包",
+   "en": "backpack",
+   "target": "Rucksack"
+  },
+  {
+   "zh": "小玻璃珠",
+   "en": "tiny glass beads",
+   "target": "Glasperlen"
+  },
+  {
+   "zh": "流星",
+   "en": "shooting star",
+   "target": "Sternschnuppe"
+  },
+  {
+   "zh": "坑",
+   "en": "crater",
+   "target": "Krater"
+  },
+  {
+   "zh": "坑中間的小山",
+   "en": "a little peak in the middle",
+   "target": "kleiner Berg in der Mitte"
+  },
+  {
+   "zh": "環狀的山",
+   "en": "a ring of mountains",
+   "target": "Ring aus Bergen"
+  },
+  {
+   "zh": "聖母峰",
+   "en": "Mount Everest",
+   "target": "Mount Everest"
+  },
+  {
+   "zh": "伽利略",
+   "en": "Galileo",
+   "target": "Galilei"
+  },
+  {
+   "zh": "莫洛佐夫",
+   "en": "Morozov",
+   "target": "Morosow"
+  },
+  {
+   "zh": "科學家",
+   "en": "scientists",
+   "target": "Forscher"
+  },
+  {
+   "zh": "衝擊波",
+   "en": "shock wave",
+   "target": "Druckwelle"
+  },
+  {
+   "zh": "氫彈",
+   "en": "hydrogen bomb",
+   "target": "Wasserstoffbombe"
+  },
+  {
+   "zh": "音爆",
+   "en": "sonic boom",
+   "target": "Überschallknall"
+  },
+  {
+   "zh": "烤得像一台開到最強火的烤箱",
+   "en": "like an oven cranked all the way up",
+   "target": "heizen den (ganzen) Himmel auf wie einen Backofen auf höchster Stufe"
+  },
+  {
+   "zh": "不要待在水邊",
+   "en": "stay away from the water",
+   "target": "Halte dich vom Wasser fern."
+  },
+  {
+   "zh": "大浪",
+   "en": "giant waves",
+   "target": "große Wellen"
+  },
+  {
+   "zh": "第一～第五",
+   "en": "Number one … Number five",
+   "target": "Erstens … Fünftens"
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "037-01",
+   "full_translation": "Du wartest und wartest. Die Sonne sinkt langsam nach Westen, und am Himmel hängt ein blasser Mond, obwohl es noch Tag ist.",
+   "notes": "白天的月亮 → 'ein blasser Mond, obwohl es noch Tag ist' (Tagmond ist kein geläufiges Wort)."
+  },
+  {
+   "line_id": "037-02",
+   "full_translation": "Weil du nichts zu tun hast, zoomst du mit der Kamera auf den Mond.",
+   "notes": ""
+  },
+  {
+   "line_id": "038-01",
+   "full_translation": "Der Mond ist voller runder Krater, und in manchen steht in der Mitte sogar ein kleiner Berg.",
+   "notes": "坑中間的小山 → 'ein kleiner Berg in der Mitte'; 060-01 greift dieselbe Formulierung auf."
+  },
+  {
+   "line_id": "039-01",
+   "full_translation": "Schon vor über 400 Jahren hat Galilei diese Krater durch sein Fernrohr gesehen.",
+   "notes": "伽利略 → 'Galilei' (im Deutschen übliche Namensform)."
+  },
+  {
+   "line_id": "040-01",
+   "full_translation": "In den 300 Jahren danach sagten die meisten Forscher: Diese Krater sind Vulkankrater auf dem Mond.",
+   "notes": "科學家 → 'Forscher' wie in Episode01."
+  },
+  {
+   "line_id": "041-01",
+   "full_translation": "Ein deutscher Astronom behauptete sogar, er habe in einem Krater Kühe gesehen, die Mondgras fraßen.",
+   "notes": "Astronom bleibt wie im Original unbenannt. 'angeblich' im Cue trägt 說 (Behauptung)."
+  },
+  {
+   "line_id": "041-02",
+   "full_translation": "Das immerhin glaubte ihm keiner.",
+   "notes": "倒是 → 'immerhin': trockene Pointe (wenigstens das hat niemand geglaubt)."
+  },
+  {
+   "line_id": "042-01",
+   "full_translation": "Später gab es einen Russen namens Morosow. Er saß 25 Jahre im Gefängnis und brachte sich dort selbst elf Sprachen bei.",
+   "notes": "莫洛佐夫 → deutsche Transkription 'Morosow'. elf ausgeschrieben (1–12 in Worten)."
+  },
+  {
+   "line_id": "042-02",
+   "full_translation": "Nach seiner Freilassung fing er an, sich mit Astronomie zu beschäftigen.",
+   "notes": ""
+  },
+  {
+   "line_id": "043-01",
+   "full_translation": "Er sah sich Bombenkrater an und stellte fest: Egal, aus welcher Richtung die Bombe kam, der Krater war immer rund.",
+   "notes": ""
+  },
+  {
+   "line_id": "043-02",
+   "full_translation": "Also stammen die runden Krater auf dem Mond wahrscheinlich von Steinen, die aus dem All eingeschlagen sind.",
+   "notes": "天上的石頭 (normale Steine, nicht Rocky) → 'Steine aus dem All'."
+  },
+  {
+   "line_id": "044-01",
+   "full_translation": "Ungefähr zur selben Zeit schrieb ein Dekan der Harvard-Universität: Ein einziger Stein von 16 Kilometern würde reichen, um alles Leben auf der Erde auszulöschen.",
+   "notes": "Metrisch wie im Original (16 km); Dekan unbenannt."
+  },
+  {
+   "line_id": "045-01",
+   "full_translation": "Doch damals waren die meisten Astronomen fest überzeugt, dass ein so großer Stein die Erde unmöglich treffen kann.",
+   "notes": ""
+  },
+  {
+   "line_id": "045-02",
+   "full_translation": "Erst um die Zeit des Ersten Weltkriegs glaubte man langsam, dass das wirklich passieren kann.",
+   "notes": ""
+  },
+  {
+   "line_id": "046-01",
+   "full_translation": "Du blickst von der Kamera auf.",
+   "notes": "（停） am Zeilenanfang: nur Timing."
+  },
+  {
+   "line_id": "046-02",
+   "full_translation": "Der Stern da oben leuchtet noch heller.",
+   "notes": ""
+  },
+  {
+   "line_id": "047-01",
+   "full_translation": "Vor drei Tagen sah dieser Stern noch aus wie alle anderen. Als du um dein Leben gerannt bist, hast du ihn gar nicht bemerkt.",
+   "notes": "Rückgriff auf Episode01 (Flucht vor dem T. rex)."
+  },
+  {
+   "line_id": "048-01",
+   "full_translation": "Aber jetzt wird er immer heller. Heller als alle Sterne, heller als die Planeten, sogar heller als der Mond.",
+   "notes": "Die dreifache Steigerung 'heller als … heller als …' ist rhetorisch gewollt (Original 比…比…比…還亮); 還 → 'sogar'."
+  },
+  {
+   "line_id": "049-01",
+   "full_translation": "Langsam wird dir mulmig: Warum ist diese Sternschnuppe so hell?",
+   "notes": "流星 → 'Sternschnuppe', derselbe Begriff wie in 018 (part_01)."
+  },
+  {
+   "line_id": "050-01",
+   "full_translation": "Am Ende ist sie sogar heller als die Sonne.",
+   "notes": "'sie' bezieht sich auf die Sternschnuppe aus 049; auch 051–054 bleiben bei 'sie'."
+  },
+  {
+   "line_id": "051-01",
+   "full_translation": "Eine normale Sternschnuppe ist nur so groß wie ein Kieselstein. Hoch oben am Himmel bremst die Luft sie ab, und sie verglüht.",
+   "notes": ""
+  },
+  {
+   "line_id": "051-02",
+   "full_translation": "Aber diese hier schafft 20 Kilometer pro Sekunde. Für sie ist Luft wie Wasser, die hält sie überhaupt nicht auf.",
+   "notes": "Metrisch wie im Original (20 km/s), nicht die Meilen des Dubs."
+  },
+  {
+   "line_id": "052-01",
+   "full_translation": "Dann zieht sie in wenigen Sekunden über den ganzen Himmel.",
+   "notes": ""
+  },
+  {
+   "line_id": "052-02",
+   "full_translation": "Du drückst auf den Auslöser.",
+   "notes": "Wird in 077-02/146 als 'das Foto' aufgegriffen."
+  },
+  {
+   "line_id": "053-01",
+   "full_translation": "Hä?",
+   "notes": "欸 = verwirrter Laut."
+  },
+  {
+   "line_id": "054-01",
+   "full_translation": "Sie fliegt nicht vorbei.",
+   "notes": ""
+  },
+  {
+   "line_id": "054-02",
+   "full_translation": "Sie schlägt ein.",
+   "notes": ""
+  },
+  {
+   "line_id": "055-01",
+   "full_translation": "Hinter dem Horizont, wo du nichts sehen kannst, passiert Folgendes:",
+   "notes": ""
+  },
+  {
+   "line_id": "055-02",
+   "full_translation": "Noch bevor der Asteroid den Boden berührt, presst er die Luft vor sich so stark zusammen, dass sie Tausende Grad heiß wird und riesige Mengen Meerwasser unter ihm schlagartig in Wasserdampf verwandelt.",
+   "notes": "幾千度 ohne Einheit wie im Original."
+  },
+  {
+   "line_id": "056-01",
+   "full_translation": "Dann rast er mit 16 Kilometern pro Sekunde in das Gestein unter dem Meeresboden.",
+   "notes": ""
+  },
+  {
+   "line_id": "056-02",
+   "full_translation": "Der Einschlag ist so heftig, dass das Gestein nicht nur zerbricht, sondern wie Wasser auseinanderfließt.",
+   "notes": ""
+  },
+  {
+   "line_id": "057-01",
+   "full_translation": "Als würfe man eine Kanonenkugel in einen Pool.",
+   "notes": "游泳池 → 'Pool' (kurz; in 059-02 wieder 'Pool')."
+  },
+  {
+   "line_id": "058-01",
+   "full_translation": "Zuerst spritzt ringsum eine Wand aus Erde hoch, höher, als Flugzeuge fliegen.",
+   "notes": ""
+  },
+  {
+   "line_id": "059-01",
+   "full_translation": "Dann schießt in der Mitte eine Säule hoch, höher als der Mount Everest.",
+   "notes": "聖母峰 → 'Mount Everest' (wie 016-02)."
+  },
+  {
+   "line_id": "059-02",
+   "full_translation": "Im Pool dauert das ein paar Sekunden, hier ganze zehn Minuten.",
+   "notes": ""
+  },
+  {
+   "line_id": "059-03",
+   "full_translation": "Ein paar Minuten später stürzt die Säule in sich zusammen, und übrig bleibt nur ein Ring aus Bergen.",
+   "notes": "一圈環狀的山 → 'ein Ring aus Bergen'; 143-02 (part_04) soll 'diesen Ring aus Bergen' verwenden."
+  },
+  {
+   "line_id": "060-01",
+   "full_translation": "Das ist genau der kleine Berg in der Mitte der Krater, den du vorhin auf dem Mond gesehen hast.",
+   "notes": "Gleiche Formulierung 'kleiner Berg in der Mitte' wie 038-01. Logik des Originals (Ring, dann Zentralberg) unverändert übernommen."
+  },
+  {
+   "line_id": "061-01",
+   "full_translation": "Und dort ist es unglaublich heiß.",
+   "notes": ""
+  },
+  {
+   "line_id": "061-02",
+   "full_translation": "Wenn du mit einem Hammer einen Nagel einschlägst und danach den Hammer anfasst, ist er heiß.",
+   "notes": ""
+  },
+  {
+   "line_id": "062-01",
+   "full_translation": "Dieser Einschlag verwandelt den ganzen Schwung einer Gesteinsmasse, so schwer wie ein Berg, in einem Augenblick vollständig in Hitze.",
+   "notes": "速度 → 'Schwung' (anschaulicher als 'Geschwindigkeit'); 一瞬間 → 'auf einen Schlag' im Cue."
+  },
+  {
+   "line_id": "062-02",
+   "full_translation": "Dort wird es heißer als auf der Oberfläche der Sonne, und sogar die Luft brennt und wird zu einem riesigen Feuerball, der nach außen rast.",
+   "notes": ""
+  },
+  {
+   "line_id": "063-01",
+   "full_translation": "Eine Druckwelle breitet sich mit 1600 Kilometern pro Stunde in alle Richtungen aus.",
+   "notes": "衝擊波 → 'Druckwelle'. 1600 ohne Tausenderpunkt (erst ab fünf Stellen). 108-02 (part_03) sollte ebenfalls 'Druckwelle' nehmen."
+  },
+  {
+   "line_id": "063-02",
+   "full_translation": "Forscher sagen, auf der Erde kommt da höchstens eine Wasserstoffbombe heran. Aber dieser Einschlag ist zig Millionen Mal stärker als eine Wasserstoffbombe.",
+   "notes": "好幾千萬倍 → 'zig Millionen Mal' (= mehrere zehn Millionen)."
+  },
+  {
+   "line_id": "064-01",
+   "full_translation": "Manche Brocken werden sogar von der Erde weg ins All geschleudert.",
+   "notes": "石頭 hier normales Gestein → 'Brocken'."
+  },
+  {
+   "line_id": "064-02",
+   "full_translation": "Forscher haben berechnet, dass am Ende wohl Tausende davon auf dem Mars gelandet sind. Und ein, zwei flogen noch weiter und schlugen auf einem Jupitermond ein.",
+   "notes": ""
+  },
+  {
+   "line_id": "065-01",
+   "full_translation": "Zum ersten Mal in deinem Leben willst du unbedingt ins Überlebenshandbuch schauen.",
+   "notes": ""
+  },
+  {
+   "line_id": "065-02",
+   "full_translation": "Also rennst du zurück und kramst es aus deinem Rucksack.",
+   "notes": "Original: aus dem 背包 (in 019 hieß es 袋子); wie geschrieben übersetzt."
+  },
+  {
+   "line_id": "066-01",
+   "full_translation": "Du schlägst es auf, und erst jetzt wird dir klar: Das hier ist genau der Asteroid, der die Dinosaurier aussterben lässt.",
+   "notes": ""
+  },
+  {
+   "line_id": "067-01",
+   "full_translation": "Im Handbuch ist eine Zeichnung: Schlüge er heute an derselben Stelle ein, kämen die Menschen in Texas durch die Explosion ums Leben, in New York würden die Leute taub, und selbst in Argentinien würden die Fensterscheiben zerspringen.",
+   "notes": "Konjunktiv (hypothetisch: heute)."
+  },
+  {
+   "line_id": "068-01",
+   "full_translation": "Willst du überleben, bist du am besten auf der anderen Seite der Erde.",
+   "notes": ""
+  },
+  {
+   "line_id": "069-01",
+   "full_translation": "Und genau da, wo du gerade bist, ist ein Feuer eingezeichnet.",
+   "notes": "Trockene Pointe."
+  },
+  {
+   "line_id": "070-01",
+   "full_translation": "Im Handbuch steht, was als Nächstes passiert.",
+   "notes": "第一～第五 → 'Erstens' bis 'Fünftens'."
+  },
+  {
+   "line_id": "070-02",
+   "full_translation": "Erstens: ein Erdbeben.",
+   "notes": ""
+  },
+  {
+   "line_id": "071-01",
+   "full_translation": "Zweitens: Vom Himmel fallen kleine Glasperlen.",
+   "notes": "小玻璃珠 → 'kleine Glasperlen' (Begriff Glasperlen wie in 003, 087, 088, 117)."
+  },
+  {
+   "line_id": "072-01",
+   "full_translation": "Drittens: Sie heizen den ganzen Himmel auf wie einen Backofen auf höchster Stufe, und die Wälder fangen Feuer.",
+   "notes": "Wortgleich mit 089-02.3 (part_03): „heizen den ganzen Himmel auf wie einen Backofen auf höchster Stufe“."
+  },
+  {
+   "line_id": "073-01",
+   "full_translation": "Viertens: ein gewaltiger Überschallknall. Du hörst ihn überall auf der Erde, egal wo du bist.",
+   "notes": "音爆 → 'Überschallknall' (auch für 108-02)."
+  },
+  {
+   "line_id": "074-01",
+   "full_translation": "Fünftens: Halte dich vom Wasser fern, es kommen große Wellen.",
+   "notes": "Wortgleich mit 099-01.1 (part_03): „Halte dich vom Wasser fern.“"
+  },
+  {
+   "line_id": "074-02",
+   "full_translation": "Eigentlich schützt das Meer am besten vor Hitze, und am Strand ist es am kühlsten. Aber da sind ja die Wellen. Eine echte Zwickmühle.",
+   "notes": "很兩難 → 'Zwickmühle'. 隔熱墊 (Isoliermatte) frei als 'schützt am besten vor Hitze'."
+  },
+  {
+   "line_id": "075-01",
+   "full_translation": "Wer überleben will, muss rasch nach oben und sich eine Höhle suchen. Je tiefer, desto besser.",
+   "notes": "高的地方＋山洞 → „nach oben … Höhle“, wie 099-01.3 (part_03): „Wer überleben will, muss nach oben, ab in eine Höhle.“"
+  },
+  {
+   "line_id": "076-01",
+   "full_translation": "Der Forscher, der dieses Handbuch geschrieben hat, sagt: Um zu überleben, musst du auf dem richtigen Kontinent sein, am richtigen Ort, in der richtigen Höhe und zur richtigen Zeit.",
+   "notes": "Die vierfache Wiederholung 'richtig' ist rhetorisch gewollt."
+  }
+ ],
+ "cues": [
+  {
+   "cue_id": "037-01.1",
+   "source_line_ids": [
+    "037-01"
+   ],
+   "text": "Du wartest und wartest.\nDie Sonne sinkt langsam nach Westen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "037-01.2",
+   "source_line_ids": [
+    "037-01"
+   ],
+   "text": "Am Himmel hängt ein blasser Mond,\nobwohl es noch Tag ist.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "037-02.1",
+   "source_line_ids": [
+    "037-02"
+   ],
+   "text": "Weil du nichts zu tun hast,\nzoomst du mit der Kamera auf den Mond.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "038-01.1",
+   "source_line_ids": [
+    "038-01"
+   ],
+   "text": "Der Mond ist voller runder Krater.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "038-01.2",
+   "source_line_ids": [
+    "038-01"
+   ],
+   "text": "In manchen steht in der Mitte\nsogar ein kleiner Berg.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "039-01.1",
+   "source_line_ids": [
+    "039-01"
+   ],
+   "text": "Schon vor über 400 Jahren sah Galilei\ndiese Krater durch sein Fernrohr.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "040-01.1",
+   "source_line_ids": [
+    "040-01"
+   ],
+   "text": "In den 300 Jahren danach hielten\ndie meisten Forscher sie für Vulkankrater.",
+   "condensation": "'auf dem Mond' weggelassen (aus dem Kontext klar)."
+  },
+  {
+   "cue_id": "041-01.1",
+   "source_line_ids": [
+    "041-01"
+   ],
+   "text": "Ein deutscher Astronom sah angeblich sogar\nKühe, die in einem Krater Mondgras fraßen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "041-02.1",
+   "source_line_ids": [
+    "041-02"
+   ],
+   "text": "Das immerhin glaubte ihm keiner.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "042-01.1",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "Später gab es einen Russen namens Morosow.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "042-01.2",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "Er saß 25 Jahre im Gefängnis\nund brachte sich dort elf Sprachen bei.",
+   "condensation": "'selbst' weggelassen (steckt in 'brachte sich bei')."
+  },
+  {
+   "cue_id": "042-02.1",
+   "source_line_ids": [
+    "042-02"
+   ],
+   "text": "Nach der Haft fing er mit Astronomie an.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "043-01.1",
+   "source_line_ids": [
+    "043-01"
+   ],
+   "text": "Er sah sich Bombenkrater an\nund stellte fest:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "043-01.2",
+   "source_line_ids": [
+    "043-01"
+   ],
+   "text": "Egal, aus welcher Richtung die Bombe kam,\nder Krater war immer rund.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "043-02.1",
+   "source_line_ids": [
+    "043-02"
+   ],
+   "text": "Also stammen die runden Mondkrater wohl\nvon Steinen, die aus dem All einschlugen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "044-01.1",
+   "source_line_ids": [
+    "044-01"
+   ],
+   "text": "Etwa zur selben Zeit schrieb\nein Dekan der Harvard-Universität:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "044-01.2",
+   "source_line_ids": [
+    "044-01"
+   ],
+   "text": "Ein Stein von 16 Kilometern würde reichen,\num alles Leben auf der Erde auszulöschen.",
+   "condensation": "'einziger' weggelassen; 'würde reichen' trägt 只要."
+  },
+  {
+   "cue_id": "045-01.1",
+   "source_line_ids": [
+    "045-01"
+   ],
+   "text": "Doch damals waren die meisten Astronomen\nfest überzeugt:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "045-01.2",
+   "source_line_ids": [
+    "045-01"
+   ],
+   "text": "Ein so großer Stein kann die Erde\nunmöglich treffen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "045-02.1",
+   "source_line_ids": [
+    "045-02"
+   ],
+   "text": "Erst um den Ersten Weltkrieg glaubte man\nlangsam, dass das wirklich passieren kann.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "046-01.1",
+   "source_line_ids": [
+    "046-01"
+   ],
+   "text": "Du blickst von der Kamera auf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "046-02.1",
+   "source_line_ids": [
+    "046-02"
+   ],
+   "text": "Der Stern da oben leuchtet noch heller.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "047-01.1",
+   "source_line_ids": [
+    "047-01"
+   ],
+   "text": "Vor drei Tagen sah dieser Stern noch\naus wie alle anderen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "047-01.2",
+   "source_line_ids": [
+    "047-01"
+   ],
+   "text": "Als du um dein Leben gerannt bist,\nhast du ihn gar nicht bemerkt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.1",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "Aber jetzt wird er immer heller.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.2",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "Heller als alle Sterne,\nheller als die Planeten,",
+   "condensation": "Wiederholung 'heller' ist die gewollte Steigerung des Originals."
+  },
+  {
+   "cue_id": "048-01.3",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "sogar heller als der Mond.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "049-01.1",
+   "source_line_ids": [
+    "049-01"
+   ],
+   "text": "Langsam wird dir mulmig:\nWarum ist diese Sternschnuppe so hell?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "050-01.1",
+   "source_line_ids": [
+    "050-01"
+   ],
+   "text": "Am Ende ist sie heller als die Sonne.",
+   "condensation": "'sogar' (還) weggelassen wegen Zeilenlänge."
+  },
+  {
+   "cue_id": "051-01.1",
+   "source_line_ids": [
+    "051-01"
+   ],
+   "text": "Eine normale Sternschnuppe ist nur\nso groß wie ein Kieselstein.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "051-01.2",
+   "source_line_ids": [
+    "051-01"
+   ],
+   "text": "Hoch oben bremst die Luft sie ab,\nund sie verglüht.",
+   "condensation": "'am Himmel' weggelassen."
+  },
+  {
+   "cue_id": "051-02.1",
+   "source_line_ids": [
+    "051-02"
+   ],
+   "text": "Aber diese hier schafft 20 Kilometer\npro Sekunde.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "051-02.2",
+   "source_line_ids": [
+    "051-02"
+   ],
+   "text": "Für sie ist Luft wie Wasser:\nDie hält sie kein bisschen auf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "052-01.1",
+   "source_line_ids": [
+    "052-01"
+   ],
+   "text": "Dann zieht sie in wenigen Sekunden\nüber den ganzen Himmel.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "052-02.1",
+   "source_line_ids": [
+    "052-02"
+   ],
+   "text": "Du drückst auf den Auslöser.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "053-01.1",
+   "source_line_ids": [
+    "053-01"
+   ],
+   "text": "Hä?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "054-01.1",
+   "source_line_ids": [
+    "054-01"
+   ],
+   "text": "Sie fliegt nicht vorbei.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "054-02.1",
+   "source_line_ids": [
+    "054-02"
+   ],
+   "text": "Sie schlägt ein.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "055-01.1",
+   "source_line_ids": [
+    "055-01"
+   ],
+   "text": "Hinter dem Horizont, wo du nichts siehst,\npassiert Folgendes:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "055-02.1",
+   "source_line_ids": [
+    "055-02"
+   ],
+   "text": "Noch bevor der Asteroid den Boden berührt,\npresst er die Luft vor sich so zusammen,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "055-02.2",
+   "source_line_ids": [
+    "055-02"
+   ],
+   "text": "dass sie Tausende Grad heiß wird.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "055-02.3",
+   "source_line_ids": [
+    "055-02"
+   ],
+   "text": "Sie verwandelt riesige Mengen Meerwasser\nunter ihm schlagartig in Dampf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-01.1",
+   "source_line_ids": [
+    "056-01"
+   ],
+   "text": "Dann rast er mit 16 Kilometern pro Sekunde\nins Gestein unter dem Meeresboden.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.1",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "Der Einschlag ist so heftig,\ndass das Gestein nicht nur zerbricht.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.2",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "Es fließt wie Wasser auseinander.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.1",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "Als würfe man eine Kanonenkugel\nin einen Pool.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "058-01.1",
+   "source_line_ids": [
+    "058-01"
+   ],
+   "text": "Zuerst spritzt eine Erdwand ringsum hoch,\nhöher, als Flugzeuge fliegen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "059-01.1",
+   "source_line_ids": [
+    "059-01"
+   ],
+   "text": "Dann schießt mittendrin eine Säule hoch,\nhöher als der Mount Everest.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "059-02.1",
+   "source_line_ids": [
+    "059-02"
+   ],
+   "text": "Im Pool dauert das ein paar Sekunden,\nhier ganze zehn Minuten.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "059-03.1",
+   "source_line_ids": [
+    "059-03"
+   ],
+   "text": "Ein paar Minuten später\nstürzt die Säule in sich zusammen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "059-03.2",
+   "source_line_ids": [
+    "059-03"
+   ],
+   "text": "Übrig bleibt nur ein Ring aus Bergen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "060-01.1",
+   "source_line_ids": [
+    "060-01"
+   ],
+   "text": "Das ist der kleine Berg in der Mitte,\nden du gerade auf dem Mond gesehen hast.",
+   "condensation": "'der Krater' weggelassen; 'in der Mitte' + 'auf dem Mond' verweisen klar auf 038-01."
+  },
+  {
+   "cue_id": "061-01.1",
+   "source_line_ids": [
+    "061-01"
+   ],
+   "text": "Und dort ist es unglaublich heiß.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "061-02.1",
+   "source_line_ids": [
+    "061-02"
+   ],
+   "text": "Schlägst du einen Nagel ein und fasst\ndanach den Hammer an, ist er heiß.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-01.1",
+   "source_line_ids": [
+    "062-01"
+   ],
+   "text": "Dieser Einschlag verwandelt den Schwung\nvon einem ganzen Berg aus Gestein",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-01.2",
+   "source_line_ids": [
+    "062-01"
+   ],
+   "text": "auf einen Schlag komplett in Hitze.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-02.1",
+   "source_line_ids": [
+    "062-02"
+   ],
+   "text": "Dort wird es heißer\nals auf der Oberfläche der Sonne.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-02.2",
+   "source_line_ids": [
+    "062-02"
+   ],
+   "text": "Sogar die Luft brennt:\nEin riesiger Feuerball rast nach außen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "063-01.1",
+   "source_line_ids": [
+    "063-01"
+   ],
+   "text": "Eine Druckwelle breitet sich mit 1600 km/h\nin alle Richtungen aus.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "063-02.1",
+   "source_line_ids": [
+    "063-02"
+   ],
+   "text": "Forscher sagen: Auf der Erde kommt\nda höchstens eine Wasserstoffbombe heran.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "063-02.2",
+   "source_line_ids": [
+    "063-02"
+   ],
+   "text": "Doch der Einschlag ist zig Millionen Mal\nstärker als eine Wasserstoffbombe.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-01.1",
+   "source_line_ids": [
+    "064-01"
+   ],
+   "text": "Manche Brocken werden sogar\nvon der Erde weg ins All geschleudert.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-02.1",
+   "source_line_ids": [
+    "064-02"
+   ],
+   "text": "Forscher haben berechnet: Wohl Tausende\nlandeten am Ende auf dem Mars.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-02.2",
+   "source_line_ids": [
+    "064-02"
+   ],
+   "text": "Ein, zwei flogen noch weiter\nund schlugen auf einem Jupitermond ein.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "065-01.1",
+   "source_line_ids": [
+    "065-01"
+   ],
+   "text": "Zum ersten Mal in deinem Leben willst du\nunbedingt ins Überlebenshandbuch schauen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "065-02.1",
+   "source_line_ids": [
+    "065-02"
+   ],
+   "text": "Also rennst du zurück und kramst es\naus deinem Rucksack.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "066-01.1",
+   "source_line_ids": [
+    "066-01"
+   ],
+   "text": "Du schlägst es auf,\nund erst jetzt wird dir klar:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "066-01.2",
+   "source_line_ids": [
+    "066-01"
+   ],
+   "text": "Das hier ist genau der Asteroid,\nder die Dinosaurier aussterben lässt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.1",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "Im Handbuch ist eine Zeichnung:\nSchlüge er heute an derselben Stelle ein,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.2",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "kämen die Menschen in Texas\ndurch die Explosion ums Leben,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.3",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "in New York würden die Leute taub,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.4",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "und selbst in Argentinien\nwürden die Fensterscheiben zerspringen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "068-01.1",
+   "source_line_ids": [
+    "068-01"
+   ],
+   "text": "Willst du überleben, bist du am besten\nauf der anderen Seite der Erde.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "069-01.1",
+   "source_line_ids": [
+    "069-01"
+   ],
+   "text": "Und genau da, wo du gerade bist,\nist ein Feuer eingezeichnet.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "070-01.1",
+   "source_line_ids": [
+    "070-01"
+   ],
+   "text": "Im Handbuch steht, was jetzt kommt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "070-02.1",
+   "source_line_ids": [
+    "070-02"
+   ],
+   "text": "Erstens: ein Erdbeben.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "071-01.1",
+   "source_line_ids": [
+    "071-01"
+   ],
+   "text": "Zweitens: Vom Himmel\nfallen kleine Glasperlen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "072-01.1",
+   "source_line_ids": [
+    "072-01"
+   ],
+   "text": "Drittens:\nSie heizen den ganzen Himmel auf",
+   "condensation": ""
+  },
+  {
+   "cue_id": "072-01.2",
+   "source_line_ids": [
+    "072-01"
+   ],
+   "text": "wie einen Backofen auf höchster Stufe,\nund die Wälder fangen Feuer.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "073-01.1",
+   "source_line_ids": [
+    "073-01"
+   ],
+   "text": "Viertens: ein gewaltiger Überschallknall.\nDu hörst ihn überall auf der Erde.",
+   "condensation": "'egal wo du bist' weggelassen (in 'überall' enthalten)."
+  },
+  {
+   "cue_id": "074-01.1",
+   "source_line_ids": [
+    "074-01"
+   ],
+   "text": "Fünftens: Halte dich vom Wasser fern,\nes kommen große Wellen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "074-02.1",
+   "source_line_ids": [
+    "074-02"
+   ],
+   "text": "Eigentlich schützt das Meer am besten\nvor Hitze, am Strand ist es am kühlsten.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "074-02.2",
+   "source_line_ids": [
+    "074-02"
+   ],
+   "text": "Aber da sind ja die Wellen.\nEine echte Zwickmühle.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.1",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "Wer überleben will, muss rasch nach oben\nund sich eine Höhle suchen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.2",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "Je tiefer, desto besser.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "076-01.1",
+   "source_line_ids": [
+    "076-01"
+   ],
+   "text": "Der Forscher, der dieses Handbuch\ngeschrieben hat, sagt:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "076-01.2",
+   "source_line_ids": [
+    "076-01"
+   ],
+   "text": "Zum Überleben musst du\nauf dem richtigen Kontinent sein,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "076-01.3",
+   "source_line_ids": [
+    "076-01"
+   ],
+   "text": "am richtigen Ort, in der richtigen Höhe\nund zur richtigen Zeit.",
+   "condensation": "Wiederholung 'richtig' ist die gewollte Aufzählung des Originals."
+  }
+ ],
+ "omitted_line_ids": []
+}

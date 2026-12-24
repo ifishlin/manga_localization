@@ -1,0 +1,133 @@
+{
+  "batch_id": "batch_04",
+  "episode": "Episode02",
+  "scene": "S03",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/022.png",
+    "images/023.png",
+    "images/024.png",
+    "images/025.png",
+    "images/026.png",
+    "images/027.png",
+    "images/028.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "020-01",
+      "source_zh": "你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。"
+    },
+    {
+      "line_id": "021-01",
+      "source_zh": "（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。"
+    },
+    {
+      "line_id": "021-02",
+      "source_zh": "而你，帶了一袋洋芋片。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "022",
+      "line_id": "022-01",
+      "image_path": "images/022.png",
+      "speaker": "旁白",
+      "source_zh": "時間，回到三天後的白堊紀，還是同一片空地。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "022",
+      "line_id": "022-02",
+      "image_path": "images/022.png",
+      "speaker": "旁白",
+      "source_zh": "這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "023",
+      "line_id": "023-01",
+      "image_path": "images/023.png",
+      "speaker": "旁白",
+      "source_zh": "這時候的地球很暖，暖到連北極都長棕櫚樹。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "023",
+      "line_id": "023-02",
+      "image_path": "images/023.png",
+      "speaker": "旁白",
+      "source_zh": "而且這裡，很可能剛好是春天。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "024",
+      "line_id": "024-01",
+      "image_path": "images/024.png",
+      "speaker": "旁白",
+      "source_zh": "（停）三天沒見，石頭還是一顆石頭。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "025",
+      "line_id": "025-01",
+      "image_path": "images/025.png",
+      "speaker": "旁白",
+      "source_zh": "你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "026",
+      "line_id": "026-01",
+      "image_path": "images/026.png",
+      "speaker": "旁白",
+      "source_zh": "牠一開心，尾巴就甩來甩去。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "026",
+      "line_id": "026-02",
+      "image_path": "images/026.png",
+      "speaker": "旁白",
+      "source_zh": "甲龍尾巴上那顆大錘子，就像拆房子用的大鐵球，打架的時候，能把對手砸爛。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "027",
+      "line_id": "027-01",
+      "image_path": "images/027.png",
+      "speaker": "旁白",
+      "source_zh": "（停）你往旁邊退了兩步。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "028",
+      "line_id": "028-01",
+      "image_path": "images/028.png",
+      "speaker": "旁白",
+      "source_zh": "接著你把背包放在牠旁邊，只帶著相機出發。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "028",
+      "line_id": "028-02",
+      "image_path": "images/028.png",
+      "speaker": "旁白",
+      "source_zh": "反正，拍完就回來拿嘛。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "029-01",
+      "source_zh": "你爬上附近一塊比較高的地方，架好相機。"
+    },
+    {
+      "line_id": "030-01",
+      "source_zh": "從這裡看出去，整片白堊紀都在眼前。"
+    },
+    {
+      "line_id": "031-01",
+      "source_zh": "有一群阿拉莫龍，正把脖子伸到樹頂上吃葉子。"
+    }
+  ]
+}

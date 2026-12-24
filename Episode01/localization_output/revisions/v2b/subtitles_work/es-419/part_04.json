@@ -1,0 +1,1198 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419-part04",
+  "terms": [
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "T. rex"
+    },
+    {
+      "zh": "青少年暴龍",
+      "en": "teenage T. rex",
+      "target": "T. rex adolescente"
+    },
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "el Doc"
+    },
+    {
+      "zh": "定格",
+      "en": "freeze frame",
+      "target": "imagen congelada"
+    },
+    {
+      "zh": "生存指南",
+      "en": "survival guide",
+      "target": "la guía de supervivencia"
+    },
+    {
+      "zh": "實驗室",
+      "en": "the lab",
+      "target": "el laboratorio"
+    },
+    {
+      "zh": "威爾森",
+      "en": "Wilson",
+      "target": "Wilson"
+    },
+    {
+      "zh": "獵豹",
+      "en": "cheetah",
+      "target": "guepardo"
+    },
+    {
+      "zh": "黑斑羚",
+      "en": "impala",
+      "target": "impala"
+    },
+    {
+      "zh": "斑馬",
+      "en": "zebra",
+      "target": "cebra"
+    },
+    {
+      "zh": "招（第一招／第二招）",
+      "en": "Move one / Move two",
+      "target": "Táctica uno / Táctica dos"
+    },
+    {
+      "zh": "轉彎",
+      "en": "turn",
+      "target": "girar"
+    },
+    {
+      "zh": "急轉彎（逃跑時）",
+      "en": "cut hard",
+      "target": "giro brusco"
+    },
+    {
+      "zh": "衝過頭",
+      "en": "overshoot",
+      "target": "pasarse de largo"
+    },
+    {
+      "zh": "甲龍",
+      "en": "Ankylosaurus",
+      "target": "anquilosaurio"
+    },
+    {
+      "zh": "尾錘",
+      "en": "tail club",
+      "target": "la maza de la cola"
+    },
+    {
+      "zh": "石頭（甲龍）",
+      "en": "the rock",
+      "target": "la roca"
+    },
+    {
+      "zh": "洋芋片",
+      "en": "chips",
+      "target": "papitas"
+    },
+    {
+      "zh": "回家按鈕",
+      "en": "the home button",
+      "target": "el botón para volver a casa (short: el botón)"
+    },
+    {
+      "zh": "拍一下（博士修機器的招式）",
+      "en": "smack",
+      "target": "darle un golpe"
+    },
+    {
+      "zh": "隧道",
+      "en": "the tunnel",
+      "target": "el túnel"
+    },
+    {
+      "zh": "任務",
+      "en": "mission",
+      "target": "misión"
+    },
+    {
+      "zh": "任務單",
+      "en": "assignment",
+      "target": "hoja de misión"
+    },
+    {
+      "zh": "體育學分",
+      "en": "PE credits",
+      "target": "créditos de Educación Física"
+    },
+    {
+      "zh": "學生證",
+      "en": "student ID",
+      "target": "credencial de estudiante"
+    },
+    {
+      "zh": "錢包",
+      "en": "wallet",
+      "target": "billetera"
+    },
+    {
+      "zh": "收據",
+      "en": "receipt",
+      "target": "recibo"
+    },
+    {
+      "zh": "帳單",
+      "en": "bill",
+      "target": "cuenta por pagar"
+    },
+    {
+      "zh": "電擊槍",
+      "en": "stun gun",
+      "target": "pistola eléctrica"
+    },
+    {
+      "zh": "手機",
+      "en": "phone",
+      "target": "celular"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "asteroide"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "135-01",
+      "full_translation": "Imagen congelada.",
+      "notes": "定格: coined pair with 144-01 'Imagen descongelada.'"
+    },
+    {
+      "line_id": "136-01",
+      "full_translation": "Ahora es cuando deberías abrir la guía de supervivencia. Lástima que, otra vez, se quedó en el laboratorio.",
+      "notes": ""
+    },
+    {
+      "line_id": "136-02",
+      "full_translation": "Bueno, no queda otra: lo vamos a tener que hacer nosotros mismos.",
+      "notes": ""
+    },
+    {
+      "line_id": "137-01",
+      "full_translation": "Hay un científico que estudia cómo corren los animales, llamado Wilson. Les puso sensores a guepardos, a leones y también a sus presas, para medir qué tan rápido corren de verdad y cómo giran.",
+      "notes": ""
+    },
+    {
+      "line_id": "138-01",
+      "full_translation": "Resultó que los guepardos son mucho más rápidos que los impalas, y los leones, un poco más rápidos que las cebras.",
+      "notes": ""
+    },
+    {
+      "line_id": "138-02",
+      "full_translation": "Pero los impalas y las cebras se escapan dos de cada tres veces que los persiguen.",
+      "notes": ""
+    },
+    {
+      "line_id": "139-01",
+      "full_translation": "En realidad, lo que los salva no es la velocidad. Los impalas pueden correr rapidísimo, pero cuando los persiguen, justamente no corren a toda velocidad.",
+      "notes": ""
+    },
+    {
+      "line_id": "140-01",
+      "full_translation": "Esperan hasta el último momento y, de golpe, dan un giro brusco. El que los persigue va demasiado rápido, no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan.",
+      "notes": ""
+    },
+    {
+      "line_id": "141-01",
+      "full_translation": "Aunque todo esto se descubrió estudiando leones y guepardos en la sabana, con los dinosaurios funciona igual.",
+      "notes": ""
+    },
+    {
+      "line_id": "141-02",
+      "full_translation": "Así que, si tu rival es más rápido que tú, no intentes ganarle en línea recta. Usa la cabeza, usa fintas, para que no pueda adivinar hacia dónde vas a correr.",
+      "notes": ""
+    },
+    {
+      "line_id": "142-01",
+      "full_translation": "Táctica uno: mientras todavía está lejos, corre en zigzag todo el tiempo, pero no te detengas ni bajes la velocidad. Primero, gana distancia.",
+      "notes": "Táctica uno = fixed term for 第一招."
+    },
+    {
+      "line_id": "143-01",
+      "full_translation": "Táctica dos: cuando ya casi te alcance, a solo dos o tres pasos de ti, frena en seco, da un giro brusco y vuelve a arrancar a toda velocidad.",
+      "notes": ""
+    },
+    {
+      "line_id": "143-02",
+      "full_translation": "Va tan rápido que no puede frenar y tiene que dar una vuelta enorme. Y así, sin más, le sacas uno o dos pasos de ventaja.",
+      "notes": ""
+    },
+    {
+      "line_id": "144-01",
+      "full_translation": "Bien. Imagen descongelada.",
+      "notes": "Pairs with 135-01 'Imagen congelada.' Short line (0.8 s est.): cps warning expected."
+    },
+    {
+      "line_id": "145-01",
+      "full_translation": "Estás corriendo, y bajo tus pies no hay más que lodo. Y los árboles a ambos lados tienen tres pisos de altura.",
+      "notes": "Replay of the cold open; Chinese identical to 001-01. Coordinator will copy part_01's cues here."
+    },
+    {
+      "line_id": "146-01",
+      "full_translation": "Y nunca en tu vida habías corrido tan rápido.",
+      "notes": "Replay of the cold open; Chinese identical to 002-01. Coordinator will copy part_01's cues here."
+    },
+    {
+      "line_id": "147-01",
+      "full_translation": "Pero lo que viene detrás de ti corre todavía más rápido.",
+      "notes": "Replay of the cold open; Chinese identical to 003-01. Coordinator will copy part_01's cues here."
+    },
+    {
+      "line_id": "148-01",
+      "full_translation": "Tan solo su boca es más grande que todo tu cuerpo.",
+      "notes": "Replay of the cold open; Chinese identical to 004-01. Coordinator will copy part_01's cues here."
+    },
+    {
+      "line_id": "149-01",
+      "full_translation": "Y encima, cada vez está más cerca. Ahora por fin sabes cómo terminaste aquí, ¿verdad?",
+      "notes": "First sentence replays 005-01. Second echoes 006-01 (我到底是怎麼跑到這裡來的); 'cómo terminaste aquí' should match part_01's wording for 006 – adjust if it differs."
+    },
+    {
+      "line_id": "150-01",
+      "full_translation": "En cuanto aterrizas, sigues corriendo.",
+      "notes": "一落地 = landing from the jump (image)."
+    },
+    {
+      "line_id": "150-02",
+      "full_translation": "Lo oyes jadear detrás de ti, y ese olor… huele a que hace mucho que no se cepilla los dientes.",
+      "notes": ""
+    },
+    {
+      "line_id": "151-01",
+      "full_translation": "Esta vez, parece que un poquito de lo que dijo el Doc sí se te quedó: cuanto más rápido corres, más difícil es girar.",
+      "notes": "Lesson three callback (029): wording must match part_01/02's 029 rendering; I used 'Cuanto más rápido corres, más difícil es girar.'"
+    },
+    {
+      "line_id": "152-01",
+      "full_translation": "Así que de repente das un giro brusco, y el T. rex se pasa de largo.",
+      "notes": "Subject named (el T. rex) so 'se pasa de largo' is not read as you."
+    },
+    {
+      "line_id": "153-01",
+      "full_translation": "Vuelves a girar, y se vuelve a pasar de largo. A 53 kilómetros por hora, ¡no hay forma de que pueda girar!",
+      "notes": "Metric as in source (時速五十三公里), same figure as 133-01."
+    },
+    {
+      "line_id": "154-01",
+      "full_translation": "Y esta vez se da una caída tremenda.",
+      "notes": ""
+    },
+    {
+      "line_id": "155-01",
+      "full_translation": "Pero se vuelve a levantar.",
+      "notes": ""
+    },
+    {
+      "line_id": "156-01",
+      "full_translation": "En realidad, los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema es que ni siquiera has terminado tus créditos de Educación Física.",
+      "notes": "體育學分 → créditos de Educación Física (fixed term). Many LatAm/US universities don't require PE credits, but the idea (you're not even done with basic gym class) is understood."
+    },
+    {
+      "line_id": "157-01",
+      "full_translation": "Pero ya no te quedan fuerzas y solo quieres encontrar un lugar donde esconderte.",
+      "notes": ""
+    },
+    {
+      "line_id": "158-01",
+      "full_translation": "Ruedas hasta quedar detrás de una roca enorme y te haces un ovillo, lo más pequeño que puedes.",
+      "notes": "石頭 → 'roca' throughout 158–165 so 160/162/165 ('la roca', 'Gracias, roca') connect; must match part_02's 046–047 choice (roca vs piedra)."
+    },
+    {
+      "line_id": "159-01",
+      "full_translation": "El T. rex no alcanza a frenar y se estrella de cabeza contra la roca.",
+      "notes": "Subject named to avoid reading it as you."
+    },
+    {
+      "line_id": "160-01",
+      "full_translation": "Y entonces la roca parpadea. El ruido despertó al anquilosaurio.",
+      "notes": "Callback to 047 ('the rock blinks'): must match part_02's 047 verb (parpadear). 被吵醒 = woken by the noise; 'el golpe' points to 159's impact. Reveal split into its own cue as in de-DE."
+    },
+    {
+      "line_id": "161-01",
+      "full_translation": "Le da un golpe con la maza de la cola y manda a volar al T. rex adolescente.",
+      "notes": "青少年暴龍 → 'T. rex adolescente' (14 years old, 133-01); check part_03's 133 uses the same."
+    },
+    {
+      "line_id": "162-01",
+      "full_translation": "Ya te habías olvidado de esa roca, pero la roca sí se acuerda de ti.",
+      "notes": ""
+    },
+    {
+      "line_id": "163-01",
+      "full_translation": "En eso, algo rebota hasta tus pies. Es un diente, del tamaño de un plátano. Calma, no es tuyo.",
+      "notes": "香蕉 → 'plátano' (Mexico/Central America, widely understood; 'banana' is the South American word). Calma: gender-neutral (protagonist gender unspecified), same as 019."
+    },
+    {
+      "line_id": "164-01",
+      "full_translation": "Ya tienes el diente, y también la foto. ¡Por fin, misión cumplida! Pero de tanta emoción, se te cae la cámara al suelo.",
+      "notes": ""
+    },
+    {
+      "line_id": "165-01",
+      "full_translation": "Entonces recuerdas que en la mochila te queda algo más, algo que no te animaste a comer en todo el camino. Así que le ofreces las papitas al anquilosaurio: \"Gracias, roca\".",
+      "notes": "Quote relayed by the narrator as in the source; period after the closing quote per es-419 rules."
+    },
+    {
+      "line_id": "166-01",
+      "full_translation": "Le da una mordida. Y son, nada menos, las primeras papitas en la Tierra en 66 millones de años.",
+      "notes": "Mock-solemn tone carried by the exclamation."
+    },
+    {
+      "line_id": "167-01",
+      "full_translation": "Bueno, hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada.",
+      "notes": ""
+    },
+    {
+      "line_id": "168-01",
+      "full_translation": "En ese momento recuerdas el método del Doc para arreglar cosas, y le das un buen golpe a la cinta adhesiva.",
+      "notes": "拍一下 → 'darle un golpe' in 168 and 169; must match part_01's 038 (the Doc smacks the machine)."
+    },
+    {
+      "line_id": "169-01",
+      "full_translation": "El botón se enciende y el túnel se abre. Claro: todo lo que hace el Doc funciona solo si le das un golpe.",
+      "notes": "Running gag line; keep wording stable across episodes."
+    },
+    {
+      "line_id": "170-01",
+      "full_translation": "Luego, el túnel se cierra.",
+      "notes": ""
+    },
+    {
+      "line_id": "171-01",
+      "full_translation": "Pero tu mochila sigue en el suelo, y adentro están tu billetera y tu credencial de estudiante.",
+      "notes": "學生證 → 'credencial de estudiante' (Mexico; 'carnet' in South America); 錢包 → 'billetera' (neutral; 'cartera' can mean handbag)."
+    },
+    {
+      "line_id": "172-01",
+      "full_translation": "Por fin regresas. Con lodo hasta el pelo, te desplomas en el suelo del laboratorio.",
+      "notes": "Gender-neutral (protagonist gender unspecified): 'con lodo hasta el pelo, te desplomas'."
+    },
+    {
+      "line_id": "172-02",
+      "full_translation": "Le entregas el diente y la foto al Doc, y él se pone feliz de la vida.",
+      "notes": ""
+    },
+    {
+      "line_id": "173-01",
+      "full_translation": "Después, el Doc le da la vuelta a la cámara y la mira.",
+      "notes": ""
+    },
+    {
+      "line_id": "174-01",
+      "full_translation": "La foto sigue ahí, pero la cámara ya no es lo que se dice una cámara.",
+      "notes": ""
+    },
+    {
+      "line_id": "175-01",
+      "full_translation": "Entonces saca los billetes del sobre y en su lugar mete un recibo.",
+      "notes": ""
+    },
+    {
+      "line_id": "176-01",
+      "full_translation": "En el recibo hay dibujos: una cámara rota y una pistola eléctrica.",
+      "notes": "畫著 = drawn, not written (image)."
+    },
+    {
+      "line_id": "177-01",
+      "full_translation": "Haciendo cuentas, ahora eres tú quien le debe dinero al Doc.",
+      "notes": ""
+    },
+    {
+      "line_id": "178-01",
+      "full_translation": "Luego saca otra hoja: la siguiente misión.",
+      "notes": ""
+    },
+    {
+      "line_id": "179-01",
+      "full_translation": "Tiene dibujada una estrella brillante con una larga cola.",
+      "notes": "Kept 'estrella' per narration (no 'cometa')."
+    },
+    {
+      "line_id": "180-01",
+      "full_translation": "El Doc dice que la próxima vez sí te va a pagar. Eso mismo dijo la vez pasada.",
+      "notes": "Callback to 013-01 (上一次，他也說會付錢); match part_01's wording if it uses 'la vez pasada'."
+    },
+    {
+      "line_id": "181-01",
+      "full_translation": "Y en tu escritorio hay otra cuenta por pagar.",
+      "notes": "帳單 → 'cuenta por pagar'; must match 008's rendering in part_01."
+    },
+    {
+      "line_id": "182-01",
+      "full_translation": "Pero bueno, al menos tu celular está completamente cargado.",
+      "notes": "Payoff of 011/121 (cable del cargador)."
+    },
+    {
+      "line_id": "183-01",
+      "full_translation": "En el próximo episodio: hace 66 millones de años, un asteroide se dirige directo hacia la Tierra.",
+      "notes": "66 million (not 66.5) as in source."
+    },
+    {
+      "line_id": "184-01",
+      "full_translation": "¿Y qué pasaría si esta vez te toca justo el que acabó con los dinosaurios?",
+      "notes": ""
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "135-01.1",
+      "source_line_ids": [
+        "135-01"
+      ],
+      "text": "Imagen congelada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "136-01.1",
+      "source_line_ids": [
+        "136-01"
+      ],
+      "text": "Ahora deberías abrir\nla guía de supervivencia.",
+      "condensation": "這時候 ('at this point') folded into 'Ahora'."
+    },
+    {
+      "cue_id": "136-01.2",
+      "source_line_ids": [
+        "136-01"
+      ],
+      "text": "Lástima que otra vez\nse quedó en el laboratorio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "136-02.1",
+      "source_line_ids": [
+        "136-02"
+      ],
+      "text": "Bueno, no queda otra:\nlo haremos nosotros mismos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-01.1",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "Wilson, un científico que estudia\ncómo corren los animales,",
+      "condensation": "Restructured: name moved to the front, same facts."
+    },
+    {
+      "cue_id": "137-01.2",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "les puso sensores a guepardos, leones\ny también a sus presas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-01.3",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "para medir qué tan rápido corren\ny cómo giran.",
+      "condensation": "到底 ('really, exactly') dropped."
+    },
+    {
+      "cue_id": "138-01.1",
+      "source_line_ids": [
+        "138-01"
+      ],
+      "text": "Los guepardos resultaron\nmucho más rápidos que los impalas,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "138-01.2",
+      "source_line_ids": [
+        "138-01"
+      ],
+      "text": "y los leones, algo más rápidos\nque las cebras.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "138-02.1",
+      "source_line_ids": [
+        "138-02"
+      ],
+      "text": "Pero los impalas y las cebras escapan\ndos de cada tres veces.",
+      "condensation": "被追 ('when chased') clear from context, dropped."
+    },
+    {
+      "cue_id": "139-01.1",
+      "source_line_ids": [
+        "139-01"
+      ],
+      "text": "En realidad, lo que los salva\nno es la velocidad.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "139-01.2",
+      "source_line_ids": [
+        "139-01"
+      ],
+      "text": "Los impalas pueden correr rapidísimo,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "139-01.3",
+      "source_line_ids": [
+        "139-01"
+      ],
+      "text": "pero cuando los persiguen,\nno van a fondo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "140-01.1",
+      "source_line_ids": [
+        "140-01"
+      ],
+      "text": "Esperan hasta el último momento\ny, de golpe, dan un giro brusco.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "140-01.2",
+      "source_line_ids": [
+        "140-01"
+      ],
+      "text": "El que va demasiado rápido\nno alcanza a girar con ellos",
+      "condensation": ""
+    },
+    {
+      "cue_id": "140-01.3",
+      "source_line_ids": [
+        "140-01"
+      ],
+      "text": "y solo puede ver, impotente,\ncómo se le escapan.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "141-01.1",
+      "source_line_ids": [
+        "141-01"
+      ],
+      "text": "Aunque esto se descubrió estudiando\nleones y guepardos en la sabana,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "141-01.2",
+      "source_line_ids": [
+        "141-01"
+      ],
+      "text": "con los dinosaurios\nfunciona igual.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "141-02.1",
+      "source_line_ids": [
+        "141-02"
+      ],
+      "text": "Si tu rival es más rápido que tú,\nno intentes ganarle en línea recta.",
+      "condensation": "所以 ('so') dropped."
+    },
+    {
+      "cue_id": "141-02.2",
+      "source_line_ids": [
+        "141-02"
+      ],
+      "text": "Usa la cabeza, haz fintas,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "141-02.3",
+      "source_line_ids": [
+        "141-02"
+      ],
+      "text": "para que no adivine\nhacia dónde vas a correr.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-01.1",
+      "source_line_ids": [
+        "142-01"
+      ],
+      "text": "Táctica uno: mientras siga lejos,\ncorre en zigzag todo el tiempo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-01.2",
+      "source_line_ids": [
+        "142-01"
+      ],
+      "text": "Pero no te detengas\nni bajes la velocidad.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-01.3",
+      "source_line_ids": [
+        "142-01"
+      ],
+      "text": "Primero, gana distancia.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-01.1",
+      "source_line_ids": [
+        "143-01"
+      ],
+      "text": "Táctica dos: cuando casi te alcance,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-01.2",
+      "source_line_ids": [
+        "143-01"
+      ],
+      "text": "a solo dos o tres pasos,\nfrena en seco, da un giro brusco",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-01.3",
+      "source_line_ids": [
+        "143-01"
+      ],
+      "text": "y vuelve a arrancar a toda velocidad.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "143-02.1",
+      "source_line_ids": [
+        "143-02"
+      ],
+      "text": "Va tan rápido que no puede frenar\ny tiene que dar una gran vuelta.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-02.2",
+      "source_line_ids": [
+        "143-02"
+      ],
+      "text": "Y así, sin más, le sacas\nuno o dos pasos de ventaja.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "144-01.1",
+      "source_line_ids": [
+        "144-01"
+      ],
+      "text": "Bien. Imagen descongelada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "145-01.1",
+      "source_line_ids": [
+        "145-01"
+      ],
+      "text": "Estás corriendo, y bajo tus pies\nno hay más que lodo.",
+      "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .2); idéntico a 001-01.1"
+    },
+    {
+      "cue_id": "145-01.2",
+      "source_line_ids": [
+        "145-01"
+      ],
+      "text": "Y los árboles a ambos lados\ntienen tres pisos de altura.",
+      "condensation": "REV-ZH 2026-12-18: 'más altos que los edificios' → 'tres pisos de altura'; idéntico a 001-01.2"
+    },
+    {
+      "cue_id": "146-01.1",
+      "source_line_ids": [
+        "146-01"
+      ],
+      "text": "Y nunca en tu vida\nhas corrido tan rápido.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "147-01.1",
+      "source_line_ids": [
+        "147-01"
+      ],
+      "text": "Pero eso que viene detrás\ncorre todavía más rápido.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "148-01.1",
+      "source_line_ids": [
+        "148-01"
+      ],
+      "text": "Tan solo su boca ya es más grande\nque todo tu cuerpo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "149-01.1",
+      "source_line_ids": [
+        "149-01"
+      ],
+      "text": "Y encima, cada vez está más cerca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "149-01.2",
+      "source_line_ids": [
+        "149-01"
+      ],
+      "text": "Ahora por fin sabes\ncómo terminaste aquí, ¿verdad?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "150-01.1",
+      "source_line_ids": [
+        "150-01"
+      ],
+      "text": "En cuanto aterrizas, sigues corriendo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "150-02.1",
+      "source_line_ids": [
+        "150-02"
+      ],
+      "text": "Lo oyes jadear detrás de ti,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "150-02.2",
+      "source_line_ids": [
+        "150-02"
+      ],
+      "text": "y por el olor, hace mucho\nque no se cepilla los dientes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "151-01.1",
+      "source_line_ids": [
+        "151-01"
+      ],
+      "text": "Esta vez, parece que un poquito\nde lo que dijo el Doc sí se te quedó:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "151-01.2",
+      "source_line_ids": [
+        "151-01"
+      ],
+      "text": "cuanto más rápido corres,\nmás difícil es girar.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "152-01.1",
+      "source_line_ids": [
+        "152-01"
+      ],
+      "text": "Así que de repente das un giro brusco\ny el T. rex se pasa de largo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "153-01.1",
+      "source_line_ids": [
+        "153-01"
+      ],
+      "text": "Giras otra vez\ny se vuelve a pasar de largo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "153-01.2",
+      "source_line_ids": [
+        "153-01"
+      ],
+      "text": "A 53 km/h, ¡no hay forma de que gire!",
+      "condensation": ""
+    },
+    {
+      "cue_id": "154-01.1",
+      "source_line_ids": [
+        "154-01"
+      ],
+      "text": "Y esta vez se da\nuna caída tremenda.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "155-01.1",
+      "source_line_ids": [
+        "155-01"
+      ],
+      "text": "Pero se vuelve a levantar.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "156-01.1",
+      "source_line_ids": [
+        "156-01"
+      ],
+      "text": "En realidad, los humanos nacimos\npara correr largas distancias.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "156-01.2",
+      "source_line_ids": [
+        "156-01"
+      ],
+      "text": "Solo tienes que aguantar un poco más.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "156-01.3",
+      "source_line_ids": [
+        "156-01"
+      ],
+      "text": "El problema: te faltan hasta\nlos créditos de Educación Física.",
+      "condensation": "連…都還沒修完 rendered as 'te faltan hasta' (even those are missing)."
+    },
+    {
+      "cue_id": "157-01.1",
+      "source_line_ids": [
+        "157-01"
+      ],
+      "text": "Pero ya no te quedan fuerzas\ny solo quieres esconderte en algún lado.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "158-01.1",
+      "source_line_ids": [
+        "158-01"
+      ],
+      "text": "Ruedas detrás de una roca enorme\ny te haces un ovillo,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "158-01.2",
+      "source_line_ids": [
+        "158-01"
+      ],
+      "text": "lo más pequeño que puedes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "159-01.1",
+      "source_line_ids": [
+        "159-01"
+      ],
+      "text": "El T. rex no alcanza a frenar\ny se estrella de cabeza contra la roca.",
+      "condensation": "直直 ('straight') dropped."
+    },
+    {
+      "cue_id": "160-01.1",
+      "source_line_ids": [
+        "160-01"
+      ],
+      "text": "Y la roca parpadea.",
+      "condensation": "然後 → 'Y'."
+    },
+    {
+      "cue_id": "160-01.2",
+      "source_line_ids": [
+        "160-01"
+      ],
+      "text": "El anquilosaurio despertó.",
+      "condensation": "被吵醒 ('was woken up by the noise') → 'despertó'; the crash in 159 makes the cause clear."
+    },
+    {
+      "cue_id": "161-01.1",
+      "source_line_ids": [
+        "161-01"
+      ],
+      "text": "Con un golpe de la maza de su cola,\nmanda a volar al T. rex adolescente.",
+      "condensation": "整隻 ('the whole thing') dropped."
+    },
+    {
+      "cue_id": "162-01.1",
+      "source_line_ids": [
+        "162-01"
+      ],
+      "text": "Ya te habías olvidado de esa roca,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "162-01.2",
+      "source_line_ids": [
+        "162-01"
+      ],
+      "text": "pero la roca sí se acuerda de ti.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "163-01.1",
+      "source_line_ids": [
+        "163-01"
+      ],
+      "text": "En eso, algo rebota hasta tus pies:\nun diente del tamaño de un plátano.",
+      "condensation": "REV-ZH 2026-12-18: 'más grande que un plátano' → 'del tamaño de un plátano'"
+    },
+    {
+      "cue_id": "163-01.2",
+      "source_line_ids": [
+        "163-01"
+      ],
+      "text": "Calma, no es tuyo.",
+      "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .1)"
+    },
+    {
+      "cue_id": "164-01.1",
+      "source_line_ids": [
+        "164-01"
+      ],
+      "text": "Ya tienes el diente y la foto.\n¡Por fin, misión cumplida!",
+      "condensation": ""
+    },
+    {
+      "cue_id": "164-01.2",
+      "source_line_ids": [
+        "164-01"
+      ],
+      "text": "Pero de tanta emoción,\nse te cae la cámara al suelo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "165-01.1",
+      "source_line_ids": [
+        "165-01"
+      ],
+      "text": "Entonces recuerdas que en la mochila\nte queda algo más,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "165-01.2",
+      "source_line_ids": [
+        "165-01"
+      ],
+      "text": "algo que venías guardando\ntodo el viaje.",
+      "condensation": "捨不得吃 ('couldn't bear to eat') → 'venías guardando' (were saving)."
+    },
+    {
+      "cue_id": "165-01.3",
+      "source_line_ids": [
+        "165-01"
+      ],
+      "text": "Le das las papitas al anquilosaurio:\n\"Gracias, roca\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "166-01.1",
+      "source_line_ids": [
+        "166-01"
+      ],
+      "text": "Le da una mordida.",
+      "condensation": "REV-ZH 2026-12-18: sin cambio (la cifra está en .2)"
+    },
+    {
+      "cue_id": "166-01.2",
+      "source_line_ids": [
+        "166-01"
+      ],
+      "text": "¡Las primeras papitas del planeta\nen 66 millones de años!",
+      "condensation": "REV-ZH 2026-12-18: cifra 66.5→66 millones | 可是…呢 (mock-solemn 'no less') carried by the exclamation; 'Tierra' → 'planeta'."
+    },
+    {
+      "cue_id": "167-01.1",
+      "source_line_ids": [
+        "167-01"
+      ],
+      "text": "Bueno, hora de volver a casa.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "167-01.2",
+      "source_line_ids": [
+        "167-01"
+      ],
+      "text": "Sacas el botón de la mochila\ny lo presionas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "167-01.3",
+      "source_line_ids": [
+        "167-01"
+      ],
+      "text": "Nada. Lo presionas otra vez.\nTodavía nada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "168-01.1",
+      "source_line_ids": [
+        "168-01"
+      ],
+      "text": "Entonces recuerdas el método del Doc\npara arreglar cosas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "168-01.2",
+      "source_line_ids": [
+        "168-01"
+      ],
+      "text": "y le das un buen golpe\na la cinta adhesiva.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "169-01.1",
+      "source_line_ids": [
+        "169-01"
+      ],
+      "text": "El botón se enciende\ny el túnel se abre.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "169-01.2",
+      "source_line_ids": [
+        "169-01"
+      ],
+      "text": "Claro: todo lo que hace el Doc\nfunciona solo si le das un golpe.",
+      "condensation": "果然 → 'Claro'."
+    },
+    {
+      "cue_id": "170-01.1",
+      "source_line_ids": [
+        "170-01"
+      ],
+      "text": "Luego, el túnel se cierra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "171-01.1",
+      "source_line_ids": [
+        "171-01"
+      ],
+      "text": "Pero tu mochila sigue en el suelo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "171-01.2",
+      "source_line_ids": [
+        "171-01"
+      ],
+      "text": "Adentro están tu billetera\ny tu credencial de estudiante.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "172-01.1",
+      "source_line_ids": [
+        "172-01"
+      ],
+      "text": "Por fin regresas. Con lodo hasta el pelo,\nte desplomas en el suelo del laboratorio.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "172-02.1",
+      "source_line_ids": [
+        "172-02"
+      ],
+      "text": "Le das el diente y la foto al Doc,\nque se pone feliz de la vida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "173-01.1",
+      "source_line_ids": [
+        "173-01"
+      ],
+      "text": "Después, el Doc le da la vuelta\na la cámara y la mira.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "174-01.1",
+      "source_line_ids": [
+        "174-01"
+      ],
+      "text": "La foto sigue ahí,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "174-01.2",
+      "source_line_ids": [
+        "174-01"
+      ],
+      "text": "pero la cámara ya no es\nlo que se dice una cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "175-01.1",
+      "source_line_ids": [
+        "175-01"
+      ],
+      "text": "Entonces saca los billetes del sobre\ny en su lugar mete un recibo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "176-01.1",
+      "source_line_ids": [
+        "176-01"
+      ],
+      "text": "En el recibo hay dibujos:\nuna cámara rota y una pistola eléctrica.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "177-01.1",
+      "source_line_ids": [
+        "177-01"
+      ],
+      "text": "Haciendo cuentas, al final\neres tú quien le debe dinero al Doc.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "178-01.1",
+      "source_line_ids": [
+        "178-01"
+      ],
+      "text": "Luego saca la siguiente hoja de misión.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "179-01.1",
+      "source_line_ids": [
+        "179-01"
+      ],
+      "text": "Tiene dibujada una estrella brillante\ncon una larga cola.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "180-01.1",
+      "source_line_ids": [
+        "180-01"
+      ],
+      "text": "El Doc dice que la próxima vez\nsí te va a pagar.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "180-01.2",
+      "source_line_ids": [
+        "180-01"
+      ],
+      "text": "Eso mismo dijo la última vez.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "181-01.1",
+      "source_line_ids": [
+        "181-01"
+      ],
+      "text": "Y en tu escritorio\nhay otra cuenta por pagar.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "182-01.1",
+      "source_line_ids": [
+        "182-01"
+      ],
+      "text": "Al menos tu celular\nestá completamente cargado.",
+      "condensation": "不過 ('but') dropped; 還好 → 'Al menos'."
+    },
+    {
+      "cue_id": "183-01.1",
+      "source_line_ids": [
+        "183-01"
+      ],
+      "text": "Próximamente: hace 66 millones de años,\nun asteroide va directo hacia la Tierra.",
+      "condensation": "下一集 → 'Próximamente' (shorter than 'En el próximo episodio')."
+    },
+    {
+      "cue_id": "184-01.1",
+      "source_line_ids": [
+        "184-01"
+      ],
+      "text": "¿Qué pasaría si esta vez te toca\nel que acabó con los dinosaurios?",
+      "condensation": "萬一 nuance carried by the conditional."
+    }
+  ],
+  "omitted_line_ids": []
+}

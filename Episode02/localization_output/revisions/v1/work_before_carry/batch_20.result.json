@@ -1,0 +1,66 @@
+{
+  "batch_id": "batch_20",
+  "translator": "claude-subagent-T4",
+  "lines": [
+    {
+      "shot_id": "150",
+      "line_id": "150-01",
+      "source_zh": "下一集。地球變冷了，冷到整片大陸都是冰。",
+      "draft_en": "Next episode. The Earth has become cold, so cold the whole continent is ice.",
+      "target_en_us": "Next time: Earth gets cold. So cold that whole continents are covered in ice.",
+      "visual_checked": true,
+      "image_reasoning": "Wide ice field with mammoths on the horizon; supports the Ice Age setup.",
+      "change_reason": "下一集 → 'Next time:' as in EP1 183-01; 整片大陸都是冰 → 'entire continents are covered in ice'. | 2026-12-21 edited: native-ear pass, 'Earth has turned cold' sounds stiff for a next-episode teaser (decided by user (delegated: 使用者說「你決定」，由 coordinator 定)) (was: Next time: Earth has turned cold. So cold that entire continents are covered in ice.)",
+      "delivery_notes": "Teaser tone.",
+      "notes": "整片大陸 could be singular ('a whole continent'); plural reads more natural for the Ice Age and keeps the scale.",
+      "alternatives": [
+        "Next time: Earth has turned cold. So cold that a whole continent is covered in ice."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Image: ice sheet with mammoths. Teaser present tense 'Earth gets cold' fine; 整片大陸都是冰 -> 'whole continents are covered in ice' (plural noted in notes, keeps scale). 'Next time:' matches EP1.",
+        "rounds": 2,
+        "reviewer": "claude-subagent-R7"
+      }
+    },
+    {
+      "shot_id": "150",
+      "line_id": "150-02",
+      "source_zh": "你要怎麼在冰河時期，活過一個冬天呢？",
+      "draft_en": "How will you survive a winter in the Ice Age?",
+      "target_en_us": "So how do you survive one winter in the Ice Age?",
+      "visual_checked": true,
+      "image_reasoning": "Same ice field; no effect.",
+      "change_reason": "Phrasing parallels EP1 184-01 ('So what happens if...'); 一個冬天 → 'one winter'.",
+      "delivery_notes": "Teaser question.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "OK.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    }
+  ]
+}

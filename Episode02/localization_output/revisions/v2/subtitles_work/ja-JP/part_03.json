@@ -1,0 +1,1219 @@
+{
+  "locale": "ja-JP",
+  "translator": "claude-subagent-ja-JP-p3",
+  "terms": [
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "博士"
+    },
+    {
+      "zh": "石頭（甲龍的名字）",
+      "en": "Rocky",
+      "target": "ロッキー"
+    },
+    {
+      "zh": "甲龍",
+      "en": "Ankylosaurus",
+      "target": "アンキロサウルス"
+    },
+    {
+      "zh": "甲龍尾巴的大錘子",
+      "en": "tail club",
+      "target": "尻尾のハンマー"
+    },
+    {
+      "zh": "背包",
+      "en": "backpack",
+      "target": "リュック"
+    },
+    {
+      "zh": "回家按鈕",
+      "en": "the home button",
+      "target": "帰還ボタン"
+    },
+    {
+      "zh": "生存指南",
+      "en": "survival guide",
+      "target": "サバイバルガイド"
+    },
+    {
+      "zh": "洋芋片",
+      "en": "chips",
+      "target": "ポテチ"
+    },
+    {
+      "zh": "拍一下",
+      "en": "smack",
+      "target": "たたく"
+    },
+    {
+      "zh": "地獄溪",
+      "en": "Hell Creek",
+      "target": "ヘルクリーク"
+    },
+    {
+      "zh": "小玻璃珠／玻璃珠",
+      "en": "tiny glass beads",
+      "target": "小さなガラス玉"
+    },
+    {
+      "zh": "玻璃珠雨",
+      "en": "the glass-bead rain",
+      "target": "ガラス玉の雨"
+    },
+    {
+      "zh": "烤得像一台開到最強火的烤箱",
+      "en": "like an oven cranked all the way up",
+      "target": "まるで火力最大のオーブン"
+    },
+    {
+      "zh": "不要待在水邊",
+      "en": "stay away from the water",
+      "target": "水辺には近づくな"
+    },
+    {
+      "zh": "衝擊波",
+      "en": "the shock wave",
+      "target": "衝撃波"
+    },
+    {
+      "zh": "音爆",
+      "en": "sonic boom",
+      "target": "ソニックブーム"
+    },
+    {
+      "zh": "山洞／大山洞",
+      "en": "cave / the big cave",
+      "target": "洞窟／あの大きな洞窟"
+    },
+    {
+      "zh": "小路／大路",
+      "en": "narrow path / wide road",
+      "target": "細い道／広い道"
+    },
+    {
+      "zh": "三角龍",
+      "en": "Triceratops",
+      "target": "トリケラトプス"
+    },
+    {
+      "zh": "腫頭龍",
+      "en": "Pachycephalosaurus",
+      "target": "パキケファロサウルス"
+    },
+    {
+      "zh": "似鴕龍",
+      "en": "Struthiomimus",
+      "target": "ストルティオミムス"
+    },
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "ティラノサウルス"
+    },
+    {
+      "zh": "阿拉莫龍／阿拉摩龍",
+      "en": "Alamosaurus",
+      "target": "アラモサウルス"
+    },
+    {
+      "zh": "鴨嘴龍",
+      "en": "Edmontosaurus",
+      "target": "エドモントサウルス"
+    },
+    {
+      "zh": "帽子",
+      "en": "your hat",
+      "target": "帽子"
+    },
+    {
+      "zh": "地心",
+      "en": "the center of the Earth",
+      "target": "地球の中心"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "077-01",
+      "full_translation": "君は少し考える。",
+      "notes": ""
+    },
+    {
+      "line_id": "077-02",
+      "full_translation": "知るかよ。写真は撮れたんだし、もう帰れる。",
+      "notes": "冒頭の（停）は書かない。「關我屁事」→「知るかよ」（ぶっきらぼうで少し失礼、罵り語ではない）。"
+    },
+    {
+      "line_id": "078-01",
+      "full_translation": "そこで君はガイドをリュックに押し込み、帰還ボタンを取り出そうとする。",
+      "notes": "「那顆按鈕」は帰還ボタン（シリーズ固定語）。"
+    },
+    {
+      "line_id": "079-01",
+      "full_translation": "でもロッキーはまだポテチが欲しくて、君のリュックに頭を突っ込む。",
+      "notes": "石頭＝名前ロッキー（Episode02 決定）。"
+    },
+    {
+      "line_id": "080-01",
+      "full_translation": "君がいるのはヘルクリーク。計算すると、衝突から約10分後――",
+      "notes": "文は 081-01 に続くので ―― で終える。"
+    },
+    {
+      "line_id": "081-01",
+      "full_translation": "地面が揺れ始める。",
+      "notes": ""
+    },
+    {
+      "line_id": "082-01",
+      "full_translation": "ロッキーはびっくり仰天して、向きを変えて走り出す。",
+      "notes": ""
+    },
+    {
+      "line_id": "082-02",
+      "full_translation": "君のリュックを持ったまま。それに、君の帰還ボタンも。",
+      "notes": "冒頭の（停）は書かない。冷開場 002-01（リュックを持っている）の回収。"
+    },
+    {
+      "line_id": "083-01",
+      "full_translation": "リュックは尻尾のハンマーに引っかかって、ぶらぶら揺れている。取り返したいけど、怖くてあまり近づけない。",
+      "notes": "大錘子→尻尾のハンマー（Episode01 の語）。"
+    },
+    {
+      "line_id": "084-01",
+      "full_translation": "追いかけるしかない。地面はまだ揺れていて、君はよろよろとしか走れない。",
+      "notes": ""
+    },
+    {
+      "line_id": "085-01",
+      "full_translation": "博士は講義で言っていた。大きい動物ほど、走るのが遅い。",
+      "notes": "Episode01 講義その１の回収。Episode01 の字幕文言「大きいほど足が遅い」をそのまま使用。"
+    },
+    {
+      "line_id": "086-01",
+      "full_translation": "なのに君は、アンキロサウルスにすら追いつけない。",
+      "notes": "冒頭の（停）は書かない。字幕は行長のため倒置（なのに君は 追いつけない／アンキロサウルスにすら）。"
+    },
+    {
+      "line_id": "087-01",
+      "full_translation": "衝突から約15分後、",
+      "notes": "087-02 と同じショットの一文なので一つのキューにまとめた。"
+    },
+    {
+      "line_id": "087-02",
+      "full_translation": "空から小さなガラス玉が降り始める。",
+      "notes": "小玻璃珠→小さなガラス玉（003・071・088・117 と同じ語）。冷開場 003-01 の回収。"
+    },
+    {
+      "line_id": "088-01",
+      "full_translation": "このガラス玉の正体は、衝突で空へ飛ばされた岩が溶けて、上空でまた固まったものだ。",
+      "notes": "小珠子→ガラス玉（用語統一）。"
+    },
+    {
+      "line_id": "089-01",
+      "full_translation": "落ちてくる途中、はるか上空で空気とこすれて、一粒一粒が熱く光る。",
+      "notes": ""
+    },
+    {
+      "line_id": "089-02",
+      "full_translation": "地面に着く頃には、もう熱くない。でも何億粒もが空で一斉に熱を放つと、空全体がまるで火力最大のオーブンになる。",
+      "notes": "「烤得像一台開到最強火的烤箱」は 072-01 と同じ文言にする必要あり。本パートでは「まるで火力最大のオーブン」を固定句とした（part_02 の 072-01 と要照合）。"
+    },
+    {
+      "line_id": "089-03",
+      "full_translation": "こうして森が次々と燃え上がる。",
+      "notes": ""
+    },
+    {
+      "line_id": "089-04",
+      "full_translation": "でも、世界中の森が一斉に燃えたのかどうかは、科学者たちが今も議論している。",
+      "notes": ""
+    },
+    {
+      "line_id": "090-01",
+      "full_translation": "どの恐竜も逃げている。",
+      "notes": ""
+    },
+    {
+      "line_id": "091-01",
+      "full_translation": "トリケラトプスまで逃げている。あの角は、火にはまったく役に立たない。",
+      "notes": ""
+    },
+    {
+      "line_id": "092-01",
+      "full_translation": "パキケファロサウルスが頭を下げて突進し、前を見るのを忘れる。ゴツン。",
+      "notes": "咚→擬音「ゴツン」。"
+    },
+    {
+      "line_id": "093-01",
+      "full_translation": "ストルティオミムスが帽子をくわえて、君のそばを走り過ぎる。あっ、あれは君の帽子だ。詳しくは前回を見てね。",
+      "notes": "「（見上集）」は語りの一部なので括弧なしの言葉「詳しくは前回を見てね」にした。字幕では「從你身邊」を「走り過ぎる」に含めて省略。"
+    },
+    {
+      "line_id": "094-01",
+      "full_translation": "一羽の鳥も、君たちと一緒に走っている。高くは飛べなくて、ふだんは地上で暮らしている。",
+      "notes": ""
+    },
+    {
+      "line_id": "094-02",
+      "full_translation": "木が燃え尽きたあと、生き残るのは、この鳥のように地上で暮らす鳥だ。",
+      "notes": ""
+    },
+    {
+      "line_id": "095-01",
+      "full_translation": "大きいやつらは必死に走る。",
+      "notes": ""
+    },
+    {
+      "line_id": "095-02",
+      "full_translation": "小さいやつらは、穴に潜ればへっちゃらだ。",
+      "notes": ""
+    },
+    {
+      "line_id": "096-01",
+      "full_translation": "こいつは虫を食べ、穴に潜って暑さをしのぎ、しかも毛皮があるから、この先どんなに寒くなっても平気だ。",
+      "notes": "牠＝画面の小さな哺乳類。"
+    },
+    {
+      "line_id": "097-01",
+      "full_translation": "そして、この小さいやつこそ、君の祖先だ。",
+      "notes": "冒頭の（停）は書かない。"
+    },
+    {
+      "line_id": "098-01",
+      "full_translation": "君は立ち止まって、あたりを見回す。左にはあの大きな洞窟へ続く細い道。右には広い道。",
+      "notes": "小路／大路→細い道／広い道（100-01 も細い道）。"
+    },
+    {
+      "line_id": "099-01",
+      "full_translation": "ガイドによると、水辺には近づくな。平原にいても、空からの熱は防げない。生き残りたければ、高い所へ、洞窟へ向かえ。",
+      "notes": "「不要待在水邊」は 074-01 と同じ文言（本パートは「水辺には近づくな」）。高處・山洞は 075-01 と同じ語（高い所・洞窟）。part_02 と要照合。"
+    },
+    {
+      "line_id": "100-01",
+      "full_translation": "君はロッキーの尻尾をつかんで、細い道へ無理やり引っぱる。ロッキーの体重は５トン。１センチも動かない。",
+      "notes": "（停）の後は別キュー。五公噸→５トン（ブリーフ指定）。一公分→１センチ（公制のまま）。"
+    },
+    {
+      "line_id": "101-01",
+      "full_translation": "そのとき、煙の中からティラノサウルスが飛び出してくる。向こうも慌てていて、あちこち逃げ惑う。君をちらりと見る。まるで「どっちへ逃げればいい？」と聞いているみたいに。",
+      "notes": "（停）の後（君をちらりと見る〜）は別キュー。"
+    },
+    {
+      "line_id": "102-01",
+      "full_translation": "また地面が揺れ始める。あのアラモサウルスの群れが、まるごとこっちへ突進してくる。",
+      "notes": "阿拉摩龍／阿拉莫龍は同じ恐竜→アラモサウルス（part_01 の 031-01 と要照合）。"
+    },
+    {
+      "line_id": "103-01",
+      "full_translation": "柱のような脚が君たちのすぐ横を踏みしめていき、ちょうど君たちとティラノサウルスの間に入る。ティラノサウルスはしかたなく引き返していく。",
+      "notes": ""
+    },
+    {
+      "line_id": "104-01",
+      "full_translation": "初めて間近で見るアラモサウルス。うわ、とんでもなくデカい。残念、今回は撮っている暇がない。",
+      "notes": ""
+    },
+    {
+      "line_id": "105-01",
+      "full_translation": "君はしゃがんで、ロッキーの目を見つめ、「こっちだよ」と言う。",
+      "notes": "主人公の発話は原文が語りで伝えているもの。"
+    },
+    {
+      "line_id": "106-01",
+      "full_translation": "ロッキーは一瞬固まり、ついに君について来る。最初から言えばよかった。",
+      "notes": "（停）の後は別キュー。主語ロッキーを残す（君と取り違えないため）。"
+    },
+    {
+      "line_id": "107-01",
+      "full_translation": "君たちはついに、あの大きな洞窟にたどり着く。",
+      "notes": ""
+    },
+    {
+      "line_id": "108-01",
+      "full_translation": "そのとき、南の地平線からものすごい轟音が響く。耳がキーンと鳴り、空気まで震えている。",
+      "notes": ""
+    },
+    {
+      "line_id": "108-02",
+      "full_translation": "衝突の衝撃波、つまりソニックブームだ。衝突から約２時間半たって、ようやくヘルクリークに届く。",
+      "notes": "「衝擊波（音爆）」の括弧は語りの内容なので「つまり」でつないだ。音爆→ソニックブーム（073-01 と要照合）。"
+    },
+    {
+      "line_id": "108-03",
+      "full_translation": "空気を伝わる音が、いちばん遅いのだ。",
+      "notes": "冒頭の（停）は書かない。科学的にはやや大ざっぱ（届いたものの中で音が一番遅い、の意）だが原文どおり。"
+    },
+    {
+      "line_id": "109-01",
+      "full_translation": "やっとリュックを取り戻す。帰還ボタンはこの中だ。",
+      "notes": ""
+    },
+    {
+      "line_id": "110-01",
+      "full_translation": "押せばすぐ家に帰って、エアコンの効いた部屋でポテチが食べられる。",
+      "notes": "吹冷氣→エアコン。"
+    },
+    {
+      "line_id": "111-01",
+      "full_translation": "でもロッキーは、まだ洞窟の入口で震えている。その後ろの森は、一面燃えている。",
+      "notes": ""
+    },
+    {
+      "line_id": "112-01",
+      "full_translation": "君はボタンを見て、またロッキーを見る。そして、ボタンをリュックに戻す。",
+      "notes": "（停）の後は別キュー。"
+    },
+    {
+      "line_id": "113-01",
+      "full_translation": "そしてロッキーを連れて、一緒に中へ入る。洞窟の中にいるのは君たちだけじゃない。トリケラトプスやエドモントサウルスも、ぎゅうぎゅうに押しかけている。",
+      "notes": "鴨嘴龍→エドモントサウルス（Episode01 と同じ）。"
+    },
+    {
+      "line_id": "114-01",
+      "full_translation": "入口から吹き込む風は、ドライヤーみたいに熱い。ロッキーが体を丸め、君はその体にもたれて座る。",
+      "notes": ""
+    },
+    {
+      "line_id": "115-01",
+      "full_translation": "君は最後のポテチの袋を開けて、ロッキーと半分こする。",
+      "notes": "一人一半→ロッキーと半分こ（相手を明示）。"
+    },
+    {
+      "line_id": "116-01",
+      "full_translation": "君はスマホを出して、ロッキーに音楽を聴かせる。外は世界の終わり。洞窟の中はライブ中。",
+      "notes": "（停）の後は別キュー。演唱會→ライブ（日本語の口語）。"
+    },
+    {
+      "line_id": "117-01",
+      "full_translation": "君たちは洞窟で一晩を過ごす。外のガラス玉の雨はだんだんやみ、空の赤い光も消えて、遠くの森にかすかな火が残るだけ。やがて、何の音もしなくなる。トリケラトプスのいびきを除いて。",
+      "notes": "玻璃珠雨→ガラス玉の雨（用語統一）。（停）の後（いびき）は別キュー。"
+    },
+    {
+      "line_id": "118-01",
+      "full_translation": "この洞窟、すごく深い。",
+      "notes": ""
+    },
+    {
+      "line_id": "118-02",
+      "full_translation": "地底深く、地球の中心まで続いているのかな？",
+      "notes": "冒頭の（停）は書かない。149-01『地底旅行』への伏線：「地底」「地球の中心」の両方を入れて書名とつながるようにした（part_04 と要照合）。"
+    },
+    {
+      "line_id": "119-01",
+      "full_translation": "ロッキーが頭で君の手をつつく。",
+      "notes": ""
+    },
+    {
+      "line_id": "120-01",
+      "full_translation": "君はロッキーにさよならを言って、ボタンを押す。",
+      "notes": ""
+    },
+    {
+      "line_id": "121-01",
+      "full_translation": "反応なし。しかたなく、一発たたく。",
+      "notes": "（停）の後は別キュー。拍一下→たたく（シリーズ固定語）。"
+    },
+    {
+      "line_id": "122-01",
+      "full_translation": "今度こそ、君はリュックと一緒に家に帰る。",
+      "notes": "004-02「リュックを取りに戻っただけ」の回収。"
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "077-01.1",
+      "source_line_ids": [
+        "077-01"
+      ],
+      "text": "君は少し考える",
+      "condensation": ""
+    },
+    {
+      "cue_id": "077-02.1",
+      "source_line_ids": [
+        "077-02"
+      ],
+      "text": "どうでもいい 写真は撮れた\nもう帰ろう",
+      "condensation": "「可以回家了」→「もう帰ろう」（意味同じ、短く）。 REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "078-01.1",
+      "source_line_ids": [
+        "078-01"
+      ],
+      "text": "ガイドをリュックに戻し\n帰還ボタンを出そうとする",
+      "condensation": "主語「君」を省略（文脈で明らか）。"
+    },
+    {
+      "cue_id": "079-01.1",
+      "source_line_ids": [
+        "079-01"
+      ],
+      "text": "でもロッキーは\nまだポテチが欲しくて",
+      "condensation": ""
+    },
+    {
+      "cue_id": "079-01.2",
+      "source_line_ids": [
+        "079-01"
+      ],
+      "text": "君のリュックに\n頭を突っ込む",
+      "condensation": ""
+    },
+    {
+      "cue_id": "080-01.1",
+      "source_line_ids": [
+        "080-01"
+      ],
+      "text": "ここはヘルクリーク",
+      "condensation": " REV2-TIMING: 「君がいるのは」→「ここは」"
+    },
+    {
+      "cue_id": "080-01.2",
+      "source_line_ids": [
+        "080-01"
+      ],
+      "text": "計算では\n衝突から約10分後――",
+      "condensation": " REV2-TIMING: 「計算すると」→「計算では」"
+    },
+    {
+      "cue_id": "081-01.1",
+      "source_line_ids": [
+        "081-01"
+      ],
+      "text": "地面が揺れ始める",
+      "condensation": ""
+    },
+    {
+      "cue_id": "082-01.1",
+      "source_line_ids": [
+        "082-01"
+      ],
+      "text": "ロッキーはびっくり仰天\n向きを変えて走り出す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "082-02.1",
+      "source_line_ids": [
+        "082-02"
+      ],
+      "text": "リュックごとだ\n帰還ボタンもだ",
+      "condensation": "二つ目の「你的」を省略（直前の「君の」で明らか）。 REV2-TIMING: 「君の」「持ったまま」→「ごとだ」"
+    },
+    {
+      "cue_id": "083-01.1",
+      "source_line_ids": [
+        "083-01"
+      ],
+      "text": "リュックは尻尾のハンマーに\n引っかかって揺れている",
+      "condensation": "「甩來甩去」→「揺れている」。"
+    },
+    {
+      "cue_id": "083-01.2",
+      "source_line_ids": [
+        "083-01"
+      ],
+      "text": "取り返したいけど\n怖くて近づけない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "084-01.1",
+      "source_line_ids": [
+        "084-01"
+      ],
+      "text": "追いかけるしかない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "084-01.2",
+      "source_line_ids": [
+        "084-01"
+      ],
+      "text": "地面はまだ揺れていて\nよろよろとしか走れない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "085-01.1",
+      "source_line_ids": [
+        "085-01"
+      ],
+      "text": "博士が講義で言っていた\n大きいほど足が遅い",
+      "condensation": "Episode01 023-01.1 の文言を再使用。"
+    },
+    {
+      "cue_id": "086-01.1",
+      "source_line_ids": [
+        "086-01"
+      ],
+      "text": "アンキロサウルスにすら\n追いつけない",
+      "condensation": "行長制限のため倒置。意味は同じ。 REV2-TIMING: 「なのに君は」を削除"
+    },
+    {
+      "cue_id": "087-01.1",
+      "source_line_ids": [
+        "087-01",
+        "087-02"
+      ],
+      "text": "衝突から約15分後\n小さなガラス玉が降りだす",
+      "condensation": "087-01 と 087-02（同ショットの一文）を結合。「天上」は「降る」に含めて省略。"
+    },
+    {
+      "cue_id": "088-01.1",
+      "source_line_ids": [
+        "088-01"
+      ],
+      "text": "このガラス玉の正体は\n衝突で舞い上がった岩が",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "088-01.2",
+      "source_line_ids": [
+        "088-01"
+      ],
+      "text": "溶けたあと 上空で\nまた固まったものだ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-01.1",
+      "source_line_ids": [
+        "089-01"
+      ],
+      "text": "落ちてくる途中\nはるか上空で空気とこすれ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-01.2",
+      "source_line_ids": [
+        "089-01"
+      ],
+      "text": "一粒一粒が\n熱く光る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-02.1",
+      "source_line_ids": [
+        "089-02"
+      ],
+      "text": "地面に着く頃には\nもう熱くない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-02.2",
+      "source_line_ids": [
+        "089-02"
+      ],
+      "text": "でも何億粒もが\n空で一斉に熱を放つと――",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-02.3",
+      "source_line_ids": [
+        "089-02"
+      ],
+      "text": "空全体が まるで\n火力最大のオーブンだ",
+      "condensation": "072-01 と同じ固定句（まるで火力最大のオーブン）。「烤」の動詞は比喩に含めた。"
+    },
+    {
+      "cue_id": "089-03.1",
+      "source_line_ids": [
+        "089-03"
+      ],
+      "text": "こうして森が\n次々と燃え上がる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-04.1",
+      "source_line_ids": [
+        "089-04"
+      ],
+      "text": "でも世界中の森が\n一斉に燃えたのか？",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-04.2",
+      "source_line_ids": [
+        "089-04"
+      ],
+      "text": "科学者たちは\n今も議論している",
+      "condensation": ""
+    },
+    {
+      "cue_id": "090-01.1",
+      "source_line_ids": [
+        "090-01"
+      ],
+      "text": "どの恐竜も逃げている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "091-01.1",
+      "source_line_ids": [
+        "091-01"
+      ],
+      "text": "トリケラトプスまで\n逃げている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "091-01.2",
+      "source_line_ids": [
+        "091-01"
+      ],
+      "text": "あの角も\n火にはまったく役立たない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "092-01.1",
+      "source_line_ids": [
+        "092-01"
+      ],
+      "text": "パキケファロサウルスが\n頭を下げて突進し",
+      "condensation": ""
+    },
+    {
+      "cue_id": "092-01.2",
+      "source_line_ids": [
+        "092-01"
+      ],
+      "text": "前を見るのを忘れて\nゴツン",
+      "condensation": ""
+    },
+    {
+      "cue_id": "093-01.1",
+      "source_line_ids": [
+        "093-01"
+      ],
+      "text": "ストルティオミムスが\n帽子をくわえて走り過ぎる",
+      "condensation": "「從你身邊」は「走り過ぎる」に含めて省略。"
+    },
+    {
+      "cue_id": "093-01.2",
+      "source_line_ids": [
+        "093-01"
+      ],
+      "text": "あっ 君の帽子だ\n詳しくは前回を見てね",
+      "condensation": ""
+    },
+    {
+      "cue_id": "094-01.1",
+      "source_line_ids": [
+        "094-01"
+      ],
+      "text": "一羽の鳥も\n一緒に走っている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "094-01.2",
+      "source_line_ids": [
+        "094-01"
+      ],
+      "text": "高くは飛べず\nふだんは地上で暮らす鳥だ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "094-02.1",
+      "source_line_ids": [
+        "094-02"
+      ],
+      "text": "木が燃え尽きたあと\n生き残るのは",
+      "condensation": ""
+    },
+    {
+      "cue_id": "094-02.2",
+      "source_line_ids": [
+        "094-02"
+      ],
+      "text": "この鳥のように\n地上で暮らす鳥だ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.1",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "大きいやつらは必死に走る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-02.1",
+      "source_line_ids": [
+        "095-02"
+      ],
+      "text": "小さいやつらは\n穴に潜ればへっちゃら",
+      "condensation": ""
+    },
+    {
+      "cue_id": "096-01.1",
+      "source_line_ids": [
+        "096-01"
+      ],
+      "text": "こいつは虫を食べ\n穴に潜って暑さをしのぐ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "096-01.2",
+      "source_line_ids": [
+        "096-01"
+      ],
+      "text": "しかも毛皮があるから\nこの先どんなに寒くても平気",
+      "condensation": ""
+    },
+    {
+      "cue_id": "097-01.1",
+      "source_line_ids": [
+        "097-01"
+      ],
+      "text": "そしてこの小さいやつこそ\n君の祖先だ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.1",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "君は立ち止まり\nあたりを見回す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.2",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "左には\nあの大きな洞窟へ続く細い道",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.3",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "右には広い道",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-01.1",
+      "source_line_ids": [
+        "099-01"
+      ],
+      "text": "ガイドによると\n水辺には近づくな",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-01.2",
+      "source_line_ids": [
+        "099-01"
+      ],
+      "text": "平原にいても\n空からの熱は防げない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-01.3",
+      "source_line_ids": [
+        "099-01"
+      ],
+      "text": "生き残りたければ\n高い所へ 洞窟へ向かえ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "100-01.1",
+      "source_line_ids": [
+        "100-01"
+      ],
+      "text": "君はロッキーの尻尾をつかみ\n細い道へ無理やり引っぱる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "100-01.2",
+      "source_line_ids": [
+        "100-01"
+      ],
+      "text": "ロッキーは５トン\n１センチも動かない",
+      "condensation": "「體重」を省略（５トンで重さと分かる）。"
+    },
+    {
+      "cue_id": "101-01.1",
+      "source_line_ids": [
+        "101-01"
+      ],
+      "text": "そのとき煙の中から\nティラノサウルスが飛び出す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-01.2",
+      "source_line_ids": [
+        "101-01"
+      ],
+      "text": "向こうも慌てていて\nあちこち逃げ惑う",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-01.3",
+      "source_line_ids": [
+        "101-01"
+      ],
+      "text": "「どっちへ逃げる？」とでも\n言いたげに君を見る",
+      "condensation": "「好像在問」を「まるで」に圧縮。 NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "102-01.1",
+      "source_line_ids": [
+        "102-01"
+      ],
+      "text": "また地面が揺れだす",
+      "condensation": ""
+    },
+    {
+      "cue_id": "102-01.2",
+      "source_line_ids": [
+        "102-01"
+      ],
+      "text": "あのアラモサウルスの群れが\nこっちへ突進してくる",
+      "condensation": "「整群」は「群れ」に含めた。"
+    },
+    {
+      "cue_id": "103-01.1",
+      "source_line_ids": [
+        "103-01"
+      ],
+      "text": "柱のような脚が\nすぐ横を踏みしめ",
+      "condensation": " REV2-TIMING: 「君たちの」を削除"
+    },
+    {
+      "cue_id": "103-01.2",
+      "source_line_ids": [
+        "103-01"
+      ],
+      "text": "君たちと\nティラノサウルスの間に入る",
+      "condensation": " REV2-TIMING: 「ちょうど」を削除"
+    },
+    {
+      "cue_id": "103-01.3",
+      "source_line_ids": [
+        "103-01"
+      ],
+      "text": "ティラノサウルスは\n仕方なく引き返す",
+      "condensation": " REV2-TIMING: 「しかたなく」を漢字表記に"
+    },
+    {
+      "cue_id": "104-01.1",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "初めて間近で見る\nアラモサウルス",
+      "condensation": ""
+    },
+    {
+      "cue_id": "104-01.2",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "うわ とんでもなくデカい",
+      "condensation": ""
+    },
+    {
+      "cue_id": "104-01.3",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "残念 今回は\n撮っている暇がない",
+      "condensation": ""
+    },
+    {
+      "cue_id": "105-01.1",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "君はしゃがみ\nロッキーの目を見て",
+      "condensation": " REV2-TIMING: 「しゃがんで」→「しゃがみ」、「見つめ」→「見て」"
+    },
+    {
+      "cue_id": "105-01.2",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "「こっちだよ」と言う",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.1",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "ロッキーは一瞬固まり――",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.2",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "ついに君について来る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.3",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "最初から\n言えばよかった",
+      "condensation": ""
+    },
+    {
+      "cue_id": "107-01.1",
+      "source_line_ids": [
+        "107-01"
+      ],
+      "text": "君たちはついに\nあの大きな洞窟に着く",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-01.1",
+      "source_line_ids": [
+        "108-01"
+      ],
+      "text": "そのとき南の地平線から\nものすごい轟音が響く",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-01.2",
+      "source_line_ids": [
+        "108-01"
+      ],
+      "text": "耳がキーンと鳴り\n空気まで震えている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-02.1",
+      "source_line_ids": [
+        "108-02"
+      ],
+      "text": "衝突の衝撃波だ\nつまりソニックブーム",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-02.2",
+      "source_line_ids": [
+        "108-02"
+      ],
+      "text": "衝突から約２時間半\nやっとヘルクリークに届く",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-03.1",
+      "source_line_ids": [
+        "108-03"
+      ],
+      "text": "空気を伝わる音が\nいちばん遅いのだ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "109-01.1",
+      "source_line_ids": [
+        "109-01"
+      ],
+      "text": "やっとリュックを取り戻す\n帰還ボタンはこの中だ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "110-01.1",
+      "source_line_ids": [
+        "110-01"
+      ],
+      "text": "押せばすぐ家に帰って\nエアコンの下でポテチだ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "111-01.1",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "でもロッキーは\n洞窟の入口で震えている",
+      "condensation": "「還」を省略。"
+    },
+    {
+      "cue_id": "111-01.2",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "その後ろの森は\n一面 燃えている",
+      "condensation": ""
+    },
+    {
+      "cue_id": "112-01.1",
+      "source_line_ids": [
+        "112-01"
+      ],
+      "text": "君はボタンを見て\nまたロッキーを見る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "112-01.2",
+      "source_line_ids": [
+        "112-01"
+      ],
+      "text": "そしてボタンを\nリュックに戻す",
+      "condensation": ""
+    },
+    {
+      "cue_id": "113-01.1",
+      "source_line_ids": [
+        "113-01"
+      ],
+      "text": "ロッキーを連れて\n一緒に中へ入る",
+      "condensation": " REV2-TIMING: 「そして」を削除"
+    },
+    {
+      "cue_id": "113-01.2",
+      "source_line_ids": [
+        "113-01"
+      ],
+      "text": "君たちだけじゃない",
+      "condensation": " REV2-TIMING: 「中にいるのは」を削除（前の cue で中へ入る）"
+    },
+    {
+      "cue_id": "113-01.3",
+      "source_line_ids": [
+        "113-01"
+      ],
+      "text": "トリケラトプスや\nエドモントサウルスも",
+      "condensation": "「擠了進來」を省略（「中にいるのは…だけじゃない」で居ることは伝わる、ぎゅうぎゅう感は画面で補う）。"
+    },
+    {
+      "cue_id": "114-01.1",
+      "source_line_ids": [
+        "114-01"
+      ],
+      "text": "入口から吹き込む風は\nドライヤーみたいに熱い",
+      "condensation": ""
+    },
+    {
+      "cue_id": "114-01.2",
+      "source_line_ids": [
+        "114-01"
+      ],
+      "text": "ロッキーは体を丸め\n君はその体にもたれて座る",
+      "condensation": ""
+    },
+    {
+      "cue_id": "115-01.1",
+      "source_line_ids": [
+        "115-01"
+      ],
+      "text": "最後のポテチの袋を開けて\nロッキーと半分こ",
+      "condensation": "主語「君」を省略。"
+    },
+    {
+      "cue_id": "116-01.1",
+      "source_line_ids": [
+        "116-01"
+      ],
+      "text": "君はスマホを出して\nロッキーに音楽を聴かせる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "116-01.2",
+      "source_line_ids": [
+        "116-01"
+      ],
+      "text": "外は世界の終わり\n洞窟の中はライブ中",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.1",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "君たちは洞窟で\n一晩を過ごす",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.2",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "外のガラス玉の雨は\nだんだんやんでいく",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.3",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "空の赤い光も消え\n遠くの森に火が少し残るだけ",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.4",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "やがて何の音もしなくなる",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.5",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "トリケラトプスの\nいびき以外は",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "118-01.1",
+      "source_line_ids": [
+        "118-01"
+      ],
+      "text": "この洞窟 すごく深い",
+      "condensation": ""
+    },
+    {
+      "cue_id": "118-02.1",
+      "source_line_ids": [
+        "118-02"
+      ],
+      "text": "地球の中心まで\n届くほど深い？",
+      "condensation": " REV2-TIMING: 「地底深く…続いてる」→「届くほど深い」"
+    },
+    {
+      "cue_id": "119-01.1",
+      "source_line_ids": [
+        "119-01"
+      ],
+      "text": "ロッキーが頭で\n君の手をつつく",
+      "condensation": ""
+    },
+    {
+      "cue_id": "120-01.1",
+      "source_line_ids": [
+        "120-01"
+      ],
+      "text": "ロッキーに別れを告げ\nボタンを押す",
+      "condensation": " REV2-TIMING: 「さよならを言い」→「別れを告げ」"
+    },
+    {
+      "cue_id": "121-01.1",
+      "source_line_ids": [
+        "121-01"
+      ],
+      "text": "反応なし",
+      "condensation": ""
+    },
+    {
+      "cue_id": "121-01.2",
+      "source_line_ids": [
+        "121-01"
+      ],
+      "text": "しかたなく一発たたく",
+      "condensation": ""
+    },
+    {
+      "cue_id": "122-01.1",
+      "source_line_ids": [
+        "122-01"
+      ],
+      "text": "今度こそ\nリュックと一緒に帰宅だ",
+      "condensation": ""
+    }
+  ],
+  "omitted_line_ids": []
+}

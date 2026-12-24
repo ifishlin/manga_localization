@@ -1,0 +1,176 @@
+{
+  "batch_id": "batch_06",
+  "episode": "Episode02",
+  "scene": "S05",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/037.png",
+    "images/038.png",
+    "images/039.png",
+    "images/040.png",
+    "images/041.png",
+    "images/042.png",
+    "images/043.png",
+    "images/044.png",
+    "images/045.png",
+    "images/046.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "035-02",
+      "source_zh": "但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。"
+    },
+    {
+      "line_id": "036-01",
+      "source_zh": "你又舉起相機。"
+    },
+    {
+      "line_id": "036-02",
+      "source_zh": "（停）不對，博士要的是天上那一顆。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "037",
+      "line_id": "037-01",
+      "image_path": "images/037.png",
+      "speaker": "旁白",
+      "source_zh": "等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "037",
+      "line_id": "037-02",
+      "image_path": "images/037.png",
+      "speaker": "旁白",
+      "source_zh": "你閒著沒事，用相機把月亮放大來看。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "038",
+      "line_id": "038-01",
+      "image_path": "images/038.png",
+      "speaker": "旁白",
+      "source_zh": "月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "039",
+      "line_id": "039-01",
+      "image_path": "images/039.png",
+      "speaker": "旁白",
+      "source_zh": "四百多年前，伽利略用望遠鏡，也看到了這些坑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "040",
+      "line_id": "040-01",
+      "image_path": "images/040.png",
+      "speaker": "旁白",
+      "source_zh": "接下來的三百年，大部分的科學家都說：這些坑，是月亮上的火山口。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "041",
+      "line_id": "041-01",
+      "image_path": "images/041.png",
+      "speaker": "旁白",
+      "source_zh": "也有一位德國天文學家說，他在坑裡面，看到牛在吃月亮上的草。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "041",
+      "line_id": "041-02",
+      "image_path": "images/041.png",
+      "speaker": "旁白",
+      "source_zh": "（停）這一點，大家倒是都不信。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "042",
+      "line_id": "042-01",
+      "image_path": "images/042.png",
+      "speaker": "旁白",
+      "source_zh": "後來，有一個俄國人，叫莫洛佐夫。他坐了二十五年的牢，在牢裡自學了十一種語言。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "042",
+      "line_id": "042-02",
+      "image_path": "images/042.png",
+      "speaker": "旁白",
+      "source_zh": "出獄以後，他開始研究天文。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "043",
+      "line_id": "043-01",
+      "image_path": "images/043.png",
+      "speaker": "旁白",
+      "source_zh": "他跑去看炸彈炸出來的坑，發現不管炸彈從哪個方向飛來，炸出來的坑，都是圓的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "043",
+      "line_id": "043-02",
+      "image_path": "images/043.png",
+      "speaker": "旁白",
+      "source_zh": "所以月亮上那些圓圓的坑，很可能是天上的石頭撞出來的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "044",
+      "line_id": "044-01",
+      "image_path": "images/044.png",
+      "speaker": "旁白",
+      "source_zh": "差不多同一個時候，哈佛大學的一位院長也寫過：只要一顆十六公里大的石頭掉下來，就能毀掉地球上的生命。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "045",
+      "line_id": "045-01",
+      "image_path": "images/045.png",
+      "speaker": "旁白",
+      "source_zh": "可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "045",
+      "line_id": "045-02",
+      "image_path": "images/045.png",
+      "speaker": "旁白",
+      "source_zh": "一直要到第一次世界大戰前後，大家才慢慢相信，這件事真的會發生。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "046",
+      "line_id": "046-01",
+      "image_path": "images/046.png",
+      "speaker": "旁白",
+      "source_zh": "（停）你從相機裡抬起頭。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "046",
+      "line_id": "046-02",
+      "image_path": "images/046.png",
+      "speaker": "旁白",
+      "source_zh": "天上那顆星，又更亮了。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "047-01",
+      "source_zh": "三天前，這顆星跟其他星星沒什麼兩樣。你在逃命的時候，根本沒注意到它。"
+    },
+    {
+      "line_id": "048-01",
+      "source_zh": "可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。"
+    },
+    {
+      "line_id": "049-01",
+      "source_zh": "你開始覺得怪怪的：這顆流星，怎麼這麼亮？"
+    }
+  ]
+}

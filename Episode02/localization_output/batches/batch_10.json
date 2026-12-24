@@ -1,0 +1,73 @@
+{
+  "batch_id": "batch_10",
+  "episode": "Episode02",
+  "scene": "S09",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/077.png",
+    "images/078.png",
+    "images/079.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "074-02",
+      "source_zh": "本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。"
+    },
+    {
+      "line_id": "075-01",
+      "source_zh": "想活下來，就快去高的地方，找一個山洞，越深越好。"
+    },
+    {
+      "line_id": "076-01",
+      "source_zh": "寫這本指南的科學家說：要活下來，你得在對的大陸、對的地方、對的高度，還有對的時間。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "077",
+      "line_id": "077-01",
+      "image_path": "images/077.png",
+      "speaker": "旁白",
+      "source_zh": "你想了一下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "077",
+      "line_id": "077-02",
+      "image_path": "images/077.png",
+      "speaker": "旁白",
+      "source_zh": "（停）關我屁事，照片拍到了，可以回家了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "078",
+      "line_id": "078-01",
+      "image_path": "images/078.png",
+      "speaker": "旁白",
+      "source_zh": "於是你把指南塞回背包，正要翻出那顆按鈕。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "079",
+      "line_id": "079-01",
+      "image_path": "images/079.png",
+      "speaker": "旁白",
+      "source_zh": "可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "080-01",
+      "source_zh": "你在地獄溪。算一算，撞擊後大約十分鐘，"
+    },
+    {
+      "line_id": "081-01",
+      "source_zh": "地面開始搖了。"
+    },
+    {
+      "line_id": "082-01",
+      "source_zh": "石頭嚇了一大跳，轉身就跑。"
+    }
+  ]
+}

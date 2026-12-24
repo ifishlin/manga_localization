@@ -1,0 +1,220 @@
+{
+  "base": "v1",
+  "date": "2026-12-15",
+  "remap": {},
+  "zh_changes": [],
+  "en_only_changes": [
+    {
+      "line_id": "023-01",
+      "old_en": "Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.",
+      "new_en": "Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a full eight times as much. If its legs can't hold it up, then of course it can't run fast.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "027-01",
+      "old_en": "The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)",
+      "new_en": "The Doc pulls out a stopwatch and tells you to run a lap for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "039-01",
+      "old_en": "Time rolls back to North America, 66.5 million years ago.",
+      "new_en": "Back you go: North America, 66.5 million years ago.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "055-01",
+      "old_en": "Okay, let's pull the camera up a little.",
+      "new_en": "Okay, let's take the camera up a little higher.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "056-01",
+      "old_en": "Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.",
+      "new_en": "Those mountains to the west are the Rockies. But they're still young, and they've only just begun their slow rise.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "091-01",
+      "old_en": "The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: finally half done.",
+      "new_en": "The photo's a little blurry, but it's clearly a T. rex. (pause) The mission's finally half done.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "092-01",
+      "old_en": "You climb up on a fallen log and wave it goodbye.",
+      "new_en": "You climb up on a fallen log and wave goodbye to it.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "107-01",
+      "old_en": "But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind.",
+      "new_en": "But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at making sharp turns as you run and leaving it behind.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "110-01",
+      "old_en": "And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.",
+      "new_en": "And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever stuck in year six of a four-year degree.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "127-01",
+      "old_en": "And what it slams into instead is the big tree trunk behind you.",
+      "new_en": "Instead, it slams right into the big tree trunk behind you.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "128-01",
+      "old_en": "Third up: a Struthiomimus. It looks like a big ostrich with no wings, and long, skinny legs.",
+      "new_en": "Third up: a Struthiomimus. It looks like a big, wingless ostrich with long, skinny legs.",
+      "numbers_changed": false
+    },
+    {
+      "line_id": "142-01",
+      "old_en": "Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Put some distance between you first.",
+      "new_en": "Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Open up some distance first.",
+      "numbers_changed": false
+    }
+  ],
+  "tts": [
+    {
+      "line_id": "023-01",
+      "status": "READY",
+      "text": "Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a full eight times as much. If its legs can't hold it up, then of course it can't run fast."
+    },
+    {
+      "line_id": "027-01",
+      "status": "READY",
+      "text": "The Doc pulls out a stopwatch and tells you to run a lap for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)"
+    },
+    {
+      "line_id": "039-01",
+      "status": "READY",
+      "text": "Back you go: North America, 66.5 million years ago."
+    },
+    {
+      "line_id": "055-01",
+      "status": "READY",
+      "text": "Okay, let's take the camera up a little higher."
+    },
+    {
+      "line_id": "056-01",
+      "status": "READY",
+      "text": "Those mountains to the west are the Rockies. But they're still young, and they've only just begun their slow rise."
+    },
+    {
+      "line_id": "091-01",
+      "status": "READY",
+      "text": "The photo's a little blurry, but it's clearly a T. rex. (pause) The mission's finally half done."
+    },
+    {
+      "line_id": "092-01",
+      "status": "READY",
+      "text": "You climb up on a fallen log and wave goodbye to it."
+    },
+    {
+      "line_id": "107-01",
+      "status": "READY",
+      "text": "But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at making sharp turns as you run and leaving it behind."
+    },
+    {
+      "line_id": "110-01",
+      "status": "READY",
+      "text": "And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever stuck in year six of a four-year degree."
+    },
+    {
+      "line_id": "127-01",
+      "status": "READY",
+      "text": "Instead, it slams right into the big tree trunk behind you."
+    },
+    {
+      "line_id": "128-01",
+      "status": "READY",
+      "text": "Third up: a Struthiomimus. It looks like a big, wingless ostrich with long, skinny legs."
+    },
+    {
+      "line_id": "142-01",
+      "status": "READY",
+      "text": "Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Open up some distance first."
+    }
+  ],
+  "subtitles": {
+    "de-DE": {
+      "retranslate": [],
+      "av_check": [
+        "023-01.1",
+        "023-01.2",
+        "023-01.3",
+        "023-01.4",
+        "023-01.5",
+        "023-01.6",
+        "023-01.7",
+        "027-01.1",
+        "027-01.2",
+        "039-01.1",
+        "055-01.1",
+        "056-01.1",
+        "056-01.2",
+        "091-01.1",
+        "091-01.2",
+        "092-01.1",
+        "107-01.1",
+        "107-01.2",
+        "107-01.3",
+        "110-01.1",
+        "110-01.2",
+        "110-01.3",
+        "127-01.1",
+        "128-01.1",
+        "128-01.2",
+        "142-01.1",
+        "142-01.2",
+        "142-01.3"
+      ],
+      "remove": [],
+      "new_lines": []
+    },
+    "ja-JP": {
+      "retranslate": [],
+      "av_check": [
+        "023-01.1",
+        "023-01.2",
+        "023-01.3",
+        "023-01.4",
+        "023-01.5",
+        "023-01.6",
+        "027-01.1",
+        "027-01.2",
+        "039-01.1",
+        "055-01.1",
+        "056-01.1",
+        "056-01.2",
+        "091-01.1",
+        "091-01.2",
+        "092-01.1",
+        "107-01.1",
+        "107-01.2",
+        "107-01.3",
+        "107-01.4",
+        "107-01.5",
+        "110-01.1",
+        "110-01.2",
+        "110-01.3",
+        "127-01.1",
+        "128-01.1",
+        "128-01.2",
+        "142-01.1",
+        "142-01.2"
+      ],
+      "remove": [],
+      "new_lines": []
+    }
+  },
+  "timing_was_set": false,
+  "retime_from": "023-01",
+  "en_retranslate": [],
+  "en_pause_only": [],
+  "en_punct_only": [],
+  "en_remove": []
+}

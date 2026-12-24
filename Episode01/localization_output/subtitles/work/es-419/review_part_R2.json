@@ -1,0 +1,60 @@
+{
+  "locale": "es-419",
+  "reviewer": "claude-reviewer-es-R2",
+  "scope": "REV-ZH 2026-12-21: 083-01 only",
+  "global_comments": [
+    "bulbo olfatorio coherente; T. rex según terms. Todas las líneas ≤ 42 caracteres, sin ';'.",
+    "est_audio_seconds del master refleja el inglés anterior; cps no evaluado.",
+    "Sin problemas bloqueantes."
+  ],
+  "cues": [
+    {
+      "cue_id": "083-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "鼻子就更厲害了 → 'Y su nariz es todavía mejor.' 正確，與英文 'And its nose is even better' 一致。"
+    },
+    {
+      "cue_id": "083-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'una zona del olfato llamada bulbo olfatorio' 自然且忠實，壓縮合理。37/24 字。"
+    },
+    {
+      "cue_id": "083-01.3",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'Y el del T. rex' 正確對應「暴龍的嗅球」；因 .2 已用 'su cerebro' 指暴龍，略顯重複，但中文原文同樣結構，可接受。"
+    },
+    {
+      "cue_id": "083-01.4",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "讓牠成為…鼻子最靈的那一群 → 'uno de los dinosaurios con el mejor olfato de todos' 忠實，且與英文 'among the dinosaurs with the keenest noses of all' 一致；隱含主詞自然回到 T. rex。"
+    }
+  ]
+}

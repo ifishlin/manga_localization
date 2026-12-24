@@ -1,0 +1,869 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419-p1",
+  "terms": [
+    {
+      "zh": "你",
+      "en": "you",
+      "target": "tú"
+    },
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "el Doc"
+    },
+    {
+      "zh": "石頭（那隻甲龍，本集是名字）",
+      "en": "Rocky",
+      "target": "Rocky"
+    },
+    {
+      "zh": "甲龍",
+      "en": "Ankylosaurus",
+      "target": "anquilosaurio"
+    },
+    {
+      "zh": "甲龍尾巴的大錘子",
+      "en": "the club",
+      "target": "la maza de la cola"
+    },
+    {
+      "zh": "背包",
+      "en": "backpack",
+      "target": "mochila"
+    },
+    {
+      "zh": "袋子（019，塑膠袋）",
+      "en": "bag",
+      "target": "la bolsa"
+    },
+    {
+      "zh": "生存指南",
+      "en": "survival guide",
+      "target": "la guía de supervivencia"
+    },
+    {
+      "zh": "洋芋片",
+      "en": "chips",
+      "target": "papitas"
+    },
+    {
+      "zh": "學生證",
+      "en": "student ID",
+      "target": "credencial de estudiante"
+    },
+    {
+      "zh": "學校餐廳",
+      "en": "school cafeteria",
+      "target": "la cafetería de la universidad"
+    },
+    {
+      "zh": "收據",
+      "en": "receipt",
+      "target": "recibo"
+    },
+    {
+      "zh": "帳單",
+      "en": "bill",
+      "target": "cuenta por pagar"
+    },
+    {
+      "zh": "時光機",
+      "en": "the time machine",
+      "target": "la máquina del tiempo"
+    },
+    {
+      "zh": "新星",
+      "en": "new star",
+      "target": "\"estrella nueva\""
+    },
+    {
+      "zh": "流星",
+      "en": "shooting star",
+      "target": "estrella fugaz"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "asteroide"
+    },
+    {
+      "zh": "小玻璃珠／玻璃珠",
+      "en": "tiny glass beads",
+      "target": "pequeñas cuentas de vidrio / cuentas de vidrio (lluvia de cuentas de vidrio)"
+    },
+    {
+      "zh": "白堊紀",
+      "en": "Cretaceous",
+      "target": "Cretácico"
+    },
+    {
+      "zh": "聖母峰",
+      "en": "Mount Everest",
+      "target": "el monte Everest"
+    },
+    {
+      "zh": "猶加敦半島",
+      "en": "Yucatan Peninsula",
+      "target": "la península de Yucatán"
+    },
+    {
+      "zh": "阿拉莫龍／阿拉摩龍",
+      "en": "Alamosaurus",
+      "target": "alamosaurio"
+    },
+    {
+      "zh": "三角龍",
+      "en": "Triceratops",
+      "target": "triceratops"
+    },
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "T. rex"
+    },
+    {
+      "zh": "矮暴龍",
+      "en": "Nanotyrannus",
+      "target": "nanotirano"
+    },
+    {
+      "zh": "書上說",
+      "en": "the book says",
+      "target": "el libro dice"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "001-01",
+      "full_translation": "Ahora mismo, estás corriendo.",
+      "notes": ""
+    },
+    {
+      "line_id": "002-01",
+      "full_translation": "Y el anquilosaurio que va delante de ti lleva tu mochila.",
+      "notes": "Debe coincidir con 080–087 (mochila, anquilosaurio)."
+    },
+    {
+      "line_id": "003-01",
+      "full_translation": "Y lo que cae del cielo son pequeñas cuentas de vidrio.",
+      "notes": "小玻璃珠 = 'pequeñas cuentas de vidrio'; término fijo para 003, 071, 087, 088, 117 (玻璃珠雨 = 'lluvia de cuentas de vidrio')."
+    },
+    {
+      "line_id": "004-01",
+      "full_translation": "A estas alturas, seguro te estás preguntando:",
+      "notes": ""
+    },
+    {
+      "line_id": "004-02",
+      "full_translation": "Solo volví por mi mochila,",
+      "notes": "Pensamiento del protagonista en primera persona, sin comillas (se reparte en tres cues). 'volver por' se retoma en 028-02."
+    },
+    {
+      "line_id": "004-03",
+      "full_translation": "¿cómo terminó todo así?",
+      "notes": ""
+    },
+    {
+      "line_id": "005-01",
+      "full_translation": "Retrocedamos un poco. En tu escritorio se acumularon varias cuentas por pagar más.",
+      "notes": "帳單 = 'cuenta por pagar' (término de la serie)."
+    },
+    {
+      "line_id": "006-01",
+      "full_translation": "Junto a ellas también hay un recibo del Doc, con el dibujo de una cámara rota.",
+      "notes": "Callback a la cámara rota de EP1. 'ellas' = las cuentas."
+    },
+    {
+      "line_id": "007-01",
+      "full_translation": "Al mediodía, haces fila en la cafetería de la universidad.",
+      "notes": "學校餐廳: el protagonista es universitario, así que 'cafetería de la universidad' (en LatAm 'escuela' suena a primaria). 'haces fila' en vez del mexicano 'te formas'."
+    },
+    {
+      "line_id": "008-01",
+      "full_translation": "Pero cuando te toca, te das cuenta de que no está tu credencial de estudiante.",
+      "notes": ""
+    },
+    {
+      "line_id": "009-01",
+      "full_translation": "Entonces recuerdas: está en tu mochila.",
+      "notes": ""
+    },
+    {
+      "line_id": "010-01",
+      "full_translation": "Y tu mochila sigue tirada en el Cretácico de hace tres días.",
+      "notes": ""
+    },
+    {
+      "line_id": "011-01",
+      "full_translation": "Y así, sin credencial de estudiante, ni siquiera puedes comer en la cafetería de la universidad.",
+      "notes": ""
+    },
+    {
+      "line_id": "012-01",
+      "full_translation": "Así que no te queda otra que ir con el Doc a pedirle prestada la máquina del tiempo.",
+      "notes": ""
+    },
+    {
+      "line_id": "013-01",
+      "full_translation": "En cuanto el Doc lo oye, se le iluminan los ojos y dice: \"Claro, pero de paso tienes que tomarme una foto\".",
+      "notes": "Cita del Doc con comillas rectas, punto después de la comilla de cierre."
+    },
+    {
+      "line_id": "014-01",
+      "full_translation": "Sin foto, no hay máquina del tiempo.",
+      "notes": ""
+    },
+    {
+      "line_id": "015-01",
+      "full_translation": "Lo que el Doc quiere que fotografíes es esa supuesta \"estrella nueva\" del cielo.",
+      "notes": "新星 = \"estrella nueva\" (palabra del Doc, entre comillas); no se revela el asteroide antes de 016."
+    },
+    {
+      "line_id": "016-01",
+      "full_translation": "En realidad, es un asteroide llamado Chicxulub.",
+      "notes": "Se omite la nota de pronunciación 念作「希克蘇魯伯」: sirve al público chino; Chicxulub es un nombre maya conocido en Latinoamérica (sobre todo en México) y una transcripción fonética sobraría."
+    },
+    {
+      "line_id": "016-02",
+      "full_translation": "Mide unos diez kilómetros de ancho: es más alto que el monte Everest.",
+      "notes": "Unidades métricas del original (no las millas del doblaje)."
+    },
+    {
+      "line_id": "017-01",
+      "full_translation": "Y va a bajar en picada, en diagonal, desde el noreste, para estrellarse en lo que hoy es la península de Yucatán, en México.",
+      "notes": ""
+    },
+    {
+      "line_id": "018-01",
+      "full_translation": "Y tú solo escuchas dos palabras: estrella fugaz.",
+      "notes": "流星 = 'estrella fugaz' (dos palabras, igual que los dos caracteres del original); mismo término en 049."
+    },
+    {
+      "line_id": "018-02",
+      "full_translation": "Fotografiar una estrella fugaz, ¿qué tan difícil puede ser?",
+      "notes": ""
+    },
+    {
+      "line_id": "019-01",
+      "full_translation": "Dicho esto, el Doc te vuelve a pasar la guía de supervivencia. Y esta vez, sí la metes en la bolsa.",
+      "notes": "袋子 = 'la bolsa' (la imagen muestra una bolsa de plástico), distinta de la mochila (背包) de 065/078."
+    },
+    {
+      "line_id": "020-01",
+      "full_translation": "También llevas papitas, comida y agua. Pero no son para ti: se las llevas a un viejo amigo.",
+      "notes": "No se nombra a Rocky todavía."
+    },
+    {
+      "line_id": "021-01",
+      "full_translation": "El libro dice que, para sobrevivir a este impacto, tendrías que llevar ropa de abrigo y comida para al menos seis años.",
+      "notes": "書上說 = 'el libro' (el libro original, no la guía)."
+    },
+    {
+      "line_id": "021-02",
+      "full_translation": "¿Y tú? Trajiste una bolsa de papitas.",
+      "notes": ""
+    },
+    {
+      "line_id": "022-01",
+      "full_translation": "De vuelta al Cretácico, tres días después. El mismo claro de antes.",
+      "notes": "'tres días después' = tres días después de que te fuiste en EP1 (pareja de 010)."
+    },
+    {
+      "line_id": "022-02",
+      "full_translation": "Son los últimos días del Cretácico, y también los últimos días de vida de los dinosaurios gigantes más famosos.",
+      "notes": ""
+    },
+    {
+      "line_id": "023-01",
+      "full_translation": "En esta época la Tierra es tan cálida que hasta en el Polo Norte crecen palmeras.",
+      "notes": ""
+    },
+    {
+      "line_id": "023-02",
+      "full_translation": "Y por aquí, lo más probable es que sea primavera.",
+      "notes": ""
+    },
+    {
+      "line_id": "024-01",
+      "full_translation": "Tres días sin verlo, y Rocky sigue siendo… una roca.",
+      "notes": "石頭 es un NOMBRE en este episodio: Rocky (decisión del usuario). Chiste nombre/sustantivo: 'Rocky sigue siendo… una roca'. Las rocas comunes de la parte científica se traducen normal ('roca/piedra')."
+    },
+    {
+      "line_id": "025-01",
+      "full_translation": "Le sirves las papitas y se las come feliz. Después de todo, es la segunda bolsa de papitas que come en su vida.",
+      "notes": "Callback a EP1 (las primeras papitas en 66 millones de años)."
+    },
+    {
+      "line_id": "026-01",
+      "full_translation": "Y cuando está contento, mueve la cola de un lado a otro.",
+      "notes": "Rocky en masculino (nombre de macho y 'el anquilosaurio'); no afecta al protagonista."
+    },
+    {
+      "line_id": "026-02",
+      "full_translation": "La gran maza de la cola de un anquilosaurio es como una bola de demolición: en una pelea, puede hacer papilla a su rival.",
+      "notes": "大錘子 = 'la maza de la cola' (término de la serie). 拆房子用的大鐵球 = 'bola de demolición'. 甲龍 genérico ('un anquilosaurio'), como en el original."
+    },
+    {
+      "line_id": "027-01",
+      "full_translation": "Das dos pasos hacia un lado.",
+      "notes": ""
+    },
+    {
+      "line_id": "028-01",
+      "full_translation": "Luego dejas la mochila junto a él y te vas nada más con la cámara.",
+      "notes": "'nada más con la cámara' en vez de 'solo con la cámara' para evitar la lectura 'solo' = sin compañía (adjetivo masculino)."
+    },
+    {
+      "line_id": "028-02",
+      "full_translation": "Total, después de la foto vuelves por ella.",
+      "notes": "Eco de 004-02 'Solo volví por mi mochila' (volver por)."
+    },
+    {
+      "line_id": "029-01",
+      "full_translation": "Subes a un lugar un poco más alto, ahí cerca, y montas la cámara.",
+      "notes": ""
+    },
+    {
+      "line_id": "030-01",
+      "full_translation": "Desde aquí, todo el Cretácico se extiende ante tus ojos.",
+      "notes": ""
+    },
+    {
+      "line_id": "031-01",
+      "full_translation": "Una manada de alamosaurios estira el cuello hasta la copa de los árboles para comer hojas.",
+      "notes": "阿拉莫龍／阿拉摩龍 = 'alamosaurio' (castellanizado, minúscula); mismo término en 102 y 104."
+    },
+    {
+      "line_id": "031-02",
+      "full_translation": "Esas hojas están a unos cuatro pisos del suelo.",
+      "notes": ""
+    },
+    {
+      "line_id": "032-01",
+      "full_translation": "Quieres tomarles una foto. Das un paso atrás. Y otro más.",
+      "notes": "Pausa cómica antes de 'Y otro más'."
+    },
+    {
+      "line_id": "033-01",
+      "full_translation": "Y aun así, no logras que te quepa uno entero en la foto.",
+      "notes": ""
+    },
+    {
+      "line_id": "034-01",
+      "full_translation": "Del otro lado, un dinosaurio está peleando con un triceratops.",
+      "notes": ""
+    },
+    {
+      "line_id": "035-01",
+      "full_translation": "Se parece a un T. rex, pero varias tallas más chico, con las patas largas y delgadas.",
+      "notes": ""
+    },
+    {
+      "line_id": "035-02",
+      "full_translation": "Pero no es un T. rex joven: se llama nanotirano y es otro tipo de dinosaurio. Pesa apenas la décima parte que un T. rex y corre mucho más rápido.",
+      "notes": "矮暴龍 = 'nanotirano' (castellanizado, minúscula; conserva el sentido de 'tirano enano' frente a 'T. rex joven'). Debe repetirse en 136 y 137 (part_04). Dato tal como en el original (género aparte), sin 'corregir'."
+    },
+    {
+      "line_id": "036-01",
+      "full_translation": "Vuelves a levantar la cámara.",
+      "notes": ""
+    },
+    {
+      "line_id": "036-02",
+      "full_translation": "No, espera. El Doc quiere la que está en el cielo.",
+      "notes": "'la que está en el cielo' remite a la \"estrella nueva\" de 015 (femenino)."
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "001-01.1",
+      "source_line_ids": [
+        "001-01"
+      ],
+      "text": "Ahora mismo, estás corriendo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "002-01.1",
+      "source_line_ids": [
+        "002-01"
+      ],
+      "text": "Y el anquilosaurio que va delante de ti\nlleva tu mochila.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "003-01.1",
+      "source_line_ids": [
+        "003-01"
+      ],
+      "text": "Y lo que cae del cielo\nson pequeñas cuentas de vidrio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "004-01.1",
+      "source_line_ids": [
+        "004-01"
+      ],
+      "text": "A estas alturas,\nseguro te estás preguntando:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "004-02.1",
+      "source_line_ids": [
+        "004-02"
+      ],
+      "text": "Solo volví por mi mochila,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "004-03.1",
+      "source_line_ids": [
+        "004-03"
+      ],
+      "text": "¿cómo acabé en esto?",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "005-01.1",
+      "source_line_ids": [
+        "005-01"
+      ],
+      "text": "Retrocedamos un poco.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "005-01.2",
+      "source_line_ids": [
+        "005-01"
+      ],
+      "text": "En tu escritorio se acumularon\nmás cuentas por pagar.",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "006-01.1",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "Junto a ellas también hay\nun recibo del Doc,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "006-01.2",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "con el dibujo de una cámara rota.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "007-01.1",
+      "source_line_ids": [
+        "007-01"
+      ],
+      "text": "Al mediodía, haces fila\nen la cafetería de la universidad.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "008-01.1",
+      "source_line_ids": [
+        "008-01"
+      ],
+      "text": "Pero cuando te toca, descubres\nque no está tu credencial de estudiante.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "009-01.1",
+      "source_line_ids": [
+        "009-01"
+      ],
+      "text": "Entonces recuerdas:\nestá en tu mochila.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "010-01.1",
+      "source_line_ids": [
+        "010-01"
+      ],
+      "text": "Y tu mochila sigue tirada\nen el Cretácico de hace tres días.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "011-01.1",
+      "source_line_ids": [
+        "011-01"
+      ],
+      "text": "Y así, sin credencial, ni siquiera puedes\ncomer en la cafetería de la universidad.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "012-01.1",
+      "source_line_ids": [
+        "012-01"
+      ],
+      "text": "No te queda otra que ir con el Doc\na pedirle prestada la máquina del tiempo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "013-01.1",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "En cuanto el Doc lo oye,\nse le iluminan los ojos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "013-01.2",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "Y dice: \"Claro, pero de paso\ntienes que tomar una foto para mí\".",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "014-01.1",
+      "source_line_ids": [
+        "014-01"
+      ],
+      "text": "Sin foto, no hay máquina del tiempo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "015-01.1",
+      "source_line_ids": [
+        "015-01"
+      ],
+      "text": "El Doc quiere que le tomes una foto\na esa supuesta \"estrella nueva\" del cielo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "016-01.1",
+      "source_line_ids": [
+        "016-01"
+      ],
+      "text": "En realidad, es un asteroide\nllamado Chicxulub.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "016-02.1",
+      "source_line_ids": [
+        "016-02"
+      ],
+      "text": "Mide unos diez kilómetros de ancho:\nes más alto que el monte Everest.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "017-01.1",
+      "source_line_ids": [
+        "017-01"
+      ],
+      "text": "Y va a bajar en diagonal,\ndesde el noreste,",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "017-01.2",
+      "source_line_ids": [
+        "017-01"
+      ],
+      "text": "para estrellarse en lo que hoy es\nla península de Yucatán, en México.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "018-01.1",
+      "source_line_ids": [
+        "018-01"
+      ],
+      "text": "Y tú solo escuchas dos palabras:\nestrella fugaz.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "018-02.1",
+      "source_line_ids": [
+        "018-02"
+      ],
+      "text": "Fotografiar una estrella fugaz,\n¿qué tan difícil puede ser?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "019-01.1",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Dicho esto, el Doc te vuelve a pasar\nla guía de supervivencia.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "019-01.2",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Y esta vez, sí la metes en la bolsa.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "020-01.1",
+      "source_line_ids": [
+        "020-01"
+      ],
+      "text": "También llevas papitas, comida y agua.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "020-01.2",
+      "source_line_ids": [
+        "020-01"
+      ],
+      "text": "Pero no son para ti.\nSe las llevas a un viejo amigo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-01.1",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "El libro dice que, para sobrevivir\na este impacto,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-01.2",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "tendrías que llevar ropa de abrigo\ny comida para al menos seis años.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-02.1",
+      "source_line_ids": [
+        "021-02"
+      ],
+      "text": "¿Y tú? Trajiste una bolsa de papitas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-01.1",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "De vuelta al Cretácico, tres días después.\nEl mismo claro de antes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-02.1",
+      "source_line_ids": [
+        "022-02"
+      ],
+      "text": "Son los últimos días del Cretácico.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-02.2",
+      "source_line_ids": [
+        "022-02"
+      ],
+      "text": "También son los últimos días de vida\nde los dinosaurios gigantes más famosos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "023-01.1",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "En esta época la Tierra es tan cálida\nque hasta en el Polo Norte hay palmeras.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "023-02.1",
+      "source_line_ids": [
+        "023-02"
+      ],
+      "text": "Y aquí, lo más probable\nes que sea primavera.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "024-01.1",
+      "source_line_ids": [
+        "024-01"
+      ],
+      "text": "Tres días sin verlo,\ny Rocky sigue siendo… una roca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "025-01.1",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "Le sirves las papitas\ny se las come feliz.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "025-01.2",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "Después de todo, es la segunda bolsa\nde papitas que come en su vida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "026-01.1",
+      "source_line_ids": [
+        "026-01"
+      ],
+      "text": "Y cuando está contento,\nmueve la cola de un lado a otro.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "026-02.1",
+      "source_line_ids": [
+        "026-02"
+      ],
+      "text": "La maza de la cola de un anquilosaurio\nes como una bola de demolición.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "026-02.2",
+      "source_line_ids": [
+        "026-02"
+      ],
+      "text": "En una pelea, puede hacer\npapilla a su rival.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "027-01.1",
+      "source_line_ids": [
+        "027-01"
+      ],
+      "text": "Das dos pasos hacia un lado.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "028-01.1",
+      "source_line_ids": [
+        "028-01"
+      ],
+      "text": "Luego dejas la mochila junto a él\ny te vas nada más con la cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "028-02.1",
+      "source_line_ids": [
+        "028-02"
+      ],
+      "text": "Total, después de la foto\nvuelves por ella.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "029-01.1",
+      "source_line_ids": [
+        "029-01"
+      ],
+      "text": "Subes a un lugar más alto ahí cerca\ny montas la cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "030-01.1",
+      "source_line_ids": [
+        "030-01"
+      ],
+      "text": "Desde aquí, todo el Cretácico\nse extiende ante tus ojos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "031-01.1",
+      "source_line_ids": [
+        "031-01"
+      ],
+      "text": "Una manada de alamosaurios estira\nel cuello hasta las copas a comer hojas.",
+      "condensation": "RECONCILE: \"para comer\"→\"a comer\" for 42-char limit"
+    },
+    {
+      "cue_id": "031-02.1",
+      "source_line_ids": [
+        "031-02"
+      ],
+      "text": "Esas hojas están a unos\ncuatro pisos del suelo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "032-01.1",
+      "source_line_ids": [
+        "032-01"
+      ],
+      "text": "Quieres tomarles una foto.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "032-01.2",
+      "source_line_ids": [
+        "032-01"
+      ],
+      "text": "Das un paso atrás. Y otro más.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "033-01.1",
+      "source_line_ids": [
+        "033-01"
+      ],
+      "text": "Y sigue sin caber uno entero\nen el encuadre.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "034-01.1",
+      "source_line_ids": [
+        "034-01"
+      ],
+      "text": "Del otro lado, un dinosaurio\nestá peleando con un triceratops.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-01.1",
+      "source_line_ids": [
+        "035-01"
+      ],
+      "text": "Parece un T. rex varias tallas más chico,\ncon patas largas y delgadas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.1",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Pero no es un T. rex joven.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.2",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Se llama nanotirano\ny es otro tipo de dinosaurio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "035-02.3",
+      "source_line_ids": [
+        "035-02"
+      ],
+      "text": "Pesa apenas la décima parte que un T. rex\ny corre mucho más rápido.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "036-01.1",
+      "source_line_ids": [
+        "036-01"
+      ],
+      "text": "Vuelves a levantar la cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "036-02.1",
+      "source_line_ids": [
+        "036-02"
+      ],
+      "text": "No, espera.\nEl Doc quiere la que está en el cielo.",
+      "condensation": ""
+    }
+  ],
+  "omitted_line_ids": []
+}

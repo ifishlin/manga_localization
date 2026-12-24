@@ -1,0 +1,93 @@
+{
+  "batch_id": "batch_06",
+  "translator": "claude-subagent-T1",
+  "lines": [
+    {
+      "shot_id": "039",
+      "line_id": "039-01",
+      "source_zh": "時間，回到六千六百五十萬年前的北美洲。",
+      "draft_en": "Time goes back to North America 66.5 million years ago.",
+      "target_en_us": "Time rolls back to North America, 66.5 million years ago.",
+      "visual_checked": true,
+      "image_reasoning": "Antique-style map of North America. No effect.",
+      "change_reason": "回到 → 'rolls back to'. 66.5 million per style sheet.",
+      "delivery_notes": "Slower, scene-setting.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 4,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "'Time rolls back to North America' mirrors the source's own construction; 66.5 million correct.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "039",
+      "line_id": "039-02",
+      "source_zh": "那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。",
+      "draft_en": "North America at that time originally had a big sea in the middle, and you fell in this western half.",
+      "target_en_us": "Back then, North America had a huge sea running down the middle. And you land in the western half.",
+      "visual_checked": true,
+      "image_reasoning": "The map does not clearly show an inland seaway (only a narrow inlet from the south). Follow the narration; do not describe the map.",
+      "change_reason": "中間原本有一大片海 → 'had a huge sea running down the middle' (did not say it was retreating; 056 reveals that). 掉在 → 'land'.",
+      "delivery_notes": "",
+      "notes": "Image/narration mismatch noted for information only: the map shows no full mid-continent sea.",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Dropping 原本 is fine since 056 covers the retreat. Map does not clearly show the seaway; narration wins, not penalized.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "040",
+      "line_id": "040-01",
+      "source_zh": "你看，森林裡閃了一下藍光。",
+      "draft_en": "Look, a blue light flashed in the forest.",
+      "target_en_us": "See that? A flash of blue light in the forest.",
+      "visual_checked": true,
+      "image_reasoning": "Aerial view of a dense forest with one small blue glow in the middle. Confirms the flash is the arrival point.",
+      "change_reason": "你看 → 'See that?' (addressing the viewer, natural spoken US English).",
+      "delivery_notes": "",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "'See that?' is a natural rendering of 你看; matches the blue glow in the aerial forest.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    }
+  ]
+}

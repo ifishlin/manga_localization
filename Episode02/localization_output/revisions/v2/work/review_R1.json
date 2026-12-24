@@ -1,0 +1,54 @@
+{
+  "batch_id": "batch_R1",
+  "reviewer": "claude-subagent-R-rev1",
+  "lines": [
+    {
+      "line_id": "016-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Image 016 (chalk asteroid beside a mountain) opened; nothing in the art bears on this line. Fidelity: 其實呢 → 'Actually' is source-motivated, not an AI tell. 它 refers back to 015's 'new star', 'it's an asteroid called Chicxulub' keeps that link and is word-for-word the v1 opening, so 015/016 still flow. The hedge 有人說 is preserved as 'some say', placed before the claim exactly as in the Chinese, so the disputed meaning stays hedged and nothing is asserted as fact. Dropping the old 'You say it cheek-shoo-loob' sentence is correct: the new Chinese has no 念作, and keeping a pronunciation sentence would be added content; the translator's delivery note (respelling in the TTS input only) handles the TTS risk without touching the script. 'In Mayan' for 在馬雅語裡 is normal US usage ('that's Mayan for ...'); the fuller 'in the Maya language' would sound stiffer aloud. 'the name means' adds no content (是 here can only mean 'means'). 'the devil's tail' is faithful to 惡魔的尾巴. Register: light explanatory, same as the Chinese reveal. No em dash, no brackets, no stock AI words beyond the source-driven 'Actually'. Pause count 0 matches. Glossary: Chicxulub, asteroid OK.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "017-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Image 017 (chalk map of North America, asteroid upper right, arrow striking an X on the Yucatan) opened; it confirms the angle and the northeast approach. The sea is not drawn, narration wins, no penalty. Fidelity: 斜斜地 → 'at an angle', 從東北邊衝下來 → 'come in from the northeast', 撞進一片淺海 → 'slam into a shallow sea', 就是今天墨西哥的猶加敦半島 → 'Today, that's the Yucatan Peninsula in Mexico'. The then/now distinction is intact: the impact target is a sea, and the sea's location is identified as today's peninsula; 'that's' naturally refers to the spot just named, so a listener does not hear the asteroid hitting a peninsula. Splitting into two sentences is within the line and makes it easier to read aloud than the draft's 'which is today's'. 'Yucatan' carries no accent, per the style sheet. The first half is kept verbatim from v1, so the delivered rhythm into 018 is unchanged. Opening 'And' is source-driven (而). Minor, pre-existing and out of scope: 018-01 also opens with 'And'; v1 already had the same pair, so no change requested. Present-future 'it's going to' matches the surrounding briefing tense. No em dash, no brackets, pause count 0.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "130-03",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Image 130 (dead palm on a cracked, dried-out islet under a dim sun) opened; it supports 'Plants can't grow' and shows no dinosaurs, narration wins. Cause chain kept in source order and with the same links: plants fail → plant-eaters 先 ('first') → meat-eaters 也跟著 ('and then ... too'). 'and then' carries 跟著 (follows as a consequence) and 'too' carries 也, so the knock-on logic is explicit, not just listed. 餓死 → 'starve': in this context ('starve first', then the predators lose their food) US listeners hear it as dying of hunger; 'starve to death' would push the register heavier than the Chinese's matter-of-fact tone, so the translator's choice is right. 沒東西吃 → 'run out of food' is idiomatic and equivalent; 'have nothing to eat' would be slightly more literal but not better aloud. 'the meat-eaters' as the second mention after 'the plant-eating dinosaurs' is a natural spoken shortening of EP1's 'meat-eating dinosaurs' (EP1 103-01); the referent is unambiguous and the glossary does not fix a form for 吃肉的恐龍, so consistency holds. Present tense matches 130-01/130-02 ('get', 'barely evaporates', 'dry out'). Length is plausible for a new shot and reads evenly at the pace of 130-02. No em dash, no brackets, no stock AI words, pause count 0.",
+      "suggested_fix": ""
+    }
+  ]
+}

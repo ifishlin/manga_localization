@@ -1,0 +1,119 @@
+{
+  "batch_id": "batch_17",
+  "episode": "Episode01",
+  "scene": "EP1R-14",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/117.png",
+    "images/118.png",
+    "images/119.png",
+    "images/120.png",
+    "images/121.png",
+    "images/122.png",
+    "images/123.png",
+    "images/124.png",
+    "images/125.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "115-01",
+      "source_zh": "你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。"
+    },
+    {
+      "line_id": "116-01",
+      "source_zh": "就在這時，你背後的蕨類，動了一下。（停）"
+    },
+    {
+      "line_id": "116-02",
+      "source_zh": "可是，今天根本沒有風啊。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "117",
+      "line_id": "117-01",
+      "image_path": "images/117.png",
+      "speaker": "旁白",
+      "source_zh": "第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "118",
+      "line_id": "118-01",
+      "image_path": "images/118.png",
+      "speaker": "旁白",
+      "source_zh": "牠時速大概二十四到三十二公里，跟你跑得差不多快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "119",
+      "line_id": "119-01",
+      "image_path": "images/119.png",
+      "speaker": "旁白",
+      "source_zh": "這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "120",
+      "line_id": "120-01",
+      "image_path": "images/120.png",
+      "speaker": "旁白",
+      "source_zh": "（停）喀。電量，零。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "121",
+      "line_id": "121-01",
+      "image_path": "images/121.png",
+      "speaker": "旁白",
+      "source_zh": "因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "122",
+      "line_id": "122-01",
+      "image_path": "images/122.png",
+      "speaker": "旁白",
+      "source_zh": "你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "123",
+      "line_id": "123-01",
+      "image_path": "images/123.png",
+      "speaker": "旁白",
+      "source_zh": "牠歪著頭看你，好像在問：就這樣喔？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "124",
+      "line_id": "124-01",
+      "image_path": "images/124.png",
+      "speaker": "旁白",
+      "source_zh": "你轉身就跑，跳過一根倒在地上的樹幹。你跳過去了，牠沒有。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "125",
+      "line_id": "125-01",
+      "image_path": "images/125.png",
+      "speaker": "旁白",
+      "source_zh": "第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "126-01",
+      "source_zh": "牠低著頭，直直朝你衝過來，你往旁邊一閃。（停）"
+    },
+    {
+      "line_id": "127-01",
+      "source_zh": "結果牠撞上的，是你後面那根大樹幹。"
+    },
+    {
+      "line_id": "128-01",
+      "source_zh": "第三隻，是似鴕龍，長得像一隻沒有翅膀的大鴕鳥，腿又細又長。"
+    }
+  ]
+}

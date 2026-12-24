@@ -1,0 +1,95 @@
+{
+  "batch_id": "batch_03",
+  "translator": "claude-subagent-T1",
+  "lines": [
+    {
+      "shot_id": "016",
+      "line_id": "016-01",
+      "source_zh": "博士的實驗室，就在學校裡。",
+      "draft_en": "The Doc's laboratory is right inside the school.",
+      "target_en_us": "The Doc's lab is right on campus.",
+      "visual_checked": true,
+      "image_reasoning": "Wide shot of a campus: a big columned building, students on the lawn, and a small wooden house beside it with the protagonist walking toward it. Confirms 學校 = a university campus.",
+      "change_reason": "學校 → 'campus' (it is a university; 'school' alone can sound like K-12 to US ears). 實驗室 → 'the lab' (style sheet).",
+      "delivery_notes": "Storyteller, scene change.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Accurate; 'on campus' correctly signals a university (image: columned main building + cabin). 'the lab' per style sheet.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "017",
+      "line_id": "017-01",
+      "source_zh": "就在校務大樓旁邊，一間老舊的木頭小屋。",
+      "draft_en": "Right next to the school administration building, an old wooden small house.",
+      "target_en_us": "Right next to the administration building. A run-down little wooden shack.",
+      "visual_checked": true,
+      "image_reasoning": "Protagonist walks toward a weathered wooden cabin next to a large stone building. Supports 'run-down little shack'.",
+      "change_reason": "校務大樓 → 'the administration building' (standard US campus term). 老舊的木頭小屋 → 'run-down little wooden shack'. Kept the source's verbless fragment structure.",
+      "delivery_notes": "",
+      "notes": "",
+      "alternatives": [
+        "It's right next to the administration building: an old, beat-up wooden shack."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 4,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Verbless fragments mirror the source. 'run-down' is a fair read of 老舊 and matches the weathered cabin.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R1"
+      }
+    },
+    {
+      "shot_id": "018",
+      "line_id": "018-01",
+      "source_zh": "門上那些警告標誌，你一個都不想知道是什麼意思。",
+      "draft_en": "The warning signs on the door, you don't want to know what even one of them means.",
+      "target_en_us": "The warning signs on the door? You don't want to know what any of them mean.",
+      "visual_checked": true,
+      "image_reasoning": "Door covered in hazard stickers (biohazard, radiation, high voltage, no entry); protagonist reaching toward one. Confirms 'warning signs' plural, many kinds.",
+      "change_reason": "Topic-comment structure (門上那些警告標誌，…) turned into 'As for…'. 一個都不想知道 → 'don't want to know what any of them mean'. | Reviewer R1 (comment): 'As for' had no source motivation (至於 only appears at 075).",
+      "delivery_notes": "Dry.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 4,
+        "humor": 4,
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 4,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "Meaning and deadpan intact; image shows many hazard stickers. 'As for' is a little stiff for a topic-comment structure the source does not mark with 至於 (075 uses 'As for' for a real 至於). Acceptable; optional: \"The warning signs on the door? You don't want to know what any of them mean.\" [Opener fix applied per reviewer cross-batch note.]",
+        "rounds": 2,
+        "reviewer": "claude-subagent-R1"
+      }
+    }
+  ]
+}

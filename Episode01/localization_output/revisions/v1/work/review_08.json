@@ -1,0 +1,38 @@
+{
+  "batch_id": "batch_08",
+  "reviewer": "claude-subagent-R1",
+  "lines": [
+    {
+      "line_id": "052-01",
+      "fidelity": 4,
+      "naturalness": 4,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 4,
+      "consistency": 4,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Uses glossary 'Edmontosaurus' (overrides style sheet either/or) and consistent with 064. The extra sentence 'They're duck-billed dinosaurs' is a gloss of 鴨嘴龍, not new content, but it reads documentary-ish. Fold it into the noun. Also: the translator's notes field still says the episode decision is 'duck-billed dinosaurs' for 064, which contradicts the reconciled target and 064; clean up the stale note.",
+      "suggested_fix": "On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing."
+    },
+    {
+      "line_id": "053-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "(pause) kept; 'Doesn't count.' is a clean deadpan tied to the 035 deal.",
+      "suggested_fix": ""
+    }
+  ]
+}

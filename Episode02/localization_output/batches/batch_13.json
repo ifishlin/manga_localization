@@ -1,0 +1,128 @@
+{
+  "batch_id": "batch_13",
+  "episode": "Episode02",
+  "scene": "S11",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/097.png",
+    "images/098.png",
+    "images/099.png",
+    "images/100.png",
+    "images/101.png",
+    "images/102.png",
+    "images/103.png",
+    "images/104.png",
+    "images/105.png",
+    "images/106.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "095-01",
+      "source_zh": "大傢伙拚命跑。"
+    },
+    {
+      "line_id": "095-02",
+      "source_zh": "小傢伙呢，一鑽就沒事了。"
+    },
+    {
+      "line_id": "096-01",
+      "source_zh": "牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "097",
+      "line_id": "097-01",
+      "image_path": "images/097.png",
+      "speaker": "旁白",
+      "source_zh": "（停）而這個小傢伙，就是你的祖先。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "098",
+      "line_id": "098-01",
+      "image_path": "images/098.png",
+      "speaker": "旁白",
+      "source_zh": "你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "099",
+      "line_id": "099-01",
+      "image_path": "images/099.png",
+      "speaker": "旁白",
+      "source_zh": "指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "100",
+      "line_id": "100-01",
+      "image_path": "images/100.png",
+      "speaker": "旁白",
+      "source_zh": "你抓住石頭的尾巴，硬把牠往小路上拖。（停）石頭五公噸重。牠一公分都沒動。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "101",
+      "line_id": "101-01",
+      "image_path": "images/101.png",
+      "speaker": "旁白",
+      "source_zh": "就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "102",
+      "line_id": "102-01",
+      "image_path": "images/102.png",
+      "speaker": "旁白",
+      "source_zh": "地面又開始震。是那群阿拉摩龍，整群往這邊衝過來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "103",
+      "line_id": "103-01",
+      "image_path": "images/103.png",
+      "speaker": "旁白",
+      "source_zh": "牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "104",
+      "line_id": "104-01",
+      "image_path": "images/104.png",
+      "speaker": "旁白",
+      "source_zh": "第一次近距離看到阿拉莫龍，哇，超級大隻。可惜，這次你沒空拍。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "105",
+      "line_id": "105-01",
+      "image_path": "images/105.png",
+      "speaker": "旁白",
+      "source_zh": "你蹲下來，看著石頭的眼睛，跟牠說：走這邊。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "106",
+      "line_id": "106-01",
+      "image_path": "images/106.png",
+      "speaker": "旁白",
+      "source_zh": "牠愣了一下，（停）終於跟著你走了。早知道用講的就好。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "107-01",
+      "source_zh": "你們終於爬到了那個大山洞。"
+    },
+    {
+      "line_id": "108-01",
+      "source_zh": "這時候，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。"
+    },
+    {
+      "line_id": "108-02",
+      "source_zh": "是撞擊的衝擊波（音爆）。撞擊後大約兩個半小時，它才終於傳到地獄溪。"
+    }
+  ]
+}

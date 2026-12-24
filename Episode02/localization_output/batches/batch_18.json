@@ -1,0 +1,141 @@
+{
+  "batch_id": "batch_18",
+  "episode": "Episode02",
+  "scene": "S14",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/139.png",
+    "images/140.png",
+    "images/141.png",
+    "images/142.png",
+    "images/143.png",
+    "images/144.png",
+    "images/145.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "137-02",
+      "source_zh": "三角龍身上，還插著一顆矮暴龍的牙齒，所以科學家叫牠們「決鬥恐龍」。"
+    },
+    {
+      "line_id": "138-01",
+      "source_zh": "（停）對了，書上還說：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。"
+    },
+    {
+      "line_id": "138-02",
+      "source_zh": "吃錯一隻，說不定就沒有你了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "139",
+      "line_id": "139-01",
+      "image_path": "images/139.png",
+      "speaker": "旁白",
+      "source_zh": "六千六百萬年後，科學家是怎麼知道這件事的？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "139",
+      "line_id": "139-02",
+      "image_path": "images/139.png",
+      "speaker": "旁白",
+      "source_zh": "一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "140",
+      "line_id": "140-01",
+      "image_path": "images/140.png",
+      "speaker": "旁白",
+      "source_zh": "可是，撞出來的坑在哪裡？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "141",
+      "line_id": "141-01",
+      "image_path": "images/141.png",
+      "speaker": "旁白",
+      "source_zh": "其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "142",
+      "line_id": "142-01",
+      "image_path": "images/142.png",
+      "speaker": "旁白",
+      "source_zh": "它有一百八十公里寬。一半在陸地底下，一半在海底，",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "142",
+      "line_id": "142-02",
+      "image_path": "images/142.png",
+      "speaker": "旁白",
+      "source_zh": "還被埋在一公里厚的石頭下面，站在上面根本看不出來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "142",
+      "line_id": "142-03",
+      "image_path": "images/142.png",
+      "speaker": "旁白",
+      "source_zh": "只有坑的邊緣，排著一圈天然的水井。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "143",
+      "line_id": "143-01",
+      "image_path": "images/143.png",
+      "speaker": "旁白",
+      "source_zh": "到了一九九一年，大家才確定，就是它。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "143",
+      "line_id": "143-02",
+      "image_path": "images/143.png",
+      "speaker": "旁白",
+      "source_zh": "二零一六年，科學家在海上鑽井，一路鑽進那圈環狀的山，把石頭拿上來看。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "144",
+      "line_id": "144-01",
+      "image_path": "images/144.png",
+      "speaker": "旁白",
+      "source_zh": "再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "145",
+      "line_id": "145-01",
+      "image_path": "images/145.png",
+      "speaker": "旁白",
+      "source_zh": "（停）不過，故事還沒完。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "145",
+      "line_id": "145-02",
+      "image_path": "images/145.png",
+      "speaker": "旁白",
+      "source_zh": "差不多同一個時候，印度也有一場超級大的火山爆發。有些科學家認為，恐龍會滅絕，它也有份。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "146-01",
+      "source_zh": "回來以後，你把照片交給博士，博士開心得不得了。"
+    },
+    {
+      "line_id": "147-01",
+      "source_zh": "當然，你也翻出了你的學生證。"
+    },
+    {
+      "line_id": "148-01",
+      "source_zh": "至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。"
+    }
+  ]
+}

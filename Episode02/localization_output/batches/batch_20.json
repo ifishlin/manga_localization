@@ -1,0 +1,47 @@
+{
+  "batch_id": "batch_20",
+  "episode": "Episode02",
+  "scene": "S16",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/150.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "147-01",
+      "source_zh": "當然，你也翻出了你的學生證。"
+    },
+    {
+      "line_id": "148-01",
+      "source_zh": "至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。"
+    },
+    {
+      "line_id": "149-01",
+      "source_zh": "不過，他送你一本書，叫《地心冒險》。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "150",
+      "line_id": "150-01",
+      "image_path": "images/150.png",
+      "speaker": "旁白",
+      "source_zh": "下一集。地球變冷了，冷到整片大陸都是冰。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "150",
+      "line_id": "150-02",
+      "image_path": "images/150.png",
+      "speaker": "旁白",
+      "source_zh": "你要怎麼在冰河時期，活過一個冬天呢？",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "151-01",
+      "source_zh": "欸，有觀眾問我們：手機拍照就好了，為什麼還要帶相機？（停）嗯……我去問一下編劇好了。"
+    }
+  ]
+}

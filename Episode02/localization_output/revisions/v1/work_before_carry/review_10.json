@@ -1,0 +1,70 @@
+{
+  "batch_id": "batch_10",
+  "reviewer": "claude-subagent-R3",
+  "lines": [
+    {
+      "line_id": "077-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Faithful; flat setup beat matches image (shrug with guide).",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "077-02",
+      "fidelity": 4,
+      "naturalness": 5,
+      "humor": 4,
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Pause kept. 「關我屁事」 is mildly crude and dismissive; \"Like I care.\" matches the bratty register with no swearing, all-ages. Logic of the source is 'this has nothing to do with me (I'm going home)'; \"Not my problem.\" states that logic more literally but sounds flatter; \"Who cares?\" is weaker. Keep current. First-person inner voice is source-motivated (cf. 004-02).",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "078-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Faithful; 'the guide', 'the button' per style sheet. Image: guide going into backpack, button visible.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "079-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Faithful; Rock = it, consistent with EP1. Image shows Rock's head in the backpack.",
+      "suggested_fix": ""
+    }
+  ]
+}

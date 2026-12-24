@@ -1,0 +1,38 @@
+{
+  "batch_id": "batch_25",
+  "reviewer": "claude-subagent-R4",
+  "lines": [
+    {
+      "line_id": "183-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "66 million kept as in source (not 66.5). 'Next time:' is standard US teaser phrasing; 'heading straight for' is a normal idiom for 正朝著…飛過來, not an intensification.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "184-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "萬一 … 會怎麼樣呢 → 'So what happens if ...?' keeps the cliffhanger question; 'wiped out the dinosaurs' is natural.",
+      "suggested_fix": ""
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "batch_id": "batch_01",
+  "episode": "Episode02",
+  "scene": "S00",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/001.png",
+    "images/002.png",
+    "images/003.png",
+    "images/004.png"
+  ],
+  "context_before": [],
+  "focus_lines": [
+    {
+      "shot_id": "001",
+      "line_id": "001-01",
+      "image_path": "images/001.png",
+      "speaker": "旁白",
+      "source_zh": "此時此刻，你正在跑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "002",
+      "line_id": "002-01",
+      "image_path": "images/002.png",
+      "speaker": "旁白",
+      "source_zh": "而你前面那隻甲龍，正帶著你的背包。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "003",
+      "line_id": "003-01",
+      "image_path": "images/003.png",
+      "speaker": "旁白",
+      "source_zh": "至於天上掉下來的，是一顆顆小玻璃珠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-01",
+      "image_path": "images/004.png",
+      "speaker": "旁白",
+      "source_zh": "這時候你一定很想問：",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-02",
+      "image_path": "images/004.png",
+      "speaker": "旁白",
+      "source_zh": "我只是回來拿個背包，",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-03",
+      "image_path": "images/004.png",
+      "speaker": "旁白",
+      "source_zh": "怎麼會變成這樣？",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "005-01",
+      "source_zh": "先把時間倒回去一點。你的書桌上，帳單又多了幾張。"
+    },
+    {
+      "line_id": "006-01",
+      "source_zh": "帳單旁邊，還有一張博士給的收據，上面畫著一台壞掉的相機。"
+    },
+    {
+      "line_id": "007-01",
+      "source_zh": "到了中午，你到學校餐廳排隊。"
+    }
+  ]
+}

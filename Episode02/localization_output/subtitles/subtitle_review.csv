@@ -1,0 +1,1742 @@
+locale,cue_id,source_line_ids,subtitle_text,fidelity,naturalness,humor,completeness,av_consistency,readability,language_rules,status,comments
+de-DE,001-01.1,001-01,In diesem Moment rennst du.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,002-01.1,002-01,"Und der Ankylosaurus vor dir
+schleppt deinen Rucksack mit.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,003-01.1,003-01,"Und was da vom Himmel fällt?
+Lauter kleine Glasperlen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,004-01.1,004-01,Jetzt fragst du dich bestimmt:,5,5,5,5,5,5,5,PASS,OK.
+de-DE,004-02.1,004-02 004-03,"„Ich wollte nur meinen Rucksack holen.
+Wie ist es bloß so weit gekommen?“",5,5,5,5,5,5,5,PASS,"OK. Echo zu 028-02.1 (holen / abholen) trägt. Optional: 'doch' zurück („Ich wollte doch nur …“, 41 Zeichen), klingt genervter, wie 只是."
+de-DE,005-01.1,005-01,Spulen wir kurz zurück.,5,5,5,5,5,5,5,PASS,„kurz“ = 一點，自然。
+de-DE,005-01.2,005-01,"Auf deinem Schreibtisch liegen
+wieder ein paar Rechnungen mehr.",5,5,5,5,5,5,5,PASS,„liegen … wieder ein paar Rechnungen mehr“ 自然，又多了幾張的意思完整。
+de-DE,006-01.1,006-01,"Neben den Rechnungen liegt außerdem
+eine Quittung vom Doc.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,006-01.2,006-01,Darauf ist eine kaputte Kamera gezeichnet.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,007-01.1,007-01,"Mittags stellst du dich
+in der Mensa an.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,008-01.1,008-01,"Doch als du dran bist, merkst du:
+Dein Studentenausweis ist weg.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,009-01.1,009-01,"Erst jetzt fällt dir ein:
+Er ist in deinem Rucksack.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,010-01.1,010-01,"Und dein Rucksack liegt seit drei Tagen
+in der Kreidezeit herum.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,011-01.1,011-01,"Und so bekommst du ohne Studentenausweis
+nicht mal ein Essen in der Mensa.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,012-01.1,012-01,"Also musst du wohl oder übel zum Doc,
+um dir die Zeitmaschine zu leihen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,013-01.1,013-01,"Als der Doc das hört,
+leuchten seine Augen auf.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,013-01.2,013-01,"„Klar“, sagt er, „aber dann machst du
+mir nebenbei ein Foto.“",5,5,5,5,5,5,5,PASS,OK.
+de-DE,014-01.1,014-01,"Kein Foto, keine Zeitmaschine.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,015-01.1,015-01,"Der Doc will ein Foto vom sogenannten
+„neuen Stern“ da oben am Himmel.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,016-01.1,016-01,"Eigentlich ist es ein Asteroid
+namens Chicxulub.",5,5,5,5,5,5,5,PASS,"OK. 其實呢 → „Eigentlich“, 小行星 → Asteroid, Name Chicxulub wie in 015/016-Terminologie. Umbruch vor der Apposition „namens Chicxulub“ liegt an einer Phrasengrenze. 30/17 Zeichen. Zusammen mit 016-01.2 ca. 103 Zeichen auf geschätzte 6,2 s ≈ 16,6 Z./s, unter 20."
+de-DE,016-01.2,016-01,"Manche sagen, das heißt auf Maya
+„Schwanz des Teufels“.",5,4,5,5,5,5,5,PASS,"Vorbehalt 有人說 bleibt als „Manche sagen“ am Satzanfang erhalten und ist nicht zu überhören. „auf Maya“ ist als umgangssprachliche Kurzform für „in der Maya-Sprache“ in Sachtexten und Doku-Sprache geläufig (vgl. „auf Deutsch“, „auf Nahuatl“) und passt zum spielerischen Erzähler; die Vollform würde 2×42 sprengen. „Was heißt das auf …?“ ist die normale Idiomatik für Wortbedeutungen, daher ist „das heißt auf Maya“ nicht mit „d. h.“ zu verwechseln. „Schwanz des Teufels“ ist die in deutschen Medien übliche Wiedergabe für 惡魔的尾巴 (neben „Teufelsschwanz“); als zitierter Name in „…“ für ein Familienpublikum unproblematisch. Anführungszeichen „…“ wie 015-01.1. 32/22 Zeichen, Umbruch vor dem Zitat. Naturalness 4 nur wegen der leichten Umgangssprachlichkeit von „auf Maya“, kein Änderungsbedarf."
+de-DE,016-02.1,016-02,"Er ist etwa zehn Kilometer breit.
+Damit überragt er sogar den Mount Everest.",5,5,5,5,5,5,5,PASS,"OK, zehn Kilometer, metrisch. Breite gegen Höhe des Everest ist eine Eigenheit der Quelle (nur gemeldet)."
+de-DE,017-01.1,017-01,"Und er wird schräg aus Nordosten
+in ein flaches Meer einschlagen,",5,5,5,5,5,5,5,PASS,"斜斜地 → „schräg“, 從東北邊 → „aus Nordosten“, 撞進一片淺海 → „in ein flaches Meer einschlagen“ – alle drei Elemente da. Das Zusammenziehen von 衝下來 + 撞進 zu „einschlagen“ verliert nichts, Absturz ist im Einschlag enthalten. Bild (Pfeil von oben rechts/Nordost auf Yucatán) stimmt mit „aus Nordosten“ überein; das Meer ist auf der Karte nicht gezeichnet, Erzählung gewinnt. Satz läuft ohne Gedankenstrich weiter (Regel). 32/32 Zeichen; ganzer Satz 124 Zeichen auf geschätzte 9,6 s ≈ 13 Z./s."
+de-DE,017-01.2,017-01,"genau dort, wo heute in Mexiko
+die Halbinsel Yucatán liegt.",5,5,5,5,5,5,5,PASS,"就是今天墨西哥的猶加敦半島 korrekt als Gegenwartsangabe: „wo heute … die Halbinsel Yucatán liegt“ macht klar, dass damals Meer war und heute dort die Halbinsel ist. „Halbinsel Yucatán“ wie festgelegt, mit Akzent. „genau dort, wo“ ist idiomatisches gesprochenes Deutsch für 就是. Wortstellung „wo heute in Mexiko die Halbinsel Yucatán liegt“ ist natürlich; der Umbruch trennt Adverbiale und Subjekt sauber. 30/28 Zeichen."
+de-DE,018-01.1,018-01,"Und bei dir kommt nur ein Wort an:
+Sternschnuppe.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,018-02.1,018-02,"Eine Sternschnuppe fotografieren?
+Kinderspiel.",4,3,3,5,5,5,5,REVISE,„Was ist daran schwer?“ 讀起來像真的在問，失去「這有什麼難的」的自信口氣（原本 „Was soll daran schwer sein?“ 才是慣用反問）。建議改成更短更有語氣：„Eine Sternschnuppe fotografieren?\nKinderspiel.“
+de-DE,019-01.1,019-01,"Danach schiebt dir der Doc wieder
+das Überlebenshandbuch hin.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,019-01.2,019-01,"Und diesmal steckst du es
+tatsächlich in deine Tüte.",5,5,5,5,5,5,5,PASS,"OK. 'Tüte' folgt 袋子 und dem Bild. Später heißt es Rucksack (065/078): Eigenheit der Quelle, nur gemeldet."
+de-DE,020-01.1,020-01,"Außerdem packst du Chips,
+Essen und Wasser ein.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,020-01.2,020-01,"Aber das ist nicht für dich,
+sondern für einen alten Freund.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,021-01.1,021-01,"Um diesen Einschlag zu überleben,
+brauchst du laut dem Buch warme Kleidung",5,5,5,5,5,3,5,REVISE,"Der Umbruch trennt 'diesen / Einschlag' (Artikel vom Nomen), und der Einschub zieht sich über beide Zeilen. Ersatz (33/40 Zeichen; 021-01.2 bleibt):
+Um diesen Einschlag zu überleben,
+brauchst du laut dem Buch warme Kleidung"
+de-DE,021-01.2,021-01,und Essen für mindestens sechs Jahre.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,021-02.1,021-02,Und du? Du hast eine Tüte Chips dabei.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,022-01.1,022-01,"Kreidezeit, drei Tage später.
+Immer noch dieselbe Lichtung.",5,4,5,4,5,5,5,PASS,"Wirkt als Einblendung okay, nur geht das 'zurück' (回到) verloren. Optional: 'Wieder in der Kreidezeit, drei Tage später.' (43 Zeichen, also zweizeilig)."
+de-DE,022-02.1,022-02,Das sind die letzten Tage der Kreidezeit.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,022-02.2,022-02,"Und die letzten Tage
+der berühmten großen Dinosaurier.",5,5,5,5,5,3,5,REVISE,"Der Umbruch trennt 'diese / berühmten großen Dinosaurier'. Ersatz (26/41 Zeichen):
+Die letzten Tage, in denen
+diese berühmten großen Dinosaurier leben."
+de-DE,023-01.1,023-01,"Die Erde ist zu dieser Zeit so warm,
+dass sogar am Nordpol Palmen wachsen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,023-02.1,023-02,"Und hier ist wahrscheinlich
+gerade Frühling.",5,5,5,5,5,4,5,PASS,"OK. 32 Zeichen, würde auch in eine Zeile passen."
+de-DE,024-01.1,024-01,"Drei Tage sind vergangen,
+und Rocky ist immer noch … ein Stein.",5,5,5,5,5,5,5,PASS,"OK. Der Namenswitz (Rocky … ein Stein) sitzt, die Pause liegt auf der Ellipse."
+de-DE,025-01.1,025-01,"Du schüttest ihm die Chips hin,
+und er frisst sie glücklich auf.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,025-01.2,025-01,"Schließlich ist das die zweite Tüte Chips
+in seinem ganzen Leben.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,026-01.1,026-01,"Und wenn er sich freut,
+schwingt sein Schwanz hin und her.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,026-02.1,026-02,"Die große Schwanzkeule eines Ankylosaurus
+ist wie eine Abrissbirne.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,026-02.2,026-02,"Im Kampf kann sie einen Gegner
+zu Brei schlagen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,027-01.1,027-01,Du gehst zwei Schritte zur Seite.,5,4,5,5,5,5,5,PASS,OK. Optional: 'Du weichst zwei Schritte zur Seite aus.' Das trifft 退 (zurückweichen) besser als 'gehst'.
+de-DE,028-01.1,028-01,"Dann legst du den Rucksack neben ihm ab
+und ziehst nur mit der Kamera los.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,028-02.1,028-02,"Ach was, nach dem Foto
+holst du ihn einfach wieder ab.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,029-01.1,029-01,"Du kletterst auf eine Anhöhe in der Nähe
+und baust deine Kamera auf.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,030-01.1,030-01,"Von hier oben liegt dir
+die ganze Kreidezeit zu Füßen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,031-01.1,031-01,"Eine Herde Alamosaurus reckt die Hälse
+in die Baumwipfel, um Blätter zu fressen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,031-02.1,031-02,"Diese Blätter hängen etwa
+vier Stockwerke über dem Boden.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,032-01.1,032-01,"Du willst ein Foto machen.
+Einen Schritt zurück. Und noch einen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,033-01.1,033-01,"Und immer noch passt keiner
+komplett aufs Bild.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,034-01.1,034-01,"Auf der anderen Seite kämpft gerade
+ein Dinosaurier mit einem Triceratops.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,035-01.1,035-01,"Er sieht aus wie ein T. rex,
+nur ein paar Nummern kleiner,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,035-01.2,035-01,und seine Beine sind lang und dünn.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,035-02.1,035-02,Aber er ist kein junger T. rex.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,035-02.2,035-02,"Er heißt Nanotyrannus
+und ist eine eigene Dinosaurierart.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,035-02.3,035-02,"Er wiegt nur ein Zehntel eines T. rex
+und rennt viel schneller.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,036-01.1,036-01,Du hebst wieder die Kamera.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,036-02.1,036-02,"Nein, falsch. Der Doc will doch
+den Stern da oben am Himmel.",5,4,5,5,5,5,5,PASS,"OK. 'Den Stern' greift den „neuen Stern“ aus 015 auf. 'Nein, falsch.' ist etwas steif, optional 'Moment, nein.'"
+de-DE,037-01.1,037-01,"Du wartest und wartest.
+Die Sonne sinkt langsam nach Westen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,037-01.2,037-01,"Am Himmel hängt ein blasser Mond,
+obwohl es noch Tag ist.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,037-02.1,037-02,"Weil du nichts zu tun hast,
+zoomst du mit der Kamera auf den Mond.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,038-01.1,038-01,Der Mond ist voller runder Krater.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,038-01.2,038-01,"In manchen steht in der Mitte
+sogar ein kleiner Berg.",5,5,5,5,5,5,5,PASS,OK. 'kleiner Berg in der Mitte' wird in 060-01.1 wortgleich aufgegriffen.
+de-DE,039-01.1,039-01,"Schon vor über 400 Jahren sah Galilei
+diese Krater durch sein Fernrohr.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,040-01.1,040-01,"In den 300 Jahren danach hielten
+die meisten Forscher sie für Vulkankrater.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,041-01.1,041-01,"Ein deutscher Astronom sah angeblich sogar
+Kühe, die in einem Krater Mondgras fraßen.",5,5,5,5,5,5,5,PASS,OK. 'angeblich' gibt 說 (Behauptung) wieder. Zeile 1 hat genau 42 Zeichen.
+de-DE,041-02.1,041-02,Das glaubte ihm dann doch keiner.,5,3,4,5,5,5,5,REVISE,"'Das immerhin glaubte ihm keiner' hat eine holprige Wortstellung, und 'immerhin' (wenigstens) liest sich halb wie Lob. Für 倒是 klingt das trocken-natürlicher:
+Das glaubte ihm dann doch keiner."
+de-DE,042-01.1,042-01,Später gab es einen Russen namens Morosow.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,042-01.2,042-01,"Er saß 25 Jahre im Gefängnis
+und brachte sich dort elf Sprachen bei.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,042-02.1,042-02,Nach der Haft fing er mit Astronomie an.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,043-01.1,043-01,"Er sah sich Bombenkrater an
+und stellte fest:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,043-01.2,043-01,"Egal, aus welcher Richtung die Bombe kam,
+der Krater war immer rund.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,043-02.1,043-02,"Also stammen die runden Mondkrater wohl
+von Steinen, die aus dem All einschlugen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,044-01.1,044-01,"Etwa zur selben Zeit schrieb
+ein Dekan der Harvard-Universität:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,044-01.2,044-01,"Ein 16 km großer Stein würde reichen,
+um alles Leben auf der Erde auszulöschen.",5,3,5,5,5,5,5,REVISE,"'Ein Stein von 16 Kilometern' ist unidiomatisch für 十六公里大 (Größe). Ersatz (37/41 Zeichen):
+Ein 16 km großer Stein würde reichen,
+um alles Leben auf der Erde auszulöschen."
+de-DE,045-01.1,045-01,"Doch damals waren die meisten Astronomen
+fest überzeugt:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,045-01.2,045-01,"Ein so großer Stein kann die Erde
+unmöglich treffen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,045-02.1,045-02,"Erst um den Ersten Weltkrieg herum
+glaubte man langsam: Das kann passieren.",5,5,5,5,5,3,5,REVISE,"Der Umbruch 'glaubte man / langsam, dass …' reißt das Adverb vom Verb. Ersatz (34/40 Zeichen, 慢慢 bleibt, 'wirklich' steckt in der Doppelpunkt-Aussage):
+Erst um den Ersten Weltkrieg herum
+glaubte man langsam: Das kann passieren."
+de-DE,046-01.1,046-01,Du blickst von der Kamera auf.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,046-02.1,046-02,Der Stern da oben leuchtet noch heller.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,047-01.1,047-01,"Vor drei Tagen sah dieser Stern noch
+aus wie alle anderen.",5,5,5,5,5,4,5,PASS,OK. Optional ein besserer Umbruch: 'Vor drei Tagen sah dieser Stern\nnoch aus wie alle anderen.'
+de-DE,047-01.2,047-01,"Als du um dein Leben gerannt bist,
+hast du ihn gar nicht bemerkt.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,048-01.1,048-01,Aber jetzt wird er immer heller.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,048-01.2,048-01,"Heller als alle Sterne,
+heller als die Planeten,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,048-01.3,048-01,sogar heller als der Mond.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,049-01.1,049-01,"Langsam wird dir mulmig:
+Warum ist diese Sternschnuppe so hell?",5,5,5,5,5,5,5,PASS,OK.
+de-DE,050-01.1,050-01,"Am Ende ist sie sogar
+heller als die Sonne.",5,5,5,4,5,5,5,REVISE,"'sogar' (還) fehlt. Es ist der Höhepunkt der Steigerung aus 048 (… sogar heller als der Mond), und für das Weglassen gibt es keinen Grund: zweizeilig passt es, bei etwa 14 Z./s. Ersatz:
+Am Ende ist sie sogar
+heller als die Sonne."
+de-DE,051-01.1,051-01,"Eine normale Sternschnuppe ist nur
+so groß wie ein Kieselstein.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,051-01.2,051-01,"Hoch oben bremst die Luft sie ab,
+und sie verglüht.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,051-02.1,051-02,"Aber diese hier schafft
+20 Kilometer pro Sekunde.",5,5,5,5,5,3,5,REVISE,"Die Geschwindigkeitsangabe '20 Kilometer / pro Sekunde' ist auf zwei Zeilen zerrissen. Ersatz:
+Aber diese hier schafft
+20 Kilometer pro Sekunde."
+de-DE,051-02.2,051-02,"Für sie ist Luft wie Wasser:
+Die hält sie kein bisschen auf.",5,4,5,5,5,5,5,PASS,"OK. 'Die hält sie' mit zwei femininen Pronomen (Luft / Sternschnuppe) liest sich kurz doppeldeutig, aus dem Kontext aber klar."
+de-DE,052-01.1,052-01,"Dann zieht sie in wenigen Sekunden
+über den ganzen Himmel.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,052-02.1,052-02,Du drückst auf den Auslöser.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,053-01.1,053-01,Hä?,5,5,5,5,5,5,5,PASS,OK.
+de-DE,054-01.1,054-01,Sie fliegt nicht vorbei.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,054-02.1,054-02,Sie schlägt ein.,5,5,5,5,5,5,5,PASS,OK. Die Pointe steht als eigener Cue nach 054-01.1.
+de-DE,055-01.1,055-01,"Hinter dem Horizont, wo du nichts siehst,
+passiert Folgendes:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,055-02.1,055-02,"Noch bevor der Asteroid den Boden berührt,
+presst er die Luft vor sich so zusammen,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,055-02.2,055-02,dass sie Tausende Grad heiß wird.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,055-02.3,055-02,"Sie verwandelt riesige Mengen Meerwasser
+unter ihm schlagartig in Dampf.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,056-01.1,056-01,"Dann rast er mit 16 Kilometern pro Sekunde
+ins Gestein unter dem Meeresboden.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,056-02.1,056-02,"Der Einschlag ist so heftig,
+dass das Gestein nicht nur zerbricht.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,056-02.2,056-02,Es fließt wie Wasser auseinander.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,057-01.1,057-01,"Als würfe man eine Kanonenkugel
+in einen Pool.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,058-01.1,058-01,"Zuerst spritzt eine Erdwand ringsum hoch,
+höher, als Flugzeuge fliegen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,059-01.1,059-01,"Dann schießt mittendrin eine Säule hoch,
+höher als der Mount Everest.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,059-02.1,059-02,"Im Pool dauert das ein paar Sekunden,
+hier ganze zehn Minuten.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,059-03.1,059-03,"Ein paar Minuten später
+stürzt die Säule in sich zusammen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,059-03.2,059-03,Übrig bleibt nur ein Ring aus Bergen.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,060-01.1,060-01,"Das ist der kleine Berg in der Mitte,
+den du gerade auf dem Mond gesehen hast.",5,5,5,5,5,5,5,PASS,"OK. Rückgriff auf 038-01.2 ('der kleine Berg in der Mitte') ist wortgleich. Dass die Quelle erst den Ring und dann den Zentralberg nennt (059-03 / 060-01), ist eine Eigenheit des Originals, nur gemeldet."
+de-DE,061-01.1,061-01,Und dort ist es unglaublich heiß.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,061-02.1,061-02,"Schlägst du einen Nagel ein
+und fasst den Hammer an: Er ist heiß.",5,5,5,5,5,3,5,REVISE,"Der Umbruch 'fasst / danach den Hammer an' trennt das Verb. Ersatz (27/37 Zeichen):
+Schlägst du einen Nagel ein
+und fasst den Hammer an: Er ist heiß."
+de-DE,062-01.1,062-01,"Dieser Einschlag verwandelt den Schwung
+von einem ganzen Berg aus Gestein",5,5,5,5,5,5,5,PASS,OK.
+de-DE,062-01.2,062-01,auf einen Schlag komplett in Hitze.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,062-02.1,062-02,"Dort wird es heißer
+als auf der Oberfläche der Sonne.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,062-02.2,062-02,"Sogar die Luft brennt:
+Ein riesiger Feuerball rast nach außen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,063-01.1,063-01,"Eine Druckwelle breitet sich mit 1600 km/h
+in alle Richtungen aus.",5,5,5,5,5,5,5,PASS,"OK. 1600 km/h ist metrisch, ohne Tausenderpunkt (unter fünf Stellen). 'Druckwelle' wie 108-02."
+de-DE,063-02.1,063-02,"Forscher sagen: Auf der Erde kommt
+da höchstens eine Wasserstoffbombe heran.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,063-02.2,063-02,"Doch der Einschlag ist zig Millionen Mal
+stärker als eine Wasserstoffbombe.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,064-01.1,064-01,"Manche Brocken werden sogar
+von der Erde weg ins All geschleudert.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,064-02.1,064-02,"Forscher haben berechnet: Wohl Tausende
+landeten am Ende auf dem Mars.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,064-02.2,064-02,"Ein, zwei flogen noch weiter
+und schlugen auf einem Jupitermond ein.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,065-01.1,065-01,"Zum ersten Mal in deinem Leben willst du
+unbedingt ins Überlebenshandbuch schauen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,065-02.1,065-02,"Also rennst du zurück und kramst es
+aus deinem Rucksack.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,066-01.1,066-01,"Du schlägst es auf,
+und erst jetzt wird dir klar:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,066-01.2,066-01,"Das hier ist genau der Asteroid,
+der die Dinosaurier aussterben lässt.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,067-01.1,067-01,"Im Handbuch gibt es eine Zeichnung:
+Schlüge er heute an derselben Stelle ein,",5,4,5,5,5,5,5,PASS,OK. Optional: 'Im Handbuch gibt es eine Zeichnung:' klingt natürlicher als 'ist eine Zeichnung'.
+de-DE,067-01.2,067-01,"kämen die Menschen in Texas
+durch die Explosion ums Leben,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,067-01.3,067-01,"in New York würden die Leute taub,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,067-01.4,067-01,"und selbst in Argentinien
+würden die Fensterscheiben zerspringen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,068-01.1,068-01,"Willst du überleben, bist du am besten
+auf der anderen Seite der Erde.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,069-01.1,069-01,"Und genau da, wo du gerade bist,
+ist ein Feuer eingezeichnet.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,070-01.1,070-01,"Im Handbuch steht, was jetzt kommt.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,070-02.1,070-02,Erstens: ein Erdbeben.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,071-01.1,071-01,"Zweitens: Vom Himmel
+fallen kleine Glasperlen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,072-01.1,072-01,"Drittens:
+Sie heizen den ganzen Himmel auf",5,5,5,5,5,5,5,PASS,OK. Allein 'Drittens:' in Zeile 1 ist akzeptabel.
+de-DE,072-01.2,072-01,"wie einen Backofen auf höchster Stufe,
+und die Wälder fangen Feuer.",5,5,5,5,5,5,5,PASS,OK. Die Backofen-Formulierung ist wortgleich mit 089-02.3.
+de-DE,073-01.1,073-01,"Viertens: ein gewaltiger Überschallknall.
+Du hörst ihn überall auf der Erde.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,074-01.1,074-01,"Fünftens: Halte dich vom Wasser fern,
+es kommen große Wellen.",5,5,5,5,5,5,5,PASS,OK. 'Halte dich vom Wasser fern' ist wortgleich mit 099-01.1.
+de-DE,074-02.1,074-02,"Eigentlich ist das Meer ideal gegen Hitze,
+am Strand ist es am kühlsten.",5,5,5,5,5,3,5,REVISE,"Der Umbruch 'am besten / vor Hitze' zerreißt 'schützt vor Hitze', und Zeile 2 klebt zwei Sätze zusammen. Ersatz (42/29 Zeichen):
+Eigentlich ist das Meer ideal gegen Hitze,
+am Strand ist es am kühlsten."
+de-DE,074-02.2,074-02,"Aber da sind ja die Wellen.
+Eine echte Zwickmühle.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,075-01.1,075-01,"Wer überleben will, muss rasch nach oben
+und sich eine Höhle suchen.",5,5,5,5,5,5,5,PASS,"OK. Echo zu 099-01.3 ('Wer überleben will, muss nach oben … Höhle'). Die Quelle ist dort nicht wortgleich, das Echo reicht."
+de-DE,075-01.2,075-01,"Je tiefer, desto besser.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,076-01.1,076-01,"Der Forscher, der dieses Handbuch
+geschrieben hat, sagt:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,076-01.2,076-01,"Zum Überleben musst du
+auf dem richtigen Kontinent sein,",5,5,5,5,5,5,5,PASS,OK.
+de-DE,076-01.3,076-01,"am richtigen Ort, in der richtigen Höhe
+und zur richtigen Zeit.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,077-01.1,077-01,Du denkst kurz nach.,5,5,5,5,5,5,5,PASS,
+de-DE,077-02.1,077-02,"Mir doch egal. Das Foto ist im Kasten,
+ab nach Hause.",5,5,5,5,5,5,5,PASS,
+de-DE,078-01.1,078-01,"Also stopfst du das Handbuch
+zurück in den Rucksack",5,5,5,5,5,5,5,PASS,
+de-DE,078-01.2,078-01,"und willst gerade
+den Knopf herauskramen.",5,5,5,5,5,5,5,PASS,
+de-DE,079-01.1,079-01,"Aber Rocky will noch mehr Chips
+und steckt den Kopf in deinen Rucksack.",5,5,5,5,5,5,5,PASS,
+de-DE,080-01.1,080-01,"Du bist in Hell Creek. Rechne mal nach:
+Etwa zehn Minuten nach dem Einschlag",5,5,5,5,5,5,5,PASS,
+de-DE,081-01.1,081-01,fängt der Boden an zu beben.,5,5,5,5,5,5,5,PASS,
+de-DE,082-01.1,082-01,"Rocky erschrickt fürchterlich,
+dreht sich um und rennt los.",5,5,5,5,5,5,5,PASS,
+de-DE,082-02.1,082-02,"Mit deinem Rucksack.
+Und mit deinem Nach-Hause-Knopf.",5,5,5,5,5,5,5,PASS,
+de-DE,083-01.1,083-01,"Dein Rucksack hängt an seiner Schwanzkeule
+und schwingt hin und her.",5,5,5,5,5,5,5,PASS,
+de-DE,083-01.2,083-01,"Du willst ihn zurückholen,
+traust dich aber nicht so richtig ran.",5,5,5,5,5,5,5,PASS,
+de-DE,084-01.1,084-01,"Dir bleibt nichts anderes übrig,
+als ihm hinterherzurennen.",5,5,5,5,5,5,5,PASS,
+de-DE,084-01.2,084-01,"Der Boden bebt immer noch,
+und du taumelst beim Rennen hin und her.",5,5,5,5,5,5,5,PASS,
+de-DE,085-01.1,085-01,Der Doc hat im Unterricht gesagt:,5,5,5,5,5,5,5,PASS,
+de-DE,085-01.2,085-01,"„Je größer das Tier,
+desto langsamer läuft es.“",5,5,5,5,5,5,5,PASS,
+de-DE,086-01.1,086-01,"Aber du kommst nicht mal
+einem Ankylosaurus hinterher.",5,5,5,5,5,5,5,PASS,
+de-DE,087-01.1,087-01 087-02,"Etwa 15 Minuten nach dem Einschlag
+fängt es an, kleine Glasperlen zu regnen.",5,5,5,5,5,5,5,PASS,
+de-DE,088-01.1,088-01,"Diese kleinen Perlen waren mal Gestein,
+das in den Himmel geschleudert wurde.",5,5,5,5,5,5,5,PASS,
+de-DE,088-01.2,088-01,"Es ist geschmolzen
+und hoch oben wieder erstarrt.",5,4,5,5,5,5,5,PASS,„Es“ bezieht sich auf „Gestein“ im Vor-Cue; verständlich.
+de-DE,089-01.1,089-01,"Beim Zurückfallen reiben sie sich
+ganz weit oben an der Luft,",5,5,5,5,5,5,5,PASS,
+de-DE,089-01.2,089-01,"und jede einzelne fängt an zu glühen
+und wird heiß.",5,5,5,5,5,5,5,PASS,
+de-DE,089-02.1,089-02,"Wenn sie unten ankommen,
+sind sie schon nicht mehr heiß.",5,5,5,5,5,5,5,PASS,
+de-DE,089-02.2,089-02,"Aber Hunderte Millionen davon
+glühen gleichzeitig am Himmel",5,5,5,5,5,5,5,PASS,
+de-DE,089-02.3,089-02,"und heizen den ganzen Himmel auf
+wie einen Backofen auf höchster Stufe.",5,5,5,5,5,5,5,PASS,
+de-DE,089-03.1,089-03,"Ein Waldstück nach dem anderen
+geht so in Flammen auf.",5,5,5,5,5,5,5,PASS,
+de-DE,089-04.1,089-04,"Ob alle Wälder der Welt zugleich brannten,
+darüber streiten Forscher bis heute.",5,5,5,4,5,5,5,PASS,„Aber“ (不過) weggelassen; Kontrast bleibt durch den Inhalt erkennbar. Zeile 1 genau 42 Zeichen.
+de-DE,090-01.1,090-01,Alle Dinosaurier sind auf der Flucht.,5,5,5,5,5,5,5,PASS,
+de-DE,091-01.1,091-01,Sogar der Triceratops flieht.,5,5,5,5,5,5,5,PASS,
+de-DE,091-01.2,091-01,"Seine Hörner nützen
+gegen Feuer gar nichts.",5,5,5,5,5,5,5,PASS,
+de-DE,092-01.1,092-01,"Ein Pachycephalosaurus stürmt
+mit gesenktem Kopf drauflos",5,5,5,5,5,5,5,PASS,
+de-DE,092-01.2,092-01,"und vergisst, auf den Weg zu achten.
+Rums.",5,5,5,5,5,5,5,PASS,
+de-DE,093-01.1,093-01,"Ein Struthiomimus rennt an dir vorbei,
+mit einem Hut im Schnabel.",5,5,5,5,5,5,5,PASS,
+de-DE,093-01.2,093-01,"Oh, das ist ja dein Hut.
+Siehe letzte Folge.",5,5,5,5,5,5,5,PASS,
+de-DE,094-01.1,094-01,Auch ein Vogel rennt mit euch mit.,5,5,5,5,5,5,5,PASS,
+de-DE,094-01.2,094-01,"Er kann nicht hoch fliegen
+und lebt sonst am Boden.",5,5,5,5,5,5,5,PASS,
+de-DE,094-02.1,094-02,"Wenn alle Bäume abgebrannt sind,
+überleben Vögel wie dieser:",5,5,5,5,5,5,5,PASS,
+de-DE,094-02.2,094-02,"Vögel, die am Boden leben.",5,5,5,5,5,5,5,PASS,
+de-DE,095-01.1,095-01,Die Großen rennen um ihr Leben.,5,5,5,5,5,5,5,PASS,
+de-DE,095-02.1,095-02,"Und die Kleinen? Einmal eingebuddelt,
+und alles ist gut.",5,5,5,5,5,5,5,PASS,
+de-DE,096-01.1,096-01,"Der Kleine hier frisst Insekten
+und versteckt sich vor der Hitze im Bau.",5,5,5,5,5,5,5,PASS,
+de-DE,096-01.2,096-01,"Und dank seinem Fell hält er später
+jede noch so große Kälte aus.",5,5,5,5,5,5,4,PASS,Optional: „dank seines Fells“ (Genitiv) statt „dank seinem Fell“; Dativ ist umgangssprachlich zulässig.
+de-DE,097-01.1,097-01,"Und dieser kleine Kerl?
+Das ist dein Vorfahre.",5,5,5,5,5,5,5,PASS,
+de-DE,098-01.1,098-01,Du bleibst stehen und schaust dich um.,5,5,5,5,5,5,5,PASS,
+de-DE,098-01.2,098-01,"Links führt ein schmaler Pfad
+zur großen Höhle.",5,5,5,5,5,5,5,PASS,
+de-DE,098-01.3,098-01,Rechts verläuft ein breiter Weg.,5,5,5,5,5,5,5,PASS,
+de-DE,099-01.1,099-01,"Das Handbuch sagt:
+Halte dich vom Wasser fern.",5,5,5,5,5,5,5,PASS,
+de-DE,099-01.2,099-01,"Und auf der Ebene entkommst du
+der Hitze vom Himmel auch nicht.",5,5,5,5,5,5,5,PASS,
+de-DE,099-01.3,099-01,"Wer überleben will, muss nach oben,
+ab in eine Höhle.",5,5,5,5,5,5,5,PASS,
+de-DE,100-01.1,100-01,"Du packst Rocky am Schwanz
+und zerrst ihn mit aller Kraft zum Pfad.",5,5,5,5,5,5,5,PASS,
+de-DE,100-01.2,100-01,"Rocky wiegt fünf Tonnen.
+Er bewegt sich keinen Zentimeter.",5,5,5,5,5,5,5,PASS,
+de-DE,101-01.1,101-01,Genau da stürmt ein T. rex aus dem Rauch.,5,5,5,5,5,5,5,PASS,
+de-DE,101-01.2,101-01,"Auch er ist in Panik
+und rennt kreuz und quer.",5,5,5,5,5,5,5,PASS,
+de-DE,101-01.3,101-01,"Er schaut dich an, als wollte er fragen:
+„Wohin soll ich rennen?“",5,5,5,5,5,5,5,PASS,
+de-DE,102-01.1,102-01,"Der Boden bebt schon wieder.
+Die Alamosaurus-Herde rast auf euch zu.",5,5,5,5,5,5,5,PASS,
+de-DE,103-01.1,103-01,"Ihre Beine sind wie Säulen.
+Sie stampfen dicht an euch vorbei",5,5,5,5,5,5,5,PASS,
+de-DE,103-01.2,103-01,"und stehen genau zwischen euch
+und dem T. rex.",4,5,5,5,5,5,5,PASS,"剛好擋在 (zufällig dazwischen geraten) nur als „genau zwischen“; Nuance „zufällig“ schwach, aber Handlung stimmt."
+de-DE,103-01.3,103-01,"Also macht der T. rex kehrt
+und läuft davon.",5,5,5,5,5,5,5,PASS,
+de-DE,104-01.1,104-01,"Zum ersten Mal siehst du
+einen Alamosaurus aus der Nähe.",5,5,5,5,5,5,5,PASS,
+de-DE,104-01.2,104-01,"Wow, ist der riesig!",5,5,5,5,5,5,5,PASS,
+de-DE,104-01.3,104-01,"Schade nur: Für ein Foto
+hast du diesmal keine Zeit.",5,5,5,5,5,5,5,PASS,
+de-DE,105-01.1,105-01,"Du hockst dich hin, schaust Rocky
+in die Augen und sagst: „Hier lang.“",5,5,5,5,5,4,5,PASS,"Umbruch „schaust Rocky / in die Augen“ nicht ideal, aber vertretbar (ohne „in die Augen“ würde 看著眼睛 fehlen)."
+de-DE,106-01.1,106-01,"Er stutzt kurz,",5,5,5,5,5,5,5,PASS,
+de-DE,106-01.2,106-01,"dann läuft er dir endlich hinterher.
+Hättest du's ihm bloß gleich gesagt.",5,5,5,5,5,5,5,PASS,
+de-DE,107-01.1,107-01,"Endlich seid ihr oben
+an der großen Höhle.",5,5,5,5,5,5,5,PASS,
+de-DE,108-01.1,108-01,"Plötzlich dröhnt vom Horizont im Süden
+ein gewaltiger Knall herüber.",5,5,5,5,5,5,5,PASS,
+de-DE,108-01.2,108-01,"Dir klingeln die Ohren,
+und sogar die Luft vibriert.",5,5,5,5,5,5,5,PASS,
+de-DE,108-02.1,108-02,"Das ist die Druckwelle des Einschlags,
+ein Überschallknall.",5,5,5,5,5,5,5,PASS,
+de-DE,108-02.2,108-02,"Etwa zweieinhalb Stunden danach
+erreicht sie endlich Hell Creek.",5,5,5,5,5,5,5,PASS,
+de-DE,108-03.1,108-03,"Schall ist in der Luft
+am langsamsten unterwegs.",5,5,5,5,5,5,5,PASS,
+de-DE,109-01.1,109-01,"Endlich hast du deinen Rucksack wieder.
+Der Nach-Hause-Knopf ist da drin.",5,5,5,5,5,5,5,PASS,
+de-DE,110-01.1,110-01,"Einmal drücken, und schon bist du daheim:
+Klimaanlage an und Chips futtern.",5,5,5,5,5,5,5,PASS,
+de-DE,111-01.1,111-01,"Aber Rocky steht immer noch zitternd
+am Eingang der Höhle.",5,5,5,5,5,5,5,PASS,
+de-DE,111-01.2,111-01,Hinter ihm brennt der ganze Wald.,5,5,5,5,5,5,5,PASS,
+de-DE,112-01.1,112-01,"Du schaust auf den Knopf.
+Dann auf Rocky.",5,5,5,5,5,5,5,PASS,
+de-DE,112-01.2,112-01,"Und du steckst den Knopf
+zurück in den Rucksack.",5,5,5,5,5,5,5,PASS,
+de-DE,113-01.1,113-01,Dann ziehst du Rocky mit in die Höhle.,5,5,5,5,5,5,5,PASS,
+de-DE,113-01.2,113-01,Ihr seid nicht allein da drin.,5,5,5,5,5,5,5,PASS,
+de-DE,113-01.3,113-01,"Auch Triceratops und Edmontosaurus
+haben sich hineingezwängt.",5,5,5,5,5,5,5,PASS,
+de-DE,114-01.1,114-01,"Der Wind, der in die Höhle weht,
+ist so heiß wie ein Föhn.",5,5,5,5,5,5,5,PASS,
+de-DE,114-01.2,114-01,"Rocky rollt sich zusammen,
+und du setzt dich und lehnst dich an ihn.",5,3,5,5,5,5,5,REVISE,"„lehnst dich im Sitzen an ihn“ klingt übersetzt (你就靠著牠坐下). Vorschlag: ""Rocky rollt sich zusammen,\nund du setzt dich und lehnst dich an ihn."""
+de-DE,115-01.1,115-01,"Du reißt deine letzte Tüte Chips auf,
+und ihr macht halbe-halbe.",5,5,5,5,5,5,5,PASS,
+de-DE,116-01.1,116-01,"Du holst dein Handy raus
+und spielst Rocky Musik vor.",5,5,5,5,5,5,5,PASS,
+de-DE,116-01.2,116-01,"Draußen geht die Welt unter.
+Hier drinnen ist Konzert.",5,5,5,5,5,5,5,PASS,
+de-DE,117-01.1,117-01,"Ihr verbringt die ganze Nacht
+in der Höhle.",5,5,5,5,5,5,5,PASS,
+de-DE,117-01.2,117-01,"Draußen hört der Glasperlenregen
+langsam auf.",5,5,5,5,5,5,5,PASS,
+de-DE,117-01.3,117-01,Das rote Leuchten am Himmel verblasst.,5,5,5,5,5,5,5,PASS,
+de-DE,117-01.4,117-01,"Nur in den fernen Wäldern
+glimmt noch ein bisschen Feuer.",5,5,5,5,5,5,5,PASS,
+de-DE,117-01.5,117-01,Schließlich ist nichts mehr zu hören.,5,5,5,5,5,5,5,PASS,
+de-DE,117-01.6,117-01,"Bis auf den Triceratops, der schnarcht.",5,5,5,5,5,5,5,PASS,
+de-DE,118-01.1,118-01,Diese Höhle ist echt tief.,5,5,5,5,5,5,5,PASS,
+de-DE,118-02.1,118-02,"Reicht sie vielleicht
+bis zum Mittelpunkt der Erde?",5,5,5,5,5,5,5,PASS,
+de-DE,119-01.1,119-01,Rocky stupst mit dem Kopf deine Hand an.,5,5,5,5,5,5,5,PASS,
+de-DE,120-01.1,120-01,"Du verabschiedest dich von Rocky
+und drückst den Knopf.",5,5,5,5,5,5,5,PASS,
+de-DE,121-01.1,121-01,Nichts passiert.,5,5,5,5,5,5,5,PASS,
+de-DE,121-01.2,121-01,Also bleibt dir nur eins: draufhauen.,5,5,5,5,5,5,5,PASS,
+de-DE,122-01.1,122-01,"Diesmal kommst du endlich
+mit deinem Rucksack nach Hause.",5,5,5,5,5,5,5,PASS,
+de-DE,123-01.1,123-01,"Nach deiner Abreise
+sieht die Erde so aus.",5,5,5,5,5,5,5,PASS,„Nach deiner Abreise“ 中性、自然。
+de-DE,123-02.1,123-02,Zuerst kommt die Hitze.,5,5,5,5,5,5,5,PASS,
+de-DE,124-01.1,124-01,"Nach weniger als einer Stunde
+rollen Wellen heran, höher als Hochhäuser.",5,5,5,5,5,3,5,REVISE,"Zeilenumbruch trennt Verb und Subjekt („rollen / Wellen heran“). Vorschlag (Zeile 2 = 42 Zeichen): ""Nach weniger als einer Stunde\nrollen Wellen heran, höher als Hochhäuser."""
+de-DE,124-01.2,124-01,"Sie brechen über die Küste
+am Golf von Mexiko herein",5,5,5,5,5,5,5,PASS,
+de-DE,124-01.3,124-01,"und dringen ins heutige Mexiko
+sowie in den Süden der USA vor.",5,5,5,5,5,5,5,PASS,
+de-DE,125-01.1,125-01,"Weit im Landesinneren drückt das Erdbeben
+das Flusswasser stromaufwärts.",5,5,5,5,5,5,5,PASS,
+de-DE,125-01.2,125-01,"Wie eine Wasserwand, die höher ist
+als ein zweistöckiges Haus,",5,5,5,5,5,5,5,PASS,
+de-DE,125-01.3,125-01,rast es rückwärts den Fluss hinauf.,5,5,5,5,5,5,5,PASS,
+de-DE,126-01.1,126-01,"Noch mehr Pech: Unter der Einschlagstelle
+liegt ausgerechnet jede Menge Schwefel.",5,5,5,5,5,5,5,PASS,
+de-DE,126-01.2,126-01,Und jede Menge Erdöl.,5,5,5,5,5,5,5,PASS,
+de-DE,127-01.1,127-01,"Der Schwefel wird hochgeschleudert
+und verwandelt sich in Schwefelsäure.",5,5,5,5,5,5,5,PASS,
+de-DE,127-01.2,127-01,"Noch jahrelang kommt sie danach
+als saurer Regen herunter.",5,5,5,5,5,5,5,PASS,
+de-DE,128-01.1,128-01,"Das Erdöl verbrennt
+zu dickem schwarzem Rauch.",5,5,5,5,5,5,5,PASS,
+de-DE,128-01.2,128-01,"Er steigt höher als die Wolken,
+wo ihn nicht einmal Regen auswäscht.",5,5,5,5,5,5,5,PASS,
+de-DE,128-01.3,128-01,"Als bekäme die Erde
+einen Anstrich aus schwarzem Lack.",5,5,5,5,5,5,5,PASS,
+de-DE,128-02.1,128-02,"Dazu der schwarze Rauch der Waldbrände:
+Das meiste Sonnenlicht wird blockiert,",5,5,5,5,5,5,5,PASS,
+de-DE,128-02.2,128-02,und zwar jahrelang.,5,5,5,5,5,5,5,PASS,
+de-DE,129-01.1,129-01,Dann kommt die Kälte.,5,5,5,5,5,5,5,PASS,
+de-DE,129-02.1,129-02,Die Erde wird dunkel und kalt.,5,5,5,5,5,5,5,PASS,
+de-DE,129-02.2,129-02,"Die Temperatur sinkt
+im Schnitt um fast 30 °C.",5,4,5,5,5,5,5,PASS,Metrisch korrekt (快三十度 = knapp 30). Bei Temperaturdifferenz wäre „um fast 30 Grad“ gesprochen natürlicher; Format „30 °C“ entspricht aber der Regeldatei.
+de-DE,130-01.1,130-01,"Selbst tropische Inseln bekommen nur noch
+ein Zehntel des üblichen Sonnenlichts.",5,5,5,5,5,5,5,PASS,
+de-DE,130-02.1,130-02,"Bei der Kälte verdunstet kaum Wasser.
+Es regnet 80 % weniger,",5,5,5,5,5,5,5,PASS,
+de-DE,130-02.2,130-02,"und die meisten Gegenden
+trocknen zu Wüsten aus.",5,5,5,5,5,5,5,PASS,
+de-DE,130-03.1,130-03,"Pflanzen wachsen nicht mehr.
+Die Pflanzenfresser verhungern zuerst,",5,5,5,4,5,5,5,PASS,"Kausalkette Schritt 1–2 stimmt: 植物長不出來 → „Pflanzen wachsen nicht mehr.“, 吃植物的恐龍先餓死 → „Die Pflanzenfresser verhungern zuerst,“. „Pflanzenfresser“/„Fleischfresser“ sind die Standardwörter jedes deutschen Dinosaurierbuchs; 90+ Zeilen in einer Dinosaurier-Folge und nach 128–130 (Rauch, Kälte, Wüste) versteht jeder Zuschauer, welche Tiere gemeint sind. Die Vollform „Die pflanzenfressenden Dinosaurier verhungern zuerst,“ (34+18) passt nicht in 2×42, nur mit Dreiteilung (130-03.1 „Pflanzen wachsen nicht mehr.“ allein, ca. 1,5 s). Nicht nötig; Completeness 4 wegen des weggelassenen „Dinosaurier“, aber keine Informationslücke. Zeilenumbruch an der Satzgrenze. 28/38 Zeichen. Beide Cues zusammen ca. 129 Zeichen auf geschätzte 7,3 s ≈ 17,7 Z./s – unter 20, aber die dichteste der sechs Cues; bei der späteren Zeitsetzung sollte 130-03 die volle Audiolänge bekommen."
+de-DE,130-03.2,130-03,"und dann haben auch die Fleischfresser
+nichts mehr zu fressen.",5,5,5,5,5,5,5,PASS,"吃肉的恐龍也跟著沒東西吃 → „und dann haben auch die Fleischfresser nichts mehr zu fressen.“ – 跟著 als „und dann … auch“, Reihenfolge der Kette bleibt (Pflanzen → Pflanzenfresser → Fleischfresser). „nichts mehr zu fressen“ ist die richtige Tierform (nicht „essen“) und völlig idiomatisch; der Anklang Fleischfresser/fressen stört beim Lesen nicht. Satzfortsetzung ohne Gedankenstrich, Umbruch vor der Infinitivgruppe. 38/23 Zeichen."
+de-DE,131-01.1,131-01,"Der beste Ort ist jetzt also
+eine bergige Tropeninsel nahe am Äquator.",5,5,5,5,5,5,5,PASS,
+de-DE,131-01.2,131-01,"Dort regnet es noch ein bisschen,
+und sauberes Wasser gibt es auch.",5,5,5,5,5,5,5,PASS,
+de-DE,132-01.1,132-01,"Am besten bleibst du außerdem
+in der Nähe eines Flusses.",5,5,5,5,5,5,5,PASS,
+de-DE,132-01.2,132-01,"Dort gibt es Schildkröten, Krokodile,
+Fische, dazu Muscheln und Schnecken.",5,5,5,5,5,5,5,PASS,
+de-DE,132-01.3,132-01,Damit hältst du länger durch.,5,5,5,5,5,5,5,PASS,
+de-DE,133-01.1,133-01,"Am Ende verschwinden etwa drei Viertel
+aller Lebewesen auf der Erde.",5,5,5,5,5,5,5,PASS,
+de-DE,133-02.1,133-02,"An Land sterben alle Säugetiere aus,
+die größer sind als ein Waschbär.",5,5,5,5,5,5,5,PASS,
+de-DE,133-03.1,133-03,"Die Dinosaurier sterben komplett aus.
+Nur Vögel, die am Boden nisten, überleben.",5,5,5,5,5,5,5,PASS,
+de-DE,133-03.2,133-03,"Und Vögel sind die Nachfahren
+der Dinosaurier.",5,5,5,5,5,5,5,PASS,
+de-DE,134-01.1,134-01,"Das ist der wichtigste Moment
+in der Geschichte des Lebens auf der Erde:",5,5,5,5,5,5,5,PASS,
+de-DE,134-01.2,134-01,"Die Ära der Dinosaurier ist vorbei,
+das Zeitalter der Säugetiere beginnt.",5,5,5,5,5,5,5,PASS,
+de-DE,135-01.1,135-01,"Die Schicht, die dieser Tag hinterlässt,
+kannst du heute noch sehen:",5,4,5,5,5,3,5,REVISE,"Umbruch mitten im Relativsatz („die dieser Tag / hinterlässt“), Satz schwer lesbar. Vorschlag: ""Die Schicht, die dieser Tag hinterlässt,\nkannst du heute noch sehen:"""
+de-DE,135-01.2,135-01,"in Hell Creek, ganz oben im Gestein.",5,5,5,5,5,5,5,PASS,
+de-DE,136-01.1,136-01,"Ach ja, weißt du noch? Der Nanotyrannus
+und der Triceratops?",5,5,5,5,5,5,5,PASS,
+de-DE,137-01.1,137-01,"Sehr, sehr viel später graben Leute
+in Hell Creek ein Fossil aus:",5,5,5,5,5,5,5,PASS,
+de-DE,137-01.2,137-01,"einen Nanotyrannus und einen Triceratops,
+ineinander verkeilt",5,5,5,5,5,5,5,PASS,
+de-DE,137-01.3,137-01,und im selben Gesteinsblock begraben.,5,5,5,5,5,5,5,PASS,
+de-DE,137-02.1,137-02,"Im Triceratops steckt sogar noch
+ein Zahn vom Nanotyrannus.",5,5,5,5,5,5,5,PASS,
+de-DE,137-02.2,137-02,"Deshalb nennen Forscher die beiden
+„Duell-Dinosaurier“.",5,5,5,5,5,5,5,PASS,
+de-DE,138-01.1,138-01,"Ach ja, im Buch steht auch:",5,5,5,5,5,5,5,PASS,
+de-DE,138-01.2,138-01,"Wenn du damals Hunger hast,
+iss bloß keins von diesen kleinen Tieren,",5,4,5,5,5,5,5,PASS,"„damals“ mit Präsens spiegelt 那時候; leicht ungewohnt, aber verständlich."
+de-DE,138-01.3,138-01,die aussehen wie Spitzmäuse.,5,5,5,5,5,5,5,PASS,
+de-DE,138-02.1,138-02,"Erwischst du das falsche,
+gibt es dich vielleicht gar nicht.",5,5,5,5,5,5,5,PASS,
+de-DE,139-01.1,139-01,"66 Millionen Jahre später:
+Wie sind Forscher darauf gekommen?",5,5,5,5,5,5,5,PASS,
+de-DE,139-02.1,139-02,"1980 fanden zwei Forscher,
+ein Vater und sein Sohn,",5,5,5,5,5,4,5,PASS,"Satz über drei Cues (Verb in Cue 1, Objekt in Cue 3) – bei 15,4 s vertretbar."
+de-DE,139-02.2,139-02,"in einer dünnen Erdschicht,
+die es überall auf der Welt gibt,",5,5,5,5,5,5,5,PASS,
+de-DE,139-02.3,139-02,"jede Menge Iridium,
+das auf der Erde sehr selten ist.",5,5,5,5,5,5,5,PASS,
+de-DE,139-02.4,139-02,"Sie sagten:
+„Das hat ein Asteroid mitgebracht.“",5,5,5,5,5,5,5,PASS,
+de-DE,140-01.1,140-01,Aber wo war der Krater?,5,5,5,5,5,5,5,PASS,
+de-DE,141-01.1,141-01,"Tatsächlich hatten ihn schon 1978
+ein paar Leute gefunden,",5,5,5,5,5,5,5,PASS,
+de-DE,141-01.2,141-01,die in Mexiko nach Erdöl suchten.,5,5,5,5,5,5,5,PASS,
+de-DE,142-01.1,142-01,"Er ist 180 km breit,
+halb unter Land, halb unter dem Meer,",5,4,5,5,5,5,5,PASS,„halb unter Land“ etwas ungewöhnlich („unter dem Festland“ wäre zu lang); verständlich.
+de-DE,142-02.1,142-02,"und darüber liegt eine
+kilometerdicke Gesteinsschicht.",5,5,5,5,5,5,5,PASS,一公里厚保留（kilometerdicke），接 142-01 的 „und“ 順。
+de-DE,142-02.2,142-02,"Wenn du darauf stehst,
+siehst du davon gar nichts.",5,5,5,5,5,5,5,PASS,看不出來＝siehst du gar nichts，準確。
+de-DE,142-03.1,142-03,"Nur entlang des Kraterrands liegt
+ein Ring aus natürlichen Brunnen.",5,5,5,5,5,5,5,PASS,
+de-DE,143-01.1,143-01,"Erst 1991 waren sich alle sicher:
+Er ist es.",5,5,5,5,5,5,5,PASS,
+de-DE,143-02.1,143-02,"2016 bohrten Forscher vom Meer aus
+bis in diesen Ring aus Bergen hinein",5,5,5,5,5,5,5,PASS,
+de-DE,143-02.2,143-02,"und holten das Gestein nach oben,
+um es sich anzusehen.",5,5,5,5,5,5,5,PASS,
+de-DE,144-01.1,144-01,"Dann untersuchten sie das Gestein,
+das der Einschlag hinterlassen hatte,",5,5,5,5,5,5,5,PASS,
+de-DE,144-01.2,144-01,"und fanden heraus: Er war ein dunkler
+„kohlenstoffhaltiger Asteroid“.",5,4,5,5,5,5,5,PASS,"„Er“ könnte kurz auf „Einschlag“ bezogen werden, löst sich aber sofort durch „Asteroid“ auf."
+de-DE,144-01.3,144-01,"Ursprünglich kam er
+von noch weiter draußen als Jupiter.",5,5,5,5,5,3,5,REVISE,"Umbruch zerreißt die Wortgruppe („von noch / weiter draußen“). Vorschlag: ""Ursprünglich kam er\nvon noch weiter draußen als Jupiter."""
+de-DE,145-01.1,145-01,Doch die Geschichte geht weiter.,5,5,5,5,5,5,5,PASS,OK
+de-DE,145-02.1,145-02,"Ungefähr zur selben Zeit gab es auch
+in Indien einen riesigen Vulkanausbruch.",5,5,5,5,5,5,5,PASS,
+de-DE,145-02.2,145-02,"Manche Forscher glauben, dass auch er
+zum Aussterben der Dinosaurier beitrug.",5,5,5,5,5,5,5,PASS,
+de-DE,146-01.1,146-01,"Wieder zurück gibst du dem Doc das Foto,
+und er freut sich wie ein Schneekönig.",5,5,5,5,5,5,5,PASS,
+de-DE,147-01.1,147-01,"Und natürlich kramst du auch
+deinen Studentenausweis hervor.",5,5,5,5,5,5,5,PASS,
+de-DE,148-01.1,148-01,"Und das Geld? Der Doc sagt,
+diesmal war es kein Nebenjob,",5,5,5,5,5,5,5,PASS,
+de-DE,148-01.2,148-01,"sondern die Gegenleistung dafür,
+dass du die Zeitmaschine leihen durftest.",5,5,5,5,5,5,5,PASS,
+de-DE,148-01.3,148-01,Also: kein Geld.,5,5,5,5,5,5,5,PASS,
+de-DE,149-01.1,149-01,"Dafür schenkt er dir ein Buch:
+„Die Reise zum Mittelpunkt der Erde“.",5,5,5,5,5,5,5,PASS,
+de-DE,150-01.1,150-01,"Nächste Folge: Die Erde wird kalt.
+So sehr, dass ganze Kontinente vereisen.",5,5,5,5,5,5,5,PASS,
+de-DE,150-02.1,150-02,"Wie überlebst du einen Winter
+in der Eiszeit?",5,5,5,5,5,5,5,PASS,
+de-DE,151-01.1,151-01,"Hey, ein Zuschauer hat uns gefragt:",5,5,5,5,5,5,5,PASS,
+de-DE,151-01.2,151-01,"Fotos mit dem Handy reichen doch.
+Warum noch eine Kamera mitnehmen?",5,5,5,5,5,5,5,PASS,
+de-DE,151-01.3,151-01,"Hm… Da frag ich mal
+beim Drehbuchautor nach.",5,5,5,5,5,5,5,PASS,
+es-419,001-01.1,001-01,"Ahora mismo, estás corriendo.",5,5,5,5,5,5,5,PASS,"Lectura ~19 cps estimada, bajo el límite relajado de 20."
+es-419,002-01.1,002-01,"Y el anquilosaurio que va delante de ti
+lleva tu mochila.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,003-01.1,003-01,"Y lo que cae del cielo
+son pequeñas cuentas de vidrio.",5,5,5,5,5,5,5,PASS,'pequeñas cuentas de vidrio' igual en 071/087/088/117.
+es-419,004-01.1,004-01,"A estas alturas,
+seguro te estás preguntando:",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,004-02.1,004-02,"Solo volví por mi mochila,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,004-03.1,004-03,¿cómo acabé en esto?,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,005-01.1,005-01,Retrocedamos un poco.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,005-01.2,005-01,"En tu escritorio se acumularon
+más cuentas por pagar.",5,3,5,5,5,5,5,REVISE,"""varias cuentas por pagar más"" suena calcado (cuantificador + ""más"" al final es torpe). 又多了幾張 = se sumaron más. Reemplazo: ""En tu escritorio se acumularon\nmás cuentas por pagar."""
+es-419,006-01.1,006-01,"Junto a ellas también hay
+un recibo del Doc,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,006-01.2,006-01,con el dibujo de una cámara rota.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,007-01.1,007-01,"Al mediodía, haces fila
+en la cafetería de la universidad.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,008-01.1,008-01,"Pero cuando te toca, descubres
+que no está tu credencial de estudiante.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,009-01.1,009-01,"Entonces recuerdas:
+está en tu mochila.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,010-01.1,010-01,"Y tu mochila sigue tirada
+en el Cretácico de hace tres días.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,011-01.1,011-01,"Y así, sin credencial, ni siquiera puedes
+comer en la cafetería de la universidad.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,012-01.1,012-01,"No te queda otra que ir con el Doc
+a pedirle prestada la máquina del tiempo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,013-01.1,013-01,"En cuanto el Doc lo oye,
+se le iluminan los ojos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,013-01.2,013-01,"Y dice: ""Claro, pero de paso
+tienes que tomar una foto para mí"".",3,4,5,5,5,5,5,REVISE,"""tienes que tomarme una foto"" se entiende como 'sacarme una foto a mí' (al Doc); el original es 幫我拍一張 = tomar una foto para él (de la estrella, 015). Reemplazo: ""Y dice: \""Claro, pero de paso\ntienes que tomar una foto para mí\""."""
+es-419,014-01.1,014-01,"Sin foto, no hay máquina del tiempo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,015-01.1,015-01,"El Doc quiere que le tomes una foto
+a esa supuesta ""estrella nueva"" del cielo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,016-01.1,016-01,"En realidad, es un asteroide
+llamado Chicxulub.",5,5,5,5,5,5,5,PASS,"其實呢，它是一顆小行星，叫做「希克蘇魯伯」 → 'En realidad, es un asteroide / llamado Chicxulub.' Sin cambios respecto a v1; 'Chicxulub' igual que en el resto del episodio. Corte 'asteroide / llamado' en frontera de frase. 28/18 chars."
+es-419,016-01.2,016-01,"En maya, algunos dicen
+que significa ""la cola del diablo"".",5,5,5,5,5,4,5,PASS,"在馬雅語裡，有人說是「惡魔的尾巴」 → 'En maya, algunos dicen / que significa ""la cola del diablo"".' La reserva 有人說 se conserva ('algunos dicen'). 'En maya' es la forma normal en Latinoamérica para 'en lengua maya' (como 'en náhuatl', 'en quechua'); 'la cola del diablo' es exactamente la traducción que circula en prensa y divulgación mexicana para Chicxulub. Comillas rectas y punto fuera, como en 015-01.1. Corte 'dicen / que' separa verbo de su subordinada; funciona, pero sería algo más fluido 'En maya, algunos dicen que significa / ""la cola del diablo"".' (36/21), con la cita entera en la línea 2. Opcional, no bloquea. 22/35 chars; ~19 cps estimados sobre el audio inglés, bajo 20."
+es-419,016-02.1,016-02,"Mide unos diez kilómetros de ancho:
+es más alto que el monte Everest.",5,5,5,5,5,5,5,PASS,Comparar ancho con altura del Everest es rareza del original (decidido: solo se reporta). 'diez kilómetros' en letras cumple la regla 1–10.
+es-419,017-01.1,017-01,"Y va a caer en diagonal desde el noreste
+y estrellarse en un mar poco profundo,",4,3,5,5,5,4,5,REVISE,"Sentido correcto (斜斜地從東北邊衝下來，撞進一片淺海: ángulo, noreste, mar poco profundo), pero 'va a bajar en diagonal' suena a avión o a pendiente; para un asteroide o meteorito el verbo nativo es 'caer' ('el asteroide que cayó en Yucatán'). Además 衝下來 tiene fuerza que 'bajar' no tiene; al fundir 'en picada' con 'bajar' se perdió el impulso. 'Caer' lo recupera sin añadir caracteres (línea 1 pasa de 41 a 40). El final con coma y el arranque de 017-01.2 con 'lo que hoy es' se leen bien como una sola frase. 41/38 chars; ~18 cps estimados."
+es-419,017-01.2,017-01,"lo que hoy es
+la península de Yucatán, en México.",5,5,5,5,5,4,5,PASS,"就是今天墨西哥的猶加敦半島 → 'lo que hoy es / la península de Yucatán, en México.' Correcto: el mar poco profundo de 017-01.1 es lo que HOY es la península (el mapa de 017 dibuja la península actual con la X; la narración manda). 'la península de Yucatán' igual que en el resto del episodio. Corte 13/35 muy desigual pero en frontera de frase; la alternativa ('lo que hoy es la península / de Yucatán') separaría 'península' de su complemento, peor. No cabe en una línea (49). ~18–20 cps estimados sobre 'Today, that's the Yucatan Peninsula in Mexico.'; revisar cuando haya tiempos reales."
+es-419,018-01.1,018-01,"Y tú solo escuchas dos palabras:
+estrella fugaz.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,018-02.1,018-02,"Fotografiar una estrella fugaz,
+¿qué tan difícil puede ser?",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,019-01.1,019-01,"Dicho esto, el Doc te vuelve a pasar
+la guía de supervivencia.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,019-01.2,019-01,"Y esta vez, sí la metes en la bolsa.",5,5,5,5,5,5,5,PASS,"'la bolsa' (袋子) frente a 'mochila' en 065/078: rareza del original, solo se reporta."
+es-419,020-01.1,020-01,"También llevas papitas, comida y agua.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,020-01.2,020-01,"Pero no son para ti.
+Se las llevas a un viejo amigo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,021-01.1,021-01,"El libro dice que, para sobrevivir
+a este impacto,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,021-01.2,021-01,"tendrías que llevar ropa de abrigo
+y comida para al menos seis años.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,021-02.1,021-02,¿Y tú? Trajiste una bolsa de papitas.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,022-01.1,022-01,"De vuelta al Cretácico, tres días después.
+El mismo claro de antes.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,022-02.1,022-02,Son los últimos días del Cretácico.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,022-02.2,022-02,"También son los últimos días de vida
+de los dinosaurios gigantes más famosos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,023-01.1,023-01,"En esta época la Tierra es tan cálida
+que hasta en el Polo Norte hay palmeras.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,023-02.1,023-02,"Y aquí, lo más probable
+es que sea primavera.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,024-01.1,024-01,"Tres días sin verlo,
+y Rocky sigue siendo… una roca.",5,5,5,5,5,5,5,PASS,Rocky como nombre y chiste nombre/sustantivo 'Rocky sigue siendo… una roca' bien aplicados; elipsis '…' correcta.
+es-419,025-01.1,025-01,"Le sirves las papitas
+y se las come feliz.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,025-01.2,025-01,"Después de todo, es la segunda bolsa
+de papitas que come en su vida.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,026-01.1,026-01,"Y cuando está contento,
+mueve la cola de un lado a otro.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,026-02.1,026-02,"La maza de la cola de un anquilosaurio
+es como una bola de demolición.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,026-02.2,026-02,"En una pelea, puede hacer
+papilla a su rival.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,027-01.1,027-01,Das dos pasos hacia un lado.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,028-01.1,028-01,"Luego dejas la mochila junto a él
+y te vas nada más con la cámara.",5,5,5,5,5,5,5,PASS,'nada más con la cámara' evita 'solo' ambiguo/masculino.
+es-419,028-02.1,028-02,"Total, después de la foto
+vuelves por ella.",5,5,5,5,5,5,5,PASS,'vuelves por ella' retoma 'volví por mi mochila' de 004-02.1.
+es-419,029-01.1,029-01,"Subes a un lugar más alto ahí cerca
+y montas la cámara.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,030-01.1,030-01,"Desde aquí, todo el Cretácico
+se extiende ante tus ojos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,031-01.1,031-01,"Una manada de alamosaurios estira
+el cuello hasta las copas a comer hojas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,031-02.1,031-02,"Esas hojas están a unos
+cuatro pisos del suelo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,032-01.1,032-01,Quieres tomarles una foto.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,032-01.2,032-01,Das un paso atrás. Y otro más.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,033-01.1,033-01,"Y sigue sin caber uno entero
+en el encuadre.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,034-01.1,034-01,"Del otro lado, un dinosaurio
+está peleando con un triceratops.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,035-01.1,035-01,"Parece un T. rex varias tallas más chico,
+con patas largas y delgadas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,035-02.1,035-02,Pero no es un T. rex joven.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,035-02.2,035-02,"Se llama nanotirano
+y es otro tipo de dinosaurio.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,035-02.3,035-02,"Pesa apenas la décima parte que un T. rex
+y corre mucho más rápido.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,036-01.1,036-01,Vuelves a levantar la cámara.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,036-02.1,036-02,"No, espera.
+El Doc quiere la que está en el cielo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,037-01.1,037-01,"Esperas y esperas,
+y el sol empieza a caer hacia el oeste.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,037-01.2,037-01,"Y en el cielo asoma
+una tenue luna de día.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,037-02.1,037-02,"Como no tienes nada que hacer,
+usas la cámara para ver la luna de cerca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,038-01.1,038-01,"La luna está cubierta
+de cráteres redondos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,038-01.2,038-01,"Y algunos tienen
+una montañita en el centro.",5,5,5,5,5,5,5,PASS,'una montañita en el centro' = 060-01.1 (eco correcto).
+es-419,039-01.1,039-01,"Hace más de 400 años, Galileo también
+vio estos cráteres con un telescopio.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,040-01.1,040-01,"En los 300 años siguientes, casi todos
+los científicos decían que eran volcanes.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,041-01.1,041-01,"Un astrónomo alemán dijo que en un cráter
+vio vacas comiendo pasto de la luna.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,041-02.1,041-02,"Eso sí, nadie se lo creyó.",5,4,5,5,5,5,5,PASS,"Opcional, más claro el remate: ""Eso sí que no se lo creyó nadie."""
+es-419,042-01.1,042-01,"Tiempo después, hubo un ruso
+llamado Morózov.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,042-01.2,042-01,"Pasó 25 años en prisión y, ahí dentro,
+aprendió por su cuenta 11 idiomas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,042-02.1,042-02,"Al salir, se puso a estudiar astronomía.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,043-01.1,043-01,Fue a ver cráteres hechos por bombas,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,043-01.2,043-01,"y descubrió que, llegara de donde llegara,
+el cráter de la bomba siempre era redondo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,043-02.1,043-02,"Así que esos cráteres redondos de la luna
+seguramente los abrieron rocas del cielo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,044-01.1,044-01,"Más o menos en la misma época,
+un decano de Harvard escribió",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,044-01.2,044-01,"que bastaría una roca de 16 km de ancho
+para acabar con la vida en la Tierra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,045-01.1,045-01,"Pero antes, casi todos
+los astrónomos creían imposible",4,4,5,5,5,5,5,REVISE,"單獨的 „Pero entonces“ 容易讀成「可是接著」而不是「可是當時」。換成同樣短的 „antes“ 避免歧義：„Pero antes, casi todos\nlos astrónomos creían imposible“（不比原文長）。"
+es-419,045-01.2,045-01,"que a la Tierra le cayera
+una roca tan grande.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,045-02.1,045-02,"Fue hacia la Primera Guerra Mundial
+cuando poco a poco se empezó a creer",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,045-02.2,045-02,que de verdad podía pasar.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,046-01.1,046-01,Levantas la vista de la cámara.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,046-02.1,046-02,Esa estrella allá arriba brilla aún más.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,047-01.1,047-01,"Hace tres días, esta estrella era
+igual a todas las demás.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,047-01.2,047-01,"Mientras huías para salvarte,
+ni siquiera te fijaste en ella.",5,5,5,5,5,5,5,PASS,Sin adjetivos con género para 'tú'.
+es-419,048-01.1,048-01,Pero ahora brilla cada vez más.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,048-01.2,048-01,"Más que todas las estrellas,
+más que los planetas, más que la luna.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,049-01.1,049-01,"Empiezas a sentir algo raro:
+¿por qué brilla tanto esta estrella fugaz?",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,050-01.1,050-01,"Al final, brilla más que el sol.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,051-01.1,051-01,"Una estrella fugaz normal
+es del tamaño de una piedrita.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,051-01.2,051-01,"El aire la frena muy alto en el cielo
+y se quema.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,051-02.1,051-02,Pero esta recorre 20 km por segundo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,051-02.2,051-02,"Para ella, el aire es como agua:
+no la frena para nada.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,052-01.1,052-01,"Entonces, en unos pocos segundos,
+cruza el cielo de punta a punta.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,052-02.1,052-02,Presionas el obturador.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,053-01.1,053-01,¿Eh?,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,054-01.1,054-01,No pasa de largo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,054-02.1,054-02,Choca.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,055-01.1,055-01,"Esto es lo que pasa del otro lado
+del horizonte, donde no alcanzas a ver.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,055-02.1,055-02,"Antes de que el asteroide toque el suelo,
+el aire de enfrente queda tan comprimido",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,055-02.2,055-02,que se calienta a miles de grados,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,055-02.3,055-02,"y en un instante convierte en vapor
+muchísima agua del mar de abajo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,056-01.1,056-01,"Luego, a 16 km por segundo, se estrella
+contra la roca del fondo marino.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,056-02.1,056-02,"Es un golpe tan fuerte que la roca
+no solo se rompe: fluye como agua.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,057-01.1,057-01,"Es como tirar una bala de cañón
+a una piscina.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,058-01.1,058-01,"Primero salpica tierra hacia todos lados
+y se forma un muro en círculo",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,058-01.2,058-01,más alto de lo que vuelan los aviones.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,059-01.1,059-01,"Después, en el centro, se alza una columna
+más alta que el monte Everest.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,059-02.1,059-02,"En una piscina, esto tarda unos segundos.
+Aquí, son diez minutos enteros.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,059-03.1,059-03,"Minutos después, la columna se derrumba
+y solo queda un anillo de montañas.",5,5,5,5,5,5,5,PASS,'un anillo de montañas' coincide con 143-02.1 'ese anillo de montañas'.
+es-419,060-01.1,060-01,"Es la montañita en el centro que viste
+hace un rato en los cráteres de la luna.",5,5,5,5,5,5,5,PASS,Eco de 038-01.2 correcto. Contradicción anillo/montañita con 059-03 es del original (solo se reporta).
+es-419,061-01.1,061-01,"Además, ahí el calor es tremendo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,061-02.1,061-02,"Si martillas un clavo y luego
+tocas el martillo, está caliente.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,062-01.1,062-01,"Este choque convierte en calor, de golpe,
+toda la velocidad de una montaña de roca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,062-02.1,062-02,"Ahí hace más calor
+que en la superficie del sol,",5,5,5,5,5,5,5,PASS,sol 小寫與全集一致。
+es-419,062-02.2,062-02,"y hasta el aire se vuelve
+una gran bola de fuego",5,5,5,4,5,5,5,PASS,「燒成」由 bola de fuego 承接。
+es-419,062-02.3,062-02,que se dispara hacia afuera.,5,4,5,5,5,5,5,PASS,因 7 秒上限拆出的尾句，可接受。
+es-419,063-01.1,063-01,"Una onda de choque sale hacia todos lados
+a 1600 km por hora.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,063-02.1,063-02,"Los científicos dicen que, en la Tierra,
+solo la bomba de hidrógeno se le acerca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,063-02.2,063-02,"Pero este choque es
+decenas de millones de veces más grande.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,064-01.1,064-01,"Algunas rocas incluso salen disparadas
+fuera de la Tierra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,064-02.1,064-02,"Los científicos calcularon que quizá miles
+terminaron cayendo en Marte.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,064-02.2,064-02,"Y una o dos fueron aún más lejos
+y chocaron contra una luna de Júpiter.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,065-01.1,065-01,"Nunca en tu vida habías querido tanto
+leer la guía de supervivencia.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,065-02.1,065-02,"Así que vuelves corriendo
+y la sacas de la mochila.",5,5,5,5,5,5,5,PASS,"'mochila' aquí vs 'bolsa' en 019: rareza del original, solo se reporta."
+es-419,066-01.1,066-01,"La abres, y solo entonces te enteras:",5,5,5,5,5,5,5,PASS,冒號後的揭露放到下一 cue，順序對。
+es-419,066-01.2,066-01,es esta. La que acaba con los dinosaurios.,4,4,5,5,5,5,5,REVISE,„es este“ 陽性，但前面 046–049 一直叫它 „esta estrella“，觀眾此時對應的是陰性；陽性會讓人以為指 063 的 „este choque“。同長度改：„es esta. La que acaba con los dinosaurios.“
+es-419,067-01.1,067-01,"La guía tiene un dibujo:
+si hoy chocara en el mismo lugar,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,067-01.2,067-01,"en Texas la explosión mataría a la gente,
+los neoyorquinos quedarían sordos",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,067-01.3,067-01,"y hasta en Argentina
+se romperían las ventanas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,068-01.1,068-01,"Si quieres sobrevivir, el mejor lugar
+es al otro lado de la Tierra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,069-01.1,069-01,"Y justo donde estás tú,
+hay dibujadas unas llamas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,070-01.1,070-01,La guía dice lo que va a pasar.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,070-02.1,070-02,Uno: terremoto.,5,4,5,5,5,5,5,PASS,Opcional: 'Uno: un terremoto.' para igualar el artículo de 073-01 ('Cuatro: un enorme…').
+es-419,071-01.1,071-01,"Dos: caerán del cielo
+pequeñas cuentas de vidrio.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,072-01.1,072-01,"Tres: calentarán el cielo
+como un horno al máximo,",5,5,5,5,5,5,5,PASS,'como un horno al máximo' idéntico en 089-02.3.
+es-419,072-01.2,072-01,y los bosques se incendiarán.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,073-01.1,073-01,"Cuatro: un enorme estampido sónico
+que oirás estés donde estés en la Tierra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,074-01.1,074-01,"Cinco: no te quedes cerca del agua.
+Habrá olas enormes.",5,5,5,5,5,5,5,PASS,'no te quedes cerca del agua' idéntico en 099-01.1.
+es-419,074-02.1,074-02,"Normalmente, el mar es
+el mejor aislante contra el calor,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,074-02.2,074-02,y la playa es el lugar más fresco.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,074-02.3,074-02,"Pero están las olas.
+Así que es todo un dilema.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,075-01.1,075-01,"Si quieres sobrevivir, sube rápido
+a un lugar alto y busca una cueva.",5,5,5,5,5,5,5,PASS,'un lugar alto' + 'una cueva' coinciden con 099-01.3.
+es-419,075-01.2,075-01,"Cuanto más profunda, mejor.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,076-01.1,076-01,"El científico que escribió esta guía
+dice que, para sobrevivir,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,076-01.2,076-01,"debes estar en el continente correcto,
+en el lugar indicado,",5,5,4,5,5,5,5,PASS,"Se varía 對的 ×4 (correcto/indicado/adecuada/justo); se pierde algo de la repetición, pero el paralelismo se mantiene. Aceptable."
+es-419,076-01.3,076-01,"a la altura adecuada
+y en el momento justo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,077-01.1,077-01,Lo piensas un momento.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,077-02.1,077-02,"¿Y a mí qué me importa?
+La foto ya está. Hora de volver a casa.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,078-01.1,078-01,"Así que guardas la guía en la mochila
+y estás a punto de sacar el botón.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,079-01.1,079-01,"Pero Rocky todavía quiere papitas
+y mete la cabeza en tu mochila.",5,5,5,4,5,5,5,PASS,Se omite 'más' (EN 'more chips'); 還想吃 no lo exige. Aceptable.
+es-419,080-01.1,080-01,"Estás en Hell Creek. Según tus cálculos,
+unos diez minutos después del impacto,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,081-01.1,081-01,la tierra empieza a temblar.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,082-01.1,082-01,"Rocky se lleva un susto tremendo,
+se da la vuelta y sale corriendo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,082-02.1,082-02,"Con tu mochila.
+Y con tu botón para volver a casa.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,083-01.1,083-01,"Tu mochila está enganchada en esa maza
+y se balancea de un lado a otro.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,083-01.2,083-01,"Quieres recuperarla,
+pero no te atreves a acercarte demasiado.",5,3,5,5,5,4,5,REVISE,"'no te atreves mucho a acercarte' suena calcado de 不太敢. Más natural:
+Quieres recuperarla,\npero no te atreves a acercarte demasiado."
+es-419,084-01.1,084-01,No te queda otra que perseguirlo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,084-01.2,084-01,"La tierra sigue temblando
+y corres tambaleándote.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,085-01.1,085-01,"En clase, el Doc dijo: cuanto más grande
+es el animal, más lento corre.",5,5,5,5,5,4,5,PASS,"El principio coincide palabra por palabra con EP1 023-01 ('cuanto más grande es el animal, más lento corre'). El corte 'más grande\nes el animal' parte la frase, pero no hay otra división que quepa en 42. Aceptable."
+es-419,086-01.1,086-01,"Pero tú ni siquiera puedes
+alcanzar a un anquilosaurio.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,087-01.1,087-01,"Unos 15 minutos después del impacto,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,087-02.1,087-02,"del cielo empiezan a llover
+pequeñas cuentas de vidrio.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,088-01.1,088-01,"Estas cuentas son roca que el choque
+lanzó al cielo. Se derritió",5,4,5,5,5,4,5,PASS,"La cadena 'que… que… y que' es algo pesada, pero clara. Opcional: 'Estas cuentas son roca que el choque\nlanzó al cielo, se derritió' / 'y volvió a endurecerse muy arriba.'"
+es-419,088-01.2,088-01,y volvió a endurecerse muy arriba.,5,4,5,5,5,5,5,PASS,Ver 088-01.1.
+es-419,089-01.1,089-01,"Al caer, allá muy arriba, el roce del aire
+hace que cada una brille y se caliente.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,089-02.1,089-02,"Cuando llegan al suelo, ya no queman.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,089-02.2,089-02,"Pero hay cientos de millones
+brillando a la vez allá arriba,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,089-02.3,089-02,"y calientan el cielo entero
+como un horno al máximo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,089-03.1,089-03,"Y así, los bosques se van incendiando,
+uno tras otro.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,089-04.1,089-04,"Eso sí, los científicos todavía discuten
+si todos los bosques ardieron a la vez.",3,5,5,3,4,5,5,REVISE,"Al omitir 'a la vez' (一起燒) se pierde justo lo que se discute: si ardieron simultáneamente en todo el mundo. Propuesta:
+Eso sí, los científicos todavía discuten\nsi todos los bosques ardieron a la vez."
+es-419,090-01.1,090-01,Todos los dinosaurios están huyendo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,091-01.1,091-01,Hasta el triceratops huye.,5,4,3,5,5,3,5,REVISE,"El salto de línea parte la segunda oración ('Sus cuernos' queda en la línea 1) y le quita el golpe seco (nota: deadpan on second sentence). Dividir en dos cues:
+091-01.1: Hasta el triceratops huye.
+091-01.2: Sus cuernos no le sirven\nde nada contra el fuego."
+es-419,091-01.2,091-01,"Sus cuernos no le sirven
+de nada contra el fuego.",,,,,,,,NOT_REVIEWED,
+es-419,092-01.1,092-01,"Un paquicefalosaurio carga a cabeza gacha
+y se olvida de mirar por dónde va. ¡Pum!",5,4,4,5,5,5,5,REVISE,合併 ¡Pum! 可接受（原文「咚」前沒有（停）），但 „embiste cabeza gacha“ 少了介系詞，不自然。同長度改：„Un paquicefalosaurio carga a cabeza gacha\ny se olvida de mirar por dónde va. ¡Pum!“（第一行 41 字元）。
+es-419,093-01.1,093-01,"Un Struthiomimus pasa corriendo a tu lado
+con un sombrero en el pico.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,093-01.2,093-01,"Ah, es tu sombrero.
+Ver el episodio anterior.",5,4,5,5,5,5,5,PASS,'Ver el episodio anterior.' funciona como acotación hablada; bien quitar paréntesis. Sombrero y pico coinciden con EP1.
+es-419,094-01.1,094-01,También hay un ave corriendo con ustedes.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,094-01.2,094-01,"No vuela muy alto
+y casi siempre vive en el suelo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,094-02.1,094-02,"Con todos los árboles quemados,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,094-02.2,094-02,"sobrevivirán las aves como esta:
+las que viven en el suelo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,095-01.1,095-01,Los grandes corren para salvarse.,5,4,5,5,5,5,5,PASS,'corren para salvarse' es correcto; 'corren para salvar la vida' sería algo más expresivo. Opcional.
+es-419,095-02.1,095-02,"¿Y los pequeños?
+Se meten en una madriguera y listo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,096-01.1,096-01,"Come insectos y se mete en madrigueras
+para esconderse del calor.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,096-01.2,096-01,"Y tiene pelaje, así que no le importa
+cuánto frío haga después.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,097-01.1,097-01,¿Y este pequeño? Es tu antepasado.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,098-01.1,098-01,Te detienes y miras a tu alrededor.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,098-01.2,098-01,"A la izquierda, un sendero angosto
+lleva a esa cueva grande.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,098-01.3,098-01,A la derecha hay un camino ancho.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,099-01.1,099-01,"La guía dice:
+no te quedes cerca del agua.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,099-01.2,099-01,"Y en la llanura tampoco hay forma
+de escapar del calor del cielo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,099-01.3,099-01,"Si quieres sobrevivir,
+sube a un lugar alto y busca una cueva.",5,5,5,5,5,4,5,REVISE,"Eco de 075-01 correcto. Pero el corte 'sube\na un lugar alto' separa el verbo del complemento. Propuesta:
+Si quieres sobrevivir,\nsube a un lugar alto y busca una cueva."
+es-419,100-01.1,100-01,"Agarras a Rocky de la cola
+y tratas de arrastrarlo hacia el sendero.",5,5,5,5,5,4,5,REVISE,"El corte 'tratas\nde arrastrarlo' parte la perífrasis. Propuesta:
+Agarras a Rocky de la cola\ny tratas de arrastrarlo hacia el sendero."
+es-419,100-01.2,100-01,"Rocky pesa cinco toneladas.
+No se mueve ni un centímetro.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,101-01.1,101-01,"Justo entonces, un T. rex sale del humo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,101-01.2,101-01,"También está en pánico
+y corre de un lado a otro.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,101-01.3,101-01,"Te mira, como preguntando:
+""¿Para dónde corro?"".",5,5,5,5,5,5,5,PASS,"Comillas rectas y punto tras la comilla de cierre, según la norma. Pregunta tras （停） en cue propio."
+es-419,102-01.1,102-01,La tierra vuelve a temblar.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,102-01.2,102-01,"Es aquella manada de alamosaurios,
+que viene corriendo hacia acá.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,103-01.1,103-01,"Sus patas son como columnas
+y pasan pisando junto a ustedes.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,103-01.2,103-01,Y justo quedan entre ustedes y el T. rex.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,103-01.3,103-01,"Al T. rex no le queda más
+que dar media vuelta e irse.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,104-01.1,104-01,"Es la primera vez que ves
+un alamosaurio de cerca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,104-01.2,104-01,"¡Guau, es enorme!",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,104-01.3,104-01,"Lástima que esta vez
+no tienes tiempo para fotos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,105-01.1,105-01,"Te agachas, miras a Rocky a los ojos
+y le dices: ""Por aquí"".",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,106-01.1,106-01,"Se queda inmóvil un momento,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,106-01.2,106-01,"y por fin te sigue.
+Hubiera bastado con pedírselo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,107-01.1,107-01,"Por fin los dos llegan
+a esa cueva grande.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,108-01.1,108-01,"En ese momento, un estruendo enorme
+llega desde el horizonte, al sur.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,108-01.2,108-01,"Te zumban los oídos
+y hasta el aire vibra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,108-02.1,108-02,"Es la onda de choque del impacto:
+el estampido sónico.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,108-02.2,108-02,"Por fin llega a Hell Creek,
+unas dos horas y media tras el impacto.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,108-03.1,108-03,"En el aire, el sonido
+es lo más lento de todo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,109-01.1,109-01,"Por fin recuperas tu mochila.
+Adentro está el botón para volver a casa.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,110-01.1,110-01,"Con solo presionarlo, estás en casa
+al instante: aire acondicionado y papitas.",5,4,5,4,5,5,5,PASS,'Lo presionas y vuelves…' funciona como condicional coloquial (mismo uso que EP1). 'aire acondicionado y papitas' condensa 吹冷氣、吃洋芋片 sin perder datos.
+es-419,111-01.1,111-01,"Pero Rocky sigue temblando
+a la entrada de la cueva.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,111-01.2,111-01,"Detrás de él, arde el bosque entero.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,112-01.1,112-01,"Miras el botón. Luego, a Rocky.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,112-01.2,112-01,"Y vuelves a meter el botón
+en la mochila.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,113-01.1,113-01,Luego lo llevas contigo hacia adentro.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,113-01.2,113-01,Y no son los únicos en la cueva:,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,113-01.3,113-01,"triceratops y edmontosaurios
+también entraron apretujados.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,114-01.1,114-01,"El viento que entra a la cueva
+quema como un secador de pelo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,114-01.2,114-01,"Rocky se enrosca, y tú te sientas
+apoyándote en él.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,115-01.1,115-01,"Abres tu última bolsa de papitas
+y la comparten mitad y mitad.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,116-01.1,116-01,"Sacas tu celular
+y le pones música a Rocky.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,116-01.2,116-01,"Afuera es el fin del mundo.
+Adentro, un concierto.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.1,117-01,Pasan toda la noche en la cueva.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.2,117-01,"Afuera, la lluvia de cuentas de vidrio
+poco a poco se detiene.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.3,117-01,El cielo pierde su brillo rojo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.4,117-01,"Solo en los bosques lejanos
+se ve todavía un poco de fuego.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.5,117-01,"Al final, ya no se oye nada.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,117-01.6,117-01,Excepto los ronquidos del triceratops.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,118-01.1,118-01,Esta cueva es muy profunda.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,118-02.1,118-02,"¿Tanto como para llegar
+al centro de la Tierra?",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,119-01.1,119-01,Rocky te empuja la mano con la cabeza.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,120-01.1,120-01,"Te despides de Rocky
+y presionas el botón.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,121-01.1,121-01,No reacciona.,5,5,5,5,5,5,5,PASS,比 „Nada.“ 更貼「沒反應」，（停）後的 „Así que le das un golpe.“ 仍獨立。
+es-419,121-01.2,121-01,Así que le das un golpe.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,122-01.1,122-01,"Esta vez, por fin vuelves a casa
+con tu mochila.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,123-01.1,123-01,"Al irte, esto es lo que
+le pasa a la Tierra.",5,5,5,5,5,5,5,PASS,„Al irte“ 中性。
+es-419,123-02.1,123-02,"Primero, el calor.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,124-01.1,124-01,"En menos de una hora, varias olas
+más altas que un rascacielos",4,5,5,5,5,5,5,PASS,"高樓 → 'rascacielos' exagera un poco (EN 'high-rises'), pero es la imagen natural en español. Aceptable."
+es-419,124-01.2,124-01,golpean la costa del golfo de México,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,124-01.3,124-01,"y entran en lo que hoy es México
+y el sur de Estados Unidos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,125-01.1,125-01,"Muy tierra adentro, el terremoto
+hace que los ríos corran hacia atrás:",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,125-01.2,125-01,"un muro de agua más alto
+que un edificio de dos pisos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,126-01.1,126-01,"Para colmo, justo bajo la zona del impacto",5,5,5,5,5,5,5,PASS,拆句點自然。
+es-419,126-01.2,126-01,hay mucho azufre y mucho petróleo.,5,5,5,5,5,5,5,PASS,硫、石油都在。
+es-419,127-01.1,127-01,"El azufre sale disparado al cielo
+y se convierte en ácido sulfúrico.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,127-01.2,127-01,"Durante varios años,
+sigue cayendo como lluvia ácida.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,128-01.1,128-01,"El petróleo arde y suelta un humo negro,
+espeso, que sube más alto que las nubes.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,128-01.2,128-01,Allí ni la lluvia puede lavarlo.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,128-01.3,128-01,"Es como cubrir la Tierra
+con una capa de pintura negra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,128-02.1,128-02,"Súmale el humo de los bosques en llamas,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,128-02.2,128-02,"y la mayor parte de la luz del sol
+queda bloqueada durante años.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,129-01.1,129-01,"Luego, el frío.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,129-02.1,129-02,"La Tierra se vuelve oscura y fría.
+La temperatura promedio baja casi 30 °C.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,130-01.1,130-01,"Hasta las islas tropicales reciben solo
+una décima parte de la luz solar normal.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,130-02.1,130-02,"Con el frío, el agua casi no se evapora.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,130-02.2,130-02,"Llueve un 80 % menos, y la mayoría
+de los lugares se vuelven desiertos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,130-03.1,130-03,"Las plantas no crecen.
+Los herbívoros mueren de hambre primero,",5,5,5,5,5,5,5,PASS,"REV3 (tiempo medido 6.69 s para 130-03): texto acortado a 'Las plantas no crecen. / Los herbívoros mueren de hambre primero,' (22/40, 63 chars). 植物長不出來 → 'Las plantas no crecen' es la forma natural; en este contexto (frío, sin sol) se entiende que ya no pueden crecer, 'pueden' no aporta nada. 吃植物的恐龍先餓死: 先 ('primero') y 餓死 ('mueren de hambre') conservados; la cadena causal sigue intacta. 'herbívoros/carnívoros' es vocabulario de primaria en toda Latinoamérica, condensación natural de 吃植物的／吃肉的 para público familiar. La imagen 130 (isla seca, palmera muerta) coincide. Corte en frontera de oración. Los dos cues suman 117 chars en 6.69 s ≈ 17.5 cps, bajo el límite de 20."
+es-419,130-03.2,130-03,"y después los carnívoros
+también se quedan sin comida.",5,5,5,4,5,5,5,PASS,"REV3 (tiempo medido 6.69 s): texto acortado a 'y después los carnívoros / también se quedan sin comida.' (24/29, 54 chars). 吃肉的恐龍也跟著沒東西吃: 跟著 = 'después', 也 = 'también', 沒東西吃 = 'se quedan sin comida', todo presente. Con el recorte, la palabra 'dinosaurios' desaparece de 130-03 entero (el chino dice 恐龍 dos veces); completeness 4, no 5. Es aceptable: el episodio entero trata de dinosaurios, 'herbívoros/carnívoros' en este contexto solo puede referirse a ellos, y ningún espectador lo leería como otra cosa. Se descartó reinsertar 'dinosaurios' en 130-03.1 porque 'Los dinosaurios herbívoros mueren de hambre primero,' da 52 chars, y la única variante de 42 obliga a quitar 'de hambre' (餓死), que es más informativo que 'dinosaurios'. Corte en frontera de frase ('los carnívoros / también'). Sin ';' ni '?!'."
+es-419,131-01.1,131-01,"Por eso, ahora lo mejor es ir
+a una isla tropical con montañas",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,131-01.2,131-01,"cerca del ecuador, donde todavía
+llueve un poco y hay agua limpia.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,132-01.1,132-01,Y mejor aún si te quedas junto a un río.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,132-01.2,132-01,"Hay tortugas, cocodrilos, peces,
+almejas y caracoles: así aguantas más.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,133-01.1,133-01,"Al final, la Tierra pierde unas
+tres cuartas partes de sus seres vivos.",5,5,5,5,5,4,5,PASS,"El corte 'unas\ntres cuartas partes' no es ideal, pero la alternativa no cabe en 42. Aceptable."
+es-419,133-02.1,133-02,"En tierra firme, mueren todos
+los mamíferos más grandes que un mapache.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,133-03.1,133-03,"Todos los dinosaurios se extinguen.
+Solo quedan las aves que anidan en tierra.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,133-03.2,133-03,"Las aves descienden
+de los dinosaurios.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,134-01.1,134-01,"Este es el momento más importante
+en la historia de la vida en la Tierra:",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,134-01.2,134-01,"termina la era de los dinosaurios
+y empieza la de los mamíferos.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,135-01.1,135-01,Y la capa de tierra que dejó este día,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,135-01.2,135-01,"todavía se ve hoy en Hell Creek,
+en lo más alto de las rocas.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,136-01.1,136-01,"Por cierto, ¿te acuerdas del nanotirano
+y el triceratops?",5,4,5,5,5,5,5,PASS,Opcional 'y del triceratops' (paralelo con 'del nanotirano'); cabe igual.
+es-419,137-01.1,137-01,"Mucho, mucho tiempo después,
+en Hell Creek desentierran un fósil:",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,137-01.2,137-01,"un nanotirano y un triceratops
+enredados el uno con el otro,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,137-01.3,137-01,enterrados en el mismo bloque de roca.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,137-02.1,137-02,"El triceratops aún tiene clavado
+un diente de nanotirano,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,137-02.2,137-02,"por eso los científicos les dicen
+""Dinosaurios en duelo"".",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,138-01.1,138-01,"Ah, y el libro también dice:
+si en esa época te da hambre,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,138-01.2,138-01,"ni se te ocurra comerte uno de esos
+animalitos parecidos a una musaraña.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,138-02.1,138-02,"Si te comes al que no es,
+quizá tú no llegues a existir.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,139-01.1,139-01,"¿Cómo lo descubrieron los científicos
+66 millones de años después?",5,4,5,5,5,5,4,REVISE,"En subtítulos en español se evita empezar la oración con cifra ('66 millones…'). Invertir:
+¿Cómo lo descubrieron los científicos\n66 millones de años después?"
+es-419,139-02.1,139-02,"En 1980, dos científicos, padre e hijo,
+hallaron mucho iridio, raro en la Tierra,",5,3,5,5,5,3,5,REVISE,"El complemento directo ('mucho iridio') llega después de 'en una capa… que hay en todo el mundo,' y además cae en el cue siguiente: lectura torpe. Reordenar .1 y .2:
+139-02.1: En 1980, dos científicos, padre e hijo,\nhallaron mucho iridio, raro en la Tierra,
+139-02.2: en una capa delgada de tierra\nque hay en todo el mundo."
+es-419,139-02.2,139-02,"en una capa delgada de tierra
+que hay en todo el mundo.",5,3,5,5,5,3,5,REVISE,"Ver 139-02.1. Texto nuevo:
+en una capa delgada de tierra\nque hay en todo el mundo."
+es-419,139-02.3,139-02,"Y dijeron: ""Esto lo trajo un asteroide"".",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,140-01.1,140-01,Pero ¿dónde estaba el cráter?,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,141-01.1,141-01,"En realidad, ya en 1978 lo había hallado",5,4,5,5,5,5,5,PASS,1978 保留；主語延到下一 cue，閱讀上可接受。
+es-419,141-01.2,141-01,un grupo que buscaba petróleo en México.,5,5,5,5,5,5,5,PASS,墨西哥、找石油都在。
+es-419,142-01.1,142-01,"Mide 180 km de ancho: mitad bajo tierra
+y mitad bajo el mar,",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,142-02.1,142-02,"y además está enterrado
+bajo un kilómetro de roca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,142-02.2,142-02,"Aunque te pararas justo encima,
+no te darías cuenta.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,142-03.1,142-03,"Solo el borde del cráter lo delata:
+un círculo de pozos naturales.",4,5,5,5,4,5,5,REVISE,"'cenotes' es información añadida: no está en el chino (天然的水井) ni en el audio. Es un dato correcto y atractivo para Latinoamérica, pero la regla es no añadir. Propuesta fiel:
+Solo el borde del cráter lo delata:\nun círculo de pozos naturales.
+(Si el usuario prefiere la localización, se puede conservar el original.)"
+es-419,143-01.1,143-01,"No fue sino hasta 1991
+que todos estuvieron seguros: era ese.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,143-02.1,143-02,"En 2016, unos científicos perforaron
+desde el mar hasta ese anillo de montañas",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,143-02.2,143-02,y sacaron la roca para estudiarla.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,144-01.1,144-01,"Luego analizaron la roca del impacto
+y descubrieron que el asteroide era",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,144-01.2,144-01,"de un tipo oscuro llamado
+""asteroide carbonáceo"",",5,5,5,5,5,5,5,PASS,Coma tras comilla de cierre correcta.
+es-419,144-01.3,144-01,y que venía de más allá de Júpiter.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,145-01.1,145-01,Pero la historia todavía no termina.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,145-02.1,145-02,"Por la misma época, en la India también
+hubo una erupción volcánica gigantesca.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,145-02.2,145-02,"Algunos científicos creen que también
+ayudó a acabar con los dinosaurios.",5,4,5,5,5,5,5,PASS,Dos 'también' seguidos (145-02.1 y .2). Opcional: 'Algunos científicos creen que\nayudó a acabar con los dinosaurios.'
+es-419,146-01.1,146-01,"Ya de vuelta, le das la foto al Doc,
+y él está feliz de la vida.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,147-01.1,147-01,"Y claro, también sacas
+tu credencial de estudiante.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,148-01.1,148-01,"En cuanto a la paga, el Doc dice
+que esta vez no fue un trabajo:",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,148-01.2,148-01,"era el trato a cambio
+de prestarte la máquina del tiempo.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,148-01.3,148-01,Así que no hay dinero.,5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,149-01.1,149-01,"Eso sí, te regala un libro:
+""Viaje al centro de la Tierra"".",5,5,5,5,5,5,5,PASS,Título de Verne en su forma habitual; enlaza con 118-02 'al centro de la Tierra'. Comillas rectas en lugar de cursiva; correcto.
+es-419,150-01.1,150-01,"Próximo episodio: la Tierra se enfría
+tanto que continentes enteros se congelan.",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,150-02.1,150-02,"¿Cómo vas a sobrevivir a un invierno
+en la Edad de Hielo?",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,151-01.1,151-01,"Oye, un espectador nos preguntó:",5,5,5,5,5,3,5,REVISE,"El corte '¿para qué\nllevar cámara' parte la pregunta. Dividir:
+151-01.1: Oye, un espectador nos preguntó:
+151-01.2: ¿para qué llevar cámara\nsi basta con el celular?
+(el actual 151-01.2 pasa a 151-01.3)"
+es-419,151-01.2,151-01,"¿para qué llevar cámara
+si basta con el celular?",5,5,5,5,5,5,5,PASS,Sin problemas.
+es-419,151-01.3,151-01,Mmm… mejor voy a preguntarle al guionista.,,,,,,,,NOT_REVIEWED,
+ja-JP,001-01.1,001-01,今 君は走っている,5,5,5,5,5,5,5,PASS,簡潔自然，冷開場節奏對。
+ja-JP,002-01.1,002-01,"アンキロサウルスが
+君のリュックを持ってる",5,5,5,4,5,5,5,PASS,「前の」刪掉可接受：畫面上甲龍就在前面跑。アンキロサウルス／リュック與 080–087 一致。
+ja-JP,003-01.1,003-01,"そして空から降ってくるのは
+小さなガラス玉",5,5,5,4,5,5,5,PASS,「小さなガラス玉」與 071/087/088/117 統一；「一顆顆」省略可接受。
+ja-JP,004-01.1,004-01,"きっと君は
+こう聞きたいはずだ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,004-02.1,004-02,"リュック
+取りに来ただけ",5,5,5,5,5,5,5,PASS,口語省略助詞自然；「なのに」拿掉後由 004-03「どうしてこうなった？」承接，反差仍在。與 028-02「取りに戻るんだし」的呼應：關鍵詞「リュック」「取りに」都在，觀眾聽得出是同一件事；「来た」是站在白堊紀現場的視角（回來這裡拿），「戻る」是離開時的視角，兩者各自自然，呼應可接受。若預算允許，「取りに戻っただけ」字面呼應更強，但會多一字，不建議。
+ja-JP,004-03.1,004-03,どうしてこうなった？,5,5,5,5,5,5,5,PASS,OK
+ja-JP,005-01.1,005-01,"少し時間を巻き戻そう
+机には 請求書がまた数枚",5,5,5,5,5,5,5,PASS,OK
+ja-JP,006-01.1,006-01,"請求書の横に 博士の領収書
+壊れたカメラが描いてある",5,5,5,4,5,5,5,PASS,「くれた」壓成「博士の」可接受。
+ja-JP,007-01.1,007-01,昼になり 学食の列に並ぶ,5,5,5,5,5,5,5,PASS,OK
+ja-JP,008-01.1,008-01,"ところが自分の番で
+学生証がないと気づく",5,5,5,5,5,5,5,PASS,OK
+ja-JP,009-01.1,009-01,"そこで思い出す
+学生証はリュックの中",5,5,5,5,5,5,5,PASS,OK
+ja-JP,010-01.1,010-01,"そしてリュックは
+３日前の白亜紀に置いたまま",5,5,5,5,5,5,5,PASS,OK
+ja-JP,011-01.1,011-01,"こうして学生証がないせいで
+学食のご飯にもありつけない",5,5,5,5,5,5,5,PASS,OK
+ja-JP,012-01.1,012-01,"仕方なく博士のところへ
+タイムマシンを借りに行く",5,5,5,5,5,5,5,PASS,OK
+ja-JP,013-01.1,013-01,"話を聞くなり
+博士の目が輝く",5,5,5,5,5,5,5,PASS,OK
+ja-JP,013-01.2,013-01,"「いいとも ついでに
+写真を１枚撮ってきてくれ」",5,5,5,4,5,5,5,PASS,「不過」省略，條件由 014-01 補上，可接受。
+ja-JP,014-01.1,014-01,撮らないなら 貸さない,5,5,5,5,5,5,5,PASS,（停）後獨立 cue，笑點保留。
+ja-JP,015-01.1,015-01,"博士が撮ってほしいのは
+空のいわゆる「新星」",5,5,5,5,5,5,5,PASS,OK
+ja-JP,016-01.1,016-01,"実はそれは小惑星
+名前はチクシュルーブ",5,5,5,5,5,5,5,PASS,新中文「其實呢，它是一顆小行星，叫做『希克蘇魯伯』」完整對應。チクシュルーブ 與 terms 表及 015「新星」→016 揭曉的順序一致。8／10 字，無句讀禁用字。
+ja-JP,016-01.2,016-01,"マヤ語で「悪魔の尻尾」
+という説もある",5,5,5,5,5,4,5,PASS,「有人說」的保留語氣以「という説もある」保住，沒有把「惡魔的尾巴」講成定論，符合要求。「悪魔の尻尾」用「」引號、與 尻尾のハンマー 的「尻尾」用字一致。11／7 字。讀速：016-01 兩個 cue 合計 36 字，依 est 6.2 s 約 5.8 字／秒，低於放寬後的 6 但已接近上限；正式時間軸出來後若此行音訊短於 6 s，可考慮把 016-01.1 的「名前は」刪成「実はそれは小惑星\nチクシュルーブ」。目前不需改。
+ja-JP,016-02.1,016-02,"幅は約10キロ
+エベレストの高さを超える",5,5,5,5,5,5,5,PASS,公制 10 キロ 正確；寬度比聖母峰高度是原文怪處，只回報不修。
+ja-JP,017-01.1,017-01,"それは北東から
+斜めに突っ込んでくる",5,5,5,5,5,5,5,PASS,「斜斜地，從東北邊衝下來」→「北東から斜めに突っ込んでくる」，方向與圖 017 右上往左下的箭頭一致；「會」的未來語氣在日文以現在形自然表達。7／10 字。
+ja-JP,017-01.2,017-01,"落ちる先は浅い海
+今のメキシコ ユカタン半島",5,4,5,5,5,5,5,PASS,「撞進一片淺海，就是今天墨西哥的猶加敦半島」：落點＝當時的淺海＝今日的猶加敦半島，這個「當時 vs 今天」的對比靠「今の」保住，意思正確。圖 017 畫的是今日地圖沒有海，以旁白為準。第 2 行以半形空格代「、」做同位語「今のメキシコ ユカタン半島」（12.5 字）是 Netflix 規則允許的寫法，母語觀眾讀得順；若主代理偏好更口語，「今のメキシコのユカタン半島」剛好 13 字也可用，純屬口味，不列 REVISE。
+ja-JP,018-01.1,018-01,"でも君の耳に入ったのは
+「流れ星」の一言だけ",5,5,5,4,5,5,5,PASS,「兩個字」改「一言」合理；與 018-02、049、051 的「流れ星」一致。
+ja-JP,018-02.1,018-02,"流れ星の撮影なんて
+楽勝だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,019-01.1,019-01,"博士は またあの
+サバイバルガイドを差し出す",5,5,5,4,5,5,5,PASS,「說完」省略不影響；「差し出す」對應「推過來」。
+ja-JP,019-01.2,019-01,"今回は珍しく
+カバンに入れる",5,5,5,5,5,5,5,PASS,「珍しく」把「倒是」的語氣保住了。
+ja-JP,020-01.1,020-01,"ポテチと食べ物と
+水も持っていく",5,5,5,5,5,5,5,PASS,OK
+ja-JP,020-01.2,020-01,"でも自分用じゃない
+旧友への差し入れだ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,021-01.1,021-01,"本によると この衝突を
+生き延びるには",5,5,5,5,5,5,5,PASS,「本によると」符合 style sheet（書上說＝原著，不是生存指南）。
+ja-JP,021-01.2,021-01,"防寒着と 最低６年分の
+食料が必要だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,021-02.1,021-02,"君が持ってきたのは
+ポテチ１袋",5,5,5,5,5,5,5,PASS,笑點（只帶一袋洋芋片）放在句尾，與 021-01「６年分の食料」對比清楚；「而」的轉折靠句型即可。
+ja-JP,022-01.1,022-01,"場面は ３日後の白亜紀
+前と同じ空き地だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,022-02.1,022-02,今は白亜紀の最後の数日,5,5,5,5,5,5,5,PASS,OK
+ja-JP,022-02.2,022-02,"有名な大恐竜たちが
+生きていられる最後の数日だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,023-01.1,023-01,"この頃の地球は暖かく
+北極にもヤシの木が生える",5,5,5,5,5,5,5,PASS,OK
+ja-JP,023-02.1,023-02,"しかも ここは
+ちょうど春らしい",5,5,5,5,5,5,5,PASS,OK
+ja-JP,024-01.1,024-01,"３日ぶりでも ロッキーは
+相変わらず岩そのもの",5,5,5,5,5,5,5,PASS,名字「ロッキー」對普通名詞「岩」的雙關，接 EP1「ありがとな 岩」，笑點成立。
+ja-JP,025-01.1,025-01,"ポテチを出してやると
+うれしそうに食べる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,025-01.2,025-01,"なにしろ これが生涯で
+２袋目のポテチなのだ",5,5,5,5,5,5,5,PASS,「生涯で２袋目」回收 EP1「史上初のポテチ」。
+ja-JP,026-01.1,026-01,"機嫌がいいと
+尻尾をブンブン振る",5,5,5,5,5,5,5,PASS,OK
+ja-JP,026-02.1,026-02,"アンキロサウルスの尻尾の
+ハンマーは解体用の鉄球並み",5,3,5,5,5,5,5,REVISE,「解体の鉄球」不自然，日文慣用「解体用の鉄球」。建議：「アンキロサウルスの尻尾の\nハンマーは解体用の鉄球並み」（第 2 行 13 字）。
+ja-JP,026-02.2,026-02,"ケンカになれば
+相手を粉砕できる",5,5,5,4,5,5,5,PASS,「ぐしゃぐしゃに」省略，可接受。
+ja-JP,027-01.1,027-01,君は２歩 横に下がる,5,5,5,5,5,5,5,PASS,接前 cue 破壞力的笑點，獨立 cue 正確。
+ja-JP,028-01.1,028-01,"リュックはロッキーの横に
+カメラだけ持って出発",5,5,5,5,5,5,5,PASS,OK
+ja-JP,028-02.1,028-02,"どうせ撮ったら
+取りに戻るんだし",5,5,5,5,5,5,5,PASS,與 004-02 呼應。
+ja-JP,029-01.1,029-01,"近くの少し高い場所に登り
+カメラをセットする",5,5,5,5,5,5,5,PASS,OK
+ja-JP,030-01.1,030-01,"ここからだと
+白亜紀が一望できる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,031-01.1,031-01,"アラモサウルスの群れが
+首を伸ばして梢の葉を食べる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,031-02.1,031-02,"その葉は 地上から
+４階建てほどの高さ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,032-01.1,032-01,"撮ろうとして後ずさり
+さらにもう１歩",5,5,5,5,5,5,5,PASS,OK
+ja-JP,033-01.1,033-01,"それでも全身は
+フレームに収まらない",5,5,5,5,5,5,5,PASS,OK
+ja-JP,034-01.1,034-01,"反対側では ある恐竜が
+トリケラトプスと戦っている",5,5,5,5,5,5,5,PASS,OK
+ja-JP,035-01.1,035-01,"ティラノサウルス似だが
+何回りも小さく 脚が細長い",5,5,5,5,5,5,5,PASS,OK
+ja-JP,035-02.1,035-02,"でも 若いティラノサウルス
+ではない",5,5,5,5,5,4,5,PASS,「ティラノサウルス／ではない」換行略生硬但可接受。
+ja-JP,035-02.2,035-02,"ナノティラヌスという
+別の種類の恐竜だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,035-02.3,035-02,"体重はティラノサウルスの
+10分の１ 足ははるかに速い",5,5,5,4,5,5,5,PASS,「只有」語氣略弱，可接受。
+ja-JP,036-01.1,036-01,またカメラを構える,5,5,5,5,5,5,5,PASS,OK
+ja-JP,036-02.1,036-02,"いや 博士が欲しいのは
+空のあの星だ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,037-01.1,037-01,"待つうちに日が西へ傾き
+空には淡い昼間の月",5,5,5,5,5,5,5,PASS,OK
+ja-JP,037-02.1,037-02,"暇なので カメラで
+月をズームしてみる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,038-01.1,038-01,"月面は
+丸いクレーターだらけ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,038-01.2,038-01,"中には中央に
+小さな山があるものも",5,5,5,5,5,5,5,PASS,「中央に小さな山」與 060-01「クレーター中央の小さな山」一致。
+ja-JP,039-01.1,039-01,"400年以上前 ガリレオも
+望遠鏡でこれを見た",5,4,5,5,5,5,5,PASS,「これ」指坑，有畫面支撐，可接受。
+ja-JP,040-01.1,040-01,"その後300年 科学者の多くは
+月の火山の噴火口だと言った",5,5,5,5,5,5,5,PASS,OK
+ja-JP,041-01.1,041-01,"あるドイツの天文学者は
+クレーターの中に――",5,5,5,5,5,5,5,PASS,―― 跨 cue 接句用法正確。
+ja-JP,041-01.2,041-01,"月の草を食べる牛を
+見たと言った",5,5,5,5,5,5,5,PASS,OK
+ja-JP,041-02.1,041-02,これは誰も信じなかった,5,5,4,5,5,5,5,PASS,可接受；若要更貼「倒是」的冷面語氣可用「さすがに誰も信じなかった」（12 字）。
+ja-JP,042-01.1,042-01,"その後 モロゾフという
+ロシア人が現れる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,042-01.2,042-01,"25年間 刑務所に入り
+獄中で11の言語を独学",5,5,5,5,5,5,5,PASS,OK
+ja-JP,042-02.1,042-02,"出所後は
+天文学を研究し始めた",5,5,5,5,5,5,5,PASS,OK
+ja-JP,043-01.1,043-01,"彼は爆弾が開けた穴を
+見に行った",5,5,5,5,5,5,5,PASS,OK
+ja-JP,043-01.2,043-01,"どの方向から落ちても
+穴は必ず丸かった",5,5,5,5,5,5,5,PASS,OK
+ja-JP,043-02.1,043-02,"なら月の丸いクレーターも
+宇宙の石がぶつかった跡かも",5,5,5,5,5,5,5,PASS,「很可能」→「かも」正確。
+ja-JP,044-01.1,044-01,"同じ頃 ハーバード大学の
+ある学部長もこう書いた",5,5,5,5,5,5,5,PASS,OK
+ja-JP,044-01.2,044-01,"直径16キロの石１つで
+地球の生命は全滅する",5,5,5,5,5,5,5,PASS,直徑 16 キロ（公制，等於中文數字）正確。
+ja-JP,045-01.1,045-01,"でも当時の天文学者の
+大半はこう考えた",5,5,5,5,5,5,5,PASS,「大半」＝大部分，準確。
+ja-JP,045-01.2,045-01,"地球に巨石が
+当たるはずがない",5,5,5,5,5,5,5,PASS,「巨石」保留了「那麼大的石頭」的份量。
+ja-JP,045-02.1,045-02,"第一次大戦の頃
+ようやく人々は――",5,5,5,5,5,5,5,PASS,「第一次大戦」日語常用略稱，無歧義。
+ja-JP,045-02.2,045-02,"本当に起こりうると
+信じ始めた",5,5,5,4,5,5,5,PASS,「慢慢」由「信じ始めた」部分承接，可接受。
+ja-JP,046-01.1,046-01,カメラから顔を上げる,5,5,5,5,5,5,5,PASS,（停）後獨立成 cue；省略主語自然。
+ja-JP,046-02.1,046-02,"あの星が
+さらに明るくなった",5,5,5,5,5,5,5,PASS,「あの星」足以指天上那顆星。
+ja-JP,047-01.1,047-01,"３日前 この星は
+ほかの星と変わらなかった",5,5,5,5,5,5,5,PASS,OK
+ja-JP,047-01.2,047-01,"逃げるのに必死で
+気づきもしなかった",5,5,5,5,5,5,5,PASS,OK
+ja-JP,048-01.1,048-01,"でも今は
+どんどん明るくなる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,048-01.2,048-01,"どの星よりも 惑星よりも
+月よりもまぶしい",5,5,5,5,5,5,5,PASS,OK
+ja-JP,049-01.1,049-01,"何だか変だ
+流れ星にしては明るすぎる",5,5,5,5,5,5,5,PASS,「流れ星」一致；疑問改感嘆自然。
+ja-JP,050-01.1,050-01,"ついには
+太陽より明るくなった",5,5,5,5,5,5,5,PASS,OK
+ja-JP,051-01.1,051-01,"普通の流れ星は
+小石ほどの大きさ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,051-01.2,051-01,"空の高い所で
+空気に阻まれ燃え尽きる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,051-02.1,051-02,"でもこれは
+秒速20キロで飛んでくる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,051-02.2,051-02,"空気なんて水も同然
+まるで止められない",5,4,5,5,5,5,5,PASS,「まるで止められない」可接受（まるで～ない）。
+ja-JP,052-01.1,052-01,"そして数秒で
+空全体を横切る",5,5,5,5,5,5,5,PASS,OK
+ja-JP,052-02.1,052-02,シャッターを切る,5,5,5,5,5,5,5,PASS,OK
+ja-JP,053-01.1,053-01,え？,5,5,5,5,5,5,5,PASS,OK
+ja-JP,054-01.1,054-01,通り過ぎない,5,4,5,5,5,5,5,PASS,短句可接受；揭曉「衝突した」在 054-02 獨立 cue，未提前洩漏。
+ja-JP,054-02.1,054-02,衝突した,5,5,5,5,5,5,5,PASS,揭曉獨立 cue 正確。
+ja-JP,055-01.1,055-01,"君に見えない地平線の先で
+こんなことが起きる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,055-02.1,055-02,"小惑星が地面に届く前に
+前方の空気が圧縮され――",5,5,5,5,5,5,5,PASS,OK
+ja-JP,055-02.2,055-02,数千度まで熱くなる,5,5,5,5,5,5,5,PASS,OK
+ja-JP,055-02.3,055-02,"その熱で下の大量の海水が
+一瞬で水蒸気に",5,5,5,5,5,5,5,PASS,「その熱で」補因果，在原文範圍內。
+ja-JP,056-01.1,056-01,"そして秒速16キロで
+海底の岩盤に激突する",5,5,5,5,5,5,5,PASS,OK
+ja-JP,056-02.1,056-02,"衝撃が強すぎて
+岩は砕けるどころか",5,5,5,5,5,5,5,PASS,OK
+ja-JP,056-02.2,056-02,水のように流れ出す,5,5,5,5,5,5,5,PASS,OK
+ja-JP,057-01.1,057-01,"プールに砲弾を
+投げ込んだみたいに",5,4,5,5,5,5,5,PASS,「みたいに」句尾懸空，但可讀成接 058 的比喻；若要獨立成句可用「プールに砲弾を\n投げ込んだようなものだ」。
+ja-JP,058-01.1,058-01,"まず四方に土の壁が
+ぐるりと跳ね上がる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,058-01.2,058-01,飛行機が飛ぶより高く,5,5,5,5,5,5,5,PASS,OK
+ja-JP,059-01.1,059-01,"次はエベレストより高い柱が
+真ん中から跳ね上がる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,059-02.1,059-02,"プールなら数秒のこと
+ここでは まる10分かかる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,059-03.1,059-03,"数分後 柱は崩れ落ち
+環状の山だけが残る",5,5,5,5,5,5,5,PASS,「環状の山」與 143-02「あの環状の山」一致。
+ja-JP,060-01.1,060-01,"これが さっき月で見た
+クレーター中央の小さな山",5,5,5,5,5,5,5,PASS,與 038-01 的「中央」「小さな山」一致；環狀山 vs 中央小山是原文邏輯怪處，只回報。
+ja-JP,061-01.1,061-01,しかも そこは灼熱だ,5,5,5,5,5,5,5,PASS,OK
+ja-JP,061-02.1,061-02,"釘を打った後の金づちに
+触ると熱いだろう",5,5,5,5,5,5,5,PASS,OK
+ja-JP,062-01.1,062-01,"衝突で 山ひとつ分の岩の
+勢いが一瞬で全部熱に変わる",3,3,5,5,5,5,5,REVISE,「山ほどの岩」在日文是慣用語「大量的岩石」，失去「一座山那麼重」的意思。建議：「衝突で 山ひとつ分の岩の\n勢いが一瞬で全部熱に変わる」（11.5／13 字）。
+ja-JP,062-02.1,062-02,そこは太陽表面より熱くなり,5,5,5,5,5,5,5,PASS,OK
+ja-JP,062-02.2,062-02,"空気まで巨大な火の玉となり
+外へ突き進む",5,5,5,5,5,5,5,PASS,OK
+ja-JP,063-01.1,063-01,"衝撃波が時速1600キロで
+四方八方へ広がる",5,5,5,5,5,5,5,PASS,時速 1600 キロ（公制）正確。
+ja-JP,063-02.1,063-02,"科学者いわく かろうじて
+比べられるのは水爆だけ",5,5,5,4,5,5,5,PASS,「地球上で」省略可接受。
+ja-JP,063-02.2,063-02,"でもこの衝突は
+水爆の数千万倍も大きい",5,5,5,5,5,5,5,PASS,OK
+ja-JP,064-01.1,064-01,"地球の外まで
+吹き飛ばされた岩もある",5,5,5,5,5,5,5,PASS,OK
+ja-JP,064-02.1,064-02,"科学者の計算では
+数千個が火星に落ちたかも",5,5,5,5,5,5,5,PASS,OK
+ja-JP,064-02.2,064-02,"１つ２つは さらに遠くへ
+木星の衛星にぶつかった",5,5,5,5,5,5,5,PASS,OK
+ja-JP,065-01.1,065-01,"人生で初めて
+サバイバルガイドが読みたい",5,5,5,4,5,5,5,PASS,「那麼想」的強度略減，可接受。
+ja-JP,065-02.1,065-02,"走って戻り
+リュックから引っぱり出す",5,5,5,5,5,5,5,PASS,OK
+ja-JP,066-01.1,066-01,開いてみて 初めて知る,5,5,5,5,5,5,5,PASS,OK
+ja-JP,066-01.2,066-01,"これこそ恐竜を絶滅させた
+あの小惑星だと",5,5,5,5,5,5,5,PASS,OK
+ja-JP,067-01.1,067-01,"ガイドにはこんな図がある
+もし今 同じ所に落ちたら",5,5,5,5,5,5,5,PASS,OK
+ja-JP,067-01.2,067-01,"テキサスでは人が爆風で死に
+ニューヨークでは耳がやられ",5,5,5,5,5,5,5,PASS,「耳がやられ」口語自然。
+ja-JP,067-01.3,067-01,"アルゼンチンの窓ガラスまで
+割れてしまう",5,5,5,5,5,5,5,PASS,OK
+ja-JP,068-01.1,068-01,"生き残るなら
+地球の反対側が一番いい",5,5,5,5,5,5,5,PASS,OK
+ja-JP,069-01.1,069-01,"そして君がいる場所には
+炎が描かれている",5,5,5,5,5,5,5,PASS,OK
+ja-JP,070-01.1,070-01,"次に起きることも
+書いてある",5,5,5,5,5,5,5,PASS,OK
+ja-JP,070-02.1,070-02,その１ 地震,5,5,5,5,5,5,5,PASS,「その１」形式與 EP1 一致。
+ja-JP,071-01.1,071-01,"その２ 空から
+小さなガラス玉が降る",5,5,5,5,5,5,5,PASS,「小さなガラス玉」統一。
+ja-JP,072-01.1,072-01,"その３ ガラス玉で空は
+まるで火力最大のオーブン",5,5,5,5,5,5,5,PASS,「まるで火力最大のオーブン」與 089-02.3 一致。
+ja-JP,072-01.2,072-01,森が燃え上がる,5,5,5,5,5,5,5,PASS,OK
+ja-JP,073-01.1,073-01,"その４
+巨大なソニックブーム",5,5,5,5,5,5,5,PASS,OK
+ja-JP,073-01.2,073-01,"地球のどこにいても
+聞こえる",5,5,5,5,5,5,5,PASS,OK
+ja-JP,074-01.1,074-01,"その５ 水辺には近づくな
+大波が来る",5,5,5,5,5,5,5,PASS,「水辺には近づくな」與 099-01.1 一致。
+ja-JP,074-02.1,074-02,"本来 海は最高の断熱材
+海辺が一番涼しい",5,5,5,5,5,5,5,PASS,OK
+ja-JP,074-02.2,074-02,"でも大波が来る
+悩ましいところだ",5,5,5,5,5,5,5,PASS,OK
+ja-JP,075-01.1,075-01,"生き残りたいなら
+急いで高い所へ",5,5,5,5,5,5,5,PASS,「高い所」與 099-01.3 一致。
+ja-JP,075-01.2,075-01,なるべく深い洞窟を探せ,5,5,5,5,5,5,5,PASS,「洞窟」與 099-01.3 一致。
+ja-JP,076-01.1,076-01,"ガイドを書いた科学者いわく
+生き残るのに必要なのは――",5,5,5,5,5,5,5,PASS,OK
+ja-JP,076-01.2,076-01,"正しい大陸 正しい場所
+正しい高さ 正しい時間",5,4,5,5,5,5,5,PASS,「正しい時間」略像「正確時刻」，「正しいタイミング」較自然但超字數；修辭重複保留可接受。
+ja-JP,077-01.1,077-01,君は少し考える,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,077-02.1,077-02,"どうでもいい 写真は撮れた
+もう帰ろう",5,3,5,5,5,5,5,REVISE,「知るかよ」は男性寄りのぶっきらぼうな口調で、性別を持たない主人公の心の声としては偏る（性別中立の取り決めに相当）。關我屁事の乱暴さは中立語で残せる。置換案：「どうでもいい 写真は撮れた\nもう帰ろう」（12.5／5字）。
+ja-JP,078-01.1,078-01,"ガイドをリュックに戻し
+帰還ボタンを出そうとする",5,5,5,5,5,5,5,PASS,塞回→戻す、正要翻出→出そうとする、帰還ボタンは Episode01 用語どおり。
+ja-JP,079-01.1,079-01,"でもロッキーは
+まだポテチが欲しくて",5,5,5,5,5,5,5,PASS,ロッキー（名前）正しく適用。
+ja-JP,079-01.2,079-01,"君のリュックに
+頭を突っ込む",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,080-01.1,080-01,ここはヘルクリーク,5,5,5,5,5,5,5,PASS,「ここはヘルクリーク」簡潔自然。
+ja-JP,080-01.2,080-01,"計算では
+衝突から約10分後――",5,5,5,5,5,5,5,PASS,約10分（兩位數半形）符合規則；破折號接下一句。
+ja-JP,081-01.1,081-01,地面が揺れ始める,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,082-01.1,082-01,"ロッキーはびっくり仰天
+向きを変えて走り出す",5,4,5,5,5,5,5,PASS,「びっくり仰天」の後に接続がなく少し詰まる。任意案：「ロッキーはびっくり仰天し\nくるりと向きを変えて逃げる」は行長超過のため、現状維持で可。
+ja-JP,082-02.1,082-02,"リュックごとだ
+帰還ボタンもだ",5,4,5,4,5,5,5,PASS,（停）後一個 cue 內先背包後按鈕，揭露順序保留；「〜ごとだ／〜もだ」接 082-01 的「走り出す」成立，兩個「だ」略重但口語可接受。
+ja-JP,083-01.1,083-01,"リュックは尻尾のハンマーに
+引っかかって揺れている",5,5,5,5,5,5,5,PASS,1行目13字ちょうど。尻尾のハンマーは Episode01 用語。
+ja-JP,083-01.2,083-01,"取り返したいけど
+怖くて近づけない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,084-01.1,084-01,追いかけるしかない,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,084-01.2,084-01,"地面はまだ揺れていて
+よろよろとしか走れない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,085-01.1,085-01,"博士が講義で言っていた
+大きいほど足が遅い",5,5,5,5,5,5,5,PASS,Episode01 023-01.1「その１ 大きいほど足が遅い」と同じ文言で回収できている。原文に「第一課」がないので「その１」を付けないのも正しい。
+ja-JP,086-01.1,086-01,"アンキロサウルスにすら
+追いつけない",5,5,5,4,5,5,5,PASS,「すら」保留了與 085-01「大きいほど足が遅い」的反差；「可是」靠語意承接。
+ja-JP,087-01.1,087-01 087-02,"衝突から約15分後
+小さなガラス玉が降りだす",5,5,5,5,5,5,5,PASS,087-01＋087-02 結合は同一ショットの一文で妥当。小さなガラス玉＝003/071 と同一。
+ja-JP,088-01.1,088-01,"このガラス玉の正体は
+衝突で舞い上がった岩が",5,3,5,5,5,3,5,REVISE,「正体は…岩」で文が切れて見え、次キューの「溶けたあと…固まったものだ」と主語がつながらない。「が」を付けて次キューへ流す。置換案：「このガラス玉の正体は\n衝突で舞い上がった岩が」（10／11字）。
+ja-JP,088-01.2,088-01,"溶けたあと 上空で
+また固まったものだ",5,5,5,5,5,5,5,PASS,088-01.1 を「岩が」に直せば自然につながる。
+ja-JP,089-01.1,089-01,"落ちてくる途中
+はるか上空で空気とこすれ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,089-01.2,089-01,"一粒一粒が
+熱く光る",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,089-02.1,089-02,"地面に着く頃には
+もう熱くない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,089-02.2,089-02,"でも何億粒もが
+空で一斉に熱を放つと――",5,5,5,5,5,5,5,PASS,―― で次キューへ。
+ja-JP,089-02.3,089-02,"空全体が まるで
+火力最大のオーブンだ",5,5,5,5,5,5,5,PASS,072-01.1「まるで火力最大のオーブン」と同じ固定句。OK。
+ja-JP,089-03.1,089-03,"こうして森が
+次々と燃え上がる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,089-04.1,089-04,"でも世界中の森が
+一斉に燃えたのか？",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,089-04.2,089-04,"科学者たちは
+今も議論している",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,090-01.1,090-01,どの恐竜も逃げている,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,091-01.1,091-01,"トリケラトプスまで
+逃げている",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,091-01.2,091-01,"あの角も
+火にはまったく役立たない",4,5,5,5,5,5,5,PASS,「も」は「自慢の角も」のニュアンスで自然だが、原文は「は」。任意：「あの角は\n火にはまったく役立たない」。
+ja-JP,092-01.1,092-01,"パキケファロサウルスが
+頭を下げて突進し",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,092-01.2,092-01,"前を見るのを忘れて
+ゴツン",5,5,5,5,5,5,5,PASS,咚→ゴツン 良い。
+ja-JP,093-01.1,093-01,"ストルティオミムスが
+帽子をくわえて走り過ぎる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,093-01.2,093-01,"あっ 君の帽子だ
+詳しくは前回を見てね",5,5,5,5,5,5,5,PASS,（見上集）を語りの言葉にしたのは良い。
+ja-JP,094-01.1,094-01,"一羽の鳥も
+一緒に走っている",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,094-01.2,094-01,"高くは飛べず
+ふだんは地上で暮らす鳥だ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,094-02.1,094-02,"木が燃え尽きたあと
+生き残るのは",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,094-02.2,094-02,"この鳥のように
+地上で暮らす鳥だ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,095-01.1,095-01,大きいやつらは必死に走る,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,095-02.1,095-02,"小さいやつらは
+穴に潜ればへっちゃら",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,096-01.1,096-01,"こいつは虫を食べ
+穴に潜って暑さをしのぐ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,096-01.2,096-01,"しかも毛皮があるから
+この先どんなに寒くても平気",5,5,5,5,5,5,5,PASS,2行目13字ちょうど。
+ja-JP,097-01.1,097-01,"そしてこの小さいやつこそ
+君の祖先だ",5,5,5,5,5,5,5,PASS,（停）後のオチが独立キュー。
+ja-JP,098-01.1,098-01,"君は立ち止まり
+あたりを見回す",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,098-01.2,098-01,"左には
+あの大きな洞窟へ続く細い道",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,098-01.3,098-01,右には広い道,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,099-01.1,099-01,"ガイドによると
+水辺には近づくな",5,5,5,5,5,5,5,PASS,074-01「水辺には近づくな」と同一。
+ja-JP,099-01.2,099-01,"平原にいても
+空からの熱は防げない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,099-01.3,099-01,"生き残りたければ
+高い所へ 洞窟へ向かえ",5,5,5,5,5,5,5,PASS,高い所・洞窟は 075-01 と同語。ただし 075-01 は「生き残りたいなら」、ここは「生き残りたければ」。原文の言い回しが違うなら現状で可、同じなら揃える（global 参照）。
+ja-JP,100-01.1,100-01,"君はロッキーの尻尾をつかみ
+細い道へ無理やり引っぱる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,100-01.2,100-01,"ロッキーは５トン
+１センチも動かない",5,5,5,5,5,5,5,PASS,（停）後の別キュー、５トン・１センチ（単桁全角、メートル法）正しい。
+ja-JP,101-01.1,101-01,"そのとき煙の中から
+ティラノサウルスが飛び出す",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,101-01.2,101-01,"向こうも慌てていて
+あちこち逃げ惑う",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,101-01.3,101-01,"「どっちへ逃げる？」とでも
+言いたげに君を見る",5,4,5,5,5,5,5,PASS,「まるで「どっちへ逃げる？」」は「と聞くように」を省いた口語的省略で許容。（停）後の別キュー。
+ja-JP,102-01.1,102-01,また地面が揺れだす,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,102-01.2,102-01,"あのアラモサウルスの群れが
+こっちへ突進してくる",5,5,5,5,5,4,5,PASS,102-01 全体で推定 5.9字／秒、上限ぎりぎりだが許容。
+ja-JP,103-01.1,103-01,"柱のような脚が
+すぐ横を踏みしめ",5,4,5,4,5,5,5,PASS,「すぐ横」仍指你們身邊；「踏みしめ」稍偏「用力踩」，與「踩過去」可接受。
+ja-JP,103-01.2,103-01,"君たちと
+ティラノサウルスの間に入る",5,5,5,5,5,5,5,PASS,OK
+ja-JP,103-01.3,103-01,"ティラノサウルスは
+仕方なく引き返す",5,5,5,5,5,5,5,PASS,OK
+ja-JP,104-01.1,104-01,"初めて間近で見る
+アラモサウルス",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,104-01.2,104-01,うわ とんでもなくデカい,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,104-01.3,104-01,"残念 今回は
+撮っている暇がない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,105-01.1,105-01,"君はしゃがみ
+ロッキーの目を見て",5,5,5,5,5,5,5,PASS,ロッキー 作名字正確。
+ja-JP,105-01.2,105-01,「こっちだよ」と言う,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,106-01.1,106-01,ロッキーは一瞬固まり――,5,5,5,5,5,5,5,PASS,―― の後（停）、106-01.2 が別キュー。
+ja-JP,106-01.2,106-01,ついに君について来る,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,106-01.3,106-01,"最初から
+言えばよかった",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,107-01.1,107-01,"君たちはついに
+あの大きな洞窟に着く",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,108-01.1,108-01,"そのとき南の地平線から
+ものすごい轟音が響く",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,108-01.2,108-01,"耳がキーンと鳴り
+空気まで震えている",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,108-02.1,108-02,"衝突の衝撃波だ
+つまりソニックブーム",5,5,5,5,5,5,5,PASS,ソニックブームは 073-01 と同一。
+ja-JP,108-02.2,108-02,"衝突から約２時間半
+やっとヘルクリークに届く",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,108-03.1,108-03,"空気を伝わる音が
+いちばん遅いのだ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,109-01.1,109-01,"やっとリュックを取り戻す
+帰還ボタンはこの中だ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,110-01.1,110-01,"押せばすぐ家に帰って
+エアコンの下でポテチだ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,111-01.1,111-01,"でもロッキーは
+洞窟の入口で震えている",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,111-01.2,111-01,"その後ろの森は
+一面 燃えている",5,4,5,5,5,5,5,PASS,「一面 燃えている」の空白は不要。任意：「一面燃えている」。
+ja-JP,112-01.1,112-01,"君はボタンを見て
+またロッキーを見る",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,112-01.2,112-01,"そしてボタンを
+リュックに戻す",5,5,5,5,5,5,5,PASS,（停）後の別キュー。
+ja-JP,113-01.1,113-01,"ロッキーを連れて
+一緒に中へ入る",5,5,5,5,5,5,5,PASS,OK
+ja-JP,113-01.2,113-01,君たちだけじゃない,5,4,5,5,5,5,5,PASS,單獨看略突兀，但前一 cue「中へ入る」已交代地點，意思清楚。
+ja-JP,113-01.3,113-01,"トリケラトプスや
+エドモントサウルスも",5,5,5,5,5,5,5,PASS,「擠了進來」の省略は前キューで補える。
+ja-JP,114-01.1,114-01,"入口から吹き込む風は
+ドライヤーみたいに熱い",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,114-01.2,114-01,"ロッキーは体を丸め
+君はその体にもたれて座る",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,115-01.1,115-01,"最後のポテチの袋を開けて
+ロッキーと半分こ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,116-01.1,116-01,"君はスマホを出して
+ロッキーに音楽を聴かせる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,116-01.2,116-01,"外は世界の終わり
+洞窟の中はライブ中",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,117-01.1,117-01,"君たちは洞窟で
+一晩を過ごす",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,117-01.2,117-01,"外のガラス玉の雨は
+だんだんやんでいく",5,5,5,5,5,5,5,PASS,玻璃珠雨→ガラス玉の雨（用語統一）。
+ja-JP,117-01.3,117-01,"空の赤い光も消え
+遠くの森に火が少し残るだけ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,117-01.4,117-01,やがて何の音もしなくなる,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,117-01.5,117-01,"トリケラトプスの
+いびき以外は",5,5,5,5,5,5,5,PASS,（停）後のオチが独立キュー。
+ja-JP,118-01.1,118-01,この洞窟 すごく深い,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,118-02.1,118-02,"地球の中心まで
+届くほど深い？",5,5,5,5,5,5,5,PASS,（停）後的提問獨立成 cue，自然。
+ja-JP,119-01.1,119-01,"ロッキーが頭で
+君の手をつつく",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,120-01.1,120-01,"ロッキーに別れを告げ
+ボタンを押す",5,5,5,5,5,5,5,PASS,「別れを告げ」稍正式但字幕常見。
+ja-JP,121-01.1,121-01,反応なし,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,121-01.2,121-01,しかたなく一発たたく,5,5,5,5,5,5,5,PASS,（停）後の別キュー。たたく＝シリーズ固定語。
+ja-JP,122-01.1,122-01,"今度こそ
+リュックと一緒に帰宅だ",5,5,5,5,5,5,5,PASS,004-02／028-02「リュックを取りに戻る」の回収として機能。
+ja-JP,123-01.1,123-01,"君が去ったあと
+地球はこうなる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,123-02.1,123-02,まずは熱だ,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,124-01.1,124-01,"１時間もたたずに
+高層ビルより高い大波が",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,124-01.2,124-01,次々とメキシコ湾岸を襲い,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,124-01.3,124-01,"今のメキシコと
+アメリカ南部へなだれ込む",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,125-01.1,125-01,"はるか内陸では
+地震が川を上流へ押し戻す",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,125-01.2,125-01,"２階建ての家より高い
+水の壁が逆流していく",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,126-01.1,126-01,さらに運の悪いことに,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,126-01.2,126-01,"衝突地点の地下には
+硫黄と石油がたっぷり",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,127-01.1,127-01,"硫黄は空へ吹き飛び
+硫酸に変わる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,127-01.2,127-01,"それから何年も
+酸っぱい雨となって降り続く",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,128-01.1,128-01,"石油は燃えて
+分厚い黒煙になる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,128-01.2,128-01,"雲より高く昇り
+雨でも洗い流せない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,128-01.3,128-01,"まるで地球を
+黒いペンキで塗ったよう",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,128-02.1,128-02,"森の火事の煙も加わり
+日光はほぼさえぎられる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,128-02.2,128-02,それが何年も続く,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,129-01.1,129-01,次は寒さだ,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,129-02.1,129-02,"地球は暗く寒くなり
+平均気温は30度近く下がる",5,5,5,5,5,5,5,PASS,30度（摂氏）、英語音声の華氏を写していない。正しい。
+ja-JP,130-01.1,130-01,"熱帯の島でさえ
+日の光はふだんの１割",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,130-02.1,130-02,"寒いと水が蒸発しにくく
+雨は８割も減る",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,130-02.2,130-02,"ほとんどの土地が
+干上がって砂漠になる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,130-03.1,130-03,"植物は育たず
+草食恐竜がまず餓死",5,5,5,5,5,5,5,PASS,因果鏈第一、二段（植物長不出來→吃植物的恐龍先餓死）完整，「まず」保住「先」。「吃植物的恐龍」壓成「草食恐竜」是好的濃縮：日本小孩從圖鑑就學「草食恐竜／肉食恐竜」這一對詞，比直譯「植物を食べる恐竜」更自然也更短。「餓死」雖直接，但中文原文就是「餓死」，且是日常用詞，家庭向可接受。「〜がまず餓死」體言止め是字幕常見收尾。6／9 字。圖 130 沒有恐龍，以旁白為準。
+ja-JP,130-03.2,130-03,"肉食恐竜も
+食べ物がなくなる",5,5,5,5,5,5,5,PASS,「吃肉的恐龍也跟著沒東西吃」→「肉食恐竜も食べ物がなくなる」。「跟著」的先後順序由上一 cue 的「まず」與本 cue 的「も」共同承接，母語讀者會自然讀出「接著輪到肉食恐龍」；若想更明示可用「続いて肉食恐竜も\n食べ物がなくなる」（8／8 字），非必要。「肉食恐竜」與 130-03.1 的「草食恐竜」成對，terms 表已登錄。5／8 字。
+ja-JP,131-01.1,131-01,"だから一番の避難先は
+赤道近くの山がある熱帯の島",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,131-01.2,131-01,"まだ少し雨が降るし
+きれいな水もある",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,132-01.1,132-01,さらに川辺にいれば最高,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,132-01.2,132-01,"カメ ワニ 魚
+貝やカタツムリもいて",5,5,5,5,5,5,5,PASS,水辺の件（074-01）とは時期が違い、原文どおりで矛盾ではない。
+ja-JP,132-01.3,132-01,長く食いつなげる,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,133-01.1,133-01,"最終的に地球の生き物の
+約４分の３が消える",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,133-02.1,133-02,"陸では アライグマより
+大きな哺乳類が全滅",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,133-03.1,133-03,"恐竜は絶滅 残ったのは
+地上に巣を作る鳥だけ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,133-03.2,133-03,鳥は恐竜の子孫なのだ,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,134-01.1,134-01,"地球の生命史で
+最も重要な瞬間だ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,134-01.2,134-01,"恐竜の時代が終わり
+哺乳類の時代が始まる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,135-01.1,135-01,この日に残された土の層は,5,5,5,5,5,5,5,PASS,石頭＝ここでは普通の岩、正しく区別。
+ja-JP,135-01.2,135-01,"今もヘルクリークの
+岩のいちばん上に見える",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,136-01.1,136-01,"ナノティラヌスと
+トリケラトプス 覚えてる？",5,5,5,5,5,4,5,PASS,推定約 6.6字／秒で上限 6 をわずかに超えるが、恐竜名２つは削れない。推定値なので実測タイミングで再確認。
+ja-JP,137-01.1,137-01,"ずっとずっと後
+ヘルクリークで化石が出た",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,137-01.2,137-01,"ナノティラヌスと
+トリケラトプスが絡み合い",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,137-01.3,137-01,同じ岩に埋まっていた,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,137-02.1,137-02,"トリケラトプスには
+ナノティラヌスの歯が刺さり",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,137-02.2,137-02,"科学者は
+「決闘恐竜」と呼ぶ",5,5,5,5,5,5,5,PASS,「決闘恐竜」鉤括弧付きで呼び名と分かる。
+ja-JP,138-01.1,138-01,"それと 本によると
+あの時代に お腹がすいても",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,138-01.2,138-01,"トガリネズミみたいな
+小さな動物は食べるな",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,138-02.1,138-02,"うっかり１匹食べたら
+君は存在しないかも",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,139-01.1,139-01,"6600万年後の科学者は
+どうやって知ったのか？",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,139-02.1,139-02,1980年 科学者の親子が,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,139-02.2,139-02,"世界中にある
+薄い土の層から",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,139-02.3,139-02,"地球では珍しいイリジウムを
+大量に発見した",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,139-02.4,139-02,"２人いわく
+「小惑星が運んできた物だ」",5,4,5,5,5,5,5,PASS,「物」の漢字表記はやや硬い（行長対策）。任意：「２人いわく\n「小惑星が運んできた」」。
+ja-JP,140-01.1,140-01,クレーターはどこ？,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,141-01.1,141-01,"実は1978年に
+メキシコで石油を探す人々が",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,141-01.2,141-01,先に見つけていた,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,142-01.1,142-01,"幅は180キロ
+半分は陸の下 半分は海底",5,5,5,5,5,5,5,PASS,180キロ・メートル法。
+ja-JP,142-02.1,142-02,"しかも厚さ１キロの
+岩の下に埋まっている",5,5,5,5,5,5,5,PASS,１キロ（英語音声のマイルは写さない）。
+ja-JP,142-02.2,142-02,"真上に立っても
+まったく気づかない",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,142-03.1,142-03,"地上に見えるのは
+縁を囲む天然の井戸だけ",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,143-01.1,143-01,"1991年 ようやく
+「これだ」と確定",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,143-02.1,143-02,"2016年 科学者たちは
+海上から掘り進め",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,143-02.2,143-02,"あの環状の山まで達し
+岩を取り出して調べた",5,5,5,5,5,5,5,PASS,059-03.1「環状の山」と同一語で回収。
+ja-JP,144-01.1,144-01,"衝突が残した岩を
+分析してわかったのは",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,144-01.2,144-01,"この小惑星は黒っぽい
+「炭素質小惑星」で",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,144-01.3,144-01,"もとは木星より
+さらに遠くから来た",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,145-01.1,145-01,話はまだ終わらない,5,5,5,5,5,5,5,PASS,OK
+ja-JP,145-02.1,145-02,"ほぼ同じころ インドでも
+超巨大な火山噴火があった",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,145-02.2,145-02,"恐竜絶滅に これも
+関わったと見る科学者もいる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,146-01.1,146-01,"帰って写真を渡すと
+博士は大喜び",5,5,5,5,5,5,5,PASS,EP1「博士は大喜び」と同じ言い回し。
+ja-JP,147-01.1,147-01,"もちろん
+学生証も取り戻した",5,5,5,5,5,5,5,PASS,008〜010（学生証はリュックの中）の回収として「取り戻した」が通じる。
+ja-JP,148-01.1,148-01,肝心のお金は 博士いわく,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,148-01.2,148-01,"今回はバイトじゃなく
+タイムマシンを貸す条件",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,148-01.3,148-01,だから お金はなし,5,5,5,5,5,5,5,PASS,オチ独立キュー。
+ja-JP,149-01.1,149-01,代わりに 本を１冊くれた,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,149-01.2,149-01,タイトルは『地底旅行』,5,5,5,5,5,5,5,PASS,『地底旅行』は定訳。118-02 と「地底」でつながる。
+ja-JP,150-01.1,150-01,"次回 地球が冷えきって
+大陸が丸ごと氷に覆われる",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,150-02.1,150-02,"氷河期で ひと冬を
+どう生き延びる？",5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,151-01.1,151-01,あ 視聴者から質問です,5,5,5,5,5,5,5,PASS,原文と一致、自然な日本語字幕。行長・読速・記号とも問題なし。
+ja-JP,151-01.2,151-01,"「スマホで撮ればいいのに
+なぜカメラを？」",5,5,5,5,5,5,5,PASS,（停）前的問題與後面「脚本家に聞いてきます」仍分開，笑點完整。
+ja-JP,151-01.3,151-01,"うーん…
+脚本家に聞いてきます",5,5,5,5,5,5,5,PASS,（停）後の別キュー。省略記号…は１字。

@@ -1,0 +1,126 @@
+{
+ "locale": "ja-JP",
+ "cues": [
+  {
+   "cue_id": "010-01.2",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "011-01.1",
+   "why": "localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "011-01.2",
+   "why": "localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "012-01.2",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "023-01.1",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "037-01.1",
+   "why": "localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "037-01.2",
+   "why": "localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "039-02.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "042-01.1",
+   "why": "localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "055-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "064-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "064-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "066-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "067-01.3",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "077-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "079-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "080-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "098-01.2",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "101-02.1",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "104-01.1",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "105-01.1",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "107-01.4",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "109-01.3",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "110-01.3",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "118-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  },
+  {
+   "cue_id": "137-01.2",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "143-01.1",
+   "why": "changed after review, localization note"
+  },
+  {
+   "cue_id": "156-01.2",
+   "why": "first reviewer asked for a change, changed after review, localization note, reveal after a pause"
+  },
+  {
+   "cue_id": "172-01.1",
+   "why": "first reviewer asked for a change, changed after review"
+  },
+  {
+   "cue_id": "178-01.1",
+   "why": "first reviewer asked for a change, changed after review, localization note"
+  }
+ ],
+ "sent": {}
+}

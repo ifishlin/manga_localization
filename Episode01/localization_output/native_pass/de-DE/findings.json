@@ -1,0 +1,63 @@
+{
+  "target": "de-DE",
+  "created": "2026-12-15",
+  "reviewers": [
+    "claude-subagent-native-de (all cues)",
+    "claude-native-de-R1"
+  ],
+  "status": "done",
+  "decided_by": "user (2026-12-15: 全部採用)",
+  "note": "Recorded retroactively on 2026-12-18; applied 2026-12-15 by hand (marker NATIVE-PASS in condensation). 042-01.4 was a meaning error (In = in the future vs Seit = since).",
+  "findings": [
+    {
+      "id": "023-01.5",
+      "severity": "should",
+      "problem": "'Kraft aushalten' odd collocation",
+      "current": "Aber seine Beine halten nur\nviermal so viel Kraft aus.",
+      "suggested": "Aber seine Beine halten nur\nviermal so viel aus.",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "042-01.4",
+      "severity": "must",
+      "problem": "'In 66,5 Millionen Jahren' = in the future; meaning error",
+      "current": "In 66,5 Millionen Jahren haben sich\nMücken kein bisschen verändert.",
+      "suggested": "Seit 66,5 Millionen Jahren haben sich\nMücken kein bisschen verändert.",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "062-02.1",
+      "severity": "should",
+      "problem": "stiff word order",
+      "current": "Und am Rand sickert aus dem Schlamm\nnoch langsam Wasser.",
+      "suggested": "Und am Rand sickert noch langsam\nWasser aus dem Schlamm.",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "085-01.1",
+      "severity": "should",
+      "problem": "missing article; compound is natural",
+      "current": "Sie untersuchen Schädel des T. rex\nim Computertomografen.",
+      "suggested": "Sie untersuchen T.-rex-Schädel\nim Computertomografen.",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "118-01.1",
+      "severity": "should",
+      "problem": "'Da bist du ähnlich schnell' unclear",
+      "current": "Er schafft etwa 24 bis 32 km/h.\nDa bist du ähnlich schnell.",
+      "suggested": "Er schafft etwa 24 bis 32 km/h.\nAlso ungefähr so schnell wie du.",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    }
+  ]
+}

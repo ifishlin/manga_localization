@@ -1,0 +1,110 @@
+{
+  "batch_id": "batch_11",
+  "episode": "Episode01",
+  "scene": "EP1R-09",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/071.png",
+    "images/072.png",
+    "images/073.png",
+    "images/074.png",
+    "images/075.png",
+    "images/076.png",
+    "images/077.png",
+    "images/078.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "068-01",
+      "source_zh": "你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。"
+    },
+    {
+      "line_id": "069-01",
+      "source_zh": "秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。"
+    },
+    {
+      "line_id": "070-01",
+      "source_zh": "蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "071",
+      "line_id": "071-01",
+      "image_path": "images/071.png",
+      "speaker": "旁白",
+      "source_zh": "秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "072",
+      "line_id": "072-01",
+      "image_path": "images/072.png",
+      "speaker": "旁白",
+      "source_zh": "而牠現在，正盯著你的眼睛看。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "073",
+      "line_id": "073-01",
+      "image_path": "images/073.png",
+      "speaker": "旁白",
+      "source_zh": "秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "074",
+      "line_id": "074-01",
+      "image_path": "images/074.png",
+      "speaker": "旁白",
+      "source_zh": "沒想到，這棵樹比你想的還要軟。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "075",
+      "line_id": "075-01",
+      "image_path": "images/075.png",
+      "speaker": "旁白",
+      "source_zh": "至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "076",
+      "line_id": "076-01",
+      "image_path": "images/076.png",
+      "speaker": "旁白",
+      "source_zh": "牠張開了大嘴，你連牠的每一顆牙，都看得清清楚楚。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "077",
+      "line_id": "077-01",
+      "image_path": "images/077.png",
+      "speaker": "旁白",
+      "source_zh": "牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "078",
+      "line_id": "078-01",
+      "image_path": "images/078.png",
+      "speaker": "旁白",
+      "source_zh": "一落地，你拔腿就跑。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "079-01",
+      "source_zh": "等一下，先暫停。剛剛那兩招，為什麼一點用都沒有？"
+    },
+    {
+      "line_id": "080-01",
+      "source_zh": "先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。"
+    },
+    {
+      "line_id": "081-01",
+      "source_zh": "暴龍的兩隻眼睛，都朝向前面。兩邊看到的範圍，重疊了大約五十五度，比老鷹還要寬。"
+    }
+  ]
+}

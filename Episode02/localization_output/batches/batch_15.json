@@ -1,0 +1,118 @@
+{
+  "batch_id": "batch_15",
+  "episode": "Episode02",
+  "scene": "S12",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/115.png",
+    "images/116.png",
+    "images/117.png",
+    "images/118.png",
+    "images/119.png",
+    "images/120.png",
+    "images/121.png",
+    "images/122.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "112-01",
+      "source_zh": "你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。"
+    },
+    {
+      "line_id": "113-01",
+      "source_zh": "然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。"
+    },
+    {
+      "line_id": "114-01",
+      "source_zh": "洞口吹進來的風，燙得跟吹風機一樣。石頭縮成一團，你就靠著牠坐下。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "115",
+      "line_id": "115-01",
+      "image_path": "images/115.png",
+      "speaker": "旁白",
+      "source_zh": "你拆開最後一包洋芋片，一人一半。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "116",
+      "line_id": "116-01",
+      "image_path": "images/116.png",
+      "speaker": "旁白",
+      "source_zh": "你拿出手機，放音樂給石頭聽。（停）外面世界末日，洞裡在開演唱會。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "117",
+      "line_id": "117-01",
+      "image_path": "images/117.png",
+      "speaker": "旁白",
+      "source_zh": "你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "118",
+      "line_id": "118-01",
+      "image_path": "images/118.png",
+      "speaker": "旁白",
+      "source_zh": "這個洞，好深。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "118",
+      "line_id": "118-02",
+      "image_path": "images/118.png",
+      "speaker": "旁白",
+      "source_zh": "（停）深到能通到地心嗎？",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "119",
+      "line_id": "119-01",
+      "image_path": "images/119.png",
+      "speaker": "旁白",
+      "source_zh": "石頭用頭，頂了頂你的手。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "120",
+      "line_id": "120-01",
+      "image_path": "images/120.png",
+      "speaker": "旁白",
+      "source_zh": "你跟石頭說再見，按下按鈕。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "121",
+      "line_id": "121-01",
+      "image_path": "images/121.png",
+      "speaker": "旁白",
+      "source_zh": "沒反應。（停）你只好拍了它一下。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "122",
+      "line_id": "122-01",
+      "image_path": "images/122.png",
+      "speaker": "旁白",
+      "source_zh": "這一次，你總算帶著背包回家了。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "123-01",
+      "source_zh": "你走了之後，地球是這樣的。"
+    },
+    {
+      "line_id": "123-02",
+      "source_zh": "一開始，是熱。"
+    },
+    {
+      "line_id": "124-01",
+      "source_zh": "不到一個小時，好幾道比高樓還高的大浪，衝上了墨西哥灣的海岸，衝進今天的墨西哥和美國南部。"
+    }
+  ]
+}

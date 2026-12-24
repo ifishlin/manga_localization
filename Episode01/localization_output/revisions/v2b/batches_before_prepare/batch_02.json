@@ -1,0 +1,127 @@
+{
+  "batch_id": "batch_02",
+  "episode": "Episode01",
+  "scene": "EP1R-02",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/007.png",
+    "images/008.png",
+    "images/009.png",
+    "images/010.png",
+    "images/011.png",
+    "images/012.png",
+    "images/013.png",
+    "images/014.png",
+    "images/015.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "004-01",
+      "source_zh": "牠光是一張嘴，就比你整個人還大。"
+    },
+    {
+      "line_id": "005-01",
+      "source_zh": "而且啊，牠還越追越近。"
+    },
+    {
+      "line_id": "006-01",
+      "source_zh": "這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "007",
+      "line_id": "007-01",
+      "image_path": "images/007.png",
+      "speaker": "旁白",
+      "source_zh": "話說，你的書桌上，擺著三樣東西。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "008",
+      "line_id": "008-01",
+      "image_path": "images/008.png",
+      "speaker": "旁白",
+      "source_zh": "第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "009",
+      "line_id": "009-01",
+      "image_path": "images/009.png",
+      "speaker": "旁白",
+      "source_zh": "第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "009",
+      "line_id": "009-02",
+      "image_path": "images/009.png",
+      "speaker": "旁白",
+      "source_zh": "（停）而現在最關心你的人，是系辦的助理。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "010",
+      "line_id": "010-01",
+      "image_path": "images/010.png",
+      "speaker": "旁白",
+      "source_zh": "第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "011",
+      "line_id": "011-01",
+      "image_path": "images/011.png",
+      "speaker": "旁白",
+      "source_zh": "偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "012",
+      "line_id": "012-01",
+      "image_path": "images/012.png",
+      "speaker": "旁白",
+      "source_zh": "就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "013",
+      "line_id": "013-01",
+      "image_path": "images/013.png",
+      "speaker": "旁白",
+      "source_zh": "其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "014",
+      "line_id": "014-01",
+      "image_path": "images/014.png",
+      "speaker": "旁白",
+      "source_zh": "你看了看桌上那一疊帳單。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "015",
+      "line_id": "015-01",
+      "image_path": "images/015.png",
+      "speaker": "旁白",
+      "source_zh": "唉，還是去吧。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "016-01",
+      "source_zh": "博士的實驗室，就在學校裡。"
+    },
+    {
+      "line_id": "017-01",
+      "source_zh": "就在校務大樓旁邊，一間老舊的木頭小屋。"
+    },
+    {
+      "line_id": "018-01",
+      "source_zh": "門上那些警告標誌，你一個都不想知道是什麼意思。"
+    }
+  ]
+}

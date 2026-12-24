@@ -1,0 +1,119 @@
+{
+  "batch_id": "batch_18",
+  "episode": "Episode01",
+  "scene": "EP1R-14",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/126.png",
+    "images/127.png",
+    "images/128.png",
+    "images/129.png",
+    "images/130.png",
+    "images/131.png",
+    "images/132.png",
+    "images/133.png",
+    "images/134.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "123-01",
+      "source_zh": "牠歪著頭看你，好像在問：就這樣喔？"
+    },
+    {
+      "line_id": "124-01",
+      "source_zh": "你轉身就跑，跳過一根倒在地上的樹幹。你跳過去了，牠沒有。"
+    },
+    {
+      "line_id": "125-01",
+      "source_zh": "第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "126",
+      "line_id": "126-01",
+      "image_path": "images/126.png",
+      "speaker": "旁白",
+      "source_zh": "牠低著頭，直直朝你衝過來，你往旁邊一閃。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "127",
+      "line_id": "127-01",
+      "image_path": "images/127.png",
+      "speaker": "旁白",
+      "source_zh": "結果牠撞上的，是你後面那根大樹幹。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "128",
+      "line_id": "128-01",
+      "image_path": "images/128.png",
+      "speaker": "旁白",
+      "source_zh": "第三隻，是似鴕龍，長得像一隻沒有翅膀的大鴕鳥，腿又細又長。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "129",
+      "line_id": "129-01",
+      "image_path": "images/129.png",
+      "speaker": "旁白",
+      "source_zh": "牠衝到你身邊，一口叼走了你的帽子。（停）看起來，牠好像只想要那頂帽子。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "130",
+      "line_id": "130-01",
+      "image_path": "images/130.png",
+      "speaker": "旁白",
+      "source_zh": "沒多久，牠們又追上來，把你團團圍在中間。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "131",
+      "line_id": "131-01",
+      "image_path": "images/131.png",
+      "speaker": "旁白",
+      "source_zh": "然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "132",
+      "line_id": "132-01",
+      "image_path": "images/132.png",
+      "speaker": "旁白",
+      "source_zh": "而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "133",
+      "line_id": "133-01",
+      "image_path": "images/133.png",
+      "speaker": "旁白",
+      "source_zh": "黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "134",
+      "line_id": "134-01",
+      "image_path": "images/134.png",
+      "speaker": "旁白",
+      "source_zh": "你跟牠，對上了眼。這一次，不用博士教你，你直接拔腿就跑。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "135-01",
+      "source_zh": "定格。"
+    },
+    {
+      "line_id": "136-01",
+      "source_zh": "這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。"
+    },
+    {
+      "line_id": "136-02",
+      "source_zh": "那沒辦法，只好我們自己來。"
+    }
+  ]
+}

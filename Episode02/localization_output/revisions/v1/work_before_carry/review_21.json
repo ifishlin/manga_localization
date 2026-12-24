@@ -1,0 +1,22 @@
+{
+ "batch_id": "batch_21",
+ "reviewer": "claude-subagent-R4",
+ "lines": [
+  {
+   "line_id": "151-01",
+   "fidelity": 5,
+   "naturalness": 5,
+   "humor": 4,
+   "visual_fit": 5,
+   "structure": 5,
+   "speakability": 5,
+   "consistency": 5,
+   "intent_pass": "PASS",
+   "register_pass": "PASS",
+   "terminology_status": "OK",
+   "status": "PASS",
+   "comments": "Post-credits egg; production English reused. (pause) count 1 = 1. Joke (asking the writer) kept, nothing added. Image: HERO holding phone, Doc with camera.",
+   "suggested_fix": ""
+  }
+ ]
+}

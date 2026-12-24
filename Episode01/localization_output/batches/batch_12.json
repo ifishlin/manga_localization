@@ -1,0 +1,110 @@
+{
+  "batch_id": "batch_12",
+  "episode": "Episode01",
+  "scene": "EP1R-10",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/079.png",
+    "images/080.png",
+    "images/081.png",
+    "images/082.png",
+    "images/083.png",
+    "images/084.png",
+    "images/085.png",
+    "images/086.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "076-01",
+      "source_zh": "牠張開了大嘴，你連牠的每一顆牙，都看得清清楚楚。"
+    },
+    {
+      "line_id": "077-01",
+      "source_zh": "牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。"
+    },
+    {
+      "line_id": "078-01",
+      "source_zh": "一落地，你拔腿就跑。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "079",
+      "line_id": "079-01",
+      "image_path": "images/079.png",
+      "speaker": "旁白",
+      "source_zh": "等一下，先暫停。剛剛那兩招，為什麼一點用都沒有？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "080",
+      "line_id": "080-01",
+      "image_path": "images/080.png",
+      "speaker": "旁白",
+      "source_zh": "先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "081",
+      "line_id": "081-01",
+      "image_path": "images/081.png",
+      "speaker": "旁白",
+      "source_zh": "暴龍的兩隻眼睛，都朝向前面。兩邊看到的範圍，重疊了大約五十五度，比老鷹還要寬。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "082",
+      "line_id": "082-01",
+      "image_path": "images/082.png",
+      "speaker": "旁白",
+      "source_zh": "所以啊，牠很會判斷，你離牠到底有多遠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "083",
+      "line_id": "083-01",
+      "image_path": "images/083.png",
+      "speaker": "旁白",
+      "source_zh": "鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "084",
+      "line_id": "084-01",
+      "image_path": "images/084.png",
+      "speaker": "旁白",
+      "source_zh": "那科學家，又是怎麼知道這些的？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "085",
+      "line_id": "085-01",
+      "image_path": "images/085.png",
+      "speaker": "旁白",
+      "source_zh": "他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "086",
+      "line_id": "086-01",
+      "image_path": "images/086.png",
+      "speaker": "旁白",
+      "source_zh": "所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "087-01",
+      "source_zh": "牠追上來了，地面每震動一下，你就覺得自己死定了。"
+    },
+    {
+      "line_id": "088-01",
+      "source_zh": "可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。"
+    },
+    {
+      "line_id": "089-01",
+      "source_zh": "牠最快，大概只有時速十九公里。（停）這個速度啊，叫做快走。"
+    }
+  ]
+}

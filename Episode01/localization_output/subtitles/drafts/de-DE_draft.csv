@@ -1,0 +1,687 @@
+cue_id,source_line_ids,source_zh,final_audio_text,subtitle_text,condensation,review_status
+001-01.1,001-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall.","Du rennst, und unter deinen Füßen
+ist nichts als Schlamm.",REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .2),PASS
+001-01.2,001-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall.","Und die Bäume links und rechts
+sind drei Stockwerke hoch.",REV-ZH 2026-12-18: Bäume 'höher als Hochhäuser' → 'drei Stockwerke hoch',PASS
+002-01.1,002-01,而你這輩子，從來沒跑得這麼快過。,And you've never run this fast in your life.,"Und noch nie in deinem Leben
+bist du so schnell gerannt.",,PASS
+003-01.1,003-01,可是後面那個東西，跑得比你還快。,But the thing behind you is even faster.,"Aber das Ding hinter dir
+ist noch schneller.",,PASS
+004-01.1,004-01,牠光是一張嘴，就比你整個人還大。,Its mouth alone is bigger than your whole body.,"Allein sein Maul
+ist größer als dein ganzer Körper.",,PASS
+005-01.1,005-01,而且啊，牠還越追越近。,"Oh, and it's gaining on you.",Und obendrein kommt es immer näher.,REV1: reviewer fix adopted,PASS
+006-01.1,006-01,這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning.","Jetzt fragst du dich bestimmt:
+Wie bin ich bloß hier gelandet?",,PASS
+006-01.2,006-01,這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning.","Immer mit der Ruhe.
+Das fing alles heute Morgen an.",,PASS
+007-01.1,007-01,話說，你的書桌上，擺著三樣東西。,"So. On your desk, there are three things.","Also: Auf deinem Schreibtisch
+liegen drei Dinge.",,PASS
+008-01.1,008-01,第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。,"Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it.","Erstens: Rechnungen.
+Strom, Miete, Studienkredit.",,PASS
+008-01.2,008-01,第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。,"Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it.","Und auf jeder prangt
+ein knallroter Mahnstempel.",,PASS
+009-01.1,009-01,第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。,Item two: a notice that you don't have enough credits to graduate. That's right. You're in year six of a four-year degree.,"Zweitens: ein Schreiben, dass dir
+Leistungspunkte für den Abschluss fehlen.",REV1: reviewer fix adopted,PASS
+009-01.2,009-01,第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。,Item two: a notice that you don't have enough credits to graduate. That's right. You're in year six of a four-year degree.,"Genau, du hättest schon
+vor zwei Jahren fertig sein sollen.","REV1: main-agent change (Regelstudienzeit overrun is common in DE, joke too weak); needs re-review | REV2: reviewer fix adopted",REVISE
+009-02.1,009-02,（停）而現在最關心你的人，是系辦的助理。,"(pause) And these days, the person who cares about you most is your department's admin assistant.","Wer sich gerade am meisten um dich sorgt?
+Jemand vom Prüfungsamt.","'um dich' weggelassen; aus dem Kontext (Brief an dich) eindeutig. | REV1: reviewer fix adopted; gender-neutral ""Jemand vom Prüfungsamt"" instead of Sachbearbeiterin (source has no gender)",PASS
+010-01.1,010-01,第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.","Und drittens: ein Handy
+und ein Elektroschocker.",,PASS
+010-01.2,010-01,第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.","Den hat dir der Doc gegeben,
+als du zuletzt für ihn gejobbt hast.",,PASS
+011-01.1,011-01,偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.","Dummerweise hast du
+nur ein Ladekabel.",,PASS
+011-01.2,011-01,偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.","Also lädst du damit
+natürlich dein Handy.",,PASS
+012-01.1,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","Genau da leuchtet dein Handy auf.
+Eine Nachricht vom Doc:",,PASS
+012-01.2,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","""Wieder Arbeit für dich!
+Super Stundenlohn.""",,PASS
+012-01.3,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","""Denk an den Elektroschocker!""",,PASS
+013-01.1,013-01,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)","Es ist nicht das erste Mal,
+dass du für den Doc jobbst.",,PASS
+013-01.2,013-01,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)","Und letztes Mal hat er auch gesagt,
+dass er zahlt.",REV1: reviewer fix adopted,PASS
+014-01.1,014-01,你看了看桌上那一疊帳單。,You glance at the pile of bills on your desk.,Du schaust auf den Stapel Rechnungen.,REV1: reviewer fix adopted,PASS
+015-01.1,015-01,唉，還是去吧。,"Oh, fine. Might as well go.","Ach, was soll's. Dann eben hin.",,PASS
+016-01.1,016-01,博士的實驗室，就在學校裡。,The Doc's lab is right on campus.,"Das Labor vom Doc
+liegt direkt auf dem Campus.",,PASS
+017-01.1,017-01,就在校務大樓旁邊，一間老舊的木頭小屋。,Right next to the administration building. A run-down little wooden shack.,"Gleich neben dem Verwaltungsgebäude:
+eine alte, klapprige Holzhütte.",,PASS
+018-01.1,018-01,門上那些警告標誌，你一個都不想知道是什麼意思。,The warning signs on the door? You don't want to know what any of them mean.,"Die Warnschilder an der Tür?
+Was die bedeuten, willst du nicht wissen.",REV1: reviewer fix adopted,PASS
+019-01.1,019-01,博士說，這一次要去白堊紀，六千六百萬年前的北美洲喔。他講得超級興奮。,"The Doc says this time, you're headed to the Cretaceous: North America, 66 million years ago! He's super excited about it.","Der Doc sagt, diesmal geht's
+in die Kreidezeit:",REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .2),PASS
+019-01.2,019-01,博士說，這一次要去白堊紀，六千六百萬年前的北美洲喔。他講得超級興奮。,"The Doc says this time, you're headed to the Cretaceous: North America, 66 million years ago! He's super excited about it.","Nordamerika vor 66 Millionen Jahren!
+Er ist total aus dem Häuschen.","REV-ZH 2026-12-18: Zahl 66,5→66 Mio.",PASS
+020-01.1,020-01,可是你一直低頭滑手機，連頭都沒抬一下。,"But you just keep your head down, scrolling on your phone. You don't even look up.","Aber du scrollst nur auf dem Handy
+und schaust nicht mal auf.",,PASS
+020-02.1,020-02,你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times.","Du stellst ihm nur eine Frage:
+""Warum nicht in die Jurazeit?""",,PASS
+020-02.2,020-02,你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times.","Den Film hast du schließlich
+fünfmal gesehen.",,PASS
+021-01.1,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""",Das passt dem Doc gar nicht.,,PASS
+021-01.2,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""","""In der Jurazeit gab es
+überhaupt keinen T. rex!""",'Er sagt:' weggelassen; die Anführungszeichen markieren das Zitat.,PASS
+021-01.3,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""","""Dein liebster Dinofilm lügt dich
+schon mit dem Titel an.""",,PASS
+022-01.1,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Also zeichnet der Doc
+eine lange Zeitleiste an die Tafel.",REV1: reviewer fix adopted,PASS
+022-01.2,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Die Jurazeit reicht von vor 200 Millionen
+bis vor 145 Millionen Jahren.",REV1: reviewer fix adopted,PASS
+022-01.3,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.",Da lebte der Stegosaurus.,,PASS
+022-01.4,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Erst danach kommt die Kreidezeit,
+bis vor 66 Millionen Jahren.",,PASS
+022-01.5,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.",Und der T. rex steht ganz am Ende.,,PASS
+023-01.1,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Dann fängt der Doc
+mit dem Unterricht an.",,PASS
+023-01.2,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Lektion eins: Je größer das Tier,
+desto langsamer läuft es.",,PASS
+023-01.3,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","In einer Hand hält er einen großen,
+in der anderen einen kleinen Dino.",,PASS
+023-01.4,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Der große ist doppelt so groß
+wie der kleine.",,PASS
+023-01.5,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Aber seine Beine halten nur
+viermal so viel aus.",NATIVE-PASS 2026-12-15,PASS
+023-01.6,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.",Dabei wiegt er ganze achtmal so viel.,,PASS
+023-01.7,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Wenn die Beine ihn nicht tragen,
+kann er natürlich nicht schnell laufen.",,PASS
+024-01.1,024-01,（停）而你，在滑手機。,(pause) And you? You're scrolling on your phone.,Und du? Du scrollst auf dem Handy.,REV1: reviewer fix adopted,PASS
+025-01.1,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","Lektion zwei: Das schnellste Tier
+ist weder das größte noch das kleinste,",,PASS
+025-01.2,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","sondern eins mit
+genau der richtigen Größe: etwa 90 kg.","不大不小 ('nicht zu groß, nicht zu klein') steckt in 'weder das größte noch das kleinste' + 'genau der richtigen Größe'; als Doppelung gestrichen. | REV1: reviewer fix adopted",PASS
+025-01.3,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","Wiegt ein Tier mehr als 2700 kg,
+bremst es sein eigenes Gewicht aus.",,PASS
+026-01.1,026-01,（停）你打了一個大哈欠。,(pause) You let out a huge yawn.,Du gähnst einmal ganz herzhaft.,,PASS
+027-01.1,027-01,博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),"Der Doc zückt eine Stoppuhr:
+Du sollst eine Strecke für ihn laufen.",,PASS
+027-01.2,027-01,博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),"Ein normaler Mensch läuft etwa 24 km/h,
+Olympiasportler schaffen bis zu 44 km/h.",,PASS
+028-01.1,028-01,結果你一邊滑手機，一邊慢慢走完，博士的碼表根本沒按下去。,"Instead, you stroll the whole way, scrolling on your phone, and the Doc never even gets to click his stopwatch.","Stattdessen schlenderst du die Strecke ab
+und scrollst dabei auf dem Handy.",,PASS
+028-01.2,028-01,結果你一邊滑手機，一邊慢慢走完，博士的碼表根本沒按下去。,"Instead, you stroll the whole way, scrolling on your phone, and the Doc never even gets to click his stopwatch.","Der Doc kommt nicht mal dazu,
+die Stoppuhr zu drücken.",,PASS
+029-01.1,029-01,第三課：跑得越快，就越難轉彎。你看獵豹追羚羊，三次裡面，羚羊能逃掉兩次呢。,"Lesson three: The faster you run, the harder it is to turn. Look at cheetahs chasing antelope. Two times out of three, the antelope gets away.","Lektion drei: Je schneller man rennt,
+desto schwerer kommt man um die Kurve.",,PASS
+029-01.2,029-01,第三課：跑得越快，就越難轉彎。你看獵豹追羚羊，三次裡面，羚羊能逃掉兩次呢。,"Lesson three: The faster you run, the harder it is to turn. Look at cheetahs chasing antelope. Two times out of three, the antelope gets away.","Schau: Jagt ein Gepard eine Antilope,
+entkommt sie in zwei von drei Fällen.",,PASS
+030-01.1,030-01,博士自己示範急轉彎，結果差點閃到腰。,"The Doc demonstrates a sharp turn himself, and nearly throws out his back.","Der Doc schlägt zur Vorführung einen Haken
+und holt sich fast einen Hexenschuss.","'selbst', 'scharf' und 'dabei' weggelassen; 'zur Vorführung' trägt 'selbst'.",PASS
+031-01.1,031-01,你抬起頭看了一眼，然後又低頭繼續滑。,"You glance up for a second, then go right back to scrolling.",Du schaust kurz auf und scrollst weiter.,'wieder nach unten' steckt in 'scrollst weiter'.,PASS
+032-01.1,032-01,出發前，博士推過來三樣東西：一台相機、一個樣本袋，還有一個用膠帶纏得亂七八糟的按鈕。,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.","Bevor es losgeht, schiebt dir der Doc
+drei Dinge hin:",,PASS
+032-01.2,032-01,出發前，博士推過來三樣東西：一台相機、一個樣本袋，還有一個用膠帶纏得亂七八糟的按鈕。,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.","eine Kamera, einen Probenbeutel",,PASS
+032-01.3,032-01,出發前，博士推過來三樣東西：一台相機、一個樣本袋，還有一個用膠帶纏得亂七八糟的按鈕。,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.","und einen Knopf, kreuz und quer
+mit Klebeband umwickelt.",,PASS
+033-01.1,033-01,他問你：電擊槍有帶嗎？你拍拍口袋：有啦。,"He asks you, ""Got the stun gun?"" You pat your pocket. ""Yeah, yeah.""","Er fragt: ""Hast du den Elektroschocker?""
+Du klopfst auf deine Tasche: ""Jaja.""",'dabei' weggelassen.,PASS
+034-01.1,034-01,這東西上面只有一顆按鈕，按下去，就能回家。,"This thing has just one button on it. Press it, and you go home.","Das Ding hat nur einen einzigen Knopf.
+Drückst du ihn, geht's nach Hause.",,PASS
+035-01.1,035-01,博士還說：沒拍到暴龍、沒帶回牙齒，就不付錢喔。,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!""","Der Doc sagt noch: ""Kein Foto vom T. rex,
+kein Zahn, kein Geld!""",,PASS
+035-02.1,035-02,博士還給了你一本生存指南，又厚又重。,"And he hands you a survival guide, too. It's thick and heavy.","Dazu gibt er dir ein Überlebenshandbuch,
+dick und schwer.",,PASS
+036-01.1,036-01,你看看指南，再看看旁邊那包洋芋片，最後你選了洋芋片。,"You look at the guide. Then at the bag of chips next to it. And in the end, you go with the chips.","Du schaust das Handbuch an,
+dann die Tüte Chips daneben.",,PASS
+036-01.2,036-01,你看看指南，再看看旁邊那包洋芋片，最後你選了洋芋片。,"You look at the guide. Then at the bag of chips next to it. And in the end, you go with the chips.",Am Ende nimmst du die Chips.,,PASS
+036-02.1,036-02,然後把它跟按鈕一起，塞進背包裡。,"Then you stuff them into your backpack, along with the button.","Und die stopfst du mit dem Knopf
+in deinen Rucksack.",'zusammen' weggelassen.,PASS
+037-01.1,037-01,博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。,The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.,"Der Doc sagt, er zieht den Hebel,
+sobald du bereit bist.",,PASS
+037-01.2,037-01,博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。,The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.,Dann zieht er ihn einfach sofort.,,PASS
+038-01.1,038-01,機器卻沒反應，博士就往機器上用力拍了一下。,"But the machine does nothing, so the Doc gives it a good, hard smack.","Aber die Maschine reagiert nicht.
+Also haut der Doc kräftig drauf.",,PASS
+039-01.1,039-01,時間，回到六千六百萬年前的北美洲。,"Time rolls back to North America, 66 million years ago.","Die Zeit läuft zurück:
+Nordamerika vor 66 Millionen Jahren.","REV-ZH 2026-12-18: Zahl 66,5→66 Mio.  |  REV2: reviewer fix adopted",PASS
+039-02.1,039-02,那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。,"Back then, North America had a huge sea running down the middle. And you land in the western half.","Damals lag mitten in Nordamerika
+ein riesiges Meer.",原本 ('eigentlich/ursprünglich') weggelassen; 056-02 erklärt es.,PASS
+039-02.2,039-02,那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。,"Back then, North America had a huge sea running down the middle. And you land in the western half.",Und du landest in der westlichen Hälfte.,,PASS
+040-01.1,040-01,你看，森林裡閃了一下藍光。,See that? A flash of blue light in the forest.,Schau! Im Wald blitzt es kurz blau auf.,,PASS
+041-01.1,041-01,你是臉先著地的，而身後的隧道，也跟著關了起來。,You land face-first. And the tunnel behind you closes right after.,"Du landest mit dem Gesicht zuerst.
+Und hinter dir schließt sich der Tunnel.",,PASS
+042-01.1,042-01,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.","Hier ist es heiß und schwül,
+denn die Erde ist viel heißer als heute.",REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .4)  |  'zu dieser Zeit' weggelassen; der Zuschauer ist ja in dieser Zeit.,PASS
+042-01.2,042-01,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.","Selbst an Nord- und Südpol
+gibt es keine großen Eisschilde.",REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .4),PASS
+042-01.3,042-01,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.","Und wer dich als Erstes begrüßt?
+Die Mücken.",REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .4),PASS
+042-01.4,042-01,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.","Seit 66 Millionen Jahren haben sich
+Mücken kein bisschen verändert.","REV-ZH 2026-12-18: Zahl 66,5→66 Mio.  |  REV2: reviewer fix adopted NATIVE-PASS 2026-12-15",PASS
+043-01.1,043-01,你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。,"You open Google and search, ""How do I survive the Cretaceous?"" And it just keeps spinning, and spinning.","Du öffnest Google und suchst:
+""Wie überlebe ich die Kreidezeit?""",,PASS
+043-01.2,043-01,你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。,"You open Google and search, ""How do I survive the Cretaceous?"" And it just keeps spinning, and spinning.","Doch das Ladesymbol dreht sich
+und dreht sich.",,PASS
+044-01.1,044-01,原來是沒有訊號。（停）對啊，六千六百萬年前，哪來的基地台。,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.,"Tja, du hast keinen Empfang.",REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .2),PASS
+044-01.2,044-01,原來是沒有訊號。（停）對啊，六千六百萬年前，哪來的基地台。,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.,"Klar. Vor 66 Millionen Jahren
+gibt's ja auch noch keinen Funkmast.","REV-ZH 2026-12-18: Zahl 66,5→66 Mio.",PASS
+045-01.1,045-01,你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。,"You look for a patch of grass to sit down and rest. But in this era, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist.","Du suchst ein Fleckchen Gras,
+um dich hinzusetzen und auszuruhen.",,PASS
+045-01.2,045-01,你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。,"You look for a patch of grass to sit down and rest. But in this era, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist.","Aber Wiesen gibt es
+zu dieser Zeit noch nicht.",,PASS
+045-01.3,045-01,你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。,"You look for a patch of grass to sit down and rest. But in this era, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist.",Wohin du auch schaust: hüfthohe Farne.,,PASS
+046-01.1,046-01,還好旁邊剛好有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。,"Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.","Zum Glück liegt gleich daneben
+ein großer, moosbewachsener Stein.",,PASS
+046-01.2,046-01,還好旁邊剛好有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。,"Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.","Flach, kühl, genau die richtige Größe.",,PASS
+046-01.3,046-01,還好旁邊剛好有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。,"Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.","Zum ersten Mal heute denkst du:
+Der Job ist gar nicht so übel.",,PASS
+047-01.1,047-01,然後，那顆石頭，眨了一下眼睛。,Then the rock blinks.,Dann blinzelt der Stein.,,PASS
+048-01.1,048-01,原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。,"That's an Ankylosaurus, armor all over, with a bony club on the end of its tail. One swing of that club could knock you into next month. Luckily, all it wants to do is keep sleeping.","Das ist ein Ankylosaurus: rundum gepanzert
+und mit einer Knochenkeule am Schwanz.",原來 ('nämlich') weggelassen; die Auflösung ist durch Cue und Bild klar.,PASS
+048-01.2,048-01,原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。,"That's an Ankylosaurus, armor all over, with a bony club on the end of its tail. One swing of that club could knock you into next month. Luckily, all it wants to do is keep sleeping.","Ein Schlag mit der Keule, und du fliegst
+bis in den nächsten Monat.",,PASS
+048-01.3,048-01,原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。,"That's an Ankylosaurus, armor all over, with a bony club on the end of its tail. One swing of that club could knock you into next month. Luckily, all it wants to do is keep sleeping.",Zum Glück will er nur weiterschlafen.,,PASS
+049-01.1,049-01,你踮著腳尖，偷偷溜走。,"You tiptoe away, nice and quiet.",Auf Zehenspitzen schleichst du davon.,,PASS
+050-01.1,050-01,走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。,"After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide.",Nach einer Weile bekommst du Durst.,,PASS
+050-01.2,050-01,走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。,"After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide.","Du öffnest den Rucksack:
+Das Flaschenfach ist leer.",,PASS
+050-01.3,050-01,走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。,"After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide.","Die Trinkflasche ist im Labor geblieben,
+zusammen mit dem Überlebenshandbuch.",,PASS
+051-01.1,051-01,這時候，你聽到了水聲。（停）今天終於有一件好事了。,"Just then, you hear running water. (pause) Finally, one good thing today.",Da hörst du Wasser rauschen.,"REV-ZH 2026-12-18: Zeile neu gefasst; Satz 2 ('erste gute Nachricht') entfällt, Pointe nach （停） bleibt eigener Cue .2",PASS
+051-01.2,051-01,這時候，你聽到了水聲。（停）今天終於有一件好事了。,"Just then, you hear running water. (pause) Finally, one good thing today.",Endlich mal was Gutes heute.,REV-ZH 2026-12-18: neuer Schlusssatz 今天終於有一件好事了; der alte Satz ('nicht ganz zu trauen') ist im Chinesischen gestrichen,PASS
+052-01.1,052-01,河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。,"On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing.","Am anderen Ufer trinkt eine Herde
+Entenschnabelsaurier: Edmontosaurus.",,PASS
+052-01.2,052-01,河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。,"On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing.","Jeder ist etwa so groß wie ein Elefant
+und wirkt ziemlich gutmütig.",,PASS
+053-01.1,053-01,你拍了一張照片。（停）可惜不是暴龍，不算數。,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.,Du machst ein Foto.,,PASS
+053-01.2,053-01,你拍了一張照片。（停）可惜不是暴龍，不算數。,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.,Schade: kein T. rex. Zählt nicht.,,PASS
+054-01.1,054-01,先停一下。你知道你現在在哪裡嗎？,Let's stop here for a second. Do you know where you are right now?,"Halten wir kurz an.
+Weißt du, wo du gerade bist?",,PASS
+054-02.1,054-02,這裡叫做地獄溪，就在今天美國蒙大拿州的東邊。,"This place is called Hell Creek, in what's now eastern Montana.","Das hier heißt Hell Creek,
+im Osten des heutigen Montana, USA.",,PASS
+054-03.1,054-03,只不過啊，你早到了六千六百萬年。,Except you're 66 million years early.,Nur bist du 66 Millionen Jahre zu früh.,,PASS
+055-01.1,055-01,來，我們把鏡頭拉高一點。,"Okay, let's pull the camera up a little.","Komm, wir gehen mit der Kamera höher.",REV2: reviewer fix adopted,REVISE
+056-01.1,056-01,西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。,"Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.","Die Bergkette im Westen,
+das sind die Rocky Mountains.",,PASS
+056-01.2,056-01,西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。,"Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.","Aber sie sind noch jung und beginnen
+gerade erst, langsam zu wachsen.",,PASS
+056-02.1,056-02,再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.","Schau weiter nach Osten:
+Dort lag früher ein riesiges Meer.",,PASS
+056-02.2,056-02,再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.","Es teilte Nordamerika
+in eine Ost- und eine Westhälfte.",,PASS
+056-02.3,056-02,再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.",Doch jetzt ist davon kaum noch was übrig:,,PASS
+056-02.4,056-02,再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.","nur eine seichte Bucht,
+die von Süden heraufreicht.",,PASS
+057-01.1,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.","Und das Wetter? Es ist warm und feucht,
+im Jahresmittel etwa 11 bis 12 °C.",,PASS
+057-01.2,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.",Etwas wärmer als im heutigen Montana.,,PASS
+057-01.3,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.","Die meisten Bäume im Wald blühen:
+Palmen, Magnolien, Laubbäume.",,PASS
+057-01.4,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.",Keiner davon ist besonders hoch.,,PASS
+057-01.5,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.","Am Boden wachsen überall Farne,
+am Fluss Urweltmammutbäume.",,PASS
+057-01.6,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too.",Und du siehst auch Palmfarne und Ginkgos.,,PASS
+058-01.1,058-01,住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)",Und hier leben nicht nur Dinosaurier.,,PASS
+058-01.2,058-01,住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)","Im Fluss gibt es Krokodile,
+Schildkröten und Fische,",,PASS
+058-01.3,058-01,住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)","im Unterholz Eidechsen und Schlangen,
+in den Bäumen Vögel,",REV2: reviewer fix adopted,REVISE
+058-01.4,058-01,住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)","und am Boden wuseln
+kleine Säugetiere herum.",,PASS
+059-01.1,059-01,再過六千六百萬年，這裡會變成一片乾巴巴的荒地。,"Sixty-six million years from now, this place will be a bone-dry wasteland.","In 66 Millionen Jahren ist das hier
+staubtrockenes Ödland.",,PASS
+060-01.1,060-01,一九〇二年，人類挖到的第一具暴龍骨頭，就是在這裡。,"In 1902, the very first T. rex skeleton anyone ever dug up was found right here.","Genau hier wurde 1902
+das erste T.-rex-Skelett ausgegraben.",人類 ('das Menschen je gefunden haben') in 'das erste' enthalten.,PASS
+061-01.1,061-01,所以啊，你現在站的這個地方……（停）就是暴龍的老家。,So the spot you're standing on right now... (pause) is T. rex's hometown.,"Das heißt, der Fleck, auf dem du stehst,",'gerade' weggelassen.,PASS
+061-01.2,061-01,所以啊，你現在站的這個地方……（停）就是暴龍的老家。,So the spot you're standing on right now... (pause) is T. rex's hometown.,ist die Heimat des T. rex.,,PASS
+062-01.1,062-01,你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。,"You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg.","Du schaust nach unten.
+Direkt neben deinem Schuh: ein Fußabdruck.",,PASS
+062-01.2,062-01,你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。,"You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg.","Drei Zehen, etwa so lang wie dein Bein.",,PASS
+062-02.1,062-02,而且邊緣的泥巴，還在慢慢滲水。,And the mud around the edges is still slowly oozing water.,"Und am Rand sickert noch langsam
+Wasser aus dem Schlamm.",NATIVE-PASS 2026-12-15,PASS
+063-01.1,063-01,你想找下一個腳印，可是，沒有下一個。（停）也就是說，牠就停在這裡。,You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.,"Du suchst den nächsten Fußabdruck.
+Aber es gibt keinen.",,PASS
+063-01.2,063-01,你想找下一個腳印，可是，沒有下一個。（停）也就是說，牠就停在這裡。,You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.,"Das heißt, es ist hier stehen geblieben.",'genau' weggelassen.,PASS
+064-01.1,064-01,這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。,"Just then, the Edmontosaurus across the river all lift their heads at once and stop drinking. And every one of them is looking behind you.","Da heben die Edmontosaurus am anderen Ufer
+alle gleichzeitig den Kopf.",,PASS
+064-01.2,064-01,這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。,"Just then, the Edmontosaurus across the river all lift their heads at once and stop drinking. And every one of them is looking behind you.",Keiner trinkt mehr.,,PASS
+064-01.3,064-01,這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。,"Just then, the Edmontosaurus across the river all lift their heads at once and stop drinking. And every one of them is looking behind you.",Und alle schauen hinter dich.,,PASS
+065-01.1,065-01,你不想回頭。（停）但你還是回頭了。,You don't want to turn around. (pause) But you do anyway.,Du willst dich nicht umdrehen.,,PASS
+065-01.2,065-01,你不想回頭。（停）但你還是回頭了。,You don't want to turn around. (pause) But you do anyway.,Du tust es trotzdem.,,PASS
+066-01.1,066-01,樹的後面，慢慢探出一顆頭。牠沒有吼叫，牠在聞。,"Slowly, a head pokes out from behind a tree. It isn't roaring. It's sniffing.","Hinter einem Baum schiebt sich
+langsam ein Kopf hervor.",,PASS
+066-01.2,066-01,樹的後面，慢慢探出一顆頭。牠沒有吼叫，牠在聞。,"Slowly, a head pokes out from behind a tree. It isn't roaring. It's sniffing.",Es brüllt nicht. Es schnuppert.,,PASS
+067-01.1,067-01,牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.,"Es ist so groß wie eine Giraffe
+und so schwer wie ein Elefant:",,PASS
+067-01.2,067-01,牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.,etwa acht Tonnen.,,PASS
+067-01.3,067-01,牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.,"Mit einem Biss knackt es
+sogar Triceratops-Knochen.",,PASS
+067-01.4,067-01,牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.,"Und du? Du reichst ihm
+gerade mal bis zum Knie.",,PASS
+068-01.1,068-01,你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart.","Plötzlich denkst du an einen Artikel,
+den du auf dem Handy gespeichert hast:",,PASS
+068-01.2,068-01,你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart.","""Drei Tipps, um einen T. rex zu überleben""",,PASS
+068-01.3,068-01,你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart.","Und zwar offline!
+Du kommst dir richtig schlau vor.",,PASS
+069-01.1,069-01,秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。,"Tip one: hide. So you dive into the ferns, but your butt's still sticking out.","Tipp eins: Versteck dich.
+Also kriechst du in die Farne,",,PASS
+069-01.2,069-01,秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。,"Tip one: hide. So you dive into the ferns, but your butt's still sticking out.",aber dein Hintern guckt noch raus.,,PASS
+070-01.1,070-01,蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。,"The ferns can hide you from its eyes, but not from its nose. Because a T. rex's sense of smell is off the charts.","Die Farne verbergen dich vor seinen Augen,
+aber nicht vor seiner Nase.",REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .2)  |  REV2: reviewer fix adopted,PASS
+070-01.2,070-01,蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。,"The ferns can hide you from its eyes, but not from its nose. Because a T. rex's sense of smell is off the charts.","Denn ein T. rex hat
+eine unglaublich feine Nase.",REV-ZH 2026-12-18: Hund-Vergleich gestrichen → 超級靈 'unglaublich gut' | REV1 (R1): reviewer fix adopted — 'riecht gut' reads as smells nice; 'feine Nase' echoes 083,REVISE
+071-01.1,071-01,秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.","Tipp zwei: Wenn du dich nicht bewegst,
+sieht dich der T. rex nicht.",REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .3),PASS
+071-01.2,071-01,秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.",In Wahrheit lügen dich da die Filme an.,REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .3)  |  其實啊 als 'In Wahrheit'.,PASS
+071-01.3,071-01,秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.","Ein T. rex sieht vielleicht
+sogar besser als ein Adler.",REV-ZH 2026-12-18: 說不定 → 'vielleicht'; 還要 ('sogar') jetzt mit Platz wieder drin  |  還要 ('sogar/noch') aus Platzgründen weggelassen.,PASS
+072-01.1,072-01,而牠現在，正盯著你的眼睛看。,"And right now, it's staring you right in the eye.","Und jetzt starrt er dir
+direkt in die Augen.",,PASS
+073-01.1,073-01,秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）,Tip three: climb a tree. So you climb the nearest one. (pause),"Tipp drei: Ab auf einen Baum!
+Also kletterst du auf den nächstbesten.",,PASS
+074-01.1,074-01,沒想到，這棵樹比你想的還要軟。,But this tree is a lot bendier than you thought.,"Blöd nur: Der Baum ist
+viel biegsamer als gedacht.",,PASS
+075-01.1,075-01,至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle.",Und das Überlebenshandbuch?,R3 2026-12-21: cue 2 too short (0.60 s); split moved,PASS
+075-01.2,075-01,至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle.","Auf Seite eins stehen nur zwei Wörter:
+""Renn weg!""",R3 2026-12-21: cue 2 too short (0.60 s); merged intro into it,PASS
+075-01.3,075-01,至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle.","Leider liegt es gerade
+im Labor auf dem Tisch.",REV2: reviewer fix adopted,REVISE
+075-01.4,075-01,至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle.",Gleich daneben: deine Trinkflasche.,,PASS
+076-01.1,076-01,牠張開了大嘴，你連牠的每一顆牙，都看得清清楚楚。,"It opens its huge jaws, and you can see every single tooth, clear as day.","Er reißt das Maul auf, und du siehst
+jeden einzelnen Zahn gestochen scharf.",大 ('riesig') weggelassen.,PASS
+077-01.1,077-01,牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.",Sein Biss geht ins Leere.,,PASS
+077-01.2,077-01,牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.","Nicht, weil du so schnell reagierst.
+Sondern weil du Glück hast.",,PASS
+077-01.3,077-01,牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.","Deine Hände tippen sonst nur
+den ganzen Tag auf der Tastatur.",,PASS
+077-01.4,077-01,牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.",Die haben längst schlappgemacht.,,PASS
+078-01.1,078-01,一落地，你拔腿就跑。,"The second you hit the ground, you take off running.","Kaum bist du am Boden, rennst du los.",,PASS
+079-01.1,079-01,等一下，先暫停。剛剛那兩招，為什麼一點用都沒有？,Hold on. Time out. Why didn't either of those two tricks work at all?,"Moment, wir halten kurz an.",,PASS
+079-01.2,079-01,等一下，先暫停。剛剛那兩招，為什麼一點用都沒有？,Hold on. Time out. Why didn't either of those two tricks work at all?,"Warum haben die zwei Tricks von eben
+überhaupt nichts gebracht?",REV2: reviewer fix adopted,REVISE
+080-01.1,080-01,先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.","Zuerst: ""Wenn du dich nicht bewegst,
+sieht dich der T. rex nicht.""",先說 als 'Erstens:' (der Nasen-Teil folgt in 083). | REV2: reviewer fix adopted,PASS
+080-01.2,080-01,先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.","Das stammt aus dem Film
+""Jurassic Park"".",,PASS
+080-01.3,080-01,先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.","Wissenschaftlich gibt es dafür
+überhaupt keine Grundlage.",,PASS
+081-01.1,081-01,暴龍的兩隻眼睛，都朝向前面。兩邊看到的範圍，重疊了大約五十五度，比老鷹還要寬。,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.","Beim T. rex zeigen
+beide Augen nach vorn.",,PASS
+081-01.2,081-01,暴龍的兩隻眼睛，都朝向前面。兩邊看到的範圍，重疊了大約五十五度，比老鷹還要寬。,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.","Ihre Sichtfelder überlappen sich
+um etwa 55 Grad, mehr als beim Adler.",,PASS
+082-01.1,082-01,所以啊，牠很會判斷，你離牠到底有多遠。,Which means it's really good at judging exactly how far away you are.,"Deshalb kann er sehr gut abschätzen,
+wie weit du von ihm entfernt bist.",,PASS
+083-01.1,083-01,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,"And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.",Seine Nase ist sogar noch besser.,REV-ZH 2026-12-21: unverändert,PASS
+083-01.2,083-01,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,"And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.","In seinem Gehirn gibt es einen Bereich
+fürs Riechen: den Riechkolben.","REV-ZH 2026-12-21: 嗅球 neu, 'zuständig ist' gestrafft",PASS
+083-01.3,083-01,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,"And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.","Beim T. rex ist der Riechkolben
+besonders gut ausgebildet.",REV-ZH 2026-12-21: neuer Satz zum Riechkolben,PASS
+083-01.4,083-01,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,"And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.","So zählt der T. rex zu den Dinosauriern
+mit der feinsten Nase überhaupt.","REV-ZH 2026-12-21: Text unverändert, von .3 zu .4 | R2 review REVISE applied",PASS
+084-01.1,084-01,那科學家，又是怎麼知道這些的？,So how do scientists know all this?,Und woher wissen Forscher das alles?,,PASS
+085-01.1,085-01,他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。,"They run T. rex skulls through a CT scanner and look at the shape the brain left behind inside. From that, they can work out just how good its eyes and nose really are.","Sie untersuchen T.-rex-Schädel
+im Computertomografen.",NATIVE-PASS 2026-12-15,PASS
+085-01.2,085-01,他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。,"They run T. rex skulls through a CT scanner and look at the shape the brain left behind inside. From that, they can work out just how good its eyes and nose really are.","Sie schauen sich die Form an,
+die das Gehirn darin hinterlassen hat.",,PASS
+085-01.3,085-01,他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。,"They run T. rex skulls through a CT scanner and look at the shape the brain left behind inside. From that, they can work out just how good its eyes and nose really are.","Daraus leiten sie ab,
+wie gut seine Augen und seine Nase waren.",到底/真的 ('wirklich') als Füllwort gestrichen. | REV2: reviewer fix adopted,REVISE
+086-01.1,086-01,所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。,So that little move of yours... (pause) It saw you plain as day. And smelled you plain as day.,Und dein Trick von eben?,,PASS
+086-01.2,086-01,所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。,So that little move of yours... (pause) It saw you plain as day. And smelled you plain as day.,"Der T. rex hat dich glasklar gesehen.
+Und glasklar gerochen.",REV2: reviewer fix adopted,REVISE
+087-01.1,087-01,牠追上來了，地面每震動一下，你就覺得自己死定了。,"It's closing in on you, and every time the ground shakes, you're sure you're done for.",Er holt immer weiter auf.,R3 2026-12-21: cue too short (0.81 s); lengthened,PASS
+087-01.2,087-01,牠追上來了，地面每震動一下，你就覺得自己死定了。,"It's closing in on you, and every time the ground shakes, you're sure you're done for.","Jedes Mal, wenn der Boden bebt,
+denkst du: Jetzt ist es aus.",,PASS
+088-01.1,088-01,可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。,"But as the chase goes on, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it.",Doch mit der Zeit wird er langsamer.,R3 2026-12-21: Chinese changed: tonnage removed,PASS
+088-01.2,088-01,可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。,"But as the chase goes on, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it.","So ein schwerer Körper
+kann gar nicht richtig rennen.",R3 2026-12-21: Chinese changed: tonnage removed,PASS
+088-01.3,088-01,可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。,"But as the chase goes on, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it.","Sobald seine Beine es versuchen,
+halten die Knochen nicht mehr stand.",R3 2026-12-21: Chinese changed: tonnage removed,PASS
+089-01.1,089-01,牠最快，大概只有時速十九公里。（停）這個速度啊，叫做快走。,"Its top speed is only about 12 miles an hour, or 19 kilometers an hour. (pause) There's a name for that: power walking.","Er schafft höchstens
+etwa 19 km/h.",,PASS
+089-01.2,089-01,牠最快，大概只有時速十九公里。（停）這個速度啊，叫做快走。,"Its top speed is only about 12 miles an hour, or 19 kilometers an hour. (pause) There's a name for that: power walking.","Dieses Tempo hat einen Namen:
+Powerwalking.",,PASS
+090-01.1,090-01,你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。,"Still running, you turn and raise the camera. Your hands won't stop shaking, but you press the shutter anyway.","Im Laufen drehst du dich um
+und hebst die Kamera.",REV2: reviewer fix adopted,REVISE
+090-01.2,090-01,你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。,"Still running, you turn and raise the camera. Your hands won't stop shaking, but you press the shutter anyway.","Deine Hände zittern ununterbrochen,
+aber du drückst trotzdem ab.",,PASS
+091-01.1,091-01,照片有點糊，但看得出來是暴龍。（停）任務，總算完成一半啦。,"The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: finally half done.","Das Foto ist etwas verwackelt,
+aber man erkennt den T. rex.",,PASS
+091-01.2,091-01,照片有點糊，但看得出來是暴龍。（停）任務，總算完成一半啦。,"The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: finally half done.",Auftrag endlich zur Hälfte erledigt.,REV2: reviewer fix adopted,REVISE
+092-01.1,092-01,你站上倒下來的樹幹，跟牠揮手說再見。,You climb up on a fallen log and wave it goodbye.,"Du steigst auf einen umgestürzten Stamm
+und winkst ihm zum Abschied.",,PASS
+093-01.1,093-01,牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。,"It stands way off in the distance, panting, watching you. And the look in its eyes? It almost seems a little hurt.","Er steht weit weg,
+keucht und schaut dich an.",,PASS
+093-01.2,093-01,牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。,"It stands way off in the distance, panting, watching you. And the look in its eyes? It almost seems a little hurt.","Und dieser Blick?
+Er wirkt fast ein bisschen gekränkt.",,PASS
+094-01.1,094-01,好，現在來回答這一集最重要的問題：牠為什麼追不上你？答案，跟牠的體型有關。,"Okay, now for the biggest question of this episode: why couldn't it catch you? The answer has to do with its size.","Gut, jetzt die wichtigste Frage der Folge:
+Warum konnte er dich nicht einholen?",,PASS
+094-01.2,094-01,好，現在來回答這一集最重要的問題：牠為什麼追不上你？答案，跟牠的體型有關。,"Okay, now for the biggest question of this episode: why couldn't it catch you? The answer has to do with its size.",Die Antwort hat mit seiner Größe zu tun.,,PASS
+095-01.1,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.","Stell dir vor, wir machen dich
+doppelt so groß.",,PASS
+095-01.2,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.","Dann wirst du nicht nur größer,
+sondern auch breiter und dicker.",,PASS
+095-01.3,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.","Insgesamt wiegst du dann
+achtmal so viel.",,PASS
+095-01.4,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.","Aber wie viel ein Knochen trägt,
+hängt nur von seiner Dicke ab.",,PASS
+095-01.5,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.",Er wird also nur viermal so stark.,,PASS
+095-01.6,095-01,如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.","Das heißt: Jeder Knochen
+muss doppelt so viel tragen.",,PASS
+096-01.1,096-01,所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。,"So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.","Je größer also ein Tier ist,
+desto mehr Beinmuskeln und -knochen",,PASS
+096-01.2,096-01,所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。,"So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.","braucht es zum Stehen, Gehen und Laufen.",REV2: reviewer fix adopted,REVISE
+096-01.3,096-01,所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。,"So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.","Ab einer gewissen Größe ist Rennen
+physikalisch unmöglich.",,PASS
+097-01.1,097-01,暴龍腿上的肌肉，比例幾乎比歷史上任何動物都高。,"Proportionally, a T. rex has more leg muscle than almost any animal that's ever lived.","Kaum ein Tier hatte je anteilig
+so viele Beinmuskeln wie der T. rex.",REV2: reviewer fix adopted,REVISE
+097-02.1,097-02,可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）,"But all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)","Doch so kräftig er auch ist,
+es nützt ihm nichts:",,PASS
+097-02.2,097-02,可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）,"But all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)","Geht er übers Powerwalking hinaus,
+brechen seine Beinknochen.",,PASS
+098-01.1,098-01,那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。,"So how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight.","Wie schnell kann ein T. rex
+also wirklich laufen?",,PASS
+098-01.2,098-01,那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。,"So how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight.","Die deutsche Forscherin Hirt hat 2017
+allein aus dem Körpergewicht berechnet,",,PASS
+098-01.3,098-01,那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。,"So how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight.",wie schnell Tiere laufen können.,,PASS
+099-01.1,099-01,結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。,"The result: the smallest animals aren't fast, the biggest aren't fast either, and the fastest ones are not too big, not too small, just the right size.","Das Ergebnis: Die Kleinsten sind langsam,
+die Größten auch.",,PASS
+099-01.2,099-01,結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。,"The result: the smallest animals aren't fast, the biggest aren't fast either, and the fastest ones are not too big, not too small, just the right size.","Am schnellsten sind die
+mit genau der richtigen Größe.","不大不小 als Doppelung gestrichen, wie in 025-01.2. | REV2: reviewer fix adopted",REVISE
+099-02.1,099-02,只要超過大約兩千七百公斤的恐龍，年輕、體能好的人，大概都跑得掉。,"So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.","Wiegt ein Dino mehr als etwa 2700 kg,
+hängen junge, fitte Leute ihn wohl ab.",,PASS
+100-01.1,100-01,當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）,"Of course, body shape matters too. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)","Natürlich spielt auch
+der Körperbau eine Rolle.",,PASS
+100-01.2,100-01,當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）,"Of course, body shape matters too. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)","Bei gleichem Gewicht liegen
+zwischen Mensch und Gepard Welten.",REV2: reviewer fix adopted,REVISE
+101-01.1,101-01,那科學家，又是怎麼算出暴龍有多快的呢？,So how did scientists figure out how fast a T. rex was?,"Und wie haben Forscher berechnet,
+wie schnell der T. rex war?",REV2: reviewer fix adopted,REVISE
+101-02.1,101-02,一九七〇年代，英國的動物學家亞歷山大，發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。,"Back in the 1970s, a British zoologist named Alexander, noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.","In den 1970er-Jahren hat
+der britische Zoologe Alexander","REV-CUT: split at cell cut; old .1 'entdeckte … etwas:' moved to piece 2, verb as Perfekt (hat … entdeckt) REV4: cut reviewer line-break fix",REVISE
+101-02.2,101-02,一九七〇年代，英國的動物學家亞歷山大，發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。,"Back in the 1970s, a British zoologist named Alexander, noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.","etwas entdeckt:
+Ob Frettchen oder Nashorn,",REV-CUT: 'etwas entdeckt:' moved from old .1; old .2 split after 'Nashorn',PASS
+101-02.3,101-02,一九七〇年代，英國的動物學家亞歷山大，發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。,"Back in the 1970s, a British zoologist named Alexander, noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.",alle Tiere laufen nach demselben Muster.,"REV-CUT: second half of old .2, own cue",PASS
+101-02.4,101-02,一九七〇年代，英國的動物學家亞歷山大，發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。,"Back in the 1970s, a British zoologist named Alexander, noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.","Es hängt von der Beinlänge ab
+und davon, wie weit ein Schritt reicht.",REV-CUT: renumbered from .3 (text unchanged),PASS
+102-01.1,102-01,所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。,"So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.","Misst man also, wie hoch
+der Hintern eines Dinos ist",,PASS
+102-01.2,102-01,所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。,"So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.","und wie lang seine Schritte sind,
+kann man sein Tempo schätzen.",,PASS
+102-01.3,102-01,所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。,"So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.","Wie bei einem Pendel: Aus seiner Länge
+ergibt sich, wie schnell es schwingt.",,PASS
+102-02.1,102-02,不過呢，這只是很粗略的算法，誤差可能很大。,"Now, this is a pretty rough method, and it could be way off.","Aber das ist nur eine grobe Rechnung,
+sie kann weit danebenliegen.",,PASS
+103-01.1,103-01,用這種方法算，大型的肉食恐龍，大概跑得比人快一點。,"Run the numbers this way, and big meat-eating dinosaurs probably come out a little faster than people.","Nach dieser Methode sind große Raubdinos
+wohl etwas schneller als Menschen.",,PASS
+104-01.1,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.","Im Jahr 2020 kombinierte ein weiteres Team
+mehrere dieser Methoden",,PASS
+104-01.2,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.",und nahm neu ausgegrabene Fossilien dazu.,,PASS
+104-01.3,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.","So schätzte es auf einen Schlag
+das Tempo von über 70 Dinoarten.",,PASS
+104-01.4,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.","Dabei zeigte sich: Manche Dinos
+hatten lange Beine,",,PASS
+104-01.5,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.","um weite Strecken zu laufen,
+ohne müde zu werden.",,PASS
+105-01.1,105-01,另外，二〇一七年也有科學家用電腦，把暴龍的骨頭和肌肉，整個模擬出來。結果是：牠只能快走，真的跑起來，腿骨會撐不住。,"Also in 2017, other scientists used a computer to build a full simulation of a T. rex's bones and muscles. The result: it could only power walk. If it actually tried to run, its leg bones would give out.","Ebenfalls 2017 simulierten Forscher
+Knochen und Muskeln des T. rex am PC.",'整個' (komplett) weggelassen.,PASS
+105-01.2,105-01,另外，二〇一七年也有科學家用電腦，把暴龍的骨頭和肌肉，整個模擬出來。結果是：牠只能快走，真的跑起來，腿骨會撐不住。,"Also in 2017, other scientists used a computer to build a full simulation of a T. rex's bones and muscles. The result: it could only power walk. If it actually tried to run, its leg bones would give out.","Ergebnis: Mehr als Powerwalking
+ist nicht drin.",,PASS
+105-01.3,105-01,另外，二〇一七年也有科學家用電腦，把暴龍的骨頭和肌肉，整個模擬出來。結果是：牠只能快走，真的跑起來，腿骨會撐不住。,"Also in 2017, other scientists used a computer to build a full simulation of a T. rex's bones and muscles. The result: it could only power walk. If it actually tried to run, its leg bones would give out.","Würde er richtig rennen,
+gäben seine Beinknochen nach.",,PASS
+106-01.1,106-01,不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。,"Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.","Allerdings wird darüber
+bis heute gestritten.",,PASS
+106-01.2,106-01,不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。,"Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.","Manche haben berechnet, dass ein T. rex
+vielleicht über 30 km/h schafft.",,PASS
+106-01.3,106-01,不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。,"Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.",Etwa so schnell wie ein Fahrrad.,,PASS
+107-01.1,107-01,但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。,"But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind.","Aber egal, welche Antwort stimmt,
+eins ist sicher:",,PASS
+107-01.2,107-01,但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。,"But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind.","Ein T. rex beschleunigt langsam
+und kommt noch langsamer um die Kurve.",REV2: reviewer fix adopted,REVISE
+107-01.3,107-01,但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。,"But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind.","Wer flott zu Fuß ist, hat echte Chancen,
+ihn mit einem Haken abzuschütteln.",邊跑 ('im Laufen') steckt im Bild des Hakenschlagens.,PASS
+108-01.1,108-01,所以啊，剛剛那隻……不是不想追你，是追不動。,So that T. rex back there... it's not that it didn't want to chase you. It just couldn't.,"Also, der T. rex von eben:",,PASS
+108-01.2,108-01,所以啊，剛剛那隻……不是不想追你，是追不動。,So that T. rex back there... it's not that it didn't want to chase you. It just couldn't.,"Nicht, dass er dich nicht jagen wollte.
+Er konnte einfach nicht.",,PASS
+109-01.1,109-01,逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。,"Fresh off your narrow escape, you head downstream along the river, whistling. You've got the photo. Now all you need is a tooth. With this many T. rexes around, one of them's bound to lose a tooth sooner or later.","Knapp entkommen, läufst du flussabwärts
+und pfeifst sogar vor dich hin.",沿著河 in 'flussabwärts' enthalten.,PASS
+109-01.2,109-01,逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。,"Fresh off your narrow escape, you head downstream along the river, whistling. You've got the photo. Now all you need is a tooth. With this many T. rexes around, one of them's bound to lose a tooth sooner or later.","Das Foto hast du.
+Jetzt fehlt nur noch ein Zahn.",,PASS
+109-01.3,109-01,逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。,"Fresh off your narrow escape, you head downstream along the river, whistling. You've got the photo. Now all you need is a tooth. With this many T. rexes around, one of them's bound to lose a tooth sooner or later.","Bei so vielen T. rex verliert doch
+sicher mal einer einen Zahn.",,PASS
+110-01.1,110-01,而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。,"And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.",Und du hast einen T. rex abgehängt!,,PASS
+110-01.2,110-01,而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。,"And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.",Als erster Student der Geschichte!,Wiederholung 跑贏暴龍 zusammengezogen: 'abgehängt' aus dem vorigen Cue trägt sie.,PASS
+110-01.3,110-01,而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。,"And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.","Und als Erster, der eigentlich schon
+vor zwei Jahren hätte fertig sein sollen.",,PASS
+111-01.1,111-01,你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) So you head into the woods. Well, at least the woods look a little less like a restaurant.","Du hockst dich ans Ufer
+und kannst endlich trinken.",,PASS
+111-01.2,111-01,你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) So you head into the woods. Well, at least the woods look a little less like a restaurant.","Danach schaust du auf und merkst:
+Hier gibt es keinerlei Deckung.",,PASS
+111-01.3,111-01,你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) So you head into the woods. Well, at least the woods look a little less like a restaurant.","Du bist wie das letzte Schnitzel
+am Buffet.",,PASS
+111-01.4,111-01,你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) So you head into the woods. Well, at least the woods look a little less like a restaurant.",Also gehst du in den Wald.,,PASS
+111-01.5,111-01,你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) So you head into the woods. Well, at least the woods look a little less like a restaurant.","Na ja, da sieht's wenigstens
+nicht so nach Restaurant aus.",,PASS
+112-01.1,112-01,你開心地自拍了一張。（停）,"Feeling pretty great, you snap a selfie. (pause)",Gut gelaunt machst du ein Selfie.,,PASS
+113-01.1,113-01,這張照片，應該可以放進履歷了吧。,"This one could totally go on your resume, right?","Das Foto gehört in den Lebenslauf, oder?",,PASS
+114-01.1,114-01,結果突然間，你的笑容僵住了。,"Then, all of a sudden, your smile freezes.",Doch plötzlich gefriert dir das Lächeln.,,PASS
+115-01.1,115-01,你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.","Dir fällt ein, was der Doc noch sagte,
+als du gerade gegähnt hast:",,PASS
+115-01.2,115-01,你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.","Am schnellsten ist nicht das größte Tier,",,PASS
+115-01.3,115-01,你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.","sondern eins mit
+genau der richtigen Größe.",,PASS
+116-01.1,116-01,就在這時，你背後的蕨類，動了一下。（停）,"Just then, the ferns behind you rustle. (pause)","In dem Moment bewegt sich
+der Farn hinter dir.",,PASS
+116-02.1,116-02,可是，今天根本沒有風啊。,But there's no wind at all today.,Dabei geht heute gar kein Wind.,,PASS
+117-01.1,117-01,第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。,"First up: a raptor. It's taller than you, it's covered in feathers, and it's got a claw on its foot shaped like a curved blade.",Nummer eins: ein Raptor.,,PASS
+117-01.2,117-01,第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。,"First up: a raptor. It's taller than you, it's covered in feathers, and it's got a claw on its foot shaped like a curved blade.","Er ist größer als du
+und am ganzen Körper gefiedert.",,PASS
+117-01.3,117-01,第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。,"First up: a raptor. It's taller than you, it's covered in feathers, and it's got a claw on its foot shaped like a curved blade.","An seinem Fuß sitzt eine Kralle
+wie ein Krummsäbel.",,PASS
+118-01.1,118-01,牠時速大概二十四到三十二公里，跟你跑得差不多快。,It can run about 15 to 20 miles an hour. That's about as fast as you.,"Er schafft etwa 24 bis 32 km/h.
+Also ungefähr so schnell wie du.",NATIVE-PASS 2026-12-15,PASS
+119-01.1,119-01,這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。,"That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.","Da fällt dir ein:
+Du hast ja noch den Elektroschocker!",,PASS
+119-01.2,119-01,這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。,"That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.",Du zückst ihn und drückst den Schalter.,,PASS
+120-01.1,120-01,（停）喀。電量，零。,(pause) Click. Battery: zero.,Klick. Akku: null.,,PASS
+121-01.1,121-01,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal.","Denn mit dem Ladekabel hast du
+gestern Abend dein Handy geladen.",,PASS
+121-01.2,121-01,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal.",Akku: 100 %.,,PASS
+121-01.3,121-01,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal.",Leider hat das Handy keinen Empfang.,,PASS
+122-01.1,122-01,你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）,"So you just throw the stun gun at it, and nail it right in the head. (pause)","Kurzerhand wirfst du den Elektroschocker
+und triffst den Raptor genau am Kopf.",REV2: reviewer fix adopted,REVISE
+123-01.1,123-01,牠歪著頭看你，好像在問：就這樣喔？,"It tilts its head and looks at you, like it's asking, ""That's it?""","Er legt den Kopf schief,
+als wollte er fragen: ""Das war's schon?""",看你 ('schaut dich an') im Kopfschiefstellen enthalten. | REV2: reviewer fix adopted,REVISE
+124-01.1,124-01,你轉身就跑，跳過一根倒在地上的樹幹。你跳過去了，牠沒有。,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't.","Du machst kehrt, rennst los und springst
+über einen umgestürzten Stamm.",,PASS
+124-01.2,124-01,你轉身就跑，跳過一根倒在地上的樹幹。你跳過去了，牠沒有。,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't.",Du kommst rüber. Er nicht.,,PASS
+125-01.1,125-01,第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet.",Nummer zwei: ein Pachycephalosaurus.,,PASS
+125-01.2,125-01,第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet.","Auf seinem Kopf sitzt
+eine runde, dicke Knochenkuppel,",,PASS
+125-01.3,125-01,第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet.","als hätte er sich zum Rausgehen
+einen Helm aufgesetzt.",,PASS
+126-01.1,126-01,牠低著頭，直直朝你衝過來，你往旁邊一閃。（停）,It lowers its head and charges straight at you. You dodge to the side. (pause),"Er senkt den Kopf und stürmt auf dich zu.
+Du springst zur Seite.",直直 ('direkt') weggelassen.,PASS
+127-01.1,127-01,結果牠撞上的，是你後面那根大樹幹。,And what it slams into instead is the big tree trunk behind you.,"Stattdessen kracht er
+gegen den dicken Stamm hinter dir.",,PASS
+128-01.1,128-01,第三隻，是似鴕龍，長得像一隻沒有翅膀的大鴕鳥，腿又細又長。,"Third up: a Struthiomimus. It looks like a big ostrich with no wings, and long, skinny legs.",Nummer drei: ein Struthiomimus.,,PASS
+128-01.2,128-01,第三隻，是似鴕龍，長得像一隻沒有翅膀的大鴕鳥，腿又細又長。,"Third up: a Struthiomimus. It looks like a big ostrich with no wings, and long, skinny legs.","Wie ein großer Strauß ohne Flügel,
+mit langen, dünnen Beinen.",,PASS
+129-01.1,129-01,牠衝到你身邊，一口叼走了你的帽子。（停）看起來，牠好像只想要那頂帽子。,"It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted.","Er prescht neben dich
+und schnappt sich deinen Hut.",一口 ('mit einem Biss') im 'schnappt sich' enthalten.,PASS
+129-01.2,129-01,牠衝到你身邊，一口叼走了你的帽子。（停）看起來，牠好像只想要那頂帽子。,"It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted.",Anscheinend wollte er nur den Hut.,,PASS
+130-01.1,130-01,沒多久，牠們又追上來，把你團團圍在中間。,"Before long, they catch up again and surround you.","Bald haben sie dich wieder eingeholt
+und umzingeln dich.",,PASS
+131-01.1,131-01,然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）,"Then, suddenly, they all take off, running in three different directions. (pause)","Dann rennen plötzlich alle davon,
+in drei verschiedene Richtungen.",,PASS
+132-01.1,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.,Und das liegt nicht an dir.,,PASS
+132-01.2,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.,"Die Insekten verstummen.
+Die Vögel auch.",,PASS
+132-01.3,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.,"Und die drei von eben
+haben sich nicht mal umgedreht.",,PASS
+132-01.4,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.,"Plötzlich verstehst du:
+Sie haben dich gar nicht gejagt.",,PASS
+132-01.5,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.,Sie sind um ihr Leben gerannt.,,PASS
+133-01.1,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.",Im Schatten leuchten zwei gelbe Augen.,,PASS
+133-01.2,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.","Es ist ein junger T. rex,
+14 Jahre alt.",,PASS
+133-01.3,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.","Er ist noch schlank, nur etwa 900 kg,
+schafft aber bis zu 53 km/h.",,PASS
+133-01.4,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.",Erwachsene T. rex fressen Triceratops.,,PASS
+133-01.5,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.",Aber ein junger T. rex?,,PASS
+133-01.6,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.","Der frisst am liebsten alles,
+was ungefähr so groß ist wie du.",,PASS
+134-01.1,134-01,你跟牠，對上了眼。這一次，不用博士教你，你直接拔腿就跑。,"You and it lock eyes. This time, you don't need the Doc to tell you. You just run.",Eure Blicke treffen sich.,,PASS
+134-01.2,134-01,你跟牠，對上了眼。這一次，不用博士教你，你直接拔腿就跑。,"You and it lock eyes. This time, you don't need the Doc to tell you. You just run.","Diesmal brauchst du keine Lektion vom Doc.
+Du rennst einfach los.",,PASS
+135-01.1,135-01,定格。,Freeze frame.,Standbild.,,PASS
+136-01.1,136-01,這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。,This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.,"Jetzt solltest du
+das Überlebenshandbuch aufschlagen.",,PASS
+136-01.2,136-01,這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。,This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.,"Leider liegt es
+schon wieder im Labor.",,PASS
+136-02.1,136-02,那沒辦法，只好我們自己來。,Oh well. Guess we'll have to do this ourselves.,"Na gut, dann machen wir das eben selbst.",那沒辦法 in 'Na gut' zusammengefasst.,PASS
+137-01.1,137-01,有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.","Ein Wissenschaftler namens Wilson
+erforscht, wie Tiere laufen.",,PASS
+137-01.2,137-01,有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.","Er hat Geparden, Löwen und ihre Beute
+mit Sensoren ausgestattet,",,PASS
+137-01.3,137-01,有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.","um zu messen, wie schnell sie rennen
+und wie sie Kurven nehmen.",到底 ('wirklich') weggelassen.,PASS
+138-01.1,138-01,結果發現，獵豹跑起來，比黑斑羚快很多；獅子，也比斑馬快一些。,"What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras.","Das Ergebnis:
+Geparden sind viel schneller als Impalas.",REV2: reviewer fix adopted,REVISE
+138-01.2,138-01,結果發現，獵豹跑起來，比黑斑羚快很多；獅子，也比斑馬快一些。,"What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras.","Und Löwen sind etwas schneller
+als Zebras.",,PASS
+138-02.1,138-02,可是呢，黑斑羚和斑馬，每三次被追，有兩次都逃掉了。,But impalas and zebras got away two out of every three times they were chased.,"Aber Impalas und Zebras entkommen
+in zwei von drei Fällen.","被追 ('wenn sie gejagt werden') aus dem Kontext klar, weggelassen.",PASS
+139-01.1,139-01,牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.","Was sie rettet, ist gar nicht das Tempo.",,PASS
+139-01.2,139-01,牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.",Dabei können Impalas superschnell rennen.,REV2: reviewer fix adopted,REVISE
+139-01.3,139-01,牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.","Aber ausgerechnet auf der Flucht
+geben sie nicht Vollgas.",,PASS
+140-01.1,140-01,牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。,"They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away.","Sie warten bis zum letzten Moment
+und schlagen plötzlich einen Haken.",,PASS
+140-01.2,140-01,牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。,"They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away.","Der Verfolger ist zu schnell,
+um rechtzeitig mitzuziehen,",,PASS
+140-01.3,140-01,牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。,"They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away.","und kann nur tatenlos zusehen,
+wie die Beute entwischt.",,PASS
+141-01.1,141-01,這些雖然是在草原上，研究獅子和獵豹得到的，不過放到恐龍身上，道理也是一樣。,"Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too.","Das stammt zwar aus Studien
+an Löwen und Geparden in der Savanne,",,PASS
+141-01.2,141-01,這些雖然是在草原上，研究獅子和獵豹得到的，不過放到恐龍身上，道理也是一樣。,"Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too.","aber bei Dinosauriern
+gilt dasselbe Prinzip.",,PASS
+141-02.1,141-02,所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。,"So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.","Ist dein Gegner schneller als du,
+vergiss das Duell auf der Geraden.",,PASS
+141-02.2,141-02,所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。,"So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.","Benutz deinen Kopf, täusch ihn an,",,PASS
+141-02.3,141-02,所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。,"So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.","damit er nicht ahnt,
+wohin du als Nächstes läufst.",,PASS
+142-01.1,142-01,第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。,"Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Put some distance between you first.","Trick eins: Solange er noch weit weg ist,
+läufst du ständig im Zickzack.",REV2: reviewer fix adopted,REVISE
+142-01.2,142-01,第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。,"Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Put some distance between you first.","Aber bleib nie stehen
+und werd bloß nicht langsamer.",REV2: reviewer fix adopted,REVISE
+142-01.3,142-01,第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。,"Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Put some distance between you first.",Erst mal Abstand gewinnen.,,PASS
+143-01.1,143-01,第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again.","Trick zwei: Hat er dich fast,",R3 2026-12-21: cps > 20; shortened,PASS
+143-01.2,143-01,第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again.","nur zwei, drei Schritte hinter dir,
+machst du eine Vollbremsung,",R3 2026-12-21: cps > 20; dropped 'noch',PASS
+143-01.3,143-01,第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again.","schlägst einen Haken
+und sprintest wieder los.",R3 2026-12-21: cps > 20; rebalanced (text unchanged),PASS
+143-02.1,143-02,牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。,"It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.","Er ist zu schnell, um zu bremsen,
+und muss einen großen Bogen laufen.",,PASS
+143-02.2,143-02,牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。,"It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.","Und schon hast du
+ein, zwei Schritte Vorsprung.",,PASS
+144-01.1,144-01,好，解除定格。,Okay. Unfreeze.,Standbild aus.,"好 ('Ok') weggelassen: Restwarnung 17,5 cps beruht nur auf der geschätzten Dauer 0,8 s; bei der Netflix-Mindestdauer 0,833 s sind es 16,8 cps.",PASS
+145-01.1,145-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall.","Du rennst, und unter deinen Füßen
+ist nichts als Schlamm.",REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .2); wortgleich mit 001-01.1,PASS
+145-01.2,145-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall.","Und die Bäume links und rechts
+sind drei Stockwerke hoch.",REV-ZH 2026-12-18: wie 001-01.2: 'drei Stockwerke hoch',PASS
+146-01.1,146-01,而你這輩子，從來沒跑得這麼快過。,And you've never run this fast in your life.,"Und noch nie in deinem Leben
+bist du so schnell gerannt.",,PASS
+147-01.1,147-01,可是後面那個東西，跑得比你還快。,But the thing behind you is even faster.,"Aber das Ding hinter dir
+ist noch schneller.",,PASS
+148-01.1,148-01,牠光是一張嘴，就比你整個人還大。,Its mouth alone is bigger than your whole body.,"Allein sein Maul
+ist größer als dein ganzer Körper.",,PASS
+149-01.1,149-01,而且啊，牠還越追越近。現在，你終於知道自己為什麼會在這裡了吧。,"Oh, and it's gaining on you. Now you finally know how you ended up here, right?",Und obendrein kommt es immer näher.,,PASS
+149-01.2,149-01,而且啊，牠還越追越近。現在，你終於知道自己為什麼會在這裡了吧。,"Oh, and it's gaining on you. Now you finally know how you ended up here, right?","Jetzt weißt du endlich,
+warum du hier gelandet bist, oder?",,PASS
+150-01.1,150-01,你一落地，就繼續跑。,"You land, and you keep right on running.","Kaum bist du unten, rennst du weiter.",REV2: reviewer fix adopted,REVISE
+150-02.1,150-02,你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。,"You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages.",Du hörst es hinter dir keuchen.,,PASS
+150-02.2,150-02,你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。,"You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages.","Und der Geruch?
+Als hätte es ewig nicht die Zähne geputzt.",REV2: reviewer fix adopted,REVISE
+151-01.1,151-01,博士講過的話，這一次，你好像有聽進去一點點：跑得越快，就越難轉彎。,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn.","Diesmal ist von dem, was der Doc sagte,
+wohl ein bisschen hängen geblieben:",一點點 ('ein kleines bisschen') → 'ein bisschen'.,PASS
+151-01.2,151-01,博士講過的話，這一次，你好像有聽進去一點點：跑得越快，就越難轉彎。,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn.","Je schneller man rennt,
+desto schwerer kommt man um die Kurve.",,PASS
+152-01.1,152-01,於是你突然急轉彎，牠就衝過頭了。,"So all of a sudden you cut hard to the side, and it overshoots.","Also schlägst du plötzlich einen Haken,
+und der T. rex rauscht vorbei.",,PASS
+153-01.1,153-01,你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。,"You cut again, and it overshoots again. At about 33 miles an hour? No way it can make that turn.","Noch ein Haken,
+und er rauscht schon wieder vorbei.",REV2: reviewer fix adopted,REVISE
+153-01.2,153-01,你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。,"You cut again, and it overshoots again. At about 33 miles an hour? No way it can make that turn.","Bei 53 km/h kommt er einfach
+nicht um die Kurve.",,PASS
+154-01.1,154-01,這下牠狠狠摔了一大跤。（停）,"And this time, it wipes out. Hard. (pause)","Und diesmal fliegt er
+richtig auf die Schnauze.",,PASS
+155-01.1,155-01,可是牠又爬了起來。,But it gets right back up.,Aber er rappelt sich wieder auf.,,PASS
+156-01.1,156-01,其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。,"See, humans are born distance runners. You just have to hold out a little longer. (pause) Problem is, you haven't even finished your PE credits.","Eigentlich sind Menschen
+geborene Langstreckenläufer.",,PASS
+156-01.2,156-01,其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。,"See, humans are born distance runners. You just have to hold out a little longer. (pause) Problem is, you haven't even finished your PE credits.",Du musst nur etwas länger durchhalten.,,PASS
+156-01.3,156-01,其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。,"See, humans are born distance runners. You just have to hold out a little longer. (pause) Problem is, you haven't even finished your PE credits.","Das Problem: Dir fehlen sogar noch
+die Leistungspunkte in Sport.",,PASS
+157-01.1,157-01,可是你真的沒力了，只想找個地方躲起來。,But you're completely out of gas. All you want is somewhere to hide.,"Aber du kannst wirklich nicht mehr
+und willst dich nur noch verstecken.",找個地方 ('irgendwo') weggelassen.,PASS
+158-01.1,158-01,你整個人滾到一顆大石頭後面，縮成一團，能躲多小，就躲多小。,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself.","Du rollst hinter einen großen Stein
+und kauerst dich zusammen,",,PASS
+158-01.2,158-01,你整個人滾到一顆大石頭後面，縮成一團，能躲多小，就躲多小。,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself.","so klein, wie es nur geht.",,PASS
+159-01.1,159-01,牠來不及煞車，一頭直直撞上那顆石頭。,It can't stop in time and slams headfirst right into the rock.,"Der T. rex kann nicht mehr bremsen
+und kracht mit dem Kopf gegen den Stein.",來不及 ('rechtzeitig') steckt in 'nicht mehr'; 直直 weggelassen. | REV2: reviewer fix adopted,REVISE
+160-01.1,160-01,結果那顆石頭，眨了一下眼睛——甲龍被吵醒了。,Then the rock blinks. The Ankylosaurus is awake.,Dann blinzelt der Stein.,被吵醒 ('vom Lärm geweckt') zu 'ist wach' verkürzt; der Aufprall in 159 macht die Ursache klar. | REV2: reviewer fix adopted,REVISE
+160-01.2,160-01,結果那顆石頭，眨了一下眼睛——甲龍被吵醒了。,Then the rock blinks. The Ankylosaurus is awake.,Der Ankylosaurus ist aufgewacht.,REV2: split from 160-01.1 so the reveal has its own cue,NOT_REVIEWED
+161-01.1,161-01,牠一尾錘揮過去，把青少年暴龍整隻打飛。,It swings its tail club and sends the teenage T. rex flying.,"Ein Keulenhieb, und der junge T. rex
+fliegt in hohem Bogen davon.","整隻 ('komplett, in hohem Bogen') weggelassen. | REV2: reviewer fix adopted",REVISE
+162-01.1,162-01,你早就不記得那顆石頭了，（停）但是石頭，還記得你喔。,"You'd forgotten all about that rock, (pause) but the rock sure remembers you.","Du hattest den Stein längst vergessen,",,PASS
+162-01.2,162-01,你早就不記得那顆石頭了，（停）但是石頭，還記得你喔。,"You'd forgotten all about that rock, (pause) but the rock sure remembers you.","aber der Stein
+erinnert sich sehr wohl an dich.",,PASS
+163-01.1,163-01,這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。,"Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.","Da springt etwas vor deine Füße:
+ein Zahn, etwa so groß wie eine Banane.",REV-ZH 2026-12-18: 'größer als' → 'etwa so groß wie eine Banane',PASS
+163-01.2,163-01,這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。,"Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.","Keine Sorge, es ist nicht deiner.",REV-ZH 2026-12-18: unverändert (Änderung nur in Cue .1),PASS
+164-01.1,164-01,牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。,"Tooth: check. Photo: check. Mission: finally complete! And then, in all the excitement, your camera goes crashing to the ground.","Zahn? Hast du. Foto? Hast du auch.
+Auftrag endlich erledigt!","REV1: reviewer suggested 'erfüllt' for the 091 echo, but 091-01.2 says 'zur Hälfte erledigt', so 'erledigt' is kept — the echo is already exact.",REVISE
+164-01.2,164-01,牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。,"Tooth: check. Photo: check. Mission: finally complete! And then, in all the excitement, your camera goes crashing to the ground.","Doch vor lauter Freude
+knallt dir die Kamera auf den Boden.",,PASS
+165-01.1,165-01,你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。,"Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. ""Thanks, rock.""","Dann fällt dir ein, dass im Rucksack
+noch etwas steckt.",,PASS
+165-01.2,165-01,你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。,"Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. ""Thanks, rock.""","Die ganze Tour über
+hast du es dir aufgespart.",,PASS
+165-01.3,165-01,你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。,"Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. ""Thanks, rock.""","Du hältst dem Ankylosaurus die Chips hin:
+""Danke dir, Stein.""",,PASS
+166-01.1,166-01,牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。,It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.,Er nimmt einen Bissen.,REV-ZH 2026-12-18: unverändert (Zahl nur in Cue .2),PASS
+166-01.2,166-01,牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。,It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.,"Das ist die erste Tüte Chips
+auf der Erde seit 66 Millionen Jahren.","REV-ZH 2026-12-18: Zahl 66,5→66 Mio.  |  可是…呢 (feierlicher Unterton, 'immerhin') weggelassen; der Satz bleibt trocken-feierlich.",PASS
+167-01.1,167-01,好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.","So, Zeit für den Heimweg.",,PASS
+167-01.2,167-01,好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.","Du kramst den Knopf aus dem Rucksack
+und drückst drauf.",,PASS
+167-01.3,167-01,好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.","Nichts. Du drückst noch mal.
+Immer noch nichts.",,PASS
+168-01.1,168-01,這時候，你想起博士修東西的那一招，往膠帶上用力拍了一下。,"That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.","Da fällt dir der Trick ein,
+mit dem der Doc Sachen repariert:",,PASS
+168-01.2,168-01,這時候，你想起博士修東西的那一招，往膠帶上用力拍了一下。,"That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.",Du haust einmal kräftig aufs Klebeband.,,PASS
+169-01.1,169-01,按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。,"The button lights up, and the tunnel opens. Sure enough, everything the Doc builds needs a smack before it works.","Der Knopf leuchtet auf,
+und der Tunnel öffnet sich.",,PASS
+169-01.2,169-01,按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。,"The button lights up, and the tunnel opens. Sure enough, everything the Doc builds needs a smack before it works.","Na klar: Alles, was der Doc baut,
+läuft erst, wenn man draufhaut.",,PASS
+170-01.1,170-01,然後，隧道關了起來。（停）,Then the tunnel closes. (pause),Dann schließt sich der Tunnel.,,PASS
+171-01.1,171-01,可是你的背包，還留在地上，裡面有你的錢包，還有學生證。,"But your backpack is still sitting on the ground, with your wallet and your student ID inside.",Aber dein Rucksack liegt noch am Boden.,,PASS
+171-01.2,171-01,可是你的背包，還留在地上，裡面有你的錢包，還有學生證。,"But your backpack is still sitting on the ground, with your wallet and your student ID inside.","Darin: dein Portemonnaie
+und dein Studentenausweis.",,PASS
+172-01.1,172-01,你終於回來了，全身是泥巴，躺在實驗室的地上。,"You're finally back, covered in mud, lying on the lab floor.","Endlich zurück! Voller Schlamm
+liegst du auf dem Laborboden.",REV2: reviewer fix adopted,REVISE
+172-02.1,172-02,你把牙齒跟照片交給博士，博士開心得不得了。,"You hand the tooth and the photo to the Doc, and he's absolutely thrilled.","Du gibst dem Doc den Zahn und das Foto,
+und er freut sich wie ein Schneekönig.",,PASS
+173-01.1,173-01,接著，博士把相機翻過來看。,Then the Doc turns the camera over and takes a look.,"Dann dreht der Doc die Kamera um
+und schaut sie sich an.",,PASS
+174-01.1,174-01,照片還在，（停）不過相機嘛，已經不太算是相機了。,"The photo's still there, (pause) but the camera isn't really much of a camera anymore.","Das Foto ist noch da,",,PASS
+174-01.2,174-01,照片還在，（停）不過相機嘛，已經不太算是相機了。,"The photo's still there, (pause) but the camera isn't really much of a camera anymore.","aber die Kamera ist eigentlich
+keine Kamera mehr.",,PASS
+175-01.1,175-01,然後，他從信封裡把鈔票抽走，換成一張收據。,Then he slides the cash out of the envelope and swaps in a receipt.,"Dann zieht er die Scheine aus dem Umschlag
+und steckt eine Quittung hinein.",,PASS
+176-01.1,176-01,收據上畫著：一台壞掉的相機，還有一把電擊槍。（停）,"The receipt has drawings on it: a broken camera, and a stun gun. (pause)","Darauf gemalt: eine kaputte Kamera
+und ein Elektroschocker.",,PASS
+177-01.1,177-01,這樣算下來，你反而還倒欠博士錢。,"Add it all up, and you're the one who owes the Doc money.","Unterm Strich schuldest du
+dem Doc sogar noch Geld.",,PASS
+178-01.1,178-01,接著，他又拿出下一張任務單。,Then he pulls out your next assignment.,Dann zückt er den nächsten Auftragszettel.,又 ('schon') weggelassen.,PASS
+179-01.1,179-01,上面畫著一顆拖著長尾巴的亮星星。,On it is a drawing of a bright star with a long tail.,"Darauf ist ein heller Stern
+mit einem langen Schweif gemalt.",,PASS
+180-01.1,180-01,博士說，下次一定會付錢。（停）他上次，也是這麼說的。,"The Doc says he'll definitely pay next time. (pause) That's what he said last time, too.","Der Doc sagt, nächstes Mal
+zahlt er ganz bestimmt.",,PASS
+180-01.2,180-01,博士說，下次一定會付錢。（停）他上次，也是這麼說的。,"The Doc says he'll definitely pay next time. (pause) That's what he said last time, too.",Das hat er letztes Mal auch gesagt.,,PASS
+181-01.1,181-01,而你的桌上，又多了一張帳單。,"And on your desk, there's yet another bill.","Und auf deinem Schreibtisch
+liegt eine Rechnung mehr.",又 ('schon wieder') steckt in 'eine Rechnung mehr'.,PASS
+182-01.1,182-01,不過還好，手機的電是充飽的。,"But hey, at least your phone's fully charged.","Aber immerhin:
+Dein Handy ist voll aufgeladen.",,PASS
+183-01.1,183-01,下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。,"Next time: 66 million years ago, an asteroid is heading straight for Earth.","Nächste Folge: Vor 66 Millionen Jahren
+fliegt ein Asteroid auf die Erde zu.",正朝著 ('direkt') weggelassen.,PASS
+184-01.1,184-01,萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？,"So what happens if, this time, you run into the one that wiped out the dinosaurs?","Was, wenn du diesmal genau dem begegnest,
+der die Dinosaurier ausgelöscht hat?",,PASS

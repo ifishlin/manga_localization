@@ -1,0 +1,931 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419-p4",
+  "terms": [
+    {
+      "zh": "你",
+      "en": "you",
+      "target": "tú"
+    },
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "el Doc"
+    },
+    {
+      "zh": "學生證",
+      "en": "student ID",
+      "target": "credencial de estudiante"
+    },
+    {
+      "zh": "小行星",
+      "en": "asteroid",
+      "target": "asteroide"
+    },
+    {
+      "zh": "地獄溪",
+      "en": "Hell Creek",
+      "target": "Hell Creek"
+    },
+    {
+      "zh": "三角龍",
+      "en": "Triceratops",
+      "target": "triceratops"
+    },
+    {
+      "zh": "矮暴龍",
+      "en": "Nanotyrannus",
+      "target": "nanotirano"
+    },
+    {
+      "zh": "決鬥恐龍",
+      "en": "the Dueling Dinosaurs",
+      "target": "\"Dinosaurios en duelo\""
+    },
+    {
+      "zh": "鼩鼱",
+      "en": "shrew",
+      "target": "musaraña"
+    },
+    {
+      "zh": "銥",
+      "en": "iridium",
+      "target": "iridio"
+    },
+    {
+      "zh": "環狀的山",
+      "en": "ring of mountains",
+      "target": "anillo de montañas"
+    },
+    {
+      "zh": "坑",
+      "en": "crater",
+      "target": "cráter"
+    },
+    {
+      "zh": "天然的水井",
+      "en": "natural wells",
+      "target": "cenotes, pozos naturales"
+    },
+    {
+      "zh": "碳質小行星",
+      "en": "carbonaceous asteroid",
+      "target": "asteroide carbonáceo"
+    },
+    {
+      "zh": "墨西哥灣",
+      "en": "Gulf of Mexico",
+      "target": "golfo de México"
+    },
+    {
+      "zh": "手機",
+      "en": "phone",
+      "target": "celular"
+    },
+    {
+      "zh": "時光機",
+      "en": "time machine",
+      "target": "la máquina del tiempo"
+    },
+    {
+      "zh": "《地心冒險》",
+      "en": "Journey to the Center of the Earth",
+      "target": "\"Viaje al centro de la Tierra\""
+    },
+    {
+      "zh": "冰河時期",
+      "en": "the Ice Age",
+      "target": "la Edad de Hielo"
+    },
+    {
+      "zh": "書上說",
+      "en": "the book says",
+      "target": "el libro dice"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "123-01",
+      "full_translation": "Después de que te vas, la Tierra queda así.",
+      "notes": ""
+    },
+    {
+      "line_id": "123-02",
+      "full_translation": "Primero, el calor.",
+      "notes": "Paralelo con 129-01 \"Luego, el frío.\""
+    },
+    {
+      "line_id": "124-01",
+      "full_translation": "En menos de una hora, varias olas más altas que un rascacielos golpean la costa del golfo de México y entran en lo que hoy es México y el sur de Estados Unidos.",
+      "notes": "大浪 → olas (no 'tsunami', igual que el original). 高樓 → 'un rascacielos'."
+    },
+    {
+      "line_id": "125-01",
+      "full_translation": "Muy tierra adentro, el terremoto empuja el agua de los ríos corriente arriba, como un muro de agua más alto que un edificio de dos pisos que avanza al revés.",
+      "notes": "兩層樓 → 'un edificio de dos pisos'."
+    },
+    {
+      "line_id": "126-01",
+      "full_translation": "Para colmo, justo debajo del lugar del impacto hay enterrado mucho azufre, y también mucho petróleo.",
+      "notes": "更倒楣的是 → 'Para colmo'. 撞擊 → 'choque' (como part_02 063-02)."
+    },
+    {
+      "line_id": "127-01",
+      "full_translation": "El azufre sale disparado al cielo y se convierte en ácido sulfúrico, y durante varios años sigue cayendo como lluvia ácida.",
+      "notes": "酸酸的雨 (lluvia 'agria', infantil) → 'lluvia ácida', lo natural en español."
+    },
+    {
+      "line_id": "128-01",
+      "full_translation": "El petróleo arde y suelta un humo negro y espeso que sube más alto que las nubes, donde ni la lluvia puede lavarlo. Es como cubrir toda la Tierra con una capa de pintura negra.",
+      "notes": "漆上一層黑漆 → 'una capa de pintura negra' (evito repetir pintar/pintura en el mismo cue)."
+    },
+    {
+      "line_id": "128-02",
+      "full_translation": "Súmale el humo de los bosques en llamas, y la mayor parte de la luz del sol queda bloqueada, y así durante varios años.",
+      "notes": ""
+    },
+    {
+      "line_id": "129-01",
+      "full_translation": "Luego, el frío.",
+      "notes": "Paralelo con 123-02 \"Primero, el calor.\""
+    },
+    {
+      "line_id": "129-02",
+      "full_translation": "La Tierra se vuelve oscura y fría. La temperatura promedio baja casi 30 °C.",
+      "notes": "Métrico: 快三十度 → 'casi 30 °C' (el doblaje dice ~50 °F; no se copia). Espacio no separable antes de °C."
+    },
+    {
+      "line_id": "130-01",
+      "full_translation": "Hasta las islas tropicales reciben solo una décima parte de la luz solar normal.",
+      "notes": "一成 → 'una décima parte'."
+    },
+    {
+      "line_id": "130-02",
+      "full_translation": "Con el frío, el agua casi no se evapora. Llueve un 80 % menos, y la mayoría de los lugares se secan hasta convertirse en desiertos.",
+      "notes": "八成 → '80 %' (cifra >10, espacio no separable)."
+    },
+    {
+      "line_id": "130-03",
+      "full_translation": "Las plantas no pueden crecer: los dinosaurios herbívoros mueren de hambre primero, y después los dinosaurios carnívoros también se quedan sin comida.",
+      "notes": "REV 2026-12-22: línea NUEVA tras 130-02. 吃植物的恐龍 / 吃肉的恐龍 → 'dinosaurios herbívoros' / 'dinosaurios carnívoros' (términos corrientes en contenido infantil y familiar de Latinoamérica). Cadena causa-efecto intacta: sin plantas → herbívoros mueren de hambre primero → carnívoros se quedan sin comida."
+    },
+    {
+      "line_id": "131-01",
+      "full_translation": "Por eso, en este momento, el mejor lugar para ir es una isla tropical con montañas cerca del ecuador: allí todavía llueve un poco y aún hay agua limpia.",
+      "notes": ""
+    },
+    {
+      "line_id": "132-01",
+      "full_translation": "Y mejor aún si te quedas cerca de un río. En los ríos hay tortugas, cocodrilos, peces, y también almejas y caracoles, así que puedes aguantar más tiempo.",
+      "notes": "No contradice 074/099 'no te quedes cerca del agua' (eso era por las olas del impacto); traducido tal cual."
+    },
+    {
+      "line_id": "133-01",
+      "full_translation": "Al final, desaparecen cerca de tres cuartas partes de los seres vivos de la Tierra.",
+      "notes": ""
+    },
+    {
+      "line_id": "133-02",
+      "full_translation": "En tierra firme, mueren todos los mamíferos más grandes que un mapache.",
+      "notes": "浣熊 → 'mapache'."
+    },
+    {
+      "line_id": "133-03",
+      "full_translation": "Todos los dinosaurios se extinguen. Solo quedan las aves que anidan en el suelo. Las aves son descendientes de los dinosaurios.",
+      "notes": "在地上築巢的鳥 → 'aves que anidan en tierra' en el subtítulo (por longitud); retoma 094-02 (aves que viven en el suelo)."
+    },
+    {
+      "line_id": "134-01",
+      "full_translation": "Este es el momento más importante en la historia de la vida en la Tierra: termina la era de los dinosaurios y empieza la era de los mamíferos.",
+      "notes": "Tono sencillo, sin grandilocuencia."
+    },
+    {
+      "line_id": "135-01",
+      "full_translation": "Y la capa de tierra que dejó este día todavía se puede ver hoy en Hell Creek, en lo más alto de las rocas.",
+      "notes": "石頭 aquí = roca común (no Rocky)."
+    },
+    {
+      "line_id": "136-01",
+      "full_translation": "Por cierto, ¿te acuerdas del nanotirano y del triceratops?",
+      "notes": "矮暴龍 → 'nanotirano', igual que part_01 (035-02)."
+    },
+    {
+      "line_id": "137-01",
+      "full_translation": "Mucho, mucho tiempo después, en Hell Creek desentierran un fósil: un nanotirano y un triceratops, enredados el uno con el otro, enterrados en el mismo bloque de roca.",
+      "notes": "人們 → impersonal 'desentierran'."
+    },
+    {
+      "line_id": "137-02",
+      "full_translation": "El triceratops todavía tiene clavado un diente de nanotirano, por eso los científicos les dicen \"Dinosaurios en duelo\".",
+      "notes": "決鬥恐龍 (Dueling Dinosaurs) → \"Dinosaurios en duelo\", nombre con que se conoce el fósil en medios en español. Punto después de la comilla de cierre."
+    },
+    {
+      "line_id": "138-01",
+      "full_translation": "Ah, y el libro también dice: si en esa época te da hambre, ni se te ocurra comerte uno de esos animalitos parecidos a las musarañas.",
+      "notes": "書上 = 'el libro' (el libro original, no la guía de supervivencia). 鼩鼱 → 'musaraña'."
+    },
+    {
+      "line_id": "138-02",
+      "full_translation": "Si te comes al que no es, quizá tú no llegues a existir.",
+      "notes": "Remate seco; retoma 097-01 (ese animalito es tu ancestro). Neutro en género."
+    },
+    {
+      "line_id": "139-01",
+      "full_translation": "66 millones de años después, ¿cómo lo descubrieron los científicos?",
+      "notes": "六千六百萬年 → '66 millones' (cifra >10)."
+    },
+    {
+      "line_id": "139-02",
+      "full_translation": "En 1980, dos científicos, padre e hijo, encontraron en una capa delgada de tierra que hay en todo el mundo mucho iridio, un elemento muy raro en la Tierra. Dijeron: \"Esto lo trajo un asteroide\".",
+      "notes": "銥 → 'iridio'. Comillas rectas, punto después de la comilla de cierre."
+    },
+    {
+      "line_id": "140-01",
+      "full_translation": "Pero ¿dónde estaba el cráter?",
+      "notes": ""
+    },
+    {
+      "line_id": "141-01",
+      "full_translation": "En realidad, ya en 1978 lo había encontrado primero un grupo de personas que buscaba petróleo en México.",
+      "notes": ""
+    },
+    {
+      "line_id": "142-01",
+      "full_translation": "Mide 180 km de ancho. La mitad está bajo tierra firme y la otra mitad bajo el mar,",
+      "notes": "一百八十公里 → '180 km' (métrico; el doblaje dice 110 millas)."
+    },
+    {
+      "line_id": "142-02",
+      "full_translation": "y además está enterrado bajo un kilómetro de roca, así que, aunque te pararas justo encima, no te darías cuenta.",
+      "notes": "一公里 → 'un kilómetro' (1–10 en letra). 石頭 = roca común."
+    },
+    {
+      "line_id": "142-03",
+      "full_translation": "Lo único que lo delata es que en el borde del cráter hay un círculo de pozos naturales: cenotes.",
+      "notes": "一圈天然的水井 → 'un círculo de cenotes, pozos naturales': localización; en Yucatán estos pozos se llaman cenotes, palabra conocida en Latinoamérica. Se mantiene 'pozos naturales' como explicación."
+    },
+    {
+      "line_id": "143-01",
+      "full_translation": "No fue sino hasta 1991 que todos estuvieron seguros: era ese.",
+      "notes": ""
+    },
+    {
+      "line_id": "143-02",
+      "full_translation": "En 2016, unos científicos perforaron desde el mar hasta llegar a ese anillo de montañas, y sacaron la roca para estudiarla.",
+      "notes": "環狀的山 → 'anillo de montañas', igual que 059-03 (part_02); aquí 'ese anillo de montañas'."
+    },
+    {
+      "line_id": "144-01",
+      "full_translation": "Luego analizaron la roca que dejó el impacto y descubrieron que este asteroide era de un tipo oscuro, un \"asteroide carbonáceo\", que originalmente venía de más allá de Júpiter.",
+      "notes": "碳質小行星 → \"asteroide carbonáceo\" (término usado en español)."
+    },
+    {
+      "line_id": "145-01",
+      "full_translation": "Pero la historia todavía no termina.",
+      "notes": ""
+    },
+    {
+      "line_id": "145-02",
+      "full_translation": "Por la misma época, en la India también hubo una erupción volcánica gigantesca. Algunos científicos creen que también ayudó a acabar con los dinosaurios.",
+      "notes": ""
+    },
+    {
+      "line_id": "146-01",
+      "full_translation": "Ya de vuelta, le das la foto al Doc, y él está feliz de la vida.",
+      "notes": ""
+    },
+    {
+      "line_id": "147-01",
+      "full_translation": "Y claro, también sacas tu credencial de estudiante.",
+      "notes": "Retoma 008–010 (credencial en la mochila)."
+    },
+    {
+      "line_id": "148-01",
+      "full_translation": "En cuanto a la paga, el Doc dice que esta vez no fue un trabajo, sino el trato a cambio de prestarte la máquina del tiempo. Así que no hay dinero.",
+      "notes": "El Doc no paga (gag fijo de la serie). Tono seco en 'Así que no hay dinero.'"
+    },
+    {
+      "line_id": "149-01",
+      "full_translation": "Eso sí, te regala un libro: \"Viaje al centro de la Tierra\".",
+      "notes": "《地心冒險》 → \"Viaje al centro de la Tierra\" (Julio Verne, título habitual en español). Debe enlazar con 118-02 'centro de la Tierra' (part_03)."
+    },
+    {
+      "line_id": "150-01",
+      "full_translation": "En el próximo episodio: la Tierra se enfría, tanto que continentes enteros quedan cubiertos de hielo.",
+      "notes": "整片大陸 → 'continentes enteros' (plural, como el doblaje)."
+    },
+    {
+      "line_id": "150-02",
+      "full_translation": "¿Cómo vas a sobrevivir a un invierno en la Edad de Hielo?",
+      "notes": "冰河時期 → 'la Edad de Hielo' (EP3 debe usar el mismo término)."
+    },
+    {
+      "line_id": "151-01",
+      "full_translation": "Oye, un espectador nos preguntó: ¿para qué llevar cámara, si basta con el celular para tomar fotos? Mmm… mejor voy a preguntarle al guionista.",
+      "notes": "Escena poscréditos; rompe la cuarta pared. 手機 → 'celular' (término EP1). （停） antes del remate → cue aparte."
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "123-01.1",
+      "source_line_ids": [
+        "123-01"
+      ],
+      "text": "Al irte, esto es lo que\nle pasa a la Tierra.",
+      "condensation": "REV1: reviewer fix adopted REV2-TIMING: 'Cuando te vas'→'Al irte'"
+    },
+    {
+      "cue_id": "123-02.1",
+      "source_line_ids": [
+        "123-02"
+      ],
+      "text": "Primero, el calor.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "124-01.1",
+      "source_line_ids": [
+        "124-01"
+      ],
+      "text": "En menos de una hora, varias olas\nmás altas que un rascacielos",
+      "condensation": ""
+    },
+    {
+      "cue_id": "124-01.2",
+      "source_line_ids": [
+        "124-01"
+      ],
+      "text": "golpean la costa del golfo de México",
+      "condensation": ""
+    },
+    {
+      "cue_id": "124-01.3",
+      "source_line_ids": [
+        "124-01"
+      ],
+      "text": "y entran en lo que hoy es México\ny el sur de Estados Unidos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "125-01.1",
+      "source_line_ids": [
+        "125-01"
+      ],
+      "text": "Muy tierra adentro, el terremoto\nhace que los ríos corran hacia atrás:",
+      "condensation": "'empuja el agua corriente arriba ... avanza al revés' → 'hace que los ríos corran hacia atrás' (misma idea, sin repetir 'agua')"
+    },
+    {
+      "cue_id": "125-01.2",
+      "source_line_ids": [
+        "125-01"
+      ],
+      "text": "un muro de agua más alto\nque un edificio de dos pisos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "126-01.1",
+      "source_line_ids": [
+        "126-01"
+      ],
+      "text": "Para colmo, justo bajo la zona del impacto",
+      "condensation": "'埋著' (enterrado) implícito en 'bajo' REV1: reviewer fix adopted REV2-TIMING: split cue >7s"
+    },
+    {
+      "cue_id": "126-01.2",
+      "source_line_ids": [
+        "126-01"
+      ],
+      "text": "hay mucho azufre y mucho petróleo.",
+      "condensation": "REV2-TIMING: split cue >7s"
+    },
+    {
+      "cue_id": "127-01.1",
+      "source_line_ids": [
+        "127-01"
+      ],
+      "text": "El azufre sale disparado al cielo\ny se convierte en ácido sulfúrico.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "127-01.2",
+      "source_line_ids": [
+        "127-01"
+      ],
+      "text": "Durante varios años,\nsigue cayendo como lluvia ácida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-01.1",
+      "source_line_ids": [
+        "128-01"
+      ],
+      "text": "El petróleo arde y suelta un humo negro,\nespeso, que sube más alto que las nubes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-01.2",
+      "source_line_ids": [
+        "128-01"
+      ],
+      "text": "Allí ni la lluvia puede lavarlo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-01.3",
+      "source_line_ids": [
+        "128-01"
+      ],
+      "text": "Es como cubrir la Tierra\ncon una capa de pintura negra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-02.1",
+      "source_line_ids": [
+        "128-02"
+      ],
+      "text": "Súmale el humo de los bosques en llamas,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-02.2",
+      "source_line_ids": [
+        "128-02"
+      ],
+      "text": "y la mayor parte de la luz del sol\nqueda bloqueada durante años.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "129-01.1",
+      "source_line_ids": [
+        "129-01"
+      ],
+      "text": "Luego, el frío.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "129-02.1",
+      "source_line_ids": [
+        "129-02"
+      ],
+      "text": "La Tierra se vuelve oscura y fría.\nLa temperatura promedio baja casi 30 °C.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "130-01.1",
+      "source_line_ids": [
+        "130-01"
+      ],
+      "text": "Hasta las islas tropicales reciben solo\nuna décima parte de la luz solar normal.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "130-02.1",
+      "source_line_ids": [
+        "130-02"
+      ],
+      "text": "Con el frío, el agua casi no se evapora.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "130-02.2",
+      "source_line_ids": [
+        "130-02"
+      ],
+      "text": "Llueve un 80 % menos, y la mayoría\nde los lugares se vuelven desiertos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "130-03.1",
+      "source_line_ids": [
+        "130-03"
+      ],
+      "text": "Las plantas no pueden crecer.\nLos herbívoros mueren de hambre primero,",
+      "condensation": "REV 2026-12-22: línea nueva, repartida en dos cues. En este cue 'los herbívoros' sin 'dinosaurios' para que la frase quepa en una línea de 42; 130-03.2 dice 'dinosaurios carnívoros', así que queda claro de qué animales se habla."
+    },
+    {
+      "cue_id": "130-03.2",
+      "source_line_ids": [
+        "130-03"
+      ],
+      "text": "y después los dinosaurios carnívoros\ntambién se quedan sin comida.",
+      "condensation": "REV 2026-12-22: segunda mitad de la línea nueva (也跟著沒東西吃)."
+    },
+    {
+      "cue_id": "131-01.1",
+      "source_line_ids": [
+        "131-01"
+      ],
+      "text": "Por eso, ahora lo mejor es ir\na una isla tropical con montañas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "131-01.2",
+      "source_line_ids": [
+        "131-01"
+      ],
+      "text": "cerca del ecuador, donde todavía\nllueve un poco y hay agua limpia.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.1",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Y mejor aún si te quedas junto a un río.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.2",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Hay tortugas, cocodrilos, peces,\nalmejas y caracoles: así aguantas más.",
+      "condensation": "'En los ríos hay' → 'Hay' (el río ya se nombró en .1)"
+    },
+    {
+      "cue_id": "133-01.1",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Al final, la Tierra pierde unas\ntres cuartas partes de sus seres vivos.",
+      "condensation": "reformulado: 'desaparecen ... de la Tierra' → 'la Tierra pierde ... sus seres vivos' (mismo dato, cabe en 42)"
+    },
+    {
+      "cue_id": "133-02.1",
+      "source_line_ids": [
+        "133-02"
+      ],
+      "text": "En tierra firme, mueren todos\nlos mamíferos más grandes que un mapache.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-03.1",
+      "source_line_ids": [
+        "133-03"
+      ],
+      "text": "Todos los dinosaurios se extinguen.\nSolo quedan las aves que anidan en tierra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-03.2",
+      "source_line_ids": [
+        "133-03"
+      ],
+      "text": "Las aves descienden\nde los dinosaurios.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "134-01.1",
+      "source_line_ids": [
+        "134-01"
+      ],
+      "text": "Este es el momento más importante\nen la historia de la vida en la Tierra:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "134-01.2",
+      "source_line_ids": [
+        "134-01"
+      ],
+      "text": "termina la era de los dinosaurios\ny empieza la de los mamíferos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "135-01.1",
+      "source_line_ids": [
+        "135-01"
+      ],
+      "text": "Y la capa de tierra que dejó este día",
+      "condensation": ""
+    },
+    {
+      "cue_id": "135-01.2",
+      "source_line_ids": [
+        "135-01"
+      ],
+      "text": "todavía se ve hoy en Hell Creek,\nen lo más alto de las rocas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "136-01.1",
+      "source_line_ids": [
+        "136-01"
+      ],
+      "text": "Por cierto, ¿te acuerdas del nanotirano\ny el triceratops?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-01.1",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "Mucho, mucho tiempo después,\nen Hell Creek desentierran un fósil:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-01.2",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "un nanotirano y un triceratops\nenredados el uno con el otro,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-01.3",
+      "source_line_ids": [
+        "137-01"
+      ],
+      "text": "enterrados en el mismo bloque de roca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-02.1",
+      "source_line_ids": [
+        "137-02"
+      ],
+      "text": "El triceratops aún tiene clavado\nun diente de nanotirano,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "137-02.2",
+      "source_line_ids": [
+        "137-02"
+      ],
+      "text": "por eso los científicos les dicen\n\"Dinosaurios en duelo\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "138-01.1",
+      "source_line_ids": [
+        "138-01"
+      ],
+      "text": "Ah, y el libro también dice:\nsi en esa época te da hambre,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "138-01.2",
+      "source_line_ids": [
+        "138-01"
+      ],
+      "text": "ni se te ocurra comerte uno de esos\nanimalitos parecidos a una musaraña.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "138-02.1",
+      "source_line_ids": [
+        "138-02"
+      ],
+      "text": "Si te comes al que no es,\nquizá tú no llegues a existir.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "139-01.1",
+      "source_line_ids": [
+        "139-01"
+      ],
+      "text": "¿Cómo lo descubrieron los científicos\n66 millones de años después?",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "139-02.1",
+      "source_line_ids": [
+        "139-02"
+      ],
+      "text": "En 1980, dos científicos, padre e hijo,\nhallaron mucho iridio, raro en la Tierra,",
+      "condensation": "REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "139-02.2",
+      "source_line_ids": [
+        "139-02"
+      ],
+      "text": "en una capa delgada de tierra\nque hay en todo el mundo.",
+      "condensation": "'un elemento muy raro' → 'muy raro' REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "139-02.3",
+      "source_line_ids": [
+        "139-02"
+      ],
+      "text": "Y dijeron: \"Esto lo trajo un asteroide\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "140-01.1",
+      "source_line_ids": [
+        "140-01"
+      ],
+      "text": "Pero ¿dónde estaba el cráter?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "141-01.1",
+      "source_line_ids": [
+        "141-01"
+      ],
+      "text": "En realidad, ya en 1978 lo había hallado",
+      "condensation": "'先' (primero) implícito en 'ya en 1978 ... había hallado' REV2-TIMING: split cue >7s"
+    },
+    {
+      "cue_id": "141-01.2",
+      "source_line_ids": [
+        "141-01"
+      ],
+      "text": "un grupo que buscaba petróleo en México.",
+      "condensation": "REV2-TIMING: split cue >7s"
+    },
+    {
+      "cue_id": "142-01.1",
+      "source_line_ids": [
+        "142-01"
+      ],
+      "text": "Mide 180 km de ancho: mitad bajo tierra\ny mitad bajo el mar,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-02.1",
+      "source_line_ids": [
+        "142-02"
+      ],
+      "text": "y además está enterrado\nbajo un kilómetro de roca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-02.2",
+      "source_line_ids": [
+        "142-02"
+      ],
+      "text": "Aunque te pararas justo encima,\nno te darías cuenta.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "142-03.1",
+      "source_line_ids": [
+        "142-03"
+      ],
+      "text": "Solo el borde del cráter lo delata:\nun círculo de pozos naturales.",
+      "condensation": "localización: se añade el nombre local 'cenotes' junto a 'pozos naturales' REV1: reviewer fix adopted"
+    },
+    {
+      "cue_id": "143-01.1",
+      "source_line_ids": [
+        "143-01"
+      ],
+      "text": "No fue sino hasta 1991\nque todos estuvieron seguros: era ese.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-02.1",
+      "source_line_ids": [
+        "143-02"
+      ],
+      "text": "En 2016, unos científicos perforaron\ndesde el mar hasta ese anillo de montañas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "143-02.2",
+      "source_line_ids": [
+        "143-02"
+      ],
+      "text": "y sacaron la roca para estudiarla.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "144-01.1",
+      "source_line_ids": [
+        "144-01"
+      ],
+      "text": "Luego analizaron la roca del impacto\ny descubrieron que el asteroide era",
+      "condensation": "'la roca que dejó el impacto' → 'la roca del impacto'"
+    },
+    {
+      "cue_id": "144-01.2",
+      "source_line_ids": [
+        "144-01"
+      ],
+      "text": "de un tipo oscuro llamado\n\"asteroide carbonáceo\",",
+      "condensation": ""
+    },
+    {
+      "cue_id": "144-01.3",
+      "source_line_ids": [
+        "144-01"
+      ],
+      "text": "y que venía de más allá de Júpiter.",
+      "condensation": "'原本' (originalmente) implícito en 'venía'"
+    },
+    {
+      "cue_id": "145-01.1",
+      "source_line_ids": [
+        "145-01"
+      ],
+      "text": "Pero la historia todavía no termina.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "145-02.1",
+      "source_line_ids": [
+        "145-02"
+      ],
+      "text": "Por la misma época, en la India también\nhubo una erupción volcánica gigantesca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "145-02.2",
+      "source_line_ids": [
+        "145-02"
+      ],
+      "text": "Algunos científicos creen que también\nayudó a acabar con los dinosaurios.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "146-01.1",
+      "source_line_ids": [
+        "146-01"
+      ],
+      "text": "Ya de vuelta, le das la foto al Doc,\ny él está feliz de la vida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "147-01.1",
+      "source_line_ids": [
+        "147-01"
+      ],
+      "text": "Y claro, también sacas\ntu credencial de estudiante.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "148-01.1",
+      "source_line_ids": [
+        "148-01"
+      ],
+      "text": "En cuanto a la paga, el Doc dice\nque esta vez no fue un trabajo:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "148-01.2",
+      "source_line_ids": [
+        "148-01"
+      ],
+      "text": "era el trato a cambio\nde prestarte la máquina del tiempo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "148-01.3",
+      "source_line_ids": [
+        "148-01"
+      ],
+      "text": "Así que no hay dinero.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "149-01.1",
+      "source_line_ids": [
+        "149-01"
+      ],
+      "text": "Eso sí, te regala un libro:\n\"Viaje al centro de la Tierra\".",
+      "condensation": "'叫' (llamado) implícito"
+    },
+    {
+      "cue_id": "150-01.1",
+      "source_line_ids": [
+        "150-01"
+      ],
+      "text": "Próximo episodio: la Tierra se enfría\ntanto que continentes enteros se congelan.",
+      "condensation": "'quedan cubiertos de hielo' → 'se congelan'"
+    },
+    {
+      "cue_id": "150-02.1",
+      "source_line_ids": [
+        "150-02"
+      ],
+      "text": "¿Cómo vas a sobrevivir a un invierno\nen la Edad de Hielo?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "151-01.1",
+      "source_line_ids": [
+        "151-01"
+      ],
+      "text": "Oye, un espectador nos preguntó:",
+      "condensation": "'拍照' implícito en 'basta con el celular' REV1: split per reviewer"
+    },
+    {
+      "cue_id": "151-01.2",
+      "source_line_ids": [
+        "151-01"
+      ],
+      "text": "¿para qué llevar cámara\nsi basta con el celular?",
+      "condensation": "REV1: split per reviewer"
+    },
+    {
+      "cue_id": "151-01.3",
+      "source_line_ids": [
+        "151-01"
+      ],
+      "text": "Mmm… mejor voy a preguntarle al guionista.",
+      "condensation": "REV1: renumbered from 151-01.2"
+    }
+  ],
+  "omitted_line_ids": []
+}

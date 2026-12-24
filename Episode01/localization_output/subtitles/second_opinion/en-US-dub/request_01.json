@@ -1,0 +1,126 @@
+{
+  "locale": "en-US-dub",
+  "cues": [
+    {
+      "cue_id": "008-01",
+      "why": "localization"
+    },
+    {
+      "cue_id": "009-01",
+      "why": "translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "009-02",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "011-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "027-01",
+      "why": "pause / reveal, translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "037-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "042-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "061-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "086-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "089-01",
+      "why": "pause / reveal, translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "091-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "097-02",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "099-02",
+      "why": "translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "100-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "106-01",
+      "why": "translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "110-01",
+      "why": "pause / reveal, translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "111-01",
+      "why": "pause / reveal, localization"
+    },
+    {
+      "cue_id": "112-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "116-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "122-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "125-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "126-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "129-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "136-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "150-02",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "153-01",
+      "why": "translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "156-01",
+      "why": "pause / reveal, translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "160-01",
+      "why": "translator considered alternatives, localization"
+    },
+    {
+      "cue_id": "162-01",
+      "why": "pause / reveal, translator considered alternatives"
+    },
+    {
+      "cue_id": "176-01",
+      "why": "pause / reveal, translator considered alternatives"
+    }
+  ],
+  "sent": {}
+}

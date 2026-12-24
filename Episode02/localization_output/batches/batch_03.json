@@ -1,0 +1,125 @@
+{
+  "batch_id": "batch_03",
+  "episode": "Episode02",
+  "scene": "S02",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/015.png",
+    "images/016.png",
+    "images/017.png",
+    "images/018.png",
+    "images/019.png",
+    "images/020.png",
+    "images/021.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "012-01",
+      "source_zh": "所以你只好去找博士，想借時光機。"
+    },
+    {
+      "line_id": "013-01",
+      "source_zh": "博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。"
+    },
+    {
+      "line_id": "014-01",
+      "source_zh": "（停）不拍，就不借。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "015",
+      "line_id": "015-01",
+      "image_path": "images/015.png",
+      "speaker": "旁白",
+      "source_zh": "博士要你拍的，是天上那一顆所謂的「新星」。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "016",
+      "line_id": "016-01",
+      "image_path": "images/016.png",
+      "speaker": "旁白",
+      "source_zh": "其實呢，它是一顆小行星，叫做「希克蘇魯伯」，在馬雅語裡，有人說是「惡魔的尾巴」。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "016",
+      "line_id": "016-02",
+      "image_path": "images/016.png",
+      "speaker": "旁白",
+      "source_zh": "它大概有十公里寬，比聖母峰還要高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "017",
+      "line_id": "017-01",
+      "image_path": "images/017.png",
+      "speaker": "旁白",
+      "source_zh": "而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "018",
+      "line_id": "018-01",
+      "image_path": "images/018.png",
+      "speaker": "旁白",
+      "source_zh": "而你，只聽到兩個字：流星。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "018",
+      "line_id": "018-02",
+      "image_path": "images/018.png",
+      "speaker": "旁白",
+      "source_zh": "（停）拍流星，這有什麼難的。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "019",
+      "line_id": "019-01",
+      "image_path": "images/019.png",
+      "speaker": "旁白",
+      "source_zh": "說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "020",
+      "line_id": "020-01",
+      "image_path": "images/020.png",
+      "speaker": "旁白",
+      "source_zh": "你還帶了洋芋片、食物和水。不過這些不是給你自己的，是要帶給一位老朋友。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "021",
+      "line_id": "021-01",
+      "image_path": "images/021.png",
+      "speaker": "旁白",
+      "source_zh": "（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "021",
+      "line_id": "021-02",
+      "image_path": "images/021.png",
+      "speaker": "旁白",
+      "source_zh": "而你，帶了一袋洋芋片。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "022-01",
+      "source_zh": "時間，回到三天後的白堊紀，還是同一片空地。"
+    },
+    {
+      "line_id": "022-02",
+      "source_zh": "這是白堊紀的最後幾天，也是最有名的那些大恐龍，活著的最後幾天。"
+    },
+    {
+      "line_id": "023-01",
+      "source_zh": "這時候的地球很暖，暖到連北極都長棕櫚樹。"
+    }
+  ]
+}

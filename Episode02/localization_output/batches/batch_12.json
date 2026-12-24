@@ -1,0 +1,176 @@
+{
+  "batch_id": "batch_12",
+  "episode": "Episode02",
+  "scene": "S11",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/087.png",
+    "images/088.png",
+    "images/089.png",
+    "images/090.png",
+    "images/091.png",
+    "images/092.png",
+    "images/093.png",
+    "images/094.png",
+    "images/095.png",
+    "images/096.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "084-01",
+      "source_zh": "你只好追上去。地還在搖，你跑得東倒西歪。"
+    },
+    {
+      "line_id": "085-01",
+      "source_zh": "博士上課說過，太大隻的，跑得越慢。"
+    },
+    {
+      "line_id": "086-01",
+      "source_zh": "（停）可是你連一隻甲龍都追不上。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "087",
+      "line_id": "087-01",
+      "image_path": "images/087.png",
+      "speaker": "旁白",
+      "source_zh": "撞擊後大約十五分鐘，",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "087",
+      "line_id": "087-02",
+      "image_path": "images/087.png",
+      "speaker": "旁白",
+      "source_zh": "天上，開始下起小玻璃珠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "088",
+      "line_id": "088-01",
+      "image_path": "images/088.png",
+      "speaker": "旁白",
+      "source_zh": "這些小珠子，是被撞上天的岩石，融化以後，在高空又凝固成的。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-01",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-02",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-03",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "樹林，就這樣一片一片燒了起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-04",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "不過，是不是全世界的森林都一起燒，科學家到現在還在吵。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "090",
+      "line_id": "090-01",
+      "image_path": "images/090.png",
+      "speaker": "旁白",
+      "source_zh": "所有的恐龍都在逃。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "091",
+      "line_id": "091-01",
+      "image_path": "images/091.png",
+      "speaker": "旁白",
+      "source_zh": "連三角龍都在逃。牠那對角，對火一點用也沒有。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "092",
+      "line_id": "092-01",
+      "image_path": "images/092.png",
+      "speaker": "旁白",
+      "source_zh": "腫頭龍低著頭猛衝，忘了看路。咚。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "093",
+      "line_id": "093-01",
+      "image_path": "images/093.png",
+      "speaker": "旁白",
+      "source_zh": "一隻似鴕龍從你身邊跑過去，嘴裡叼著一頂帽子。喔，那是你的帽子（見上集）。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "094",
+      "line_id": "094-01",
+      "image_path": "images/094.png",
+      "speaker": "旁白",
+      "source_zh": "還有一隻鳥，也跟著你們一起跑。牠不會飛高，平常就住在地上。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "094",
+      "line_id": "094-02",
+      "image_path": "images/094.png",
+      "speaker": "旁白",
+      "source_zh": "樹都燒光了，會活下來的鳥，就是牠們這種，住在地上的鳥。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "095",
+      "line_id": "095-01",
+      "image_path": "images/095.png",
+      "speaker": "旁白",
+      "source_zh": "大傢伙拚命跑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "095",
+      "line_id": "095-02",
+      "image_path": "images/095.png",
+      "speaker": "旁白",
+      "source_zh": "小傢伙呢，一鑽就沒事了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "096",
+      "line_id": "096-01",
+      "image_path": "images/096.png",
+      "speaker": "旁白",
+      "source_zh": "牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "097-01",
+      "source_zh": "（停）而這個小傢伙，就是你的祖先。"
+    },
+    {
+      "line_id": "098-01",
+      "source_zh": "你停下來，看了一下四周。左邊有一條小路，通到那個大山洞；右邊是一條大路。"
+    },
+    {
+      "line_id": "099-01",
+      "source_zh": "指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。"
+    }
+  ]
+}

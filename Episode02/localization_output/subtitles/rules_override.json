@@ -1,0 +1,6 @@
+{
+  "_reason": "2026-12-21 使用者決定：EP2 三語字幕讀速放寬（日文 6 字／秒、德西文 20 字元／秒；原 Netflix 4／17）。時間軸之後照英文成片 final_en。",
+  "ja-JP": {"cps_adult": 6},
+  "de-DE": {"cps_adult": 20},
+  "es-419": {"cps_adult": 20}
+}

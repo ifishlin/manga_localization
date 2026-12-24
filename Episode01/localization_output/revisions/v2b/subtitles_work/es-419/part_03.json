@@ -1,0 +1,1519 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419-p3",
+  "terms": [
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "T. rex"
+    },
+    {
+      "zh": "青少年暴龍",
+      "en": "teenage T. rex",
+      "target": "T. rex adolescente"
+    },
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "el Doc"
+    },
+    {
+      "zh": "延畢兩年",
+      "en": "year six of a four-year degree",
+      "target": "deberías haberte graduado hace dos años"
+    },
+    {
+      "zh": "電擊槍",
+      "en": "stun gun",
+      "target": "pistola eléctrica"
+    },
+    {
+      "zh": "充電線",
+      "en": "charging cable",
+      "target": "cable del cargador"
+    },
+    {
+      "zh": "手機",
+      "en": "phone",
+      "target": "celular"
+    },
+    {
+      "zh": "雞排",
+      "en": "a piece of fried chicken",
+      "target": "la última pieza de pollo frito del bufé"
+    },
+    {
+      "zh": "不大不小、剛剛好",
+      "en": "just the right size",
+      "target": "del tamaño justo"
+    },
+    {
+      "zh": "快走",
+      "en": "power walk",
+      "target": "caminata rápida"
+    },
+    {
+      "zh": "秘訣 / 那兩招",
+      "en": "tip / those two tricks",
+      "target": "truco / esos dos trucos"
+    },
+    {
+      "zh": "希爾特",
+      "en": "Hirt",
+      "target": "la científica alemana Hirt"
+    },
+    {
+      "zh": "亞歷山大",
+      "en": "Alexander",
+      "target": "el zoólogo británico Alexander"
+    },
+    {
+      "zh": "侏羅紀公園",
+      "en": "Jurassic Park",
+      "target": "Parque Jurásico (título en Latinoamérica; en 001–027 solo 'esa película')"
+    },
+    {
+      "zh": "盜龍",
+      "en": "raptor",
+      "target": "raptor"
+    },
+    {
+      "zh": "腫頭龍",
+      "en": "Pachycephalosaurus",
+      "target": "paquicefalosaurio"
+    },
+    {
+      "zh": "似鴕龍",
+      "en": "Struthiomimus",
+      "target": "Struthiomimus"
+    },
+    {
+      "zh": "三角龍",
+      "en": "triceratops",
+      "target": "triceratops"
+    },
+    {
+      "zh": "獵豹",
+      "en": "cheetah",
+      "target": "guepardo"
+    },
+    {
+      "zh": "蕨類",
+      "en": "ferns",
+      "target": "helechos"
+    },
+    {
+      "zh": "帽子",
+      "en": "your hat",
+      "target": "el sombrero"
+    },
+    {
+      "zh": "履歷",
+      "en": "résumé",
+      "target": "currículum"
+    },
+    {
+      "zh": "斷層掃描",
+      "en": "CT scan",
+      "target": "tomografía"
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "079-01",
+      "full_translation": "Espera, pausa. ¿Por qué esos dos trucos no sirvieron para nada?",
+      "notes": "那兩招 = Truco uno (esconderse) y Truco dos (quedarse quieto); 'trucos' según el término fijo 秘訣 = Truco."
+    },
+    {
+      "line_id": "080-01",
+      "full_translation": "Empecemos por \"Si no te mueves, el T. rex no te ve\". Esa idea viene de la película \"Parque Jurásico\". Científicamente, no tiene ninguna base.",
+      "notes": "Cita del Truco dos (071): ajustar al wording exacto de part_02 al reconciliar. Película: título latinoamericano 'Parque Jurásico', como en part_01; comillas rectas como en part_01."
+    },
+    {
+      "line_id": "081-01",
+      "full_translation": "Los dos ojos del T. rex miran hacia adelante. Sus campos de visión se superponen unos 55 grados, más que los de un águila.",
+      "notes": "Ángulo, sin conversión."
+    },
+    {
+      "line_id": "082-01",
+      "full_translation": "Por eso es muy bueno para calcular a qué distancia estás exactamente de él.",
+      "notes": ""
+    },
+    {
+      "line_id": "083-01",
+      "full_translation": "Y su nariz es todavía mejor. La parte de su cerebro que se encarga del olfato es grande y muy desarrollada: está entre los dinosaurios con el mejor olfato de todos.",
+      "notes": "Se repite 'el T. rex' en el último cue para que el sujeto no se pegue a 'la parte del cerebro'."
+    },
+    {
+      "line_id": "084-01",
+      "full_translation": "¿Y cómo saben todo esto los científicos?",
+      "notes": ""
+    },
+    {
+      "line_id": "085-01",
+      "full_translation": "Les hacen una tomografía a cráneos de T. rex y estudian la forma que dejó el cerebro adentro. Con eso deducen qué tan buenos eran de verdad sus ojos y su nariz.",
+      "notes": "斷層掃描 = tomografía (TC). 'adentro' es uso latinoamericano neutro."
+    },
+    {
+      "line_id": "086-01",
+      "full_translation": "Así que ese truco tuyo de hace un rato… Te vio con toda claridad. Y te olió con toda claridad.",
+      "notes": "Reveal tras （停） en su propio cue. El paralelismo 一清二楚 x2 se varía en el subtítulo para no repetir palabra dentro del cue."
+    },
+    {
+      "line_id": "087-01",
+      "full_translation": "Ya casi te alcanza, y cada vez que tiembla el suelo, sientes que estás perdido.",
+      "notes": ""
+    },
+    {
+      "line_id": "088-01",
+      "full_translation": "Pero mientras te persigue, va cada vez más lento. Con un cuerpo de siete toneladas, simplemente no puede correr: en cuanto sus patas lo intentan, los huesos no aguantan.",
+      "notes": "Fuente inconsistente a propósito: 067 dice ocho toneladas, 088 siete. Se respeta 088."
+    },
+    {
+      "line_id": "089-01",
+      "full_translation": "Como mucho, llega a unos 19 km/h. Esa velocidad tiene nombre: caminata rápida.",
+      "notes": "快走 = 'caminata rápida' (término; se repite en 097-02 y 105-01). Remate tras （停） en su propio cue."
+    },
+    {
+      "line_id": "090-01",
+      "full_translation": "Sin dejar de correr, te giras y levantas la cámara. Te tiemblan las manos, pero aun así aprietas el disparador.",
+      "notes": "回頭 = 'te giras' (neutro; se evita 'volteas', más mexicano)."
+    },
+    {
+      "line_id": "091-01",
+      "full_translation": "La foto salió un poco borrosa, pero se nota que es un T. rex. Por fin llevas media misión cumplida.",
+      "notes": "Tono aliviado; se evita 'cumplida a medias' (suena a trabajo mal hecho)."
+    },
+    {
+      "line_id": "092-01",
+      "full_translation": "Te subes a un tronco caído y te despides de él con la mano.",
+      "notes": ""
+    },
+    {
+      "line_id": "093-01",
+      "full_translation": "Se queda allá a lo lejos, jadeando, mirándote. Y esa mirada… hasta parece un poco dolida.",
+      "notes": "受傷 = herido emocionalmente ('dolida'), no lesionado."
+    },
+    {
+      "line_id": "094-01",
+      "full_translation": "Bueno, ahora vamos con la pregunta más importante de este episodio: ¿por qué no pudo alcanzarte? La respuesta tiene que ver con su tamaño.",
+      "notes": ""
+    },
+    {
+      "line_id": "095-01",
+      "full_translation": "Imagina que te hacemos el doble de tu estatura. No solo serías más alto: también más ancho y más grueso, y pesarías ocho veces más. Pero lo que aguanta un hueso depende solo de su grosor, así que tus huesos solo serían cuatro veces más fuertes. O sea, cada hueso tendría que cargar el doble de peso.",
+      "notes": ""
+    },
+    {
+      "line_id": "096-01",
+      "full_translation": "Por eso, cuanto más grande es un animal, más músculo y hueso necesita en las patas para pararse, caminar y correr. Pasado cierto tamaño, correr es físicamente imposible.",
+      "notes": "要站 = 'pararse' (LatAm: ponerse de pie)."
+    },
+    {
+      "line_id": "097-01",
+      "full_translation": "En proporción, casi ningún animal en la historia ha tenido tanto músculo en las patas como el T. rex.",
+      "notes": ""
+    },
+    {
+      "line_id": "097-02",
+      "full_translation": "Pero por más fuerte que sea, no le sirve de nada: si se esfuerza más allá de una caminata rápida, se le rompen los huesos de las patas.",
+      "notes": "快走 = 'caminata rápida' como en 089."
+    },
+    {
+      "line_id": "098-01",
+      "full_translation": "Entonces, ¿qué tan rápido podía correr un T. rex? En 2017, la científica alemana Hirt calculó qué tan rápido pueden correr los animales usando solo su peso.",
+      "notes": ""
+    },
+    {
+      "line_id": "099-01",
+      "full_translation": "El resultado: los más pequeños no son rápidos, los más grandes tampoco, y los más rápidos son los del tamaño justo.",
+      "notes": "Callback a la Lección dos (025): 不大不小、剛剛好 = 'del tamaño justo' (término fijo)."
+    },
+    {
+      "line_id": "099-02",
+      "full_translation": "Si un dinosaurio pesa más de unos 2700 kg, una persona joven y en forma probablemente puede dejarlo atrás.",
+      "notes": ""
+    },
+    {
+      "line_id": "100-01",
+      "full_translation": "Claro, la forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan.",
+      "notes": "獵豹 = guepardo (neutro; 'chita' es regional)."
+    },
+    {
+      "line_id": "101-01",
+      "full_translation": "¿Y cómo calcularon los científicos qué tan rápido era el T. rex?",
+      "notes": ""
+    },
+    {
+      "line_id": "101-02",
+      "full_translation": "En los años 70, el zoólogo británico Alexander notó algo: ya sea un hurón o un rinoceronte, todos los animales siguen la misma regla al correr, y tiene que ver con el largo de las patas y con lo que avanza cada zancada.",
+      "notes": ""
+    },
+    {
+      "line_id": "102-01",
+      "full_translation": "Así que, si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: sabiendo su largo, sabes qué tan rápido oscila.",
+      "notes": "屁股 (coloquial) = 'trasero', que mantiene el tono casual sin ser vulgar."
+    },
+    {
+      "line_id": "102-02",
+      "full_translation": "Eso sí, es un cálculo muy aproximado, y puede fallar por mucho.",
+      "notes": ""
+    },
+    {
+      "line_id": "103-01",
+      "full_translation": "Con este método, los grandes dinosaurios carnívoros probablemente corrían un poco más rápido que una persona.",
+      "notes": ""
+    },
+    {
+      "line_id": "104-01",
+      "full_translation": "Luego, en 2020, otro equipo de científicos combinó varios de estos métodos, les sumó fósiles recién descubiertos y estimó de una sola vez la velocidad de más de 70 especies de dinosaurios. Resultó que algunos dinosaurios tenían patas largas para caminar grandes distancias sin cansarse.",
+      "notes": ""
+    },
+    {
+      "line_id": "105-01",
+      "full_translation": "Además, en 2017, otros científicos recrearon por computadora todos los huesos y músculos del T. rex. El resultado: no pasaba de una caminata rápida. Si de verdad intentaba correr, los huesos de las patas no aguantaban.",
+      "notes": "牠只能快走 = 'no pasaba de una caminata rápida' (término de 089)."
+    },
+    {
+      "line_id": "106-01",
+      "full_translation": "Pero, en realidad, esto todavía se sigue discutiendo. Hay quienes calculan que el T. rex podría superar los 30 km/h, más o menos como una bicicleta.",
+      "notes": "三十幾公里 = 'superar los 30 km/h'."
+    },
+    {
+      "line_id": "107-01",
+      "full_translation": "Pero sea cual sea la respuesta, algo es seguro: el T. rex acelera despacio y gira todavía más despacio. Un buen corredor tiene muchas chances de girar en plena carrera y dejarlo atrás.",
+      "notes": "'chances' es de uso general en Latinoamérica. 邊跑邊轉彎 = 'girar en plena carrera' (prepara 141–153)."
+    },
+    {
+      "line_id": "108-01",
+      "full_translation": "Así que ese T. rex de hace un rato… no es que no quisiera perseguirte. Es que no podía.",
+      "notes": ""
+    },
+    {
+      "line_id": "109-01",
+      "full_translation": "Tras salvarte por un pelo, sigues el río corriente abajo, silbando. Ya tienes la foto. Ahora solo te falta un diente. Con tantos T. rex por aquí, a alguno se le tiene que caer un diente.",
+      "notes": ""
+    },
+    {
+      "line_id": "110-01",
+      "full_translation": "¡Y encima le ganaste una carrera a un T. rex! Eres la primera persona de la historia en ganarle a un T. rex. Y también la primera persona que debería haberse graduado hace dos años.",
+      "notes": "延畢兩年 (callback de 009) = 'debería haberse graduado hace dos años' (término fijo, en 3.ª persona por la sintaxis 'el primero que…'). Remate tras （停） en su propio cue."
+    },
+    {
+      "line_id": "111-01",
+      "full_translation": "Te agachas junto al río y por fin tomas agua. Al levantar la vista, te das cuenta de que aquí no hay dónde esconderse: eres como la última pieza de pollo frito del bufé. Así que te metes en el bosque. Bueno, al menos el bosque se parece menos a un restaurante.",
+      "notes": "雞排 → 'la última pieza de pollo frito del bufé' (término fijo, localización D5). Cada （停） abre un cue nuevo."
+    },
+    {
+      "line_id": "112-01",
+      "full_translation": "Muy feliz, te tomas una selfie.",
+      "notes": "'selfie' es la forma usual en Latinoamérica."
+    },
+    {
+      "line_id": "113-01",
+      "full_translation": "Esta foto ya va para tu currículum, ¿no?",
+      "notes": "履歷 = currículum."
+    },
+    {
+      "line_id": "114-01",
+      "full_translation": "Pero de repente, tu sonrisa se congela.",
+      "notes": ""
+    },
+    {
+      "line_id": "115-01",
+      "full_translation": "Recuerdas otra cosa que dijo el Doc, mientras tú bostezabas: los más rápidos no son los más grandes, sino los del tamaño justo.",
+      "notes": "Callback a 025: 'del tamaño justo'."
+    },
+    {
+      "line_id": "116-01",
+      "full_translation": "En ese momento, los helechos detrás de ti se mueven.",
+      "notes": "蕨類 = helechos."
+    },
+    {
+      "line_id": "116-02",
+      "full_translation": "Pero hoy no hay nada de viento.",
+      "notes": ""
+    },
+    {
+      "line_id": "117-01",
+      "full_translation": "El primero: un raptor. Es más alto que tú, está cubierto de plumas y en la pata tiene una garra curva como una cimitarra.",
+      "notes": "彎刀 = cimitarra (sable curvo)."
+    },
+    {
+      "line_id": "118-01",
+      "full_translation": "Corre a unos 24 a 32 km/h, más o menos igual de rápido que tú.",
+      "notes": ""
+    },
+    {
+      "line_id": "119-01",
+      "full_translation": "Entonces te acuerdas: ¡todavía tienes la pistola eléctrica! La sacas y aprietas el gatillo.",
+      "notes": "按下開關 = 'aprietas el gatillo' (la imagen muestra el gatillo presionado)."
+    },
+    {
+      "line_id": "120-01",
+      "full_translation": "Clic. Batería: cero.",
+      "notes": ""
+    },
+    {
+      "line_id": "121-01",
+      "full_translation": "Porque anoche usaste el cable del cargador para cargar el celular. Batería del celular: 100 %. Lástima que no hay señal.",
+      "notes": "Callback a 011 (cable del cargador). 手機 = celular (LatAm)."
+    },
+    {
+      "line_id": "122-01",
+      "full_translation": "Sin más, le lanzas la pistola eléctrica y le das justo en la cabeza.",
+      "notes": ""
+    },
+    {
+      "line_id": "123-01",
+      "full_translation": "Ladea la cabeza y te mira, como preguntando: \"¿Eso es todo?\".",
+      "notes": ""
+    },
+    {
+      "line_id": "124-01",
+      "full_translation": "Das media vuelta, corres y saltas un tronco caído. Tú lo pasas. Él no.",
+      "notes": ""
+    },
+    {
+      "line_id": "125-01",
+      "full_translation": "El segundo: un paquicefalosaurio. Encima de la cabeza tiene un hueso redondo y grueso, como si hubiera salido de casa con un casco puesto.",
+      "notes": "Nombre adaptado en minúscula (uso normal en español). Remate tras （停） en su propio cue."
+    },
+    {
+      "line_id": "126-01",
+      "full_translation": "Baja la cabeza y embiste directo hacia ti. Tú te haces a un lado.",
+      "notes": ""
+    },
+    {
+      "line_id": "127-01",
+      "full_translation": "Y termina estrellándose contra el tronco grande que tenías detrás.",
+      "notes": ""
+    },
+    {
+      "line_id": "128-01",
+      "full_translation": "El tercero: un Struthiomimus. Parece un avestruz grande sin alas, con patas largas y flacas.",
+      "notes": "Struthiomimus: género sin forma castellana adaptada, se deja en mayúscula."
+    },
+    {
+      "line_id": "129-01",
+      "full_translation": "Llega corriendo a tu lado y te arranca el sombrero de un bocado. Al parecer, lo único que quería era el sombrero.",
+      "notes": "帽子 = el sombrero de explorador (casco salacot en la imagen); 'sombrero' es lo más claro. Remate tras （停） en su propio cue."
+    },
+    {
+      "line_id": "130-01",
+      "full_translation": "Al poco rato, te vuelven a alcanzar y te rodean por completo.",
+      "notes": ""
+    },
+    {
+      "line_id": "131-01",
+      "full_translation": "Y de repente, salen todos corriendo, cada uno en una dirección distinta.",
+      "notes": "三個不同的方向 = 'cada uno en una dirección distinta' (son tres)."
+    },
+    {
+      "line_id": "132-01",
+      "full_translation": "Y no es por ti. Los insectos se callan, los pájaros también, y esos tres ni siquiera miraron atrás. De pronto lo entiendes: no te estaban persiguiendo. Estaban huyendo para salvar su vida.",
+      "notes": "Revelación tras （停） en cues propios."
+    },
+    {
+      "line_id": "133-01",
+      "full_translation": "Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Todavía no ha engordado, pesa unos 900 kg, pero puede correr a 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa más o menos de tu tamaño.",
+      "notes": "青少年暴龍 = 'T. rex adolescente'. triceratops en minúscula (nombre común en español); reconciliar con la mayúscula de la lista si se prefiere."
+    },
+    {
+      "line_id": "134-01",
+      "full_translation": "Tú y él cruzan miradas. Esta vez no hace falta que el Doc te enseñe nada: sales corriendo.",
+      "notes": ""
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "079-01.1",
+      "source_line_ids": [
+        "079-01"
+      ],
+      "text": "Espera, pausa.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "079-01.2",
+      "source_line_ids": [
+        "079-01"
+      ],
+      "text": "¿Por qué esos dos trucos\nno sirvieron para nada?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "080-01.1",
+      "source_line_ids": [
+        "080-01"
+      ],
+      "text": "Primero: \"Si no te mueves,\nel T. rex no te puede ver\".",
+      "condensation": "先說 como 'Primero:'. REV1"
+    },
+    {
+      "cue_id": "080-01.2",
+      "source_line_ids": [
+        "080-01"
+      ],
+      "text": "Esa idea viene de la película\n\"Parque Jurásico\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "080-01.3",
+      "source_line_ids": [
+        "080-01"
+      ],
+      "text": "No tiene ninguna base científica.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "081-01.1",
+      "source_line_ids": [
+        "081-01"
+      ],
+      "text": "Los dos ojos del T. rex\nmiran hacia adelante.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "081-01.2",
+      "source_line_ids": [
+        "081-01"
+      ],
+      "text": "Sus campos de visión se superponen\nunos 55 grados, más que los del águila.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "082-01.1",
+      "source_line_ids": [
+        "082-01"
+      ],
+      "text": "Por eso calcula muy bien\na qué distancia estás de él.",
+      "condensation": "到底 ('exactamente') omitido."
+    },
+    {
+      "cue_id": "083-01.1",
+      "source_line_ids": [
+        "083-01"
+      ],
+      "text": "Y su nariz es todavía mejor.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "083-01.2",
+      "source_line_ids": [
+        "083-01"
+      ],
+      "text": "La parte del cerebro que procesa olores\nes grande y muy desarrollada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "083-01.3",
+      "source_line_ids": [
+        "083-01"
+      ],
+      "text": "El T. rex está entre los dinosaurios\ncon el olfato más fino.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "084-01.1",
+      "source_line_ids": [
+        "084-01"
+      ],
+      "text": "¿Y cómo saben todo esto los científicos?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "085-01.1",
+      "source_line_ids": [
+        "085-01"
+      ],
+      "text": "Les hacen tomografías\na cráneos de T. rex",
+      "condensation": ""
+    },
+    {
+      "cue_id": "085-01.2",
+      "source_line_ids": [
+        "085-01"
+      ],
+      "text": "y estudian la forma\nque dejó el cerebro adentro.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "085-01.3",
+      "source_line_ids": [
+        "085-01"
+      ],
+      "text": "Así deducen qué tan buenos\neran sus ojos y su nariz.",
+      "condensation": "到底 ('de verdad') omitido."
+    },
+    {
+      "cue_id": "086-01.1",
+      "source_line_ids": [
+        "086-01"
+      ],
+      "text": "Así que tu truco de hace un rato…",
+      "condensation": ""
+    },
+    {
+      "cue_id": "086-01.2",
+      "source_line_ids": [
+        "086-01"
+      ],
+      "text": "Te vio con toda claridad.\nY te olió igual de bien.",
+      "condensation": "Segundo 一清二楚 como 'igual de bien' (evita repetición en el cue)."
+    },
+    {
+      "cue_id": "087-01.1",
+      "source_line_ids": [
+        "087-01"
+      ],
+      "text": "Ya casi te alcanza.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "087-01.2",
+      "source_line_ids": [
+        "087-01"
+      ],
+      "text": "Cada vez que tiembla el suelo,\nsientes que no tienes salida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "088-01.1",
+      "source_line_ids": [
+        "088-01"
+      ],
+      "text": "Pero, con la persecución,\nva cada vez más lento.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "088-01.2",
+      "source_line_ids": [
+        "088-01"
+      ],
+      "text": "Con siete toneladas de peso,\nno puede correr.",
+      "condensation": "根本 ('simplemente') omitido."
+    },
+    {
+      "cue_id": "088-01.3",
+      "source_line_ids": [
+        "088-01"
+      ],
+      "text": "En cuanto sus patas lo intentan,\nlos huesos no aguantan.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-01.1",
+      "source_line_ids": [
+        "089-01"
+      ],
+      "text": "Como mucho, llega a unos 19 km/h.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "089-01.2",
+      "source_line_ids": [
+        "089-01"
+      ],
+      "text": "Esa velocidad tiene nombre:\ncaminata rápida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "090-01.1",
+      "source_line_ids": [
+        "090-01"
+      ],
+      "text": "Sin dejar de correr,\nte giras y levantas la cámara.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "090-01.2",
+      "source_line_ids": [
+        "090-01"
+      ],
+      "text": "Te tiemblan las manos,\npero aun así tomas la foto.",
+      "condensation": "按下快門 como 'tomas la foto'."
+    },
+    {
+      "cue_id": "091-01.1",
+      "source_line_ids": [
+        "091-01"
+      ],
+      "text": "La foto salió algo borrosa,\npero se nota que es un T. rex.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "091-01.2",
+      "source_line_ids": [
+        "091-01"
+      ],
+      "text": "Por fin llevas media misión cumplida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "092-01.1",
+      "source_line_ids": [
+        "092-01"
+      ],
+      "text": "Te subes a un tronco caído\ny le dices adiós con la mano.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "093-01.1",
+      "source_line_ids": [
+        "093-01"
+      ],
+      "text": "Se queda a lo lejos,\njadeando y mirándote.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "093-01.2",
+      "source_line_ids": [
+        "093-01"
+      ],
+      "text": "Y esa mirada parece\nhasta un poco dolida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "094-01.1",
+      "source_line_ids": [
+        "094-01"
+      ],
+      "text": "La pregunta más importante del episodio:\n¿por qué no pudo alcanzarte?",
+      "condensation": "好，現在來回答 ('Bueno, ahora vamos con') omitido."
+    },
+    {
+      "cue_id": "094-01.2",
+      "source_line_ids": [
+        "094-01"
+      ],
+      "text": "La respuesta tiene que ver\ncon su tamaño.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.1",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "Imagina que duplicamos\ntu estatura.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "095-01.2",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "No solo crecerías hacia arriba:\ntambién a lo ancho y a lo grueso.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.3",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "En total, pesarías ocho veces más.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.4",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "Pero lo que aguanta un hueso\ndepende solo de su grosor.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.5",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "Así que tus huesos solo serían\ncuatro veces más fuertes.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "095-01.6",
+      "source_line_ids": [
+        "095-01"
+      ],
+      "text": "O sea, cada hueso tendría que cargar\nel doble de peso.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "096-01.1",
+      "source_line_ids": [
+        "096-01"
+      ],
+      "text": "Por eso, cuanto más grande es un animal,\nmás músculo y hueso necesita en las patas",
+      "condensation": ""
+    },
+    {
+      "cue_id": "096-01.2",
+      "source_line_ids": [
+        "096-01"
+      ],
+      "text": "para pararse, caminar y correr.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "096-01.3",
+      "source_line_ids": [
+        "096-01"
+      ],
+      "text": "Pasado cierto tamaño,\ncorrer es físicamente imposible.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "097-01.1",
+      "source_line_ids": [
+        "097-01"
+      ],
+      "text": "En proporción, casi ningún animal tuvo\ntanto músculo en las patas como el T. rex.",
+      "condensation": "歷史上 implícito en 'casi ningún animal tuvo'."
+    },
+    {
+      "cue_id": "097-02.1",
+      "source_line_ids": [
+        "097-02"
+      ],
+      "text": "Pero por más fuerte que sea,\nno le sirve de nada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "097-02.2",
+      "source_line_ids": [
+        "097-02"
+      ],
+      "text": "Si pasa de una caminata rápida,\nse le rompen los huesos de las patas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.1",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "Entonces, ¿qué tan rápido\npodía correr un T. rex?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.2",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "En 2017, la científica alemana Hirt\ncalculó la velocidad de los animales",
+      "condensation": ""
+    },
+    {
+      "cue_id": "098-01.3",
+      "source_line_ids": [
+        "098-01"
+      ],
+      "text": "usando solo su peso corporal.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-01.1",
+      "source_line_ids": [
+        "099-01"
+      ],
+      "text": "El resultado: ni los más pequeños\nni los más grandes son rápidos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-01.2",
+      "source_line_ids": [
+        "099-01"
+      ],
+      "text": "Los más veloces son\nlos del tamaño justo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-02.1",
+      "source_line_ids": [
+        "099-02"
+      ],
+      "text": "Si un dinosaurio pesa\nmás de unos 2700 kg,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "099-02.2",
+      "source_line_ids": [
+        "099-02"
+      ],
+      "text": "alguien joven y en forma\nprobablemente lo deja atrás.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "100-01.1",
+      "source_line_ids": [
+        "100-01"
+      ],
+      "text": "Claro, la forma del cuerpo\ntambién importa.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "100-01.2",
+      "source_line_ids": [
+        "100-01"
+      ],
+      "text": "Con el mismo peso, una persona\ny un guepardo ni se comparan.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-01.1",
+      "source_line_ids": [
+        "101-01"
+      ],
+      "text": "¿Y cómo calcularon los científicos\nqué tan rápido era el T. rex?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-02.1",
+      "source_line_ids": [
+        "101-02"
+      ],
+      "text": "En los años 70,\nel zoólogo británico Alexander notó algo:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-02.2",
+      "source_line_ids": [
+        "101-02"
+      ],
+      "text": "Del hurón al rinoceronte, al correr\ntodos los animales siguen la misma regla.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "101-02.3",
+      "source_line_ids": [
+        "101-02"
+      ],
+      "text": "Tiene que ver con el largo de las patas\ny con lo que avanza cada zancada.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "102-01.1",
+      "source_line_ids": [
+        "102-01"
+      ],
+      "text": "Si mides a qué altura\nestá el trasero de un dinosaurio",
+      "condensation": ""
+    },
+    {
+      "cue_id": "102-01.2",
+      "source_line_ids": [
+        "102-01"
+      ],
+      "text": "y qué tan larga es su zancada,\npuedes estimar su velocidad.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "102-01.3",
+      "source_line_ids": [
+        "102-01"
+      ],
+      "text": "Es como con un péndulo: por su largo\nsabes qué tan rápido oscila.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "102-02.1",
+      "source_line_ids": [
+        "102-02"
+      ],
+      "text": "Eso sí, es un cálculo muy aproximado\ny puede fallar por mucho.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "103-01.1",
+      "source_line_ids": [
+        "103-01"
+      ],
+      "text": "Según este método, los grandes carnívoros\nquizá corrían un poco más que una persona.",
+      "condensation": "'dinosaurios' implícito en 'los grandes carnívoros'."
+    },
+    {
+      "cue_id": "104-01.1",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "En 2020, otro equipo de científicos\ncombinó varios de estos métodos",
+      "condensation": "到了 ('Luego') omitido."
+    },
+    {
+      "cue_id": "104-01.2",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "y les sumó fósiles recién descubiertos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "104-01.3",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "Así estimó de una sola vez la velocidad\nde más de 70 especies de dinosaurios.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "104-01.4",
+      "source_line_ids": [
+        "104-01"
+      ],
+      "text": "Resultó que algunos tenían patas largas\npara caminar lejos sin cansarse.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "105-01.1",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "También en 2017, otros científicos\nrecrearon por computadora",
+      "condensation": ""
+    },
+    {
+      "cue_id": "105-01.2",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "todos los huesos y músculos del T. rex.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "105-01.3",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "El resultado: no pasaba\nde una caminata rápida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "105-01.4",
+      "source_line_ids": [
+        "105-01"
+      ],
+      "text": "Si de verdad intentaba correr,\nlos huesos de las patas cedían.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.1",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "Pero, en realidad, esto todavía\nse sigue discutiendo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.2",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "Algunos calculan que el T. rex\npodría superar los 30 km/h,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "106-01.3",
+      "source_line_ids": [
+        "106-01"
+      ],
+      "text": "más o menos como una bicicleta.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "107-01.1",
+      "source_line_ids": [
+        "107-01"
+      ],
+      "text": "Pero sea cual sea la respuesta,\nalgo es seguro:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "107-01.2",
+      "source_line_ids": [
+        "107-01"
+      ],
+      "text": "el T. rex acelera despacio\ny para girar es aún más lento.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "107-01.3",
+      "source_line_ids": [
+        "107-01"
+      ],
+      "text": "Un buen corredor tiene muchas chances\nde girar en plena carrera y dejarlo atrás.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-01.1",
+      "source_line_ids": [
+        "108-01"
+      ],
+      "text": "Así que ese T. rex de hace un rato…",
+      "condensation": ""
+    },
+    {
+      "cue_id": "108-01.2",
+      "source_line_ids": [
+        "108-01"
+      ],
+      "text": "No es que no quisiera perseguirte.\nEs que no podía.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "109-01.1",
+      "source_line_ids": [
+        "109-01"
+      ],
+      "text": "Tras salvarte por un pelo, sigues\nel río corriente abajo, silbando.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "109-01.2",
+      "source_line_ids": [
+        "109-01"
+      ],
+      "text": "Ya tienes la foto.\nAhora solo te falta un diente.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "109-01.3",
+      "source_line_ids": [
+        "109-01"
+      ],
+      "text": "Con tantos T. rex por aquí,\na alguno se le caerá uno.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "110-01.1",
+      "source_line_ids": [
+        "110-01"
+      ],
+      "text": "¡Y encima le ganaste a un T. rex!",
+      "condensation": ""
+    },
+    {
+      "cue_id": "110-01.2",
+      "source_line_ids": [
+        "110-01"
+      ],
+      "text": "Eres la primera persona de la historia\nque lo logra estando en la universidad.",
+      "condensation": "Repetición 跑贏暴龍 resumida en 'lograrlo'. REV1"
+    },
+    {
+      "cue_id": "110-01.3",
+      "source_line_ids": [
+        "110-01"
+      ],
+      "text": "Y también la primera persona que\ndebería haberse graduado hace dos años.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "111-01.1",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "Te agachas junto al río\ny por fin tomas agua.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "111-01.2",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "Al levantar la vista, notas\nque aquí no hay dónde esconderte.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "111-01.3",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "Eres como la última pieza\nde pollo frito del bufé.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "111-01.4",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "Así que te metes en el bosque.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "111-01.5",
+      "source_line_ids": [
+        "111-01"
+      ],
+      "text": "Bueno, al menos el bosque se parece\nmenos a un restaurante.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "112-01.1",
+      "source_line_ids": [
+        "112-01"
+      ],
+      "text": "Muy feliz, te tomas una selfie.",
+      "condensation": "REV1"
+    },
+    {
+      "cue_id": "113-01.1",
+      "source_line_ids": [
+        "113-01"
+      ],
+      "text": "Esta foto ya va para tu currículum, ¿no?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "114-01.1",
+      "source_line_ids": [
+        "114-01"
+      ],
+      "text": "Pero de repente, tu sonrisa se congela.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "115-01.1",
+      "source_line_ids": [
+        "115-01"
+      ],
+      "text": "Recuerdas otra cosa que dijo el Doc\nmientras tú bostezabas:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "115-01.2",
+      "source_line_ids": [
+        "115-01"
+      ],
+      "text": "los más rápidos no son los más grandes,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "115-01.3",
+      "source_line_ids": [
+        "115-01"
+      ],
+      "text": "sino los del tamaño justo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "116-01.1",
+      "source_line_ids": [
+        "116-01"
+      ],
+      "text": "En ese momento, los helechos\ndetrás de ti se mueven.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "116-02.1",
+      "source_line_ids": [
+        "116-02"
+      ],
+      "text": "Pero hoy no hay nada de viento.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.1",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "El primero: un raptor.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.2",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "Es más alto que tú\ny está cubierto de plumas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "117-01.3",
+      "source_line_ids": [
+        "117-01"
+      ],
+      "text": "En la pata tiene una garra\ncurva como una cimitarra.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "118-01.1",
+      "source_line_ids": [
+        "118-01"
+      ],
+      "text": "Corre entre 24 y 32 km/h,\nmás o menos lo mismo que tú.",
+      "condensation": "大概 implícito en 'más o menos'."
+    },
+    {
+      "cue_id": "119-01.1",
+      "source_line_ids": [
+        "119-01"
+      ],
+      "text": "Entonces te acuerdas:\n¡todavía tienes la pistola eléctrica!",
+      "condensation": ""
+    },
+    {
+      "cue_id": "119-01.2",
+      "source_line_ids": [
+        "119-01"
+      ],
+      "text": "La sacas y aprietas el gatillo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "120-01.1",
+      "source_line_ids": [
+        "120-01"
+      ],
+      "text": "Clic. Batería: cero.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "121-01.1",
+      "source_line_ids": [
+        "121-01"
+      ],
+      "text": "Porque anoche el cable del cargador\nlo usaste para el celular.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "121-01.2",
+      "source_line_ids": [
+        "121-01"
+      ],
+      "text": "Batería del celular: 100 %.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "121-01.3",
+      "source_line_ids": [
+        "121-01"
+      ],
+      "text": "Lástima que no hay señal.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "122-01.1",
+      "source_line_ids": [
+        "122-01"
+      ],
+      "text": "Sin más, le lanzas la pistola eléctrica\ny le das justo en la cabeza.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "123-01.1",
+      "source_line_ids": [
+        "123-01"
+      ],
+      "text": "Ladea la cabeza y te mira,\ncomo preguntando: \"¿Eso es todo?\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "124-01.1",
+      "source_line_ids": [
+        "124-01"
+      ],
+      "text": "Das media vuelta, corres\ny saltas sobre un tronco caído.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "124-01.2",
+      "source_line_ids": [
+        "124-01"
+      ],
+      "text": "Tú pasas. Él no.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "125-01.1",
+      "source_line_ids": [
+        "125-01"
+      ],
+      "text": "El segundo: un paquicefalosaurio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "125-01.2",
+      "source_line_ids": [
+        "125-01"
+      ],
+      "text": "Sobre la cabeza tiene\nun hueso redondo y grueso,",
+      "condensation": ""
+    },
+    {
+      "cue_id": "125-01.3",
+      "source_line_ids": [
+        "125-01"
+      ],
+      "text": "como si hubiera salido de casa\ncon un casco puesto.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "126-01.1",
+      "source_line_ids": [
+        "126-01"
+      ],
+      "text": "Baja la cabeza y embiste contra ti.\nTú te haces a un lado.",
+      "condensation": "直直 ('directo') omitido."
+    },
+    {
+      "cue_id": "127-01.1",
+      "source_line_ids": [
+        "127-01"
+      ],
+      "text": "Y termina estrellándose\ncontra el tronco grueso que tenías detrás.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-01.1",
+      "source_line_ids": [
+        "128-01"
+      ],
+      "text": "El tercero: un Struthiomimus.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "128-01.2",
+      "source_line_ids": [
+        "128-01"
+      ],
+      "text": "Parece un avestruz grande sin alas,\ncon patas largas y flacas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "129-01.1",
+      "source_line_ids": [
+        "129-01"
+      ],
+      "text": "Llega corriendo a tu lado\ny te arranca el sombrero con el pico.",
+      "condensation": "一口 como 'con el pico'."
+    },
+    {
+      "cue_id": "129-01.2",
+      "source_line_ids": [
+        "129-01"
+      ],
+      "text": "Al parecer, solo quería el sombrero.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "130-01.1",
+      "source_line_ids": [
+        "130-01"
+      ],
+      "text": "Al poco rato, te vuelven a alcanzar\ny te rodean.",
+      "condensation": "團團 ('por completo') omitido."
+    },
+    {
+      "cue_id": "131-01.1",
+      "source_line_ids": [
+        "131-01"
+      ],
+      "text": "Y de repente, salen todos corriendo,\ncada uno en una dirección distinta.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.1",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Y no es por ti.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.2",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Los insectos se callan.\nLos pájaros también.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.3",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Y esos tres\nni siquiera miraron atrás.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.4",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "De pronto lo entiendes:\nno te estaban persiguiendo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "132-01.5",
+      "source_line_ids": [
+        "132-01"
+      ],
+      "text": "Estaban huyendo\npara salvar su vida.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.1",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Entre las sombras brillan\ndos ojos amarillos.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.2",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Es un T. rex adolescente\nde 14 años.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.3",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Aún no ha engordado, pesa unos 900 kg,\npero puede correr a 53 km/h.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.4",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Los T. rex adultos comen triceratops.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.5",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Pero ¿un T. rex adolescente?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "133-01.6",
+      "source_line_ids": [
+        "133-01"
+      ],
+      "text": "Su comida favorita es\ncualquier cosa de tu tamaño.",
+      "condensation": "差不多 ('más o menos') omitido."
+    },
+    {
+      "cue_id": "134-01.1",
+      "source_line_ids": [
+        "134-01"
+      ],
+      "text": "Tú y él cruzan miradas.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "134-01.2",
+      "source_line_ids": [
+        "134-01"
+      ],
+      "text": "Esta vez, sin que el Doc te lo enseñe,\nsales corriendo.",
+      "condensation": ""
+    }
+  ],
+  "omitted_line_ids": []
+}

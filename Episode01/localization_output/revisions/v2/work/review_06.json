@@ -1,0 +1,54 @@
+{
+  "batch_id": "batch_06",
+  "reviewer": "claude-subagent-R1",
+  "lines": [
+    {
+      "line_id": "039-01",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "'Time rolls back to North America' mirrors the source's own construction; 66.5 million correct.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "039-02",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Dropping 原本 is fine since 056 covers the retreat. Map does not clearly show the seaway; narration wins, not penalized.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "040-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "'See that?' is a natural rendering of 你看; matches the blue glow in the aerial forest.",
+      "suggested_fix": ""
+    }
+  ]
+}

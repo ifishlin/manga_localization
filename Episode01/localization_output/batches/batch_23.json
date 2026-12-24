@@ -1,0 +1,127 @@
+{
+  "batch_id": "batch_23",
+  "episode": "Episode01",
+  "scene": "EP1R-18",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/172.png",
+    "images/173.png",
+    "images/174.png",
+    "images/175.png",
+    "images/176.png",
+    "images/177.png",
+    "images/178.png",
+    "images/179.png",
+    "images/180.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "169-01",
+      "source_zh": "按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。"
+    },
+    {
+      "line_id": "170-01",
+      "source_zh": "然後，隧道關了起來。（停）"
+    },
+    {
+      "line_id": "171-01",
+      "source_zh": "可是你的背包，還留在地上，裡面有你的錢包，還有學生證。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "172",
+      "line_id": "172-01",
+      "image_path": "images/172.png",
+      "speaker": "旁白",
+      "source_zh": "你終於回來了，全身是泥巴，躺在實驗室的地上。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "172",
+      "line_id": "172-02",
+      "image_path": "images/172.png",
+      "speaker": "旁白",
+      "source_zh": "你把牙齒跟照片交給博士，博士開心得不得了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "173",
+      "line_id": "173-01",
+      "image_path": "images/173.png",
+      "speaker": "旁白",
+      "source_zh": "接著，博士把相機翻過來看。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "174",
+      "line_id": "174-01",
+      "image_path": "images/174.png",
+      "speaker": "旁白",
+      "source_zh": "照片還在，（停）不過相機嘛，已經不太算是相機了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "175",
+      "line_id": "175-01",
+      "image_path": "images/175.png",
+      "speaker": "旁白",
+      "source_zh": "然後，他從信封裡把鈔票抽走，換成一張收據。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "176",
+      "line_id": "176-01",
+      "image_path": "images/176.png",
+      "speaker": "旁白",
+      "source_zh": "收據上畫著：一台壞掉的相機，還有一把電擊槍。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "177",
+      "line_id": "177-01",
+      "image_path": "images/177.png",
+      "speaker": "旁白",
+      "source_zh": "這樣算下來，你反而還倒欠博士錢。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "178",
+      "line_id": "178-01",
+      "image_path": "images/178.png",
+      "speaker": "旁白",
+      "source_zh": "接著，他又拿出下一張任務單。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "179",
+      "line_id": "179-01",
+      "image_path": "images/179.png",
+      "speaker": "旁白",
+      "source_zh": "上面畫著一顆拖著長尾巴的亮星星。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "180",
+      "line_id": "180-01",
+      "image_path": "images/180.png",
+      "speaker": "旁白",
+      "source_zh": "博士說，下次一定會付錢。（停）他上次，也是這麼說的。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "181-01",
+      "source_zh": "而你的桌上，又多了一張帳單。"
+    },
+    {
+      "line_id": "182-01",
+      "source_zh": "不過還好，手機的電是充飽的。"
+    },
+    {
+      "line_id": "183-01",
+      "source_zh": "下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。"
+    }
+  ]
+}
