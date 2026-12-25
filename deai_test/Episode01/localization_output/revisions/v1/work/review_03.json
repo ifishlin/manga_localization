@@ -1,0 +1,54 @@
+{
+  "batch_id": "batch_03",
+  "reviewer": "claude-subagent-R1",
+  "lines": [
+    {
+      "line_id": "016-01",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Accurate; 'on campus' correctly signals a university (image: columned main building + cabin). 'the lab' per style sheet.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "017-01",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": "N/A",
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 5,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Verbless fragments mirror the source. 'run-down' is a fair read of 老舊 and matches the weathered cabin.",
+      "suggested_fix": ""
+    },
+    {
+      "line_id": "018-01",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 4,
+      "visual_fit": 5,
+      "structure": 5,
+      "speakability": 4,
+      "consistency": 5,
+      "intent_pass": "PASS",
+      "register_pass": "PASS",
+      "terminology_status": "OK",
+      "status": "PASS",
+      "comments": "Meaning and deadpan intact; image shows many hazard stickers. 'As for' is a little stiff for a topic-comment structure the source does not mark with 至於 (075 uses 'As for' for a real 至於). Acceptable; optional: \"The warning signs on the door? You don't want to know what any of them mean.\"",
+      "suggested_fix": ""
+    }
+  ]
+}

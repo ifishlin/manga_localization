@@ -1,0 +1,1188 @@
+{
+ "locale": "de-DE",
+ "translator": "claude-subagent-de-DE-p4",
+ "terms": [
+  {
+   "zh": "暴龍",
+   "en": "T. rex",
+   "target": "T. rex"
+  },
+  {
+   "zh": "博士",
+   "en": "the Doc",
+   "target": "der Doc"
+  },
+  {
+   "zh": "電擊槍",
+   "en": "stun gun",
+   "target": "Elektroschocker"
+  },
+  {
+   "zh": "學分",
+   "en": "credits",
+   "target": "Leistungspunkte"
+  },
+  {
+   "zh": "定格",
+   "en": "freeze frame",
+   "target": "Standbild"
+  },
+  {
+   "zh": "生存指南",
+   "en": "survival guide",
+   "target": "Überlebenshandbuch"
+  },
+  {
+   "zh": "實驗室",
+   "en": "the lab",
+   "target": "Labor"
+  },
+  {
+   "zh": "威爾森",
+   "en": "Wilson",
+   "target": "Wilson"
+  },
+  {
+   "zh": "獵豹",
+   "en": "cheetah",
+   "target": "Gepard"
+  },
+  {
+   "zh": "黑斑羚",
+   "en": "impala",
+   "target": "Impala"
+  },
+  {
+   "zh": "招（第一招／第二招）",
+   "en": "Move one / Move two",
+   "target": "Trick eins / Trick zwei"
+  },
+  {
+   "zh": "急轉彎（逃跑時）",
+   "en": "cut hard",
+   "target": "einen Haken schlagen"
+  },
+  {
+   "zh": "衝過頭",
+   "en": "overshoot",
+   "target": "vorbeirauschen"
+  },
+  {
+   "zh": "青少年暴龍",
+   "en": "teenage T. rex",
+   "target": "junger T. rex"
+  },
+  {
+   "zh": "甲龍",
+   "en": "Ankylosaurus",
+   "target": "Ankylosaurus"
+  },
+  {
+   "zh": "尾錘",
+   "en": "tail club",
+   "target": "Schwanzkeule"
+  },
+  {
+   "zh": "石頭（甲龍）",
+   "en": "the rock",
+   "target": "der Stein"
+  },
+  {
+   "zh": "洋芋片",
+   "en": "chips",
+   "target": "Chips"
+  },
+  {
+   "zh": "回家按鈕",
+   "en": "the home button",
+   "target": "Nach-Hause-Knopf (kurz: der Knopf)"
+  },
+  {
+   "zh": "拍一下（博士修機器的招式）",
+   "en": "smack",
+   "target": "draufhauen"
+  },
+  {
+   "zh": "隧道",
+   "en": "the tunnel",
+   "target": "Tunnel"
+  },
+  {
+   "zh": "任務",
+   "en": "mission",
+   "target": "Auftrag"
+  },
+  {
+   "zh": "任務單",
+   "en": "assignment",
+   "target": "Auftragszettel"
+  },
+  {
+   "zh": "體育學分",
+   "en": "PE credits",
+   "target": "Leistungspunkte in Sport"
+  },
+  {
+   "zh": "學生證",
+   "en": "student ID",
+   "target": "Studentenausweis"
+  },
+  {
+   "zh": "錢包",
+   "en": "wallet",
+   "target": "Portemonnaie"
+  },
+  {
+   "zh": "收據",
+   "en": "receipt",
+   "target": "Quittung"
+  },
+  {
+   "zh": "帳單",
+   "en": "bill",
+   "target": "Rechnung"
+  },
+  {
+   "zh": "小行星",
+   "en": "asteroid",
+   "target": "Asteroid"
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "135-01",
+   "full_translation": "Standbild.",
+   "notes": "定格 → 'Standbild.' Paar mit 144-01 'Ok, Standbild aus.'"
+  },
+  {
+   "line_id": "136-01",
+   "full_translation": "Jetzt solltest du eigentlich das Überlebenshandbuch aufschlagen. Leider liegt es schon wieder im Labor.",
+   "notes": "生存指南 → Überlebenshandbuch. 又 → 'schon wieder' (Running Gag: vergessen wie in 035/050/075). Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "136-02",
+   "full_translation": "Na gut, da kann man nichts machen. Dann machen wir das eben selbst.",
+   "notes": "Fröhlich-resigniert, leitet die Erklärung ein."
+  },
+  {
+   "line_id": "137-01",
+   "full_translation": "Es gibt einen Wissenschaftler namens Wilson, der erforscht, wie Tiere laufen. Er hat Geparden, Löwen und ihre Beutetiere mit Sensoren ausgestattet, um zu messen, wie schnell sie wirklich rennen und wie sie Kurven nehmen.",
+   "notes": "威爾森 → Wilson. 感應器 → Sensoren (tragbar, laut Bild)."
+  },
+  {
+   "line_id": "138-01",
+   "full_translation": "Das Ergebnis: Geparden sind viel schneller als Impalas, und Löwen sind etwas schneller als Zebras.",
+   "notes": "黑斑羚 → Impala (im Deutschen geläufig; Fachname Schwarzfersenantilope)."
+  },
+  {
+   "line_id": "138-02",
+   "full_translation": "Aber Impalas und Zebras entkommen in zwei von drei Fällen, wenn sie gejagt werden.",
+   "notes": "Rückgriff auf 029 (zwei von drei); Wortlaut mit part_02 abgleichen."
+  },
+  {
+   "line_id": "139-01",
+   "full_translation": "Was sie rettet, ist gar nicht ihr Tempo. Impalas könnten eigentlich superschnell rennen, aber ausgerechnet, wenn sie gejagt werden, laufen sie nicht mit voller Geschwindigkeit.",
+   "notes": "反而 → 'ausgerechnet'."
+  },
+  {
+   "line_id": "140-01",
+   "full_translation": "Sie warten bis zum letzten Moment und schlagen dann plötzlich einen Haken. Der Verfolger ist zu schnell, um rechtzeitig mitzuziehen, und kann nur tatenlos zusehen, wie ihm die Beute entwischt.",
+   "notes": "猛地一轉彎 → 'einen Haken schlagen' (deutsche Redewendung für das plötzliche Abbiegen auf der Flucht, wie beim Hasen). Gleiches Verb in 143, 152, 153."
+  },
+  {
+   "line_id": "141-01",
+   "full_translation": "Das haben Forscher zwar in der Savanne an Löwen und Geparden herausgefunden, aber bei Dinosauriern gilt dasselbe Prinzip.",
+   "notes": ""
+  },
+  {
+   "line_id": "141-02",
+   "full_translation": "Wenn dein Gegner also schneller ist als du, dann vergiss es, ihn auf der Geraden schlagen zu wollen. Benutz deinen Kopf und Täuschungsmanöver, damit er nicht ahnt, in welche Richtung du als Nächstes läufst.",
+   "notes": "Trainer-Ton. 假動作 → 'antäuschen'."
+  },
+  {
+   "line_id": "142-01",
+   "full_translation": "Trick eins: Solange er noch weit weg ist, läufst du ständig im Zickzack. Aber halt nicht an und werd auch nicht langsamer. Erst mal Abstand gewinnen.",
+   "notes": "第一招 → 'Trick eins' (analog zu 'Lektion eins'; 'Lektion' bleibt den Lektionen des Docs vorbehalten). 牠 = der Verfolger/T. rex → 'er'."
+  },
+  {
+   "line_id": "143-01",
+   "full_translation": "Trick zwei: Wenn er dich fast hat, nur noch zwei, drei Schritte hinter dir, machst du eine Vollbremsung, schlägst einen Haken und sprintest wieder los.",
+   "notes": "煞車 → Vollbremsung; 急轉彎 → Haken schlagen."
+  },
+  {
+   "line_id": "143-02",
+   "full_translation": "Er ist zu schnell, um zu bremsen, und muss einen großen Bogen laufen. Und schon hast du ein, zwei Schritte Vorsprung.",
+   "notes": ""
+  },
+  {
+   "line_id": "144-01",
+   "full_translation": "Ok, Standbild aus.",
+   "notes": "解除定格 → 'Standbild aus' (Paar mit 135-01 'Standbild.'). 'Ok' laut de-DE-Regel."
+  },
+  {
+   "line_id": "145-01",
+   "full_translation": "Du rennst, und unter deinen Füßen ist nichts als Schlamm. Und die Bäume links und rechts sind höher als Hochhäuser.",
+   "notes": "Wiederholung des Cold Open: Volltext und Cues wortgleich aus 001-01 (part_01)."
+  },
+  {
+   "line_id": "146-01",
+   "full_translation": "Und noch nie in deinem Leben bist du so schnell gerannt.",
+   "notes": "Wiederholung des Cold Open: Volltext und Cues wortgleich aus 002-01 (part_01)."
+  },
+  {
+   "line_id": "147-01",
+   "full_translation": "Aber das Ding hinter dir ist noch schneller als du.",
+   "notes": "Wiederholung des Cold Open: Volltext und Cues wortgleich aus 003-01 (part_01)."
+  },
+  {
+   "line_id": "148-01",
+   "full_translation": "Allein sein Maul ist größer als dein ganzer Körper.",
+   "notes": "Wiederholung des Cold Open: Volltext und Cues wortgleich aus 004-01 (part_01)."
+  },
+  {
+   "line_id": "149-01",
+   "full_translation": "Und obendrein kommt es immer näher. Jetzt weißt du endlich, warum du hier gelandet bist, oder?",
+   "notes": "Erster Satz wortgleich mit 005-01. Zweiter Satz greift 006-01 'Wie bin ich bloß hier gelandet?' auf ('hier gelandet'). 為什麼 → 'warum' (006 hatte 怎麼 → 'wie')."
+  },
+  {
+   "line_id": "150-01",
+   "full_translation": "Du landest und rennst einfach weiter.",
+   "notes": "一落地 = Landung nach dem Sprung (Bild)."
+  },
+  {
+   "line_id": "150-02",
+   "full_translation": "Du hörst es hinter dir keuchen. Und der Geruch? Als hätte es ewig nicht die Zähne geputzt.",
+   "notes": "'es' wie in der Cold-Open-Wiederholung ('das Ding'); ab 152 wird der T. rex wieder benannt. Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "151-01",
+   "full_translation": "Diesmal ist von dem, was der Doc gesagt hat, wohl ein kleines bisschen hängen geblieben: Je schneller man rennt, desto schwerer kommt man um die Kurve.",
+   "notes": "Rückgriff auf Lektion drei (029). Den Wortlaut der Lektion mit part_02 (029-01) abgleichen; hier: 'Je schneller man rennt, desto schwerer kommt man um die Kurve.' 'Lektion drei' steht nicht im Chinesischen, daher nicht ergänzt."
+  },
+  {
+   "line_id": "152-01",
+   "full_translation": "Also schlägst du plötzlich einen Haken, und der T. rex rauscht an dir vorbei.",
+   "notes": "衝過頭 → 'vorbeirauschen'. Hier wird das Tier wieder als 'der T. rex' benannt (nach dem 'es' der Cold-Open-Wiederholung), danach 'er'."
+  },
+  {
+   "line_id": "153-01",
+   "full_translation": "Du schlägst noch einen Haken, und er rauscht schon wieder vorbei. Bei 53 km/h kommt er einfach nicht um die Kurve.",
+   "notes": "53 km/h wie im Chinesischen (und wie 133). 'um die Kurve' greift 151 auf."
+  },
+  {
+   "line_id": "154-01",
+   "full_translation": "Und diesmal fliegt er so richtig auf die Schnauze.",
+   "notes": "狠狠摔了一大跤 → 'auf die Schnauze fliegen' (gleich umgangssprachlich; Schnauze passt zum Tier)."
+  },
+  {
+   "line_id": "155-01",
+   "full_translation": "Aber er rappelt sich wieder auf.",
+   "notes": ""
+  },
+  {
+   "line_id": "156-01",
+   "full_translation": "Eigentlich sind Menschen von Natur aus gute Langstreckenläufer. Du musst nur ein bisschen länger durchhalten. Das Problem: Dir fehlen sogar noch die Leistungspunkte in Sport.",
+   "notes": "體育學分 → 'Leistungspunkte in Sport' (Begriff Leistungspunkte wie in 009-01; an deutschen Unis ist Sport selten Pflicht, aber der Witz – nicht mal den Sportteil geschafft – ist klar und greift die fehlenden Leistungspunkte aus 009 auf). Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "157-01",
+   "full_translation": "Aber du kannst wirklich nicht mehr und willst dich nur noch irgendwo verstecken.",
+   "notes": ""
+  },
+  {
+   "line_id": "158-01",
+   "full_translation": "Du rollst hinter einen großen Stein und kauerst dich zusammen, so klein, wie es nur geht.",
+   "notes": "石頭 → 'Stein' (nicht 'Felsen'), damit 160/162/165 ('der Stein', 'Danke dir, Stein') zu 046/047 passen; mit part_02 abgleichen. Nicht als Ankylosaurus verraten."
+  },
+  {
+   "line_id": "159-01",
+   "full_translation": "Er kann nicht mehr rechtzeitig bremsen und kracht mit dem Kopf voran direkt gegen den Stein.",
+   "notes": ""
+  },
+  {
+   "line_id": "160-01",
+   "full_translation": "Dann blinzelt der Stein. Der Ankylosaurus ist aufgewacht.",
+   "notes": "Rückgriff auf 047: Anfang muss 047s Wortlaut aufgreifen; hier 'Dann blinzelt der Stein.' – mit part_02 (047-01) abgleichen. 被吵醒 → 'aufgewacht' (dass ihn der Aufprall geweckt hat, zeigt die Szene)."
+  },
+  {
+   "line_id": "161-01",
+   "full_translation": "Ein Hieb mit der Schwanzkeule, und der junge T. rex fliegt in hohem Bogen davon.",
+   "notes": "尾錘 → Schwanzkeule (Fachbegriff für die Keule des Ankylosaurus). 青少年暴龍 → 'der junge T. rex' (mit part_03/133 abgleichen)."
+  },
+  {
+   "line_id": "162-01",
+   "full_translation": "Du hattest den Stein längst vergessen, aber der Stein erinnert sich sehr wohl an dich.",
+   "notes": "Rückgriff auf 046–048. Mittleres （停） → eigener Cue. 喔 → 'sehr wohl'."
+  },
+  {
+   "line_id": "163-01",
+   "full_translation": "Da springt etwas vor deine Füße: ein Zahn, größer als eine Banane. Keine Sorge, es ist nicht deiner.",
+   "notes": "Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "164-01",
+   "full_translation": "Zahn? Hast du. Foto? Hast du auch. Auftrag endlich erledigt! Doch vor lauter Freude knallt dir die Kamera auf den Boden.",
+   "notes": "任務 → Auftrag (mit 091 in part_03 abgleichen). Aufzählungsrhythmus des Englischen ('check') durch 'Hast du' ersetzt."
+  },
+  {
+   "line_id": "165-01",
+   "full_translation": "Dann fällt dir ein, dass in deinem Rucksack noch etwas steckt, das du dir die ganze Tour über aufgespart hast. Also hältst du dem Ankylosaurus deine Chips hin: \"Danke dir, Stein.\"",
+   "notes": "洋芋片 → Chips (Rückgriff auf 036). Das Zitat ist wie im Original vom Erzähler wiedergegeben. 捨不得吃 → 'aufgespart'."
+  },
+  {
+   "line_id": "166-01",
+   "full_translation": "Er nimmt einen Bissen. Das ist immerhin die erste Tüte Chips auf der Erde seit 66,5 Millionen Jahren.",
+   "notes": "66,5 mit Dezimalkomma wie im Chinesischen. Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "167-01",
+   "full_translation": "So, Zeit für den Heimweg. Du kramst den Knopf aus dem Rucksack und drückst drauf. Nichts. Du drückst noch mal. Immer noch nichts.",
+   "notes": "那顆按鈕 → 'den Knopf' (Kurzform von Nach-Hause-Knopf). Die Wiederholung 'nichts … immer noch nichts' steht so im Original. Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "168-01",
+   "full_translation": "Da fällt dir der Trick ein, mit dem der Doc Sachen repariert, und du haust einmal kräftig aufs Klebeband.",
+   "notes": "拍一下 → 'draufhauen' (Rückgriff auf 038 und 169; Verb mit part_02/038 abgleichen). 那一招 → 'Trick' wie 142/143."
+  },
+  {
+   "line_id": "169-01",
+   "full_translation": "Der Knopf leuchtet auf, und der Tunnel öffnet sich. Na klar: Alles, was der Doc baut, läuft erst, wenn man draufhaut.",
+   "notes": "Running Gag, Wortlaut für spätere Folgen festhalten. 'baut / draufhaut' reimt sich zufällig; kein neuer Witz, nur Klang. 隧道 → Tunnel."
+  },
+  {
+   "line_id": "170-01",
+   "full_translation": "Dann schließt sich der Tunnel.",
+   "notes": ""
+  },
+  {
+   "line_id": "171-01",
+   "full_translation": "Aber dein Rucksack liegt noch am Boden, und darin sind dein Portemonnaie und dein Studentenausweis.",
+   "notes": "錢包 → Portemonnaie; 學生證 → Studentenausweis. Erzählung geht vor Bild (Bild zeigt beides neben dem Rucksack)."
+  },
+  {
+   "line_id": "172-01",
+   "full_translation": "Endlich bist du zurück: Voller Schlamm liegst du auf dem Boden im Labor.",
+   "notes": ""
+  },
+  {
+   "line_id": "172-02",
+   "full_translation": "Du gibst dem Doc den Zahn und das Foto, und er freut sich wie ein Schneekönig.",
+   "notes": "開心得不得了 → 'sich freuen wie ein Schneekönig' (gleich starke deutsche Redewendung)."
+  },
+  {
+   "line_id": "173-01",
+   "full_translation": "Dann dreht der Doc die Kamera um und schaut sie sich an.",
+   "notes": "Misstrauen schleicht sich ein."
+  },
+  {
+   "line_id": "174-01",
+   "full_translation": "Das Foto ist noch da, aber die Kamera ist eigentlich keine Kamera mehr.",
+   "notes": "Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "175-01",
+   "full_translation": "Dann zieht er die Scheine aus dem Umschlag und steckt eine Quittung hinein.",
+   "notes": ""
+  },
+  {
+   "line_id": "176-01",
+   "full_translation": "Auf die Quittung sind gemalt: eine kaputte Kamera und ein Elektroschocker.",
+   "notes": "畫著 = gezeichnet, nicht geschrieben. Der Elektroschocker greift 122 auf."
+  },
+  {
+   "line_id": "177-01",
+   "full_translation": "Unterm Strich schuldest du dem Doc sogar noch Geld.",
+   "notes": "這樣算下來 → 'Unterm Strich'; 反而 → 'sogar noch'."
+  },
+  {
+   "line_id": "178-01",
+   "full_translation": "Dann zückt er schon den nächsten Auftragszettel.",
+   "notes": "任務單 → Auftragszettel."
+  },
+  {
+   "line_id": "179-01",
+   "full_translation": "Darauf ist ein heller Stern mit einem langen Schweif gemalt.",
+   "notes": "Wie im Original 'Stern', nicht 'Komet', damit 183 nicht vorweggenommen wird."
+  },
+  {
+   "line_id": "180-01",
+   "full_translation": "Der Doc sagt, nächstes Mal zahlt er ganz bestimmt. Das hat er letztes Mal auch gesagt.",
+   "notes": "Rückgriff auf 013-01: 'Das hat er letztes Mal auch gesagt.' (laut Brief festgelegt). Mittleres （停） → eigener Cue."
+  },
+  {
+   "line_id": "181-01",
+   "full_translation": "Und auf deinem Schreibtisch liegt schon wieder eine Rechnung mehr.",
+   "notes": "Rückgriff auf 008 (Rechnungen)."
+  },
+  {
+   "line_id": "182-01",
+   "full_translation": "Aber immerhin: Dein Handy ist voll aufgeladen.",
+   "notes": "Rückgriff auf 011 ('lädst du damit natürlich dein Handy') und 121."
+  },
+  {
+   "line_id": "183-01",
+   "full_translation": "Nächste Folge: Vor 66 Millionen Jahren fliegt ein Asteroid direkt auf die Erde zu.",
+   "notes": "66 Millionen wie im Chinesischen (nicht 66,5). 小行星 → Asteroid."
+  },
+  {
+   "line_id": "184-01",
+   "full_translation": "Was, wenn du diesmal genau dem begegnest, der die Dinosaurier ausgelöscht hat?",
+   "notes": "Endet mit der Frage (Cliffhanger). 'dem' = der Asteroid."
+  }
+ ],
+ "cues": [
+  {
+   "cue_id": "135-01.1",
+   "source_line_ids": [
+    "135-01"
+   ],
+   "text": "Standbild.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "136-01.1",
+   "source_line_ids": [
+    "136-01"
+   ],
+   "text": "Jetzt solltest du\ndas Überlebenshandbuch aufschlagen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "136-01.2",
+   "source_line_ids": [
+    "136-01"
+   ],
+   "text": "Leider liegt es\nschon wieder im Labor.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "136-02.1",
+   "source_line_ids": [
+    "136-02"
+   ],
+   "text": "Na gut, dann machen wir das eben selbst.",
+   "condensation": "那沒辦法 in 'Na gut' zusammengefasst."
+  },
+  {
+   "cue_id": "137-01.1",
+   "source_line_ids": [
+    "137-01"
+   ],
+   "text": "Ein Wissenschaftler namens Wilson\nerforscht, wie Tiere laufen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "137-01.2",
+   "source_line_ids": [
+    "137-01"
+   ],
+   "text": "Er hat Geparden, Löwen und ihre Beute\nmit Sensoren ausgestattet,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "137-01.3",
+   "source_line_ids": [
+    "137-01"
+   ],
+   "text": "um zu messen, wie schnell sie rennen\nund wie sie Kurven nehmen.",
+   "condensation": "到底 ('wirklich') weggelassen."
+  },
+  {
+   "cue_id": "138-01.1",
+   "source_line_ids": [
+    "138-01"
+   ],
+   "text": "Das Ergebnis:\nGeparden sind viel schneller als Impalas.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "138-01.2",
+   "source_line_ids": [
+    "138-01"
+   ],
+   "text": "Und Löwen sind etwas schneller\nals Zebras.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "138-02.1",
+   "source_line_ids": [
+    "138-02"
+   ],
+   "text": "Aber Impalas und Zebras entkommen\nin zwei von drei Fällen.",
+   "condensation": "被追 ('wenn sie gejagt werden') aus dem Kontext klar, weggelassen."
+  },
+  {
+   "cue_id": "139-01.1",
+   "source_line_ids": [
+    "139-01"
+   ],
+   "text": "Was sie rettet, ist gar nicht das Tempo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "139-01.2",
+   "source_line_ids": [
+    "139-01"
+   ],
+   "text": "Dabei können Impalas superschnell rennen.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "139-01.3",
+   "source_line_ids": [
+    "139-01"
+   ],
+   "text": "Aber ausgerechnet auf der Flucht\ngeben sie nicht Vollgas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "140-01.1",
+   "source_line_ids": [
+    "140-01"
+   ],
+   "text": "Sie warten bis zum letzten Moment\nund schlagen plötzlich einen Haken.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "140-01.2",
+   "source_line_ids": [
+    "140-01"
+   ],
+   "text": "Der Verfolger ist zu schnell,\num rechtzeitig mitzuziehen,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "140-01.3",
+   "source_line_ids": [
+    "140-01"
+   ],
+   "text": "und kann nur tatenlos zusehen,\nwie die Beute entwischt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "141-01.1",
+   "source_line_ids": [
+    "141-01"
+   ],
+   "text": "Das stammt zwar aus Studien\nan Löwen und Geparden in der Savanne,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "141-01.2",
+   "source_line_ids": [
+    "141-01"
+   ],
+   "text": "aber bei Dinosauriern\ngilt dasselbe Prinzip.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "141-02.1",
+   "source_line_ids": [
+    "141-02"
+   ],
+   "text": "Ist dein Gegner schneller als du,\nvergiss das Duell auf der Geraden.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "141-02.2",
+   "source_line_ids": [
+    "141-02"
+   ],
+   "text": "Benutz deinen Kopf, täusch ihn an,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "141-02.3",
+   "source_line_ids": [
+    "141-02"
+   ],
+   "text": "damit er nicht ahnt,\nwohin du als Nächstes läufst.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "142-01.1",
+   "source_line_ids": [
+    "142-01"
+   ],
+   "text": "Trick eins: Solange er noch weit weg ist,\nläufst du ständig im Zickzack.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "142-01.2",
+   "source_line_ids": [
+    "142-01"
+   ],
+   "text": "Aber bleib nie stehen\nund werd bloß nicht langsamer.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "142-01.3",
+   "source_line_ids": [
+    "142-01"
+   ],
+   "text": "Erst mal Abstand gewinnen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "143-01.1",
+   "source_line_ids": [
+    "143-01"
+   ],
+   "text": "Trick zwei: Wenn er dich fast hat,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "143-01.2",
+   "source_line_ids": [
+    "143-01"
+   ],
+   "text": "nur noch zwei, drei Schritte hinter dir,\nmachst du eine Vollbremsung,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "143-01.3",
+   "source_line_ids": [
+    "143-01"
+   ],
+   "text": "schlägst einen Haken\nund sprintest wieder los.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "143-02.1",
+   "source_line_ids": [
+    "143-02"
+   ],
+   "text": "Er ist zu schnell, um zu bremsen,\nund muss einen großen Bogen laufen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "143-02.2",
+   "source_line_ids": [
+    "143-02"
+   ],
+   "text": "Und schon hast du\nein, zwei Schritte Vorsprung.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "144-01.1",
+   "source_line_ids": [
+    "144-01"
+   ],
+   "text": "Standbild aus.",
+   "condensation": "好 ('Ok') weggelassen: Restwarnung 17,5 cps beruht nur auf der geschätzten Dauer 0,8 s; bei der Netflix-Mindestdauer 0,833 s sind es 16,8 cps."
+  },
+  {
+   "cue_id": "145-01.1",
+   "source_line_ids": [
+    "145-01"
+   ],
+   "text": "Du rennst, und unter deinen Füßen\nist nichts als Schlamm.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "145-01.2",
+   "source_line_ids": [
+    "145-01"
+   ],
+   "text": "Und die Bäume links und rechts\nsind höher als Hochhäuser.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "146-01.1",
+   "source_line_ids": [
+    "146-01"
+   ],
+   "text": "Und noch nie in deinem Leben\nbist du so schnell gerannt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "147-01.1",
+   "source_line_ids": [
+    "147-01"
+   ],
+   "text": "Aber das Ding hinter dir\nist noch schneller.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "148-01.1",
+   "source_line_ids": [
+    "148-01"
+   ],
+   "text": "Allein sein Maul\nist größer als dein ganzer Körper.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "149-01.1",
+   "source_line_ids": [
+    "149-01"
+   ],
+   "text": "Und obendrein kommt es immer näher.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "149-01.2",
+   "source_line_ids": [
+    "149-01"
+   ],
+   "text": "Jetzt weißt du endlich,\nwarum du hier gelandet bist, oder?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "150-01.1",
+   "source_line_ids": [
+    "150-01"
+   ],
+   "text": "Kaum bist du unten, rennst du weiter.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "150-02.1",
+   "source_line_ids": [
+    "150-02"
+   ],
+   "text": "Du hörst es hinter dir keuchen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "150-02.2",
+   "source_line_ids": [
+    "150-02"
+   ],
+   "text": "Und der Geruch?\nAls hätte es ewig nicht die Zähne geputzt.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "151-01.1",
+   "source_line_ids": [
+    "151-01"
+   ],
+   "text": "Diesmal ist von dem, was der Doc sagte,\nwohl ein bisschen hängen geblieben:",
+   "condensation": "一點點 ('ein kleines bisschen') → 'ein bisschen'."
+  },
+  {
+   "cue_id": "151-01.2",
+   "source_line_ids": [
+    "151-01"
+   ],
+   "text": "Je schneller man rennt,\ndesto schwerer kommt man um die Kurve.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "152-01.1",
+   "source_line_ids": [
+    "152-01"
+   ],
+   "text": "Also schlägst du plötzlich einen Haken,\nund der T. rex rauscht vorbei.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "153-01.1",
+   "source_line_ids": [
+    "153-01"
+   ],
+   "text": "Noch ein Haken,\nund er rauscht schon wieder vorbei.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "153-01.2",
+   "source_line_ids": [
+    "153-01"
+   ],
+   "text": "Bei 53 km/h kommt er einfach\nnicht um die Kurve.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "154-01.1",
+   "source_line_ids": [
+    "154-01"
+   ],
+   "text": "Und diesmal fliegt er\nrichtig auf die Schnauze.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "155-01.1",
+   "source_line_ids": [
+    "155-01"
+   ],
+   "text": "Aber er rappelt sich wieder auf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "156-01.1",
+   "source_line_ids": [
+    "156-01"
+   ],
+   "text": "Eigentlich sind Menschen\ngeborene Langstreckenläufer.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "156-01.2",
+   "source_line_ids": [
+    "156-01"
+   ],
+   "text": "Du musst nur etwas länger durchhalten.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "156-01.3",
+   "source_line_ids": [
+    "156-01"
+   ],
+   "text": "Das Problem: Dir fehlen sogar noch\ndie Leistungspunkte in Sport.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "157-01.1",
+   "source_line_ids": [
+    "157-01"
+   ],
+   "text": "Aber du kannst wirklich nicht mehr\nund willst dich nur noch verstecken.",
+   "condensation": "找個地方 ('irgendwo') weggelassen."
+  },
+  {
+   "cue_id": "158-01.1",
+   "source_line_ids": [
+    "158-01"
+   ],
+   "text": "Du rollst hinter einen großen Stein\nund kauerst dich zusammen,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "158-01.2",
+   "source_line_ids": [
+    "158-01"
+   ],
+   "text": "so klein, wie es nur geht.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "159-01.1",
+   "source_line_ids": [
+    "159-01"
+   ],
+   "text": "Der T. rex kann nicht mehr bremsen\nund kracht mit dem Kopf gegen den Stein.",
+   "condensation": "來不及 ('rechtzeitig') steckt in 'nicht mehr'; 直直 weggelassen. | REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "160-01.1",
+   "source_line_ids": [
+    "160-01"
+   ],
+   "text": "Dann blinzelt der Stein.",
+   "condensation": "被吵醒 ('vom Lärm geweckt') zu 'ist wach' verkürzt; der Aufprall in 159 macht die Ursache klar. | REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "160-01.2",
+   "source_line_ids": [
+    "160-01"
+   ],
+   "text": "Der Ankylosaurus ist aufgewacht.",
+   "condensation": "REV2: split from 160-01.1 so the reveal has its own cue"
+  },
+  {
+   "cue_id": "161-01.1",
+   "source_line_ids": [
+    "161-01"
+   ],
+   "text": "Ein Keulenhieb, und der junge T. rex\nfliegt in hohem Bogen davon.",
+   "condensation": "整隻 ('komplett, in hohem Bogen') weggelassen. | REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "162-01.1",
+   "source_line_ids": [
+    "162-01"
+   ],
+   "text": "Du hattest den Stein längst vergessen,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "162-01.2",
+   "source_line_ids": [
+    "162-01"
+   ],
+   "text": "aber der Stein\nerinnert sich sehr wohl an dich.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "163-01.1",
+   "source_line_ids": [
+    "163-01"
+   ],
+   "text": "Da springt etwas vor deine Füße:\nein Zahn, größer als eine Banane.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "163-01.2",
+   "source_line_ids": [
+    "163-01"
+   ],
+   "text": "Keine Sorge, es ist nicht deiner.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "164-01.1",
+   "source_line_ids": [
+    "164-01"
+   ],
+   "text": "Zahn? Hast du. Foto? Hast du auch.\nAuftrag endlich erledigt!",
+   "condensation": ""
+  },
+  {
+   "cue_id": "164-01.2",
+   "source_line_ids": [
+    "164-01"
+   ],
+   "text": "Doch vor lauter Freude\nknallt dir die Kamera auf den Boden.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "165-01.1",
+   "source_line_ids": [
+    "165-01"
+   ],
+   "text": "Dann fällt dir ein, dass im Rucksack\nnoch etwas steckt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "165-01.2",
+   "source_line_ids": [
+    "165-01"
+   ],
+   "text": "Die ganze Tour über\nhast du es dir aufgespart.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "165-01.3",
+   "source_line_ids": [
+    "165-01"
+   ],
+   "text": "Du hältst dem Ankylosaurus die Chips hin:\n\"Danke dir, Stein.\"",
+   "condensation": ""
+  },
+  {
+   "cue_id": "166-01.1",
+   "source_line_ids": [
+    "166-01"
+   ],
+   "text": "Er nimmt einen Bissen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "166-01.2",
+   "source_line_ids": [
+    "166-01"
+   ],
+   "text": "Das ist die erste Tüte Chips\nauf der Erde seit 66,5 Millionen Jahren.",
+   "condensation": "可是…呢 (feierlicher Unterton, 'immerhin') weggelassen; der Satz bleibt trocken-feierlich."
+  },
+  {
+   "cue_id": "167-01.1",
+   "source_line_ids": [
+    "167-01"
+   ],
+   "text": "So, Zeit für den Heimweg.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "167-01.2",
+   "source_line_ids": [
+    "167-01"
+   ],
+   "text": "Du kramst den Knopf aus dem Rucksack\nund drückst drauf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "167-01.3",
+   "source_line_ids": [
+    "167-01"
+   ],
+   "text": "Nichts. Du drückst noch mal.\nImmer noch nichts.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "168-01.1",
+   "source_line_ids": [
+    "168-01"
+   ],
+   "text": "Da fällt dir der Trick ein,\nmit dem der Doc Sachen repariert:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "168-01.2",
+   "source_line_ids": [
+    "168-01"
+   ],
+   "text": "Du haust einmal kräftig aufs Klebeband.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "169-01.1",
+   "source_line_ids": [
+    "169-01"
+   ],
+   "text": "Der Knopf leuchtet auf,\nund der Tunnel öffnet sich.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "169-01.2",
+   "source_line_ids": [
+    "169-01"
+   ],
+   "text": "Na klar: Alles, was der Doc baut,\nläuft erst, wenn man draufhaut.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "170-01.1",
+   "source_line_ids": [
+    "170-01"
+   ],
+   "text": "Dann schließt sich der Tunnel.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "171-01.1",
+   "source_line_ids": [
+    "171-01"
+   ],
+   "text": "Aber dein Rucksack liegt noch am Boden.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "171-01.2",
+   "source_line_ids": [
+    "171-01"
+   ],
+   "text": "Darin: dein Portemonnaie\nund dein Studentenausweis.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "172-01.1",
+   "source_line_ids": [
+    "172-01"
+   ],
+   "text": "Endlich zurück! Voller Schlamm\nliegst du auf dem Laborboden.",
+   "condensation": "REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "172-02.1",
+   "source_line_ids": [
+    "172-02"
+   ],
+   "text": "Du gibst dem Doc den Zahn und das Foto,\nund er freut sich wie ein Schneekönig.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "173-01.1",
+   "source_line_ids": [
+    "173-01"
+   ],
+   "text": "Dann dreht der Doc die Kamera um\nund schaut sie sich an.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "174-01.1",
+   "source_line_ids": [
+    "174-01"
+   ],
+   "text": "Das Foto ist noch da,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "174-01.2",
+   "source_line_ids": [
+    "174-01"
+   ],
+   "text": "aber die Kamera ist eigentlich\nkeine Kamera mehr.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "175-01.1",
+   "source_line_ids": [
+    "175-01"
+   ],
+   "text": "Dann zieht er die Scheine aus dem Umschlag\nund steckt eine Quittung hinein.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "176-01.1",
+   "source_line_ids": [
+    "176-01"
+   ],
+   "text": "Darauf gemalt: eine kaputte Kamera\nund ein Elektroschocker.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "177-01.1",
+   "source_line_ids": [
+    "177-01"
+   ],
+   "text": "Unterm Strich schuldest du\ndem Doc sogar noch Geld.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "178-01.1",
+   "source_line_ids": [
+    "178-01"
+   ],
+   "text": "Dann zückt er den nächsten Auftragszettel.",
+   "condensation": "又 ('schon') weggelassen."
+  },
+  {
+   "cue_id": "179-01.1",
+   "source_line_ids": [
+    "179-01"
+   ],
+   "text": "Darauf ist ein heller Stern\nmit einem langen Schweif gemalt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "180-01.1",
+   "source_line_ids": [
+    "180-01"
+   ],
+   "text": "Der Doc sagt, nächstes Mal\nzahlt er ganz bestimmt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "180-01.2",
+   "source_line_ids": [
+    "180-01"
+   ],
+   "text": "Das hat er letztes Mal auch gesagt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "181-01.1",
+   "source_line_ids": [
+    "181-01"
+   ],
+   "text": "Und auf deinem Schreibtisch\nliegt eine Rechnung mehr.",
+   "condensation": "又 ('schon wieder') steckt in 'eine Rechnung mehr'."
+  },
+  {
+   "cue_id": "182-01.1",
+   "source_line_ids": [
+    "182-01"
+   ],
+   "text": "Aber immerhin:\nDein Handy ist voll aufgeladen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "183-01.1",
+   "source_line_ids": [
+    "183-01"
+   ],
+   "text": "Nächste Folge: Vor 66 Millionen Jahren\nfliegt ein Asteroid auf die Erde zu.",
+   "condensation": "正朝著 ('direkt') weggelassen."
+  },
+  {
+   "cue_id": "184-01.1",
+   "source_line_ids": [
+    "184-01"
+   ],
+   "text": "Was, wenn du diesmal genau dem begegnest,\nder die Dinosaurier ausgelöscht hat?",
+   "condensation": ""
+  }
+ ],
+ "omitted_line_ids": []
+}

@@ -1,0 +1,146 @@
+{
+ "target": "en-US-dub",
+ "created": "2026-12-15",
+ "reviewers": [
+  "claude-subagent-native-ear-A (001-090)",
+  "claude-subagent-native-ear-B (091-184)",
+  "claude-native-en-R1"
+ ],
+ "status": "done",
+ "decided_by": "Claude (user 2026-12-21: 交給你決定)",
+ "note": "Recorded retroactively on 2026-12-18: the pass was run and applied on 2026-12-15 before native_pass.py existed (brief: native_pass/BRIEF_native_pass.md). Applied via revision.py edit-en; re-reviewed by claude-subagent-review-R2-native (work/review_R2_native.json): 11 PASS, 039-01 REVISE -> reviewer fix applied; optional reviewer wording also taken for 056-01 and 091-01.",
+ "findings": [
+  {
+   "id": "023-01",
+   "severity": "should",
+   "problem": "'a whole eight times' odd intensifier",
+   "current": "a whole eight times",
+   "suggested": "a full eight times",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "027-01",
+   "severity": "should",
+   "problem": "'run for him' vague",
+   "current": "tells you to run for him",
+   "suggested": "tells you to run a lap for him",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "039-01",
+   "severity": "should",
+   "problem": "time cannot 'roll back to' a place",
+   "current": "Time rolls back to North America, 66.5 million years ago.",
+   "suggested": "Next stop: North America, 66.5 million years ago.",
+   "decision": "accept",
+   "reason": "user approved; re-review found 'Next stop' loses 回到 -> reviewer fix 'Back you go: North America, 66.5 million years ago.' applied instead",
+   "applied": true
+  },
+  {
+   "id": "055-01",
+   "severity": "should",
+   "problem": "'pull the camera up' reads as stop/tug",
+   "current": "let's pull the camera up a little",
+   "suggested": "let's take the camera up a little higher",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "056-01",
+   "severity": "should",
+   "problem": "'only just started slowly rising' clunky",
+   "current": "they've only just started slowly rising",
+   "suggested": "they've only just started to slowly rise",
+   "decision": "accept",
+   "reason": "user approved; re-review optional wording 'only just begun their slow rise' applied",
+   "applied": true
+  },
+  {
+   "id": "091-01",
+   "severity": "should",
+   "problem": "'Mission: finally half done' stiff aloud",
+   "current": "Mission: finally half done.",
+   "suggested": "Finally, the mission's half done.",
+   "decision": "accept",
+   "reason": "user approved; re-review optional wording 'The mission's finally half done.' applied",
+   "applied": true
+  },
+  {
+   "id": "092-01",
+   "severity": "should",
+   "problem": "'wave it goodbye' odd collocation",
+   "current": "wave it goodbye",
+   "suggested": "wave goodbye to it",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "107-01",
+   "severity": "should",
+   "problem": "'turning on the run' mishears as 'turning to run'",
+   "current": "turning on the run",
+   "suggested": "making sharp turns as you run",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "110-01",
+   "severity": "should",
+   "problem": "punchline needs a verb",
+   "current": "Also the first one ever in year six of a four-year degree.",
+   "suggested": "Also the first one ever stuck in year six of a four-year degree.",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "127-01",
+   "severity": "should",
+   "problem": "Chinese-shaped cleft 'what it slams into instead is'",
+   "current": "And what it slams into instead is the big tree trunk behind you.",
+   "suggested": "Instead, it slams right into the big tree trunk behind you.",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "128-01",
+   "severity": "should",
+   "problem": "'with no wings, and long, skinny legs' parses as no legs",
+   "current": "a big ostrich with no wings, and long, skinny legs",
+   "suggested": "a big, wingless ostrich with long, skinny legs",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "142-01",
+   "severity": "should",
+   "problem": "'between you first' clipped",
+   "current": "Put some distance between you first.",
+   "suggested": "Open up some distance first.",
+   "decision": "accept",
+   "reason": "user approved",
+   "applied": true
+  },
+  {
+   "id": "051-01",
+   "severity": "should",
+   "problem": "\"some good news today\" is a slight calque of 今天終於有一件好事了; hearing water isn't really \"news\", and the tacked-on \"today\" sounds flat. A native narrator would phrase the relief as something finally going right.",
+   "current": "Finally, some good news today.",
+   "suggested": "Finally, something's going right today.",
+   "full_line": "Just then, you hear running water. (pause) Finally, something's going right today.",
+   "decision": "reject",
+   "reason": "rejected for this release: adopting it would change the spoken English and the dub is final (dub says 'Finally, one good thing today.'). 2026-12-21 23:20: Claude re-applied it by mistake after the user delegated the decision, then reverted to the v4 text.",
+   "applied": false,
+   "source": "findings_R1_raw.json"
+  }
+ ]
+}

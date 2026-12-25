@@ -1,0 +1,136 @@
+{
+  "batch_id": "batch_04",
+  "episode": "Episode01",
+  "scene": "EP1R-04",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/019.png",
+    "images/020.png",
+    "images/021.png",
+    "images/022.png",
+    "images/023.png",
+    "images/024.png",
+    "images/025.png",
+    "images/026.png",
+    "images/027.png",
+    "images/028.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "016-01",
+      "source_zh": "博士的實驗室，就在學校裡。"
+    },
+    {
+      "line_id": "017-01",
+      "source_zh": "就在校務大樓旁邊，一間老舊的木頭小屋。"
+    },
+    {
+      "line_id": "018-01",
+      "source_zh": "門上那些警告標誌，你一個都不想知道是什麼意思。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "019",
+      "line_id": "019-01",
+      "image_path": "images/019.png",
+      "speaker": "旁白",
+      "source_zh": "博士說，這一次要去白堊紀，六千六百萬年前的北美洲喔。他講得超級興奮。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "020",
+      "line_id": "020-01",
+      "image_path": "images/020.png",
+      "speaker": "旁白",
+      "source_zh": "可是你一直低頭滑手機，連頭都沒抬一下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "020",
+      "line_id": "020-02",
+      "image_path": "images/020.png",
+      "speaker": "旁白",
+      "source_zh": "你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "021",
+      "line_id": "021-01",
+      "image_path": "images/021.png",
+      "speaker": "旁白",
+      "source_zh": "這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "022",
+      "line_id": "022-01",
+      "image_path": "images/022.png",
+      "speaker": "旁白",
+      "source_zh": "於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "023",
+      "line_id": "023-01",
+      "image_path": "images/023.png",
+      "speaker": "旁白",
+      "source_zh": "接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿，能撐的力氣只多了四倍，體重卻重了八倍。腿撐不住，當然就跑不快啦。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "024",
+      "line_id": "024-01",
+      "image_path": "images/024.png",
+      "speaker": "旁白",
+      "source_zh": "（停）而你，在滑手機。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "025",
+      "line_id": "025-01",
+      "image_path": "images/025.png",
+      "speaker": "旁白",
+      "source_zh": "第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "026",
+      "line_id": "026-01",
+      "image_path": "images/026.png",
+      "speaker": "旁白",
+      "source_zh": "（停）你打了一個大哈欠。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "027",
+      "line_id": "027-01",
+      "image_path": "images/027.png",
+      "speaker": "旁白",
+      "source_zh": "博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "028",
+      "line_id": "028-01",
+      "image_path": "images/028.png",
+      "speaker": "旁白",
+      "source_zh": "結果你一邊滑手機，一邊慢慢走完，博士的碼表根本沒按下去。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "029-01",
+      "source_zh": "第三課：跑得越快，就越難轉彎。你看獵豹追羚羊，三次裡面，羚羊能逃掉兩次呢。"
+    },
+    {
+      "line_id": "030-01",
+      "source_zh": "博士自己示範急轉彎，結果差點閃到腰。"
+    },
+    {
+      "line_id": "031-01",
+      "source_zh": "你抬起頭看了一眼，然後又低頭繼續滑。"
+    }
+  ]
+}

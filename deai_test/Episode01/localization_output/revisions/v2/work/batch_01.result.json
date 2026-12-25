@@ -1,0 +1,182 @@
+{
+  "batch_id": "batch_01",
+  "translator": "claude-opus-5-5",
+  "lines": [
+    {
+      "shot_id": "001",
+      "line_id": "001-01",
+      "source_zh": "你正在跑，腳下全是爛泥巴。而兩旁的樹，比大樓還要高。",
+      "draft_en": "You are running, and under your feet is all mud. And the trees on both sides are taller than buildings.",
+      "target_en_us": "You're running, and the ground under your feet is nothing but mud. And the trees on either side are taller than high-rises.",
+      "visual_checked": true,
+      "image_reasoning": "Wide shot: the protagonist runs along a muddy path with puddles, between giant redwood-like trunks. Confirms 爛泥巴 = muddy ground and 大樓 = tall buildings (high-rises), not houses.",
+      "change_reason": "'all mud' → 'nothing but mud' (natural idiom); '大樓' rendered as 'high-rises' because plain 'buildings' sounds unfinished in English.",
+      "delivery_notes": "Breathless, urgent storyteller opening.",
+      "notes": "Line is replayed at 145-01; reuse this exact English there.",
+      "alternatives": [
+        "...taller than skyscrapers. (stronger than the source; not used)"
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 4,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 4,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 1,
+        "comments": "Faithful; muddy path and giant trunks match. Reuse verbatim at 145-01."
+      }
+    },
+    {
+      "shot_id": "002",
+      "line_id": "002-01",
+      "source_zh": "而你這輩子，從來沒跑得這麼快過。",
+      "draft_en": "And in your whole life, you have never run this fast.",
+      "target_en_us": "And you've never run this fast in your life.",
+      "visual_checked": true,
+      "image_reasoning": "Close-up: mud-splattered, sweating, terrified face mid-stride. Supports a plain, urgent statement; no irony.",
+      "change_reason": "Contraction and natural word order.",
+      "delivery_notes": "",
+      "notes": "Replayed at 146-01.",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 1,
+        "comments": "Clean and idiomatic."
+      }
+    },
+    {
+      "shot_id": "003",
+      "line_id": "003-01",
+      "source_zh": "可是後面那個東西，跑得比你還快。",
+      "draft_en": "But that thing behind you runs even faster than you.",
+      "target_en_us": "But the thing behind you is even faster.",
+      "visual_checked": true,
+      "image_reasoning": "The T. rex is fully visible chasing him, but the narration deliberately says 那個東西 (that thing) instead of naming it; kept as 'the thing' so nothing is added from the image.",
+      "change_reason": "'runs even faster than you' tightened to 'is even faster' — comparison with 'you' is implied by line 002.",
+      "delivery_notes": "Ominous beat on 'even faster'.",
+      "notes": "Replayed at 147-01.",
+      "alternatives": [
+        "But whatever's behind you is faster."
+      ],
+      "review": {
+        "fidelity": 4,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 1,
+        "comments": "'than you' implied by 002; unnamed 'thing' correctly withheld."
+      }
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-01",
+      "source_zh": "牠光是一張嘴，就比你整個人還大。",
+      "draft_en": "Its mouth alone is bigger than your whole body.",
+      "target_en_us": "Its mouth alone is bigger than your whole body.",
+      "visual_checked": true,
+      "image_reasoning": "Open jaws right behind the protagonist's head, visibly larger than him. Confirms 整個人 = your whole body.",
+      "change_reason": "Draft already natural; unchanged.",
+      "delivery_notes": "",
+      "notes": "Replayed at 148-01.",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 4,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 1,
+        "comments": "Literal and natural; hyperbole is in the source."
+      }
+    },
+    {
+      "shot_id": "005",
+      "line_id": "005-01",
+      "source_zh": "而且啊，牠還越追越近。",
+      "draft_en": "And also, it is getting closer and closer.",
+      "target_en_us": "Oh, and it's gaining on you.",
+      "visual_checked": true,
+      "image_reasoning": "Shot from behind: the T. rex is just a few strides behind the running protagonist. 'gaining on you' matches the closing distance.",
+      "change_reason": "而且啊 is a casual, almost offhand add-on; 'Oh, and...' keeps that deadpan tone. 越追越近 → idiomatic 'gaining on you'.",
+      "delivery_notes": "Deadpan, matter-of-fact.",
+      "notes": "Line 149-01 replays this and adds a new sentence; reuse 'Oh, and it's gaining on you.' there.",
+      "alternatives": [
+        "And it's gaining on you."
+      ],
+      "review": {
+        "fidelity": 4,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 1,
+        "comments": "'Oh, and' fits the offhand tone; 'gaining on you' good."
+      }
+    },
+    {
+      "shot_id": "006",
+      "line_id": "006-01",
+      "source_zh": "這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。",
+      "draft_en": "At this moment you must really want to ask: how did I end up here? Don't rush, this story starts from this morning.",
+      "target_en_us": "Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning.",
+      "visual_checked": true,
+      "image_reasoning": "Protagonist mid-leap over a fallen root, arms flailing, the T. rex behind — a natural freeze-frame moment before the flashback. Supports the narrator stepping in to address 'you'.",
+      "change_reason": "這時候你一定很想問 → 'Right about now, you're probably wondering' (idiomatic narrator aside); 別急 → 'Relax.'; 要從今天早上說起 → 'we have to go back to this morning' (standard flashback phrasing). | Round 2 (reviewer): 一定很想問 → 'you've got to be wondering' (keeps 一定); 別急 → 'Hang on.' (be patient), not 'Relax.'",
+      "delivery_notes": "Shift from panic to calm, conversational narrator.",
+      "notes": "",
+      "alternatives": [
+        "Hang on — it all started this morning."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 4,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "rounds": 2,
+        "comments": "Round 1: 'probably wondering' softened 一定很想問; 'Relax.' misread 別急 (be patient). Fixed in round 2. | Round 2 PASS: 一定 restored; 'Hang on.' correctly = be patient."
+      }
+    }
+  ]
+}

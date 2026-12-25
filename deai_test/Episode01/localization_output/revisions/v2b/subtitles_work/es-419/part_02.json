@@ -1,0 +1,1406 @@
+{
+ "locale": "es-419",
+ "translator": "claude-subagent-es-419-p2",
+ "terms": [
+  {
+   "zh": "暴龍",
+   "en": "T. rex",
+   "target": "T. rex"
+  },
+  {
+   "zh": "博士",
+   "en": "the Doc",
+   "target": "el Doc"
+  },
+  {
+   "zh": "手機",
+   "en": "phone",
+   "target": "celular"
+  },
+  {
+   "zh": "碼表",
+   "en": "stopwatch",
+   "target": "cronómetro"
+  },
+  {
+   "zh": "第三課",
+   "en": "Lesson three",
+   "target": "Lección tres"
+  },
+  {
+   "zh": "跑得越快，就越難轉彎",
+   "en": "The faster you run, the harder it is to turn.",
+   "target": "Cuanto más rápido corres, más difícil es girar."
+  },
+  {
+   "zh": "獵豹",
+   "en": "cheetah",
+   "target": "guepardo"
+  },
+  {
+   "zh": "羚羊",
+   "en": "antelope",
+   "target": "antílope"
+  },
+  {
+   "zh": "閃到腰",
+   "en": "throw out one's back",
+   "target": "lastimarse la espalda"
+  },
+  {
+   "zh": "樣本袋",
+   "en": "sample bag",
+   "target": "bolsa para muestras"
+  },
+  {
+   "zh": "膠帶",
+   "en": "duct tape",
+   "target": "cinta adhesiva"
+  },
+  {
+   "zh": "回家按鈕",
+   "en": "the home button",
+   "target": "el botón para volver a casa (short: el botón)"
+  },
+  {
+   "zh": "電擊槍",
+   "en": "stun gun",
+   "target": "pistola eléctrica"
+  },
+  {
+   "zh": "生存指南",
+   "en": "survival guide",
+   "target": "la guía de supervivencia"
+  },
+  {
+   "zh": "洋芋片",
+   "en": "chips",
+   "target": "papitas"
+  },
+  {
+   "zh": "拉桿",
+   "en": "lever",
+   "target": "la palanca"
+  },
+  {
+   "zh": "拍一下（博士修機器的招式）",
+   "en": "smack",
+   "target": "darle un golpe"
+  },
+  {
+   "zh": "隧道",
+   "en": "the tunnel",
+   "target": "el túnel"
+  },
+  {
+   "zh": "實驗室",
+   "en": "the lab",
+   "target": "el laboratorio"
+  },
+  {
+   "zh": "北美洲",
+   "en": "North America",
+   "target": "Norteamérica"
+  },
+  {
+   "zh": "白堊紀",
+   "en": "Cretaceous",
+   "target": "Cretácico"
+  },
+  {
+   "zh": "基地台",
+   "en": "cell tower",
+   "target": "antena de celular"
+  },
+  {
+   "zh": "石頭（甲龍）",
+   "en": "the rock",
+   "target": "la roca"
+  },
+  {
+   "zh": "甲龍",
+   "en": "Ankylosaurus",
+   "target": "anquilosaurio"
+  },
+  {
+   "zh": "骨錘",
+   "en": "bony club",
+   "target": "maza de hueso"
+  },
+  {
+   "zh": "水壺",
+   "en": "water bottle",
+   "target": "botella de agua"
+  },
+  {
+   "zh": "鴨嘴龍",
+   "en": "Edmontosaurus",
+   "target": "edmontosaurio (first mention: edmontosaurios, con pico de pato)"
+  },
+  {
+   "zh": "地獄溪",
+   "en": "Hell Creek",
+   "target": "Hell Creek"
+  },
+  {
+   "zh": "蒙大拿州",
+   "en": "Montana",
+   "target": "Montana"
+  },
+  {
+   "zh": "洛磯山",
+   "en": "the Rockies",
+   "target": "las Montañas Rocosas"
+  },
+  {
+   "zh": "水杉",
+   "en": "dawn redwood",
+   "target": "metasecuoya"
+  },
+  {
+   "zh": "蘇鐵",
+   "en": "cycad",
+   "target": "cícada"
+  },
+  {
+   "zh": "銀杏",
+   "en": "ginkgo",
+   "target": "ginkgo"
+  },
+  {
+   "zh": "遇到暴龍的三個求生秘訣",
+   "en": "Three Tips for Surviving a T. rex",
+   "target": "\"Tres trucos para sobrevivir a un T. rex\""
+  },
+  {
+   "zh": "秘訣一／二／三",
+   "en": "Tip one / two / three",
+   "target": "Truco uno / dos / tres"
+  },
+  {
+   "zh": "快跑（指南第一頁）",
+   "en": "Run away.",
+   "target": "\"¡Sal corriendo!\""
+  },
+  {
+   "zh": "不大不小、剛剛好",
+   "en": "just the right size",
+   "target": "del tamaño justo"
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "028-01",
+   "full_translation": "En cambio, haces todo el recorrido caminando despacio y viendo el celular, y el Doc ni siquiera llega a presionar el cronómetro.",
+   "notes": "結果 → 'En cambio' (lo contrario de lo que pidió el Doc en 027). 滑手機 → 'viendo el celular' (celular = término neutro LatAm)."
+  },
+  {
+   "line_id": "029-01",
+   "full_translation": "Lección tres: cuanto más rápido corres, más difícil es girar. Mira al guepardo cuando caza antílopes: de cada tres veces, el antílope se escapa dos.",
+   "notes": "Frase de la lección idéntica a 151-01 de part_04 ('Cuanto más rápido corres, más difícil es girar.'). 'dos de cada tres' para el eco en 138-02."
+  },
+  {
+   "line_id": "030-01",
+   "full_translation": "El Doc hace él mismo una demostración de un giro brusco y casi se lastima la espalda.",
+   "notes": "閃到腰 → 'casi se lastima la espalda' (neutro; evita regionalismos como 'se truena la espalda'). 急轉彎 → 'giro brusco', igual que part_04."
+  },
+  {
+   "line_id": "031-01",
+   "full_translation": "Levantas la vista un segundo y luego vuelves a bajarla para seguir con el celular.",
+   "notes": ""
+  },
+  {
+   "line_id": "032-01",
+   "full_translation": "Antes de salir, el Doc te pasa tres cosas: una cámara, una bolsa para muestras y un botón envuelto en un desastre de cinta adhesiva.",
+   "notes": "膠帶 (duct tape) → 'cinta adhesiva' (como 168 en part_04). 亂七八糟 → 'un desastre de cinta'. Es el mismo objeto que luego se llama 'el botón'."
+  },
+  {
+   "line_id": "033-01",
+   "full_translation": "Te pregunta: \"¿Traes la pistola eléctrica?\". Te das unas palmaditas en el bolsillo: \"Sí, sí\".",
+   "notes": "有啦 (desganado) → 'Sí, sí'. Comillas rectas \"\" para el habla, como en part_04. Prepara 119–121 (la pistola sin batería)."
+  },
+  {
+   "line_id": "034-01",
+   "full_translation": "Esta cosa tiene un solo botón. Lo presionas y vuelves a casa.",
+   "notes": "Introduce la función del botón para volver a casa."
+  },
+  {
+   "line_id": "035-01",
+   "full_translation": "Además, el Doc te advierte: \"Sin foto del T. rex y sin diente, no hay pago\".",
+   "notes": "Fija la misión (foto + diente) y el chiste recurrente de que el Doc no paga."
+  },
+  {
+   "line_id": "035-02",
+   "full_translation": "También te da una guía de supervivencia, gruesa y pesada.",
+   "notes": "生存指南 → 'la guía de supervivencia' (término fijo)."
+  },
+  {
+   "line_id": "036-01",
+   "full_translation": "Miras la guía, luego la bolsa de papitas que está al lado, y al final eliges las papitas.",
+   "notes": "洋芋片 → 'papitas' (término fijo; eco en 165–166). La decisión va en cue propio para el remate seco."
+  },
+  {
+   "line_id": "036-02",
+   "full_translation": "Y las metes en la mochila, junto con el botón.",
+   "notes": "它 = las papitas."
+  },
+  {
+   "line_id": "037-01",
+   "full_translation": "El Doc dice que bajará la palanca cuando estés listo. Y la baja de inmediato.",
+   "notes": "（停） a mitad de línea: remate en cue propio. 拉 → 'bajar la palanca' (neutro; 'jalar' es más regional)."
+  },
+  {
+   "line_id": "038-01",
+   "full_translation": "Pero la máquina no responde, así que el Doc le da un buen golpe.",
+   "notes": "拍一下 → 'darle un buen golpe', mismo verbo que 168–169 en part_04 ('le das un buen golpe', 'funciona solo si le das un golpe')."
+  },
+  {
+   "line_id": "039-01",
+   "full_translation": "El tiempo retrocede hasta Norteamérica, hace 66 millones de años.",
+   "notes": "Cifra: 66 millones."
+  },
+  {
+   "line_id": "039-02",
+   "full_translation": "En aquel entonces, en medio de Norteamérica había originalmente un gran mar. Y tú caes en la mitad oeste.",
+   "notes": "原本 se explica en 056-02 (el mar ya casi se retiró). Mismo término 'un gran mar' en 039-02 y 056-02."
+  },
+  {
+   "line_id": "040-01",
+   "full_translation": "Mira: un destello de luz azul en el bosque.",
+   "notes": ""
+  },
+  {
+   "line_id": "041-01",
+   "full_translation": "Aterrizas de cara. Y detrás de ti, el túnel también se cierra.",
+   "notes": "隧道 → 'el túnel' (como part_04)."
+  },
+  {
+   "line_id": "042-01",
+   "full_translation": "Aquí hace calor y humedad, porque en esta época la Tierra es mucho más caliente que hoy. Ni siquiera el polo norte ni el polo sur tienen grandes capas de hielo. ¿Y los primeros en darte la bienvenida? Los mosquitos. Pasaron 66 millones de años y los mosquitos siguen idénticos.",
+   "notes": "Remate tras （停） en cue propio."
+  },
+  {
+   "line_id": "043-01",
+   "full_translation": "Abres Google y buscas: \"¿Cómo sobrevivo en el Cretácico?\". Pero solo aparece el círculo de carga, girando y girando.",
+   "notes": "畫面一直轉圈、轉圈 → el ícono de carga que gira y gira (repetición como en el original)."
+  },
+  {
+   "line_id": "044-01",
+   "full_translation": "Resulta que no hay señal. Claro, ¿qué antena de celular va a haber hace 66 millones de años?",
+   "notes": "基地台 → 'antena de celular'. Remate tras （停） en cue propio. Prepara 068 (guardado sin conexión) y 121."
+  },
+  {
+   "line_id": "045-01",
+   "full_translation": "Buscas un poco de pasto para sentarte a descansar, pero en esta época el pasto todavía no forma praderas. Mires donde mires, hay helechos que te llegan a la cintura.",
+   "notes": "草 → 'pasto' (LatAm). 草還沒長成草原 = ya hay pasto, pero aún no praderas."
+  },
+  {
+   "line_id": "046-01",
+   "full_translation": "Por suerte, justo al lado hay una gran roca cubierta de musgo, plana, fresca y del tamaño justo. Por primera vez en el día, piensas que este trabajo no está tan mal.",
+   "notes": "大小剛剛好 → 'del tamaño justo', igual que la Lección dos (025), como en el chino. 石頭 → 'roca', igual que 158–162 en part_04 ('la roca'). No se adelanta que es un animal."
+  },
+  {
+   "line_id": "047-01",
+   "full_translation": "Y la roca parpadea.",
+   "notes": "然後 → 'Y'. Idéntico a 160-01.1 de part_04 ('Y la roca parpadea.') para el eco."
+  },
+  {
+   "line_id": "048-01",
+   "full_translation": "Resulta que es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te mandaría hasta el mes que viene. Por suerte, lo único que quiere es seguir durmiendo.",
+   "notes": "甲龍 → 'anquilosaurio' en minúscula (nombre castellanizado, norma RAE; part_04 hace lo mismo). 骨錘 → 'maza de hueso' (161: 'la maza de su cola'). 打到下個月去 → 'hasta el mes que viene' funciona igual en español."
+  },
+  {
+   "line_id": "049-01",
+   "full_translation": "Te escabulles de puntillas.",
+   "notes": "'de puntillas' es neutro ('de puntitas' es más mexicano)."
+  },
+  {
+   "line_id": "050-01",
+   "full_translation": "Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. Resulta que la botella se quedó en el laboratorio, junto con la guía de supervivencia.",
+   "notes": "水壺 → 'botella de agua' (eco en 075). Revelación tras （停） en cue propio."
+  },
+  {
+   "line_id": "051-01",
+   "full_translation": "Justo entonces, oyes agua correr. Por fin, algo bueno hoy.",
+   "notes": "Frase tras （停） en cue propio."
+  },
+  {
+   "line_id": "052-01",
+   "full_translation": "Al otro lado del río, una manada de edmontosaurios, dinosaurios con pico de pato, está bebiendo. Cada uno es más o menos del tamaño de un elefante, y se ven muy mansos.",
+   "notes": "鴨嘴龍 → 'edmontosaurio' (glossary.csv: Edmontosaurus), con 'pico de pato' en la primera mención para conservar la imagen. Minúscula por ser nombre castellanizado."
+  },
+  {
+   "line_id": "053-01",
+   "full_translation": "Tomas una foto. Lástima, no es un T. rex. No cuenta.",
+   "notes": "Remate tras （停） en cue propio."
+  },
+  {
+   "line_id": "054-01",
+   "full_translation": "Detengámonos un momento. ¿Sabes dónde estás ahora?",
+   "notes": "El narrador sale de la historia."
+  },
+  {
+   "line_id": "054-02",
+   "full_translation": "Este lugar se llama Hell Creek y está en el este de lo que hoy es Montana, en Estados Unidos.",
+   "notes": "地獄溪 → 'Hell Creek' (nombre del yacimiento, no se traduce). 美國 conservado como 'EE. UU.' en el cue."
+  },
+  {
+   "line_id": "054-03",
+   "full_translation": "Solo que llegaste 66 millones de años antes de tiempo.",
+   "notes": "Aquí el chino dice 66 millones (no 66.5); se respeta."
+  },
+  {
+   "line_id": "055-01",
+   "full_translation": "A ver, subamos un poco la cámara.",
+   "notes": "鏡頭拉高 literal (toma aérea)."
+  },
+  {
+   "line_id": "056-01",
+   "full_translation": "Lo que ves al oeste son las Montañas Rocosas. Pero todavía son jóvenes y apenas empiezan a crecer, poco a poco.",
+   "notes": "西邊那排山 → 'lo que ves al oeste' para no repetir 'montañas' junto a 'Montañas Rocosas' (término fijo)."
+  },
+  {
+   "line_id": "056-02",
+   "full_translation": "Ahora mira hacia el este. Antes había ahí un gran mar que dividía Norteamérica en una mitad este y otra oeste. Pero ahora ya casi se ha retirado del todo, y solo queda una bahía poco profunda que sube desde el sur.",
+   "notes": "Mismo mar que 039-02, mismo término 'un gran mar'."
+  },
+  {
+   "line_id": "057-01",
+   "full_translation": "¿Y el clima? Aquí es cálido y húmedo, con un promedio anual de unos 11 a 12 °C, algo más templado que la Montana de hoy. En el bosque predominan los árboles con flores: palmeras, magnolias y otros árboles de hoja ancha, ninguno muy alto. El suelo está cubierto de helechos, junto al río hay metasecuoyas, y también se ven cícadas y ginkgos.",
+   "notes": "Métrico como en el chino (十一、二度 → 11 a 12 °C, espacio duro antes de °C), no los grados Fahrenheit del doblaje. 水杉 → metasecuoya, 蘇鐵 → cícadas, 闊葉樹 → árboles de hoja ancha."
+  },
+  {
+   "line_id": "058-01",
+   "full_translation": "Y aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces, entre la maleza hay lagartijas y serpientes, en los árboles hay aves, y en el suelo, pequeños mamíferos que corren de aquí para allá.",
+   "notes": "鑽來鑽去 → 'corren de aquí para allá'. El （停） final no se escribe."
+  },
+  {
+   "line_id": "059-01",
+   "full_translation": "Dentro de 66 millones de años, este lugar será una tierra seca y desolada.",
+   "notes": "荒地 → 'tierra seca y desolada' (general, como el chino; 'badlands' sería más específico)."
+  },
+  {
+   "line_id": "060-01",
+   "full_translation": "En 1902, justo aquí, se desenterró el primer esqueleto de T. rex que la humanidad haya encontrado.",
+   "notes": "第一具暴龍骨頭 → 'el primer esqueleto de T. rex' (la imagen muestra un esqueleto entero). Año en cifras."
+  },
+  {
+   "line_id": "061-01",
+   "full_translation": "Así que este lugar donde pisas ahora ahora mismo… es la tierra natal del T. rex.",
+   "notes": "老家 → 'tierra natal'. Remate tras （停） en cue propio; puntos suspensivos solo donde el chino tiene ……"
+  },
+  {
+   "line_id": "062-01",
+   "full_translation": "Miras hacia abajo. Justo al lado de tu zapato hay una huella: tres dedos, y casi tan larga como tu pierna.",
+   "notes": ""
+  },
+  {
+   "line_id": "062-02",
+   "full_translation": "Y el lodo de los bordes todavía suelta agua poco a poco.",
+   "notes": "Indica que la huella es fresca; nada añadido."
+  },
+  {
+   "line_id": "063-01",
+   "full_translation": "Buscas la siguiente huella. Pero no hay ninguna. O sea, que se detuvo justo aquí.",
+   "notes": "牠 todavía sin nombre: sujeto implícito ('se detuvo'), sin 'él'. Remate tras （停） en cue propio."
+  },
+  {
+   "line_id": "064-01",
+   "full_translation": "Justo entonces, los edmontosaurios de la otra orilla levantan la cabeza al mismo tiempo y dejan de beber. Y todos están mirando detrás de ti.",
+   "notes": "鴨嘴龍 → edmontosaurios (como 052). El cierre inquietante en cue propio."
+  },
+  {
+   "line_id": "065-01",
+   "full_translation": "No quieres darte la vuelta. Pero te la das de todos modos.",
+   "notes": "Remate tras （停） en cue propio. 'darse la vuelta' neutro (en vez de 'voltear')."
+  },
+  {
+   "line_id": "066-01",
+   "full_translation": "Detrás de un árbol, asoma lentamente una cabeza. No ruge. Está olfateando.",
+   "notes": "Prepara 070 y 083 (el olfato)."
+  },
+  {
+   "line_id": "067-01",
+   "full_translation": "Es tan alto como una jirafa y tan pesado como un elefante: unas ocho toneladas. De una mordida atraviesa hasta los huesos de un triceratops. ¿Y tú? Apenas le llegas a la rodilla.",
+   "notes": "Métrico como el chino (八公噸 → ocho toneladas, en letras por ser 1–10), no las 'nine tons' del doblaje. Elefante + 8 t se dejan juntos como en el original. triceratops con mayúscula: forma latina no castellanizada (término fijo del brief)."
+  },
+  {
+   "line_id": "068-01",
+   "full_translation": "De pronto recuerdas que guardaste un artículo en el celular: \"Tres trucos para sobrevivir a un T. rex\". Y encima lo guardaste para leer sin conexión. Te sientes un genio.",
+   "notes": "Título con \"\" tal como lo fija el brief (para el habla uso comillas rectas, como part_04; el coordinador puede unificar). 離線 enlaza con 044 (sin señal)."
+  },
+  {
+   "line_id": "069-01",
+   "full_translation": "Truco uno: escóndete. Así que te metes entre los helechos, pero el trasero te queda afuera.",
+   "notes": "屁股 → 'trasero' (coloquial neutro; 'pompas' sería mexicano). Remate en cue propio."
+  },
+  {
+   "line_id": "070-01",
+   "full_translation": "Los helechos te ocultan de sus ojos, pero no de su nariz. Porque el T. rex tiene un olfato increíble.",
+   "notes": ""
+  },
+  {
+   "line_id": "071-01",
+   "full_translation": "Truco dos: si no te mueves, no te puede ver. En realidad, ahí las películas te están mintiendo. El T. rex quizá vea incluso mejor que un águila.",
+   "notes": "電影在騙你 → 'las películas te están mintiendo' (mantiene el 'te'; eco de 021). 080 cita este truco (part_03): 'si no te mueves, no te puede ver'."
+  },
+  {
+   "line_id": "072-01",
+   "full_translation": "Y ahora mismo, te está mirando fijo a los ojos.",
+   "notes": ""
+  },
+  {
+   "line_id": "073-01",
+   "full_translation": "Truco tres: súbete a un árbol. Así que trepas al más cercano.",
+   "notes": "爬 → 'súbete' / 'trepas' para no repetir verbo. El （停） final no se escribe."
+  },
+  {
+   "line_id": "074-01",
+   "full_translation": "Pero este árbol es mucho más endeble de lo que pensabas.",
+   "notes": "軟 = se dobla, endeble (la imagen lo confirma), no blando al tacto."
+  },
+  {
+   "line_id": "075-01",
+   "full_translation": "¿Y la guía de supervivencia? En la primera página solo dice dos palabras: \"¡Sal corriendo!\". Lástima que ahora está sobre la mesa del laboratorio, y justo al lado, tu botella de agua.",
+   "notes": "快跑 = dos caracteres; '¡Sal corriendo!' son dos palabras, así 'dos palabras' sigue siendo cierto. Botella de agua como 050."
+  },
+  {
+   "line_id": "076-01",
+   "full_translation": "Abre sus enormes fauces y puedes ver cada uno de sus dientes con toda claridad.",
+   "notes": ""
+  },
+  {
+   "line_id": "077-01",
+   "full_translation": "Su mordida se cierra en el aire. No por tus reflejos, sino porque tuviste suerte. Esas manos tuyas, que solo teclean todo el día, ya se habían rendido.",
+   "notes": "Mecánica del original: las manos ceden, caes, y por eso la mordida falla. 不是…是… → 'No porque… sino…'."
+  },
+  {
+   "line_id": "078-01",
+   "full_translation": "En cuanto tocas el suelo, sales corriendo.",
+   "notes": ""
+  }
+ ],
+ "cues": [
+  {
+   "cue_id": "028-01.1",
+   "source_line_ids": [
+    "028-01"
+   ],
+   "text": "En cambio, haces todo el recorrido\ncaminando despacio y viendo el celular.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "028-01.2",
+   "source_line_ids": [
+    "028-01"
+   ],
+   "text": "El Doc ni siquiera llega\na presionar el cronómetro.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "029-01.1",
+   "source_line_ids": [
+    "029-01"
+   ],
+   "text": "Lección tres: cuanto más rápido corres,\nmás difícil es girar.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "029-01.2",
+   "source_line_ids": [
+    "029-01"
+   ],
+   "text": "Mira al guepardo cuando caza antílopes:\nel antílope escapa dos de cada tres veces.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "030-01.1",
+   "source_line_ids": [
+    "030-01"
+   ],
+   "text": "El Doc mismo demuestra un giro brusco\ny casi se lastima la espalda.",
+   "condensation": "'hace una demostración' → 'demuestra'."
+  },
+  {
+   "cue_id": "031-01.1",
+   "source_line_ids": [
+    "031-01"
+   ],
+   "text": "Levantas la vista un segundo\ny sigues con el celular.",
+   "condensation": "'vuelves a bajarla' implícito en 'sigues con el celular'."
+  },
+  {
+   "cue_id": "032-01.1",
+   "source_line_ids": [
+    "032-01"
+   ],
+   "text": "Antes de salir, el Doc te pasa tres cosas:\nuna cámara, una bolsa para muestras",
+   "condensation": ""
+  },
+  {
+   "cue_id": "032-01.2",
+   "source_line_ids": [
+    "032-01"
+   ],
+   "text": "y un botón envuelto\nen un desastre de cinta adhesiva.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "033-01.1",
+   "source_line_ids": [
+    "033-01"
+   ],
+   "text": "El Doc te pregunta:\n\"¿Traes la pistola eléctrica?\".",
+   "condensation": "Sujeto 'el Doc' explícito para que quede claro quién pregunta. REV1"
+  },
+  {
+   "cue_id": "033-01.2",
+   "source_line_ids": [
+    "033-01"
+   ],
+   "text": "Te tocas el bolsillo: \"Sí, sí\".",
+   "condensation": "'te das unas palmaditas' → 'te tocas'."
+  },
+  {
+   "cue_id": "034-01.1",
+   "source_line_ids": [
+    "034-01"
+   ],
+   "text": "Esta cosa tiene un solo botón.\nLo presionas y vuelves a casa.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "035-01.1",
+   "source_line_ids": [
+    "035-01"
+   ],
+   "text": "Y el Doc te advierte: \"Sin foto de T. rex\ny sin diente, no hay pago\".",
+   "condensation": ""
+  },
+  {
+   "cue_id": "035-02.1",
+   "source_line_ids": [
+    "035-02"
+   ],
+   "text": "También te da una guía de supervivencia,\ngruesa y pesada.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "036-01.1",
+   "source_line_ids": [
+    "036-01"
+   ],
+   "text": "Miras la guía.\nLuego, la bolsa de papitas de al lado.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "036-01.2",
+   "source_line_ids": [
+    "036-01"
+   ],
+   "text": "Y al final te quedas con las papitas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "036-02.1",
+   "source_line_ids": [
+    "036-02"
+   ],
+   "text": "Luego las metes en la mochila,\njunto con el botón.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "037-01.1",
+   "source_line_ids": [
+    "037-01"
+   ],
+   "text": "El Doc dice que bajará la palanca\ncuando tengas todo listo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "037-01.2",
+   "source_line_ids": [
+    "037-01"
+   ],
+   "text": "Y la baja de inmediato.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "038-01.1",
+   "source_line_ids": [
+    "038-01"
+   ],
+   "text": "Pero la máquina no responde,\nasí que el Doc le da un buen golpe.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "039-01.1",
+   "source_line_ids": [
+    "039-01"
+   ],
+   "text": "El tiempo retrocede: Norteamérica,\nhace 66 millones de años.",
+   "condensation": "REV-ZH 2026-12-18: cifra 66.5→66 millones"
+  },
+  {
+   "cue_id": "039-02.1",
+   "source_line_ids": [
+    "039-02"
+   ],
+   "text": "En aquel entonces, había un gran mar\nen medio de Norteamérica.",
+   "condensation": "原本 ('originalmente') omitido en el cue; 056-02 lo explica."
+  },
+  {
+   "cue_id": "039-02.2",
+   "source_line_ids": [
+    "039-02"
+   ],
+   "text": "Y tú caes en la mitad oeste.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "040-01.1",
+   "source_line_ids": [
+    "040-01"
+   ],
+   "text": "Mira: un destello de luz azul\nen el bosque.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "041-01.1",
+   "source_line_ids": [
+    "041-01"
+   ],
+   "text": "Aterrizas de cara.\nY detrás de ti, el túnel se cierra.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "042-01.1",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "Hace calor y humedad, porque en esta época\nla Tierra es mucho más caliente que hoy.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la cifra está en .4)"
+  },
+  {
+   "cue_id": "042-01.2",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "Ni el polo norte ni el polo sur\ntienen grandes capas de hielo.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la cifra está en .4)"
+  },
+  {
+   "cue_id": "042-01.3",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "¿Los primeros en darte la bienvenida?\nLos mosquitos.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la cifra está en .4)"
+  },
+  {
+   "cue_id": "042-01.4",
+   "source_line_ids": [
+    "042-01"
+   ],
+   "text": "Pasaron 66 millones de años\ny los mosquitos siguen idénticos.",
+   "condensation": "REV-ZH 2026-12-18: cifra 66.5→66 millones"
+  },
+  {
+   "cue_id": "043-01.1",
+   "source_line_ids": [
+    "043-01"
+   ],
+   "text": "Abres Google y buscas:\n\"¿Cómo sobrevivo en el Cretácico?\".",
+   "condensation": "REV1"
+  },
+  {
+   "cue_id": "043-01.2",
+   "source_line_ids": [
+    "043-01"
+   ],
+   "text": "Pero solo sale el círculo de carga,\ngirando y girando.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "044-01.1",
+   "source_line_ids": [
+    "044-01"
+   ],
+   "text": "Resulta que no hay señal.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la cifra está en .2)"
+  },
+  {
+   "cue_id": "044-01.2",
+   "source_line_ids": [
+    "044-01"
+   ],
+   "text": "Claro, ¿qué antena de celular va a haber\nhace 66 millones de años?",
+   "condensation": "REV-ZH 2026-12-18: cifra 66.5→66 millones"
+  },
+  {
+   "cue_id": "045-01.1",
+   "source_line_ids": [
+    "045-01"
+   ],
+   "text": "Buscas un poco de pasto\npara sentarte a descansar.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "045-01.2",
+   "source_line_ids": [
+    "045-01"
+   ],
+   "text": "Pero en esta época, el pasto\ntodavía no forma praderas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "045-01.3",
+   "source_line_ids": [
+    "045-01"
+   ],
+   "text": "Mires donde mires, hay helechos\nque te llegan a la cintura.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "046-01.1",
+   "source_line_ids": [
+    "046-01"
+   ],
+   "text": "Por suerte, justo al lado hay\nuna gran roca cubierta de musgo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "046-01.2",
+   "source_line_ids": [
+    "046-01"
+   ],
+   "text": "Plana, fresca y del tamaño justo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "046-01.3",
+   "source_line_ids": [
+    "046-01"
+   ],
+   "text": "Por primera vez en el día, piensas\nque este trabajo no está tan mal.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "047-01.1",
+   "source_line_ids": [
+    "047-01"
+   ],
+   "text": "Y la roca parpadea.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.1",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "Resulta que es un anquilosaurio,\nacorazado de pies a cabeza,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.2",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "con una maza de hueso\nen la punta de la cola.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.3",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "Un golpe de esa maza\nte manda hasta el mes que viene.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "048-01.4",
+   "source_line_ids": [
+    "048-01"
+   ],
+   "text": "Por suerte, solo quiere seguir durmiendo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "049-01.1",
+   "source_line_ids": [
+    "049-01"
+   ],
+   "text": "Te escabulles de puntillas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "050-01.1",
+   "source_line_ids": [
+    "050-01"
+   ],
+   "text": "Después de caminar un rato, te da sed.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "050-01.2",
+   "source_line_ids": [
+    "050-01"
+   ],
+   "text": "Abres la mochila y el lugar\nde la botella de agua está vacío.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "050-01.3",
+   "source_line_ids": [
+    "050-01"
+   ],
+   "text": "La botella se quedó en el laboratorio,\njunto con la guía de supervivencia.",
+   "condensation": "原來 ('resulta que') omitido."
+  },
+  {
+   "cue_id": "051-01.1",
+   "source_line_ids": [
+    "051-01"
+   ],
+   "text": "Justo entonces, oyes agua correr.",
+   "condensation": "REV-ZH 2026-12-18: línea reescrita; la segunda frase ('primera buena noticia') pasa al cue .2 tras （停）"
+  },
+  {
+   "cue_id": "051-01.2",
+   "source_line_ids": [
+    "051-01"
+   ],
+   "text": "Por fin, algo bueno hoy.",
+   "condensation": "REV-ZH 2026-12-18: línea reescrita: '今天終於有一件好事了' sustituye a 'decides no fiarte…' | REV1 (R1): reviewer fix adopted — 'buena noticia' was a leftover of the old line; 'algo bueno' = 一件好事"
+  },
+  {
+   "cue_id": "052-01.1",
+   "source_line_ids": [
+    "052-01"
+   ],
+   "text": "Al otro lado del río bebe una manada\nde edmontosaurios, con pico de pato.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "052-01.2",
+   "source_line_ids": [
+    "052-01"
+   ],
+   "text": "Cada uno, casi del tamaño de un elefante,\nse ve muy manso.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "053-01.1",
+   "source_line_ids": [
+    "053-01"
+   ],
+   "text": "Tomas una foto.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "053-01.2",
+   "source_line_ids": [
+    "053-01"
+   ],
+   "text": "Lástima, no es un T. rex. No cuenta.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "054-01.1",
+   "source_line_ids": [
+    "054-01"
+   ],
+   "text": "Detengámonos un momento.\n¿Sabes dónde estás ahora?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "054-02.1",
+   "source_line_ids": [
+    "054-02"
+   ],
+   "text": "Esto se llama Hell Creek, en el este\nde lo que hoy es Montana, EE. UU.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "054-03.1",
+   "source_line_ids": [
+    "054-03"
+   ],
+   "text": "Pero llegaste\n66 millones de años antes.",
+   "condensation": "'Solo que… antes de tiempo' → 'Pero… antes' por velocidad de lectura."
+  },
+  {
+   "cue_id": "055-01.1",
+   "source_line_ids": [
+    "055-01"
+   ],
+   "text": "A ver, subamos un poco la cámara.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-01.1",
+   "source_line_ids": [
+    "056-01"
+   ],
+   "text": "Lo que ves al oeste\nson las Montañas Rocosas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-01.2",
+   "source_line_ids": [
+    "056-01"
+   ],
+   "text": "Pero aún son jóvenes y apenas\nempiezan a crecer, poco a poco.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.1",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "Ahora mira hacia el este:\nantes había ahí un gran mar",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.2",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "que dividía Norteamérica\nen una mitad este y otra oeste.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.3",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "Pero ahora ya casi se ha retirado.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "056-02.4",
+   "source_line_ids": [
+    "056-02"
+   ],
+   "text": "Solo queda una bahía poco profunda\nque sube desde el sur.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.1",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "¿Y el clima? Cálido y húmedo:\nunos 11 a 12 °C de promedio al año.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.2",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "Algo más templado que la Montana de hoy.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.3",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "En el bosque predominan\nlos árboles con flores:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.4",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "palmeras, magnolias y otros de hoja ancha,\nninguno muy alto.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.5",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "El suelo está cubierto de helechos,\ny junto al río hay metasecuoyas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "057-01.6",
+   "source_line_ids": [
+    "057-01"
+   ],
+   "text": "También se ven cícadas y ginkgos.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "058-01.1",
+   "source_line_ids": [
+    "058-01"
+   ],
+   "text": "Y aquí no solo viven dinosaurios.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "058-01.2",
+   "source_line_ids": [
+    "058-01"
+   ],
+   "text": "En el río hay cocodrilos,\ntortugas y peces,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "058-01.3",
+   "source_line_ids": [
+    "058-01"
+   ],
+   "text": "entre la maleza, lagartijas y serpientes,\nen los árboles, aves,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "058-01.4",
+   "source_line_ids": [
+    "058-01"
+   ],
+   "text": "y en el suelo, pequeños mamíferos\nque corren de aquí para allá.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "059-01.1",
+   "source_line_ids": [
+    "059-01"
+   ],
+   "text": "Dentro de 66 millones de años,\nesto será una tierra seca y desolada.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "060-01.1",
+   "source_line_ids": [
+    "060-01"
+   ],
+   "text": "En 1902, justo aquí, se desenterró\nel primer esqueleto de T. rex del mundo.",
+   "condensation": "人類挖到的第一具 → 'el primero del mundo'."
+  },
+  {
+   "cue_id": "061-01.1",
+   "source_line_ids": [
+    "061-01"
+   ],
+   "text": "Así que este lugar que pisas ahora…",
+   "condensation": "'ahora mismo' omitido. REV1"
+  },
+  {
+   "cue_id": "061-01.2",
+   "source_line_ids": [
+    "061-01"
+   ],
+   "text": "es la tierra natal del T. rex.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-01.1",
+   "source_line_ids": [
+    "062-01"
+   ],
+   "text": "Miras hacia abajo.\nJusto al lado de tu zapato hay una huella.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-01.2",
+   "source_line_ids": [
+    "062-01"
+   ],
+   "text": "Tres dedos, y casi tan larga\ncomo tu pierna.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "062-02.1",
+   "source_line_ids": [
+    "062-02"
+   ],
+   "text": "Y el lodo de los bordes\ntodavía suelta agua poco a poco.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "063-01.1",
+   "source_line_ids": [
+    "063-01"
+   ],
+   "text": "Buscas la siguiente huella.\nPero no hay ninguna.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "063-01.2",
+   "source_line_ids": [
+    "063-01"
+   ],
+   "text": "O sea, que se detuvo justo aquí.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-01.1",
+   "source_line_ids": [
+    "064-01"
+   ],
+   "text": "En la otra orilla, los edmontosaurios\nlevantan la cabeza al mismo tiempo.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-01.2",
+   "source_line_ids": [
+    "064-01"
+   ],
+   "text": "Ya ninguno bebe.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "064-01.3",
+   "source_line_ids": [
+    "064-01"
+   ],
+   "text": "Y todos miran detrás de ti.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "065-01.1",
+   "source_line_ids": [
+    "065-01"
+   ],
+   "text": "No quieres darte la vuelta.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "065-01.2",
+   "source_line_ids": [
+    "065-01"
+   ],
+   "text": "Pero igual te das la vuelta.",
+   "condensation": "REV1"
+  },
+  {
+   "cue_id": "066-01.1",
+   "source_line_ids": [
+    "066-01"
+   ],
+   "text": "Detrás de un árbol,\nasoma despacio una cabeza.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "066-01.2",
+   "source_line_ids": [
+    "066-01"
+   ],
+   "text": "No ruge. Está olfateando.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.1",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "Es tan alto como una jirafa\ny tan pesado como un elefante:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.2",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "unas ocho toneladas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.3",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "De una mordida atraviesa\nhasta los huesos de un triceratops.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "067-01.4",
+   "source_line_ids": [
+    "067-01"
+   ],
+   "text": "¿Y tú? Apenas le llegas a la rodilla.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "068-01.1",
+   "source_line_ids": [
+    "068-01"
+   ],
+   "text": "De pronto recuerdas un artículo\nque guardaste en el celular:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "068-01.2",
+   "source_line_ids": [
+    "068-01"
+   ],
+   "text": "\"Tres trucos para sobrevivir a un T. rex\".",
+   "condensation": ""
+  },
+  {
+   "cue_id": "068-01.3",
+   "source_line_ids": [
+    "068-01"
+   ],
+   "text": "Y lo guardaste para leer sin conexión.\nTe sientes un genio.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "069-01.1",
+   "source_line_ids": [
+    "069-01"
+   ],
+   "text": "Truco uno: escóndete.\nAsí que te metes entre los helechos,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "069-01.2",
+   "source_line_ids": [
+    "069-01"
+   ],
+   "text": "pero el trasero te queda afuera.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "070-01.1",
+   "source_line_ids": [
+    "070-01"
+   ],
+   "text": "Los helechos te ocultan de sus ojos,\npero no de su nariz.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .2)"
+  },
+  {
+   "cue_id": "070-01.2",
+   "source_line_ids": [
+    "070-01"
+   ],
+   "text": "El T. rex tiene un olfato increíble.",
+   "condensation": "REV-ZH 2026-12-18: ya no se compara con el perro; 'olfato' (no 'huele mejor')"
+  },
+  {
+   "cue_id": "071-01.1",
+   "source_line_ids": [
+    "071-01"
+   ],
+   "text": "Truco dos: si no te mueves,\nno te puede ver.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .3)"
+  },
+  {
+   "cue_id": "071-01.2",
+   "source_line_ids": [
+    "071-01"
+   ],
+   "text": "En realidad, ahí las películas\nte están mintiendo.",
+   "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .3)"
+  },
+  {
+   "cue_id": "071-01.3",
+   "source_line_ids": [
+    "071-01"
+   ],
+   "text": "El T. rex quizá vea\nincluso mejor que un águila.",
+   "condensation": "REV-ZH 2026-12-18: añadido 'quizá' (說不定)"
+  },
+  {
+   "cue_id": "072-01.1",
+   "source_line_ids": [
+    "072-01"
+   ],
+   "text": "Y ahora mismo\nte está mirando fijo a los ojos.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "073-01.1",
+   "source_line_ids": [
+    "073-01"
+   ],
+   "text": "Truco tres: súbete a un árbol.\nAsí que trepas al más cercano.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "074-01.1",
+   "source_line_ids": [
+    "074-01"
+   ],
+   "text": "Pero este árbol es mucho más\nendeble de lo que pensabas.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.1",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "¿Y la guía de supervivencia?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.2",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "La primera página solo dice dos palabras:\n\"¡Sal corriendo!\".",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.3",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "Lástima que está sobre la mesa\ndel laboratorio,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "075-01.4",
+   "source_line_ids": [
+    "075-01"
+   ],
+   "text": "y justo al lado, tu botella de agua.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "076-01.1",
+   "source_line_ids": [
+    "076-01"
+   ],
+   "text": "Abre sus enormes fauces\ny le ves cada diente con toda claridad.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "077-01.1",
+   "source_line_ids": [
+    "077-01"
+   ],
+   "text": "Su mordida se cierra en el aire.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "077-01.2",
+   "source_line_ids": [
+    "077-01"
+   ],
+   "text": "No por tus reflejos,\nsino porque tuviste suerte.",
+   "condensation": "REV1"
+  },
+  {
+   "cue_id": "077-01.3",
+   "source_line_ids": [
+    "077-01"
+   ],
+   "text": "Tus manos, que solo teclean todo el día,\nya se habían rendido.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "078-01.1",
+   "source_line_ids": [
+    "078-01"
+   ],
+   "text": "En cuanto tocas el suelo, sales corriendo.",
+   "condensation": ""
+  }
+ ],
+ "omitted_line_ids": []
+}

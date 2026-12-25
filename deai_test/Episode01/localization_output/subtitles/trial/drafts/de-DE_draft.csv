@@ -1,0 +1,101 @@
+cue_id,source_line_ids,source_zh,final_audio_text,subtitle_text,condensation,review_status
+001-01.1,001-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，比大樓還要高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are taller than high-rises.","Du rennst, und unter deinen Füßen
+ist nichts als Schlamm.",,PASS
+001-01.2,001-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，比大樓還要高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are taller than high-rises.","Und die Bäume links und rechts
+sind höher als Hochhäuser.",,PASS
+002-01.1,002-01,而你這輩子，從來沒跑得這麼快過。,And you've never run this fast in your life.,"Und noch nie in deinem Leben
+bist du so schnell gerannt.",,PASS
+003-01.1,003-01,可是後面那個東西，跑得比你還快。,But the thing behind you is even faster.,"Aber das Ding hinter dir
+ist noch schneller.",,PASS
+004-01.1,004-01,牠光是一張嘴，就比你整個人還大。,Its mouth alone is bigger than your whole body.,"Allein sein Maul
+ist größer als dein ganzer Körper.",,PASS
+005-01.1,005-01,而且啊，牠還越追越近。,"Oh, and it's gaining on you.",Und obendrein kommt es immer näher.,REV1: reviewer fix adopted,PASS
+006-01.1,006-01,這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning.","Jetzt fragst du dich bestimmt:
+Wie bin ich bloß hier gelandet?",,PASS
+006-01.2,006-01,這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning.","Immer mit der Ruhe.
+Das fing alles heute Morgen an.",,PASS
+007-01.1,007-01,話說，你的書桌上，擺著三樣東西。,"So. On your desk, there are three things.","Also: Auf deinem Schreibtisch
+liegen drei Dinge.",,PASS
+008-01.1,008-01,第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。,"Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it.","Erstens: Rechnungen.
+Strom, Miete, Studienkredit.",,PASS
+008-01.2,008-01,第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。,"Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it.","Und auf jeder prangt
+ein knallroter Mahnstempel.",,PASS
+009-01.1,009-01,第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。,Item two: a notice that you don't have enough credits to graduate. That's right. You're in year six of a four-year degree.,"Zweitens: ein Schreiben, dass dir
+Leistungspunkte für den Abschluss fehlen.",REV1: reviewer fix adopted,REVISE
+009-01.2,009-01,第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。,Item two: a notice that you don't have enough credits to graduate. That's right. You're in year six of a four-year degree.,"Genau, du hättest schon vor
+zwei Jahren fertig sein sollen.","REV1: main-agent change (Regelstudienzeit overrun is common in DE, joke too weak); needs re-review",PASS
+009-02.1,009-02,（停）而現在最關心你的人，是系辦的助理。,"(pause) And these days, the person who cares about you most is your department's admin assistant.","Wer sich gerade am meisten um dich sorgt?
+Jemand vom Prüfungsamt.","'um dich' weggelassen; aus dem Kontext (Brief an dich) eindeutig. | REV1: reviewer fix adopted; gender-neutral ""Jemand vom Prüfungsamt"" instead of Sachbearbeiterin (source has no gender)",REVISE
+010-01.1,010-01,第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.","Und drittens: ein Handy
+und ein Elektroschocker.",,PASS
+010-01.2,010-01,第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.","Den hat dir der Doc gegeben,
+als du zuletzt für ihn gejobbt hast.",,PASS
+011-01.1,011-01,偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.","Dummerweise hast du
+nur ein Ladekabel.",,PASS
+011-01.2,011-01,偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.","Also lädst du damit
+natürlich dein Handy.",,PASS
+012-01.1,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","Genau da leuchtet dein Handy auf.
+Eine Nachricht vom Doc:",,PASS
+012-01.2,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","""Wieder Arbeit für dich!
+Super Stundenlohn.""",,PASS
+012-01.3,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""","""Denk an den Elektroschocker!""",,PASS
+013-01.1,013-01,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)","Es ist nicht das erste Mal,
+dass du für den Doc jobbst.",,PASS
+013-01.2,013-01,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)","Und letztes Mal hat er auch gesagt,
+dass er zahlt.",REV1: reviewer fix adopted,REVISE
+014-01.1,014-01,你看了看桌上那一疊帳單。,You glance at the pile of bills on your desk.,Du schaust auf den Stapel Rechnungen.,REV1: reviewer fix adopted,REVISE
+015-01.1,015-01,唉，還是去吧。,"Oh, fine. Might as well go.","Ach, was soll's. Dann eben hin.",,PASS
+016-01.1,016-01,博士的實驗室，就在學校裡。,The Doc's lab is right on campus.,"Das Labor vom Doc
+liegt direkt auf dem Campus.",,PASS
+017-01.1,017-01,就在校務大樓旁邊，一間老舊的木頭小屋。,Right next to the administration building. A run-down little wooden shack.,"Gleich neben dem Verwaltungsgebäude:
+eine alte, klapprige Holzhütte.",,PASS
+018-01.1,018-01,門上那些警告標誌，你一個都不想知道是什麼意思。,The warning signs on the door? You don't want to know what any of them mean.,"Die Warnschilder an der Tür?
+Was die bedeuten, willst du nicht wissen.",REV1: reviewer fix adopted,REVISE
+019-01.1,019-01,博士說，這一次要去白堊紀，六千六百五十萬年前的北美洲喔。他講得超級興奮。,"The Doc says this time, you're headed to the Cretaceous: North America, 66.5 million years ago! He's super excited about it.","Der Doc sagt, diesmal geht's
+in die Kreidezeit:",,PASS
+019-01.2,019-01,博士說，這一次要去白堊紀，六千六百五十萬年前的北美洲喔。他講得超級興奮。,"The Doc says this time, you're headed to the Cretaceous: North America, 66.5 million years ago! He's super excited about it.","Nordamerika vor 66,5 Millionen Jahren!
+Er ist total aus dem Häuschen.",,PASS
+020-01.1,020-01,可是你一直低頭滑手機，連頭都沒抬一下。,"But you just keep your head down, scrolling on your phone. You don't even look up.","Aber du scrollst nur auf dem Handy
+und schaust nicht mal auf.",,PASS
+020-02.1,020-02,你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times.","Du stellst ihm nur eine Frage:
+""Warum nicht in die Jurazeit?""",,PASS
+020-02.2,020-02,你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times.","Den Film hast du schließlich
+fünfmal gesehen.",,PASS
+021-01.1,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""",Das passt dem Doc gar nicht.,,PASS
+021-01.2,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""","""In der Jurazeit gab es
+überhaupt keinen T. rex!""",'Er sagt:' weggelassen; die Anführungszeichen markieren das Zitat.,PASS
+021-01.3,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title.""","""Dein liebster Dinofilm lügt dich
+schon mit dem Titel an.""",,PASS
+022-01.1,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Also zeichnet der Doc
+eine lange Zeitleiste an die Tafel.",REV1: reviewer fix adopted,REVISE
+022-01.2,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Die Jurazeit reicht von vor 200 Millionen
+bis vor 145 Millionen Jahren.",REV1: reviewer fix adopted,REVISE
+022-01.3,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.",Da lebte der Stegosaurus.,,PASS
+022-01.4,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.","Erst danach kommt die Kreidezeit,
+bis vor 66 Millionen Jahren.",,PASS
+022-01.5,022-01,於是博士在黑板上，畫了一條長長的時間線。侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"So the Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.",Und der T. rex steht ganz am Ende.,,PASS
+023-01.1,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Dann fängt der Doc
+mit dem Unterricht an.",,PASS
+023-01.2,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Lektion eins: Je größer das Tier,
+desto langsamer läuft es.",,PASS
+023-01.3,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","In einer Hand hält er einen großen,
+in der anderen einen kleinen Dino.",,PASS
+023-01.4,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Der große ist doppelt so groß
+wie der kleine.",,PASS
+023-01.5,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Aber seine Beine halten nur
+viermal so viel Kraft aus.",,PASS
+023-01.6,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.",Dabei wiegt er ganze achtmal so viel.,,PASS
+023-01.7,023-01,接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast.","Wenn die Beine ihn nicht tragen,
+kann er natürlich nicht schnell laufen.",,PASS
+024-01.1,024-01,（停）而你，在滑手機。,(pause) And you? You're scrolling on your phone.,Und du? Du scrollst auf dem Handy.,REV1: reviewer fix adopted,PASS
+025-01.1,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","Lektion zwei: Das schnellste Tier
+ist weder das größte noch das kleinste,",,PASS
+025-01.2,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","sondern eins mit
+genau der richtigen Größe: etwa 90 kg.","不大不小 ('nicht zu groß, nicht zu klein') steckt in 'weder das größte noch das kleinste' + 'genau der richtigen Größe'; als Doppelung gestrichen. | REV1: reviewer fix adopted",REVISE
+025-01.3,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down.","Wiegt ein Tier mehr als 2700 kg,
+bremst es sein eigenes Gewicht aus.",,PASS
+026-01.1,026-01,（停）你打了一個大哈欠。,(pause) You let out a huge yawn.,Du gähnst einmal ganz herzhaft.,,PASS
+027-01.1,027-01,博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),"Der Doc zückt eine Stoppuhr:
+Du sollst eine Strecke für ihn laufen.",,PASS
+027-01.2,027-01,博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),"Ein normaler Mensch läuft etwa 24 km/h,
+Olympiasportler schaffen bis zu 44 km/h.",,PASS

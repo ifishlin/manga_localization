@@ -1,0 +1,11 @@
+{
+  "locale": "de-DE",
+  "reviewer": "claude-reviewer-de-R2",
+  "scope": "REV-ZH 2026-12-21: 083-01 only",
+  "global_comments": [
+    "Riechkolben in .2 und .3 einheitlich; T. rex wie in terms. Alle Zeilen ≤ 42 Zeichen.",
+    "est_audio_seconds im Master spiegelt noch das alte Englisch; cps nicht bewertet, englischer Ton ca. 14–15 s für 4 Cues ist ausreichend.",
+    "Einziges Problem: Pronomen 'er' in .4 bezieht sich grammatisch auf den zuletzt genannten 'Riechkolben'."
+  ],
+  "cues": []
+}

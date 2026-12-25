@@ -1,0 +1,86 @@
+{
+  "base": "v2b",
+  "date": "2026-12-21",
+  "remap": {},
+  "zh_changes": [
+    {
+      "kind": "content",
+      "old_id": "083-01",
+      "new_id": "083-01",
+      "old_zh": "鼻子就更厲害了。牠腦袋裡負責聞味道的部分，又大又發達，是所有恐龍裡，鼻子最靈的那一群。",
+      "new_zh": "鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。",
+      "callbacks": []
+    },
+    {
+      "kind": "content",
+      "old_id": "088-01",
+      "new_id": "088-01",
+      "old_zh": "可是追著追著，牠的速度慢了下來。七噸重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。",
+      "new_zh": "可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。",
+      "callbacks": []
+    }
+  ],
+  "en_only_changes": [],
+  "tts": [
+    {
+      "line_id": "083-01",
+      "status": "WAITING_FOR_TRANSLATION",
+      "text": ""
+    },
+    {
+      "line_id": "088-01",
+      "status": "WAITING_FOR_TRANSLATION",
+      "text": ""
+    }
+  ],
+  "subtitles": {
+    "de-DE": {
+      "retranslate": [
+        "083-01.1",
+        "083-01.2",
+        "083-01.3",
+        "088-01.1",
+        "088-01.2",
+        "088-01.3"
+      ],
+      "av_check": [],
+      "remove": [],
+      "new_lines": []
+    },
+    "es-419": {
+      "retranslate": [
+        "083-01.1",
+        "083-01.2",
+        "083-01.3",
+        "088-01.1",
+        "088-01.2",
+        "088-01.3"
+      ],
+      "av_check": [],
+      "remove": [],
+      "new_lines": []
+    },
+    "ja-JP": {
+      "retranslate": [
+        "083-01.1",
+        "083-01.2",
+        "083-01.3",
+        "088-01.1",
+        "088-01.2",
+        "088-01.3"
+      ],
+      "av_check": [],
+      "remove": [],
+      "new_lines": []
+    }
+  },
+  "timing_was_set": false,
+  "retime_from": "083-01",
+  "en_retranslate": [
+    "083-01",
+    "088-01"
+  ],
+  "en_pause_only": [],
+  "en_punct_only": [],
+  "en_remove": []
+}

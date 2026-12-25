@@ -1,0 +1,796 @@
+{
+  "locale": "es-419",
+  "translator": "claude-subagent-es-419",
+  "terms": [
+    {
+      "zh": "你",
+      "en": "you",
+      "target": "tú"
+    },
+    {
+      "zh": "博士",
+      "en": "the Doc",
+      "target": "el Doc"
+    },
+    {
+      "zh": "暴龍",
+      "en": "T. rex",
+      "target": "T. rex"
+    },
+    {
+      "zh": "白堊紀",
+      "en": "Cretaceous",
+      "target": "Cretácico"
+    },
+    {
+      "zh": "侏羅紀",
+      "en": "Jurassic",
+      "target": "Jurásico"
+    },
+    {
+      "zh": "侏羅紀公園",
+      "en": "Jurassic Park",
+      "target": "Parque Jurásico (título en Latinoamérica; en 001–027 solo 'esa película')"
+    },
+    {
+      "zh": "劍龍",
+      "en": "Stegosaurus",
+      "target": "Estegosaurio"
+    },
+    {
+      "zh": "北美洲",
+      "en": "North America",
+      "target": "Norteamérica"
+    },
+    {
+      "zh": "系辦的助理",
+      "en": "department admin assistant",
+      "target": "alguien de la oficina de la facultad"
+    },
+    {
+      "zh": "延畢兩年",
+      "en": "year six of a four-year degree",
+      "target": "deberías haberte graduado hace dos años"
+    },
+    {
+      "zh": "學分",
+      "en": "credits",
+      "target": "créditos"
+    },
+    {
+      "zh": "學貸",
+      "en": "student loan",
+      "target": "préstamo estudiantil"
+    },
+    {
+      "zh": "逾期章",
+      "en": "past-due stamp",
+      "target": "sello de pago vencido"
+    },
+    {
+      "zh": "時薪",
+      "en": "hourly pay",
+      "target": "paga por hora"
+    },
+    {
+      "zh": "手機",
+      "en": "phone",
+      "target": "celular"
+    },
+    {
+      "zh": "滑手機",
+      "en": "scrolling on your phone",
+      "target": "(seguir) en el celular / no despegar la vista del celular"
+    },
+    {
+      "zh": "電擊槍",
+      "en": "stun gun",
+      "target": "pistola eléctrica"
+    },
+    {
+      "zh": "充電線",
+      "en": "charging cable",
+      "target": "cable del cargador"
+    },
+    {
+      "zh": "碼表",
+      "en": "stopwatch",
+      "target": "cronómetro"
+    },
+    {
+      "zh": "第一課／第二課／第三課",
+      "en": "Lesson one/two/three",
+      "target": "Lección uno / dos / tres"
+    },
+    {
+      "zh": "不大不小、剛剛好",
+      "en": "just the right size",
+      "target": "del tamaño justo"
+    },
+    {
+      "zh": "校務大樓",
+      "en": "administration building",
+      "target": "edificio de administración"
+    },
+    {
+      "zh": "黑板",
+      "en": "chalkboard",
+      "target": "pizarrón"
+    },
+    {
+      "zh": "實驗室",
+      "en": "the lab",
+      "target": "el laboratorio"
+    },
+    {
+      "zh": "我到底是怎麼跑到這裡來的",
+      "en": "how on earth did I end up here",
+      "target": "¿cómo fue que terminé aquí? (149-01 debe retomar 'terminaste aquí')"
+    },
+    {
+      "zh": "他上次，也是這麼說的 (180, setup 013)",
+      "en": "That's what he said last time, too.",
+      "target": "Eso mismo dijo la última vez."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "001-01",
+      "full_translation": "Estás corriendo, y bajo tus pies no hay más que lodo. Y los árboles a ambos lados tienen tres pisos de altura.",
+      "notes": "Se repite en 145-01: usar los mismos cues. 三層樓 → 'tres pisos de altura'. Protagonista sin género definido en el original: en todo el episodio evito adjetivos con género referidos a 'tú' (p. ej. 'Calma' en vez de 'Tranquilo', 'no despegas la vista del celular' en vez de 'pegado al celular').",
+      "stale": true,
+      "old_full_translation": "Estás corriendo, y bajo tus pies no hay más que lodo. Y los árboles a ambos lados tienen tres pisos de altura."
+    },
+    {
+      "line_id": "002-01",
+      "full_translation": "Y nunca en tu vida has corrido tan rápido.",
+      "notes": "Se repite en 146-01."
+    },
+    {
+      "line_id": "003-01",
+      "full_translation": "Pero eso que viene detrás de ti corre todavía más rápido que tú.",
+      "notes": "那個東西 → 'eso' (sin nombrarlo, como el original). Se repite en 147-01."
+    },
+    {
+      "line_id": "004-01",
+      "full_translation": "Tan solo su boca ya es más grande que todo tu cuerpo.",
+      "notes": "Se repite en 148-01."
+    },
+    {
+      "line_id": "005-01",
+      "full_translation": "Y encima, cada vez está más cerca.",
+      "notes": "而且啊 → 'Y encima' (tono seco). Se repite en 149-01 (primera oración)."
+    },
+    {
+      "line_id": "006-01",
+      "full_translation": "Seguro que ahora mismo te estás preguntando: ¿cómo fue que terminé aquí? Calma, todo esto empieza esta mañana.",
+      "notes": "'terminé aquí' fijado para el eco de 149-01 ('cómo terminaste aquí'). 別急 → 'Calma' (neutro en género; 'Tranquilo/a' obligaría a elegir)."
+    },
+    {
+      "line_id": "007-01",
+      "full_translation": "Bueno, en tu escritorio hay tres cosas.",
+      "notes": "話說 → 'Bueno,' como arranque de narrador.",
+      "stale": true,
+      "old_full_translation": "Bueno, en tu escritorio hay tres cosas."
+    },
+    {
+      "line_id": "008-01",
+      "full_translation": "La primera: cuentas. Luz, renta, préstamo estudiantil. Y cada una tiene un sello bien rojo de pago vencido.",
+      "notes": "電費 → 'luz' (uso común en Latinoamérica para la factura eléctrica). 房租 → 'renta' (México, EE. UU. hispano; se entiende en toda la región). 學貸 → 'préstamo estudiantil', concepto conocido para el público hispano de EE. UU. y Latinoamérica. 逾期章 → 'sello de pago vencido'."
+    },
+    {
+      "line_id": "009-01",
+      "full_translation": "La segunda: un aviso de que no tienes suficientes créditos para graduarte. Así es: deberías haberte graduado hace dos años.",
+      "notes": "延畢兩年 → 'deberías haberte graduado hace dos años' (término fijo del brief; misma función: ya debías haber terminado y sigues en la universidad). El eco de 110-01 debe usar la misma idea.",
+      "stale": true,
+      "old_full_translation": "La segunda: un aviso de que no tienes suficientes créditos para graduarte. Así es: deberías haberte graduado hace dos años."
+    },
+    {
+      "line_id": "009-02",
+      "full_translation": "Y hoy en día, quien más se preocupa por ti es alguien de la oficina de la facultad.",
+      "notes": "系辦的助理 → 'alguien de la oficina de la facultad' (término fijo, neutro en género). El （停） está al inicio de la línea, así que va en un solo cue.",
+      "stale": true,
+      "old_full_translation": "Y hoy en día, quien más se preocupa por ti es alguien de la oficina de la facultad."
+    },
+    {
+      "line_id": "010-01",
+      "full_translation": "Y la tercera: un celular y una pistola eléctrica. La pistola eléctrica te la dio el Doc la última vez que trabajaste para él.",
+      "notes": "博士 → 'el Doc' (fijo). 手機 → 'celular' (neutro latinoamericano). 打工 → 'trabajar para él'."
+    },
+    {
+      "line_id": "011-01",
+      "full_translation": "El problema es que solo tienes un cable del cargador. Así que, claro, lo usaste para cargar el celular.",
+      "notes": "（停） a mitad de línea: planteamiento (011-01.1) y remate (011-01.2) separados. 'cable del cargador' fijo para 121-01 y 182-01. Pasado ('cargaste') porque se refiere a anoche (ver 121-01)."
+    },
+    {
+      "line_id": "012-01",
+      "full_translation": "Justo en ese momento, se ilumina tu celular. Es un mensaje del Doc: \"¡Tengo otro trabajo para ti! Buena paga por hora. No olvides la pistola eléctrica\".",
+      "notes": "又有工作囉 → '¡Tengo otro trabajo para ti!' (tono animado del Doc). El mensaje va repartido en dos cues; cada cue abre y cierra sus comillas, punto después de las comillas de cierre (regla es-419)."
+    },
+    {
+      "line_id": "013-01",
+      "full_translation": "La verdad, no es la primera vez que trabajas para el Doc. Y la última vez también dijo que te iba a pagar.",
+      "notes": "Preparación para 180-01: allí usar 'Eso mismo dijo la última vez.' El （停） final no se escribe.",
+      "stale": true,
+      "old_full_translation": "La verdad, no es la primera vez que trabajas para el Doc. Y la última vez también dijo que te iba a pagar."
+    },
+    {
+      "line_id": "014-01",
+      "full_translation": "Miras la pila de cuentas que hay en tu escritorio.",
+      "notes": ""
+    },
+    {
+      "line_id": "015-01",
+      "full_translation": "Ay, bueno. Habrá que ir.",
+      "notes": "唉，還是去吧 → suspiro resignado. Evité 'ni modo' (demasiado mexicano)."
+    },
+    {
+      "line_id": "016-01",
+      "full_translation": "El laboratorio del Doc está ahí mismo, en la universidad.",
+      "notes": ""
+    },
+    {
+      "line_id": "017-01",
+      "full_translation": "Justo al lado del edificio de administración: una casita de madera, vieja y destartalada.",
+      "notes": "校務大樓 → 'edificio de administración'."
+    },
+    {
+      "line_id": "018-01",
+      "full_translation": "Los letreros de advertencia de la puerta… no quieres saber qué significa ninguno.",
+      "notes": ""
+    },
+    {
+      "line_id": "019-01",
+      "full_translation": "El Doc dice que esta vez vas al Cretácico: ¡a Norteamérica, hace 66 millones de años! Está superemocionado.",
+      "notes": "'vas' (solo tú viajas). El Doc está entusiasmado, no se queja; 'Está superemocionado' en cue aparte para el tono seco del narrador."
+    },
+    {
+      "line_id": "020-01",
+      "full_translation": "Pero tú no despegas la vista del celular, con la cabeza agachada. Ni siquiera la levantas una vez.",
+      "notes": "滑手機 → 'no despegar la vista del celular' / 'seguir en el celular' (motivo recurrente en 024, 028, 031). Formulación sin género gramatical."
+    },
+    {
+      "line_id": "020-02",
+      "full_translation": "Solo le haces una pregunta: \"¿Por qué no al Jurásico?\". Después de todo, ya viste esa película cinco veces.",
+      "notes": "'esa película' queda sin nombre como en el original; se entiende 'Parque Jurásico'. 五遍 → 'cinco veces' (1–10 en letras)."
+    },
+    {
+      "line_id": "021-01",
+      "full_translation": "Eso no le gusta nada al Doc. Te dice: \"¡En el Jurásico no había ningún T. rex! Tu película de dinosaurios favorita te miente desde el título\".",
+      "notes": "El chiste del título funciona igual: en Latinoamérica la película se llamó 'Parque Jurásico'. 'Te dice:' se omite en el cue; las comillas marcan la cita."
+    },
+    {
+      "line_id": "022-01",
+      "full_translation": "Así que el Doc dibuja en el pizarrón una larga línea del tiempo. El Jurásico va de hace 200 millones a hace 145 millones de años, y en esa época vivió el estegosaurio. Después viene el Cretácico, hasta hace 66 millones de años. Y el T. rex aparece al final de todo.",
+      "notes": "Cifras como en el original (200, 145, 66 millones). 黑板 → 'pizarrón' (latinoamericano). 劍龍 → Estegosaurio."
+    },
+    {
+      "line_id": "023-01",
+      "full_translation": "Luego, el Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño. Pero sus patas solo soportan cuatro veces la fuerza, mientras que pesa nada menos que ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido.",
+      "notes": "Ley cuadrado-cubo: 'el doble', 'cuatro veces', 'ocho veces' exactos. 'Lección uno/dos/tres' fijo para los ecos (099, 115, 151). 'cuatro veces la fuerza' (no 'cuatro veces más') para no sugerir 5×.",
+      "stale": true,
+      "old_full_translation": "Luego, el Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño. Pero sus patas solo soportan cuatro veces la fuerza, mientras que pesa nada menos que ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido."
+    },
+    {
+      "line_id": "024-01",
+      "full_translation": "Y tú… sigues en el celular.",
+      "notes": "（停） inicial no se escribe; '…' marca la pausa cómica. Sin género gramatical."
+    },
+    {
+      "line_id": "025-01",
+      "full_translation": "Lección dos: el que corre más rápido no es el más grande ni el más pequeño, sino el del tamaño justo: unos 90 kilos. En cuanto pasa de 2700 kilos, su propio peso lo frena.",
+      "notes": "不大不小、剛剛好 → 'del tamaño justo' (término fijo; ecos en 099-01 y 115-01). Métrico como el original; en los cues 'kg' con espacio de no separación, 2700 sin separador de miles (regla es-419)."
+    },
+    {
+      "line_id": "026-01",
+      "full_translation": "Tú sueltas un bostezo enorme.",
+      "notes": "（停） inicial no se escribe."
+    },
+    {
+      "line_id": "027-01",
+      "full_translation": "El Doc saca un cronómetro y te pide que corras un tramo para él. Una persona común corre a unos 24 kilómetros por hora, y un atleta olímpico puede llegar a 44.",
+      "notes": "Métrico según el chino (24 y 44 km/h), no reconvertido desde las millas del doblaje. El （停） final no se escribe."
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "001-01.1",
+      "source_line_ids": [
+        "001-01"
+      ],
+      "text": "Estás corriendo, y bajo tus pies\nno hay más que lodo.",
+      "condensation": "REV-ZH 2026-12-18: sin cambio (la parte modificada está en .2)",
+      "stale": true,
+      "old_text": "Estás corriendo, y bajo tus pies\nno hay más que lodo."
+    },
+    {
+      "cue_id": "001-01.2",
+      "source_line_ids": [
+        "001-01"
+      ],
+      "text": "Y los árboles a ambos lados\ntienen tres pisos de altura.",
+      "condensation": "REV-ZH 2026-12-18: 'más altos que los edificios' → 'tres pisos de altura'",
+      "stale": true,
+      "old_text": "Y los árboles a ambos lados\ntienen tres pisos de altura."
+    },
+    {
+      "cue_id": "002-01.1",
+      "source_line_ids": [
+        "002-01"
+      ],
+      "text": "Y nunca en tu vida\nhas corrido tan rápido.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "003-01.1",
+      "source_line_ids": [
+        "003-01"
+      ],
+      "text": "Pero eso que viene detrás\ncorre todavía más rápido.",
+      "condensation": "'que tú' y 'de ti' omitidos: implícitos por 002-01."
+    },
+    {
+      "cue_id": "004-01.1",
+      "source_line_ids": [
+        "004-01"
+      ],
+      "text": "Tan solo su boca ya es más grande\nque todo tu cuerpo.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "005-01.1",
+      "source_line_ids": [
+        "005-01"
+      ],
+      "text": "Y encima, cada vez está más cerca.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "006-01.1",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "Seguro ahora te estás preguntando:\n¿cómo fue que terminé aquí?",
+      "condensation": ""
+    },
+    {
+      "cue_id": "006-01.2",
+      "source_line_ids": [
+        "006-01"
+      ],
+      "text": "Calma. Todo empieza esta mañana.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "007-01.1",
+      "source_line_ids": [
+        "007-01"
+      ],
+      "text": "Bueno, en tu escritorio\nhay tres cosas.",
+      "condensation": "",
+      "stale": true,
+      "old_text": "Bueno, en tu escritorio\nhay tres cosas."
+    },
+    {
+      "cue_id": "008-01.1",
+      "source_line_ids": [
+        "008-01"
+      ],
+      "text": "La primera: cuentas.\nLuz, renta, préstamo estudiantil.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "008-01.2",
+      "source_line_ids": [
+        "008-01"
+      ],
+      "text": "Y cada una tiene un sello bien rojo\nde pago vencido.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "009-01.1",
+      "source_line_ids": [
+        "009-01"
+      ],
+      "text": "La segunda: un aviso de que no tienes\ncréditos suficientes para graduarte.",
+      "condensation": "",
+      "stale": true,
+      "old_text": "La segunda: un aviso de que no tienes\ncréditos suficientes para graduarte."
+    },
+    {
+      "cue_id": "009-01.2",
+      "source_line_ids": [
+        "009-01"
+      ],
+      "text": "Así es: deberías haberte graduado\nhace dos años.",
+      "condensation": "",
+      "stale": true,
+      "old_text": "Así es: deberías haberte graduado\nhace dos años."
+    },
+    {
+      "cue_id": "009-02.1",
+      "source_line_ids": [
+        "009-02"
+      ],
+      "text": "Y hoy en día, quien más se preocupa por ti\nes alguien de la oficina de la facultad.",
+      "condensation": "'hoy en día' → 'hoy'. NATIVE-PASS 2026-12-21",
+      "stale": true,
+      "old_text": "Y hoy en día, quien más se preocupa por ti\nes alguien de la oficina de la facultad."
+    },
+    {
+      "cue_id": "010-01.1",
+      "source_line_ids": [
+        "010-01"
+      ],
+      "text": "Y la tercera: un celular\ny una pistola eléctrica.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "010-01.2",
+      "source_line_ids": [
+        "010-01"
+      ],
+      "text": "Te la dio el Doc la última vez\nque trabajaste para él.",
+      "condensation": "'La pistola eléctrica' repetida → 'la' (referente claro por el cue anterior)."
+    },
+    {
+      "cue_id": "011-01.1",
+      "source_line_ids": [
+        "011-01"
+      ],
+      "text": "El problema es que solo tienes\nun cable del cargador.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "011-01.2",
+      "source_line_ids": [
+        "011-01"
+      ],
+      "text": "Así que, claro, cargaste el celular.",
+      "condensation": "'lo usaste para cargar' → 'cargaste' (evita repetir 'cargador/cargar')."
+    },
+    {
+      "cue_id": "012-01.1",
+      "source_line_ids": [
+        "012-01"
+      ],
+      "text": "Justo entonces, se ilumina tu celular.\nEs un mensaje del Doc:",
+      "condensation": ""
+    },
+    {
+      "cue_id": "012-01.2",
+      "source_line_ids": [
+        "012-01"
+      ],
+      "text": "\"¡Tengo otro trabajo para ti!\nBuena paga por hora\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "012-01.3",
+      "source_line_ids": [
+        "012-01"
+      ],
+      "text": "\"No olvides la pistola eléctrica\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "013-01.1",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "La verdad, no es la primera vez\nque trabajas para el Doc.",
+      "condensation": "",
+      "stale": true,
+      "old_text": "La verdad, no es la primera vez\nque trabajas para el Doc."
+    },
+    {
+      "cue_id": "013-01.2",
+      "source_line_ids": [
+        "013-01"
+      ],
+      "text": "Y la última vez también dijo\nque te iba a pagar.",
+      "condensation": "",
+      "stale": true,
+      "old_text": "Y la última vez también dijo\nque te iba a pagar."
+    },
+    {
+      "cue_id": "014-01.1",
+      "source_line_ids": [
+        "014-01"
+      ],
+      "text": "Miras la pila de cuentas\nque hay en tu escritorio.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "015-01.1",
+      "source_line_ids": [
+        "015-01"
+      ],
+      "text": "Ay, bueno. Habrá que ir.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "016-01.1",
+      "source_line_ids": [
+        "016-01"
+      ],
+      "text": "El laboratorio del Doc\nestá en la universidad.",
+      "condensation": "'ahí mismo' (就) omitido por velocidad de lectura."
+    },
+    {
+      "cue_id": "017-01.1",
+      "source_line_ids": [
+        "017-01"
+      ],
+      "text": "Junto al edificio de administración:\nuna casita de madera vieja y destartalada.",
+      "condensation": "'Justo al lado' → 'Junto'."
+    },
+    {
+      "cue_id": "018-01.1",
+      "source_line_ids": [
+        "018-01"
+      ],
+      "text": "¿Los letreros de peligro de la puerta?\nNo quieres saber qué significan.",
+      "condensation": "警告標誌 → 'letreros de peligro' (más corto que 'de advertencia'). 一個都不 ('ninguno') queda implícito en 'no quieres saber qué significan'."
+    },
+    {
+      "cue_id": "019-01.1",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "El Doc dice que esta vez vas al Cretácico:",
+      "condensation": "R3 2026-12-21: cue .1 duraba 7.12 s > 7 s; partido en dos cues"
+    },
+    {
+      "cue_id": "019-01.2",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Norteamérica, hace 66 millones de años.",
+      "condensation": "R3 2026-12-21: segunda mitad del antiguo .1"
+    },
+    {
+      "cue_id": "019-01.3",
+      "source_line_ids": [
+        "019-01"
+      ],
+      "text": "Está superemocionado.",
+      "condensation": "R3 2026-12-21: renumerado (.2→.3), texto sin cambio"
+    },
+    {
+      "cue_id": "020-01.1",
+      "source_line_ids": [
+        "020-01"
+      ],
+      "text": "Pero tú no despegas la vista del celular.\nNi siquiera levantas la cabeza.",
+      "condensation": "低頭 ('con la cabeza agachada') implícito en 'ni siquiera levantas la cabeza'."
+    },
+    {
+      "cue_id": "020-02.1",
+      "source_line_ids": [
+        "020-02"
+      ],
+      "text": "Solo le haces una pregunta:\n\"¿Por qué no al Jurásico?\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "020-02.2",
+      "source_line_ids": [
+        "020-02"
+      ],
+      "text": "Después de todo, ya viste\nesa película cinco veces.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-01.1",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "Eso no le gusta nada al Doc.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "021-01.2",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "\"¡En el Jurásico\nno había ningún T. rex!\".",
+      "condensation": "'Te dice:' omitido; las comillas marcan la cita."
+    },
+    {
+      "cue_id": "021-01.3",
+      "source_line_ids": [
+        "021-01"
+      ],
+      "text": "\"Tu película de dinosaurios favorita\nte miente desde el título\".",
+      "condensation": ""
+    },
+    {
+      "cue_id": "022-01.1",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "Así que el Doc dibuja en el pizarrón\nuna larga línea del tiempo.",
+      "condensation": "",
+      "cell_piece": 1
+    },
+    {
+      "cue_id": "022-01.2",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "El Jurásico va de hace 200 millones\na hace 145 millones de años.",
+      "condensation": "",
+      "cell_piece": 2
+    },
+    {
+      "cue_id": "022-01.3",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "En esa época vivió el estegosaurio.",
+      "condensation": "",
+      "cell_piece": 2
+    },
+    {
+      "cue_id": "022-01.4",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "Después viene el Cretácico,\nhasta hace 66 millones de años.",
+      "condensation": "",
+      "cell_piece": 3
+    },
+    {
+      "cue_id": "022-01.5",
+      "source_line_ids": [
+        "022-01"
+      ],
+      "text": "Y el T. rex aparece al final de todo.",
+      "condensation": "",
+      "cell_piece": 3
+    },
+    {
+      "cue_id": "023-01.1",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "Luego, el Doc empieza la clase.",
+      "condensation": "",
+      "cell_piece": 1,
+      "stale": true,
+      "old_text": "Luego, el Doc empieza la clase."
+    },
+    {
+      "cue_id": "023-01.2",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "Lección uno: cuanto más grande\nes el animal, más lento corre.",
+      "condensation": "",
+      "cell_piece": 1,
+      "stale": true,
+      "old_text": "Lección uno: cuanto más grande\nes el animal, más lento corre."
+    },
+    {
+      "cue_id": "023-01.3",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "En una mano tiene un dinosaurio grande\ny en la otra, uno pequeño.",
+      "condensation": "",
+      "cell_piece": 1,
+      "stale": true,
+      "old_text": "En una mano tiene un dinosaurio grande\ny en la otra, uno pequeño."
+    },
+    {
+      "cue_id": "023-01.4",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "El grande mide el doble\nque el pequeño.",
+      "condensation": "",
+      "cell_piece": 1,
+      "stale": true,
+      "old_text": "El grande mide el doble\nque el pequeño."
+    },
+    {
+      "cue_id": "023-01.5",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "Pero sus patas solo aguantan\ncuatro veces más fuerza,",
+      "condensation": "NATIVE-PASS 2026-12-21",
+      "cell_piece": 2,
+      "stale": true,
+      "old_text": "Pero sus patas solo aguantan\ncuatro veces más fuerza,"
+    },
+    {
+      "cue_id": "023-01.6",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "mientras que pesa\nnada menos que ocho veces más.",
+      "condensation": "",
+      "cell_piece": 2,
+      "stale": true,
+      "old_text": "mientras que pesa\nnada menos que ocho veces más."
+    },
+    {
+      "cue_id": "023-01.7",
+      "source_line_ids": [
+        "023-01"
+      ],
+      "text": "Si las patas no lo sostienen,\nclaro que no puede correr rápido.",
+      "condensation": "",
+      "cell_piece": 2,
+      "stale": true,
+      "old_text": "Si las patas no lo sostienen,\nclaro que no puede correr rápido."
+    },
+    {
+      "cue_id": "024-01.1",
+      "source_line_ids": [
+        "024-01"
+      ],
+      "text": "Y tú… sigues en el celular.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "025-01.1",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "Lección dos: el que corre más rápido",
+      "condensation": "R3 2026-12-21: cue .1 duraba 8.09 s > 7 s; partido en dos cues"
+    },
+    {
+      "cue_id": "025-01.2",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "no es el más grande ni el más pequeño,",
+      "condensation": "R3 2026-12-21: segunda mitad del antiguo .1"
+    },
+    {
+      "cue_id": "025-01.3",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "sino el del tamaño justo:\nunos 90 kg.",
+      "condensation": "R3 2026-12-21: renumerado (.2→.3), texto sin cambio | 不大不小、剛剛好 → 'del tamaño justo' (término fijo; 'ni grande ni pequeño' ya está en el cue anterior)."
+    },
+    {
+      "cue_id": "025-01.4",
+      "source_line_ids": [
+        "025-01"
+      ],
+      "text": "En cuanto pasa de 2700 kg,\nsu propio peso lo frena.",
+      "condensation": "R3 2026-12-21: renumerado (.3→.4), texto sin cambio"
+    },
+    {
+      "cue_id": "026-01.1",
+      "source_line_ids": [
+        "026-01"
+      ],
+      "text": "Tú sueltas un bostezo enorme.",
+      "condensation": ""
+    },
+    {
+      "cue_id": "027-01.1",
+      "source_line_ids": [
+        "027-01"
+      ],
+      "text": "El Doc saca un cronómetro\ny te pide que le muestres cómo corres.",
+      "condensation": "NATIVE-PASS 2026-12-21"
+    },
+    {
+      "cue_id": "027-01.2",
+      "source_line_ids": [
+        "027-01"
+      ],
+      "text": "Una persona común corre a unos 24 km/h,\nun atleta olímpico llega a 44 km/h.",
+      "condensation": "'puede llegar' → 'llega'."
+    }
+  ],
+  "omitted_line_ids": []
+}

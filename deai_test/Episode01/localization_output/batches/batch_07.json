@@ -1,0 +1,137 @@
+{
+  "batch_id": "batch_07",
+  "episode": "Episode01",
+  "scene": "EP1R-06",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/041.png",
+    "images/042.png",
+    "images/043.png",
+    "images/044.png",
+    "images/045.png",
+    "images/046.png",
+    "images/047.png",
+    "images/048.png",
+    "images/049.png",
+    "images/050.png",
+    "images/051.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "039-01",
+      "source_zh": "時間，回到六千六百萬年前的北美洲。"
+    },
+    {
+      "line_id": "039-02",
+      "source_zh": "那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。"
+    },
+    {
+      "line_id": "040-01",
+      "source_zh": "你看，森林裡閃了一下藍光。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "041",
+      "line_id": "041-01",
+      "image_path": "images/041.png",
+      "speaker": "旁白",
+      "source_zh": "你是臉先著地的，身後的隧道，也跟著關了起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "042",
+      "line_id": "042-01",
+      "image_path": "images/042.png",
+      "speaker": "旁白",
+      "source_zh": "這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "043",
+      "line_id": "043-01",
+      "image_path": "images/043.png",
+      "speaker": "旁白",
+      "source_zh": "你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "044",
+      "line_id": "044-01",
+      "image_path": "images/044.png",
+      "speaker": "旁白",
+      "source_zh": "原來是沒有訊號。（停）對啊，六千六百萬年前，哪來的基地台。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "045",
+      "line_id": "045-01",
+      "image_path": "images/045.png",
+      "speaker": "旁白",
+      "source_zh": "你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "046",
+      "line_id": "046-01",
+      "image_path": "images/046.png",
+      "speaker": "旁白",
+      "source_zh": "還好旁邊剛好有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "047",
+      "line_id": "047-01",
+      "image_path": "images/047.png",
+      "speaker": "旁白",
+      "source_zh": "然後，那顆石頭，眨了一下眼睛。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "048",
+      "line_id": "048-01",
+      "image_path": "images/048.png",
+      "speaker": "旁白",
+      "source_zh": "原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "049",
+      "line_id": "049-01",
+      "image_path": "images/049.png",
+      "speaker": "旁白",
+      "source_zh": "你踮著腳尖，偷偷溜走。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "050",
+      "line_id": "050-01",
+      "image_path": "images/050.png",
+      "speaker": "旁白",
+      "source_zh": "走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "051",
+      "line_id": "051-01",
+      "image_path": "images/051.png",
+      "speaker": "旁白",
+      "source_zh": "然後你聽到了水聲。（停）今天終於有一件好事了。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "052-01",
+      "source_zh": "河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。"
+    },
+    {
+      "line_id": "053-01",
+      "source_zh": "你拍了一張照片。（停）可惜不是暴龍，不算數。"
+    },
+    {
+      "line_id": "054-01",
+      "source_zh": "你知道你現在站的地方是哪裡嗎？"
+    }
+  ]
+}

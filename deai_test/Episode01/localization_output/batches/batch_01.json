@@ -1,0 +1,79 @@
+{
+  "batch_id": "batch_01",
+  "episode": "Episode01",
+  "scene": "EP1R-01",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/001.png",
+    "images/002.png",
+    "images/003.png",
+    "images/004.png",
+    "images/005.png",
+    "images/006.png"
+  ],
+  "context_before": [],
+  "focus_lines": [
+    {
+      "shot_id": "001",
+      "line_id": "001-01",
+      "image_path": "images/001.png",
+      "speaker": "旁白",
+      "source_zh": "你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "002",
+      "line_id": "002-01",
+      "image_path": "images/002.png",
+      "speaker": "旁白",
+      "source_zh": "而你這輩子，從來沒跑得這麼快過。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "003",
+      "line_id": "003-01",
+      "image_path": "images/003.png",
+      "speaker": "旁白",
+      "source_zh": "可是後面那個東西，跑得比你還快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "004",
+      "line_id": "004-01",
+      "image_path": "images/004.png",
+      "speaker": "旁白",
+      "source_zh": "牠光是一張嘴，就比你整個人還大。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "005",
+      "line_id": "005-01",
+      "image_path": "images/005.png",
+      "speaker": "旁白",
+      "source_zh": "而且啊，牠還越追越近。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "006",
+      "line_id": "006-01",
+      "image_path": "images/006.png",
+      "speaker": "旁白",
+      "source_zh": "這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "007-01",
+      "source_zh": "你的書桌上，就擺著三樣東西。"
+    },
+    {
+      "line_id": "008-01",
+      "source_zh": "第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。"
+    },
+    {
+      "line_id": "009-01",
+      "source_zh": "第二樣，是畢業學分不足的通知。你已經延畢兩年了。"
+    }
+  ]
+}

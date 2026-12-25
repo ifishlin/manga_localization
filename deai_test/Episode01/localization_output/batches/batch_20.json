@@ -1,0 +1,154 @@
+{
+  "batch_id": "batch_20",
+  "episode": "Episode01",
+  "scene": "EP1R-16",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/145.png",
+    "images/146.png",
+    "images/147.png",
+    "images/148.png",
+    "images/149.png",
+    "images/150.png",
+    "images/151.png",
+    "images/152.png",
+    "images/153.png",
+    "images/154.png",
+    "images/155.png",
+    "images/156.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "143-01",
+      "source_zh": "第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。"
+    },
+    {
+      "line_id": "143-02",
+      "source_zh": "牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。"
+    },
+    {
+      "line_id": "144-01",
+      "source_zh": "好，解除定格。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "145",
+      "line_id": "145-01",
+      "image_path": "images/145.png",
+      "speaker": "旁白",
+      "source_zh": "你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "146",
+      "line_id": "146-01",
+      "image_path": "images/146.png",
+      "speaker": "旁白",
+      "source_zh": "而你這輩子，從來沒跑得這麼快過。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "147",
+      "line_id": "147-01",
+      "image_path": "images/147.png",
+      "speaker": "旁白",
+      "source_zh": "可是後面那個東西，跑得比你還快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "148",
+      "line_id": "148-01",
+      "image_path": "images/148.png",
+      "speaker": "旁白",
+      "source_zh": "牠光是一張嘴，就比你整個人還大。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "149",
+      "line_id": "149-01",
+      "image_path": "images/149.png",
+      "speaker": "旁白",
+      "source_zh": "而且啊，牠還越追越近。現在，你終於知道自己為什麼會在這裡了吧。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "150",
+      "line_id": "150-01",
+      "image_path": "images/150.png",
+      "speaker": "旁白",
+      "source_zh": "你一落地，就繼續跑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "150",
+      "line_id": "150-02",
+      "image_path": "images/150.png",
+      "speaker": "旁白",
+      "source_zh": "你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "151",
+      "line_id": "151-01",
+      "image_path": "images/151.png",
+      "speaker": "旁白",
+      "source_zh": "博士講過的話，這一次，你好像有聽進去一點點：跑得越快，就越難轉彎。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "152",
+      "line_id": "152-01",
+      "image_path": "images/152.png",
+      "speaker": "旁白",
+      "source_zh": "於是你突然急轉彎，牠就衝過頭了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "153",
+      "line_id": "153-01",
+      "image_path": "images/153.png",
+      "speaker": "旁白",
+      "source_zh": "你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "154",
+      "line_id": "154-01",
+      "image_path": "images/154.png",
+      "speaker": "旁白",
+      "source_zh": "這下牠狠狠摔了一大跤。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "155",
+      "line_id": "155-01",
+      "image_path": "images/155.png",
+      "speaker": "旁白",
+      "source_zh": "可是牠又爬了起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "156",
+      "line_id": "156-01",
+      "image_path": "images/156.png",
+      "speaker": "旁白",
+      "source_zh": "其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "157-01",
+      "source_zh": "可是你真的沒力了，只想找個地方躲起來。"
+    },
+    {
+      "line_id": "158-01",
+      "source_zh": "你整個人滾到一顆大石頭後面，縮成一團，能躲多小，就躲多小。"
+    },
+    {
+      "line_id": "159-01",
+      "source_zh": "牠來不及煞車，一頭直直撞上那顆石頭。"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "batch_id": "batch_05",
+  "episode": "Episode01",
+  "scene": "EP1R-04",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/029.png",
+    "images/030.png",
+    "images/031.png",
+    "images/032.png",
+    "images/033.png",
+    "images/034.png",
+    "images/035.png",
+    "images/036.png",
+    "images/037.png",
+    "images/038.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "026-01",
+      "source_zh": "（停）你打了一個大哈欠。"
+    },
+    {
+      "line_id": "027-01",
+      "source_zh": "博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）"
+    },
+    {
+      "line_id": "028-01",
+      "source_zh": "結果你一邊滑手機，一邊慢慢走完，博士的碼表根本沒按下去。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "029",
+      "line_id": "029-01",
+      "image_path": "images/029.png",
+      "speaker": "旁白",
+      "source_zh": "第三課：跑得越快，就越難轉彎。你看獵豹追羚羊，三次裡面，羚羊能逃掉兩次呢。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "030",
+      "line_id": "030-01",
+      "image_path": "images/030.png",
+      "speaker": "旁白",
+      "source_zh": "博士自己示範急轉彎，結果差點閃到腰。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "031",
+      "line_id": "031-01",
+      "image_path": "images/031.png",
+      "speaker": "旁白",
+      "source_zh": "你抬起頭看了一眼，然後又低頭繼續滑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "032",
+      "line_id": "032-01",
+      "image_path": "images/032.png",
+      "speaker": "旁白",
+      "source_zh": "出發前，博士推過來三樣東西：一台相機、一個樣本袋，還有一個用膠帶纏得亂七八糟的按鈕。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "033",
+      "line_id": "033-01",
+      "image_path": "images/033.png",
+      "speaker": "旁白",
+      "source_zh": "他問你：電擊槍有帶嗎？你拍拍口袋：有啦。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "034",
+      "line_id": "034-01",
+      "image_path": "images/034.png",
+      "speaker": "旁白",
+      "source_zh": "這東西上面只有一顆按鈕，按下去，就能回家。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "035",
+      "line_id": "035-01",
+      "image_path": "images/035.png",
+      "speaker": "旁白",
+      "source_zh": "博士還說：沒拍到暴龍、沒帶回牙齒，就不付錢喔。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "035",
+      "line_id": "035-02",
+      "image_path": "images/035.png",
+      "speaker": "旁白",
+      "source_zh": "博士另外給了你一本生存指南，又厚又重。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "036",
+      "line_id": "036-01",
+      "image_path": "images/036.png",
+      "speaker": "旁白",
+      "source_zh": "你看看指南，再看看旁邊那包洋芋片，最後你選了洋芋片。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "036",
+      "line_id": "036-02",
+      "image_path": "images/036.png",
+      "speaker": "旁白",
+      "source_zh": "然後把它跟按鈕一起，塞進背包裡。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "037",
+      "line_id": "037-01",
+      "image_path": "images/037.png",
+      "speaker": "旁白",
+      "source_zh": "博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "038",
+      "line_id": "038-01",
+      "image_path": "images/038.png",
+      "speaker": "旁白",
+      "source_zh": "機器卻沒反應，博士就往上面用力拍了一下。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "039-01",
+      "source_zh": "時間，回到六千六百萬年前的北美洲。"
+    },
+    {
+      "line_id": "039-02",
+      "source_zh": "那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。"
+    },
+    {
+      "line_id": "040-01",
+      "source_zh": "你看，森林裡閃了一下藍光。"
+    }
+  ]
+}

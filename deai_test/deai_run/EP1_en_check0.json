@@ -1,0 +1,639 @@
+{
+ "ep": "EP1",
+ "lang": "en",
+ "summary": {
+  "callbacks": 4,
+  "tic_hits": 17,
+  "tic_over": 4,
+  "repeat_over": 12,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 200,
+  "sentences": 425,
+  "pause_lines": 46,
+  "pause_short": 17,
+  "pause_short_ratio": 0.37,
+  "opener_ratio": 0.21,
+  "sent_len_sd": 5.7,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 10": false,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": false
+ },
+ "flagged": {
+  "91": [
+   "[A/tier2] 「\\b[Ww]hich means\\b」本集第 2 行（quota 1）"
+  ],
+  "111": [
+   "[A/tier2] 「\\b[Oo]f course\\b」本集第 2 行（quota 1）",
+   "[B/集內重複] 「and it's not」本集第 2 次，共 4 次"
+  ],
+  "85": [
+   "[B/tier2] 「\\bevery single\\b」本集第 2 行（quota 1）"
+  ],
+  "81": [
+   "[B/tier2] 「\\b[Rr]ight now\\b」本集第 3 行（quota 2）"
+  ],
+  "26": [
+   "[B/集內重複] 「scrolling on your phone」本集第 2 次，共 3 次",
+   "[B/集內重複] 「on your phone」本集第 2 次，共 4 次"
+  ],
+  "30": [
+   "[B/集內重複] 「scrolling on your phone」本集第 3 次，共 3 次",
+   "[B/集內重複] 「on your phone」本集第 3 次，共 4 次"
+  ],
+  "51": [
+   "[B/集內重複] 「just the right size」本集第 2 次，共 4 次",
+   "[B/集內重複] 「right next to」本集第 2 次，共 4 次"
+  ],
+  "109": [
+   "[B/集內重複] 「just the right size」本集第 3 次，共 4 次"
+  ],
+  "128": [
+   "[B/集內重複] 「just the right size」本集第 4 次，共 4 次"
+  ],
+  "98": [
+   "[B/集內重複] 「about miles an hour」本集第 2 次，共 4 次",
+   "[B/集內重複] 「miles an hour」本集第 2 次，共 6 次"
+  ],
+  "147": [
+   "[B/集內重複] 「about miles an hour」本集第 3 次，共 4 次",
+   "[B/集內重複] 「miles an hour」本集第 5 次，共 6 次"
+  ],
+  "172": [
+   "[B/集內重複] 「about miles an hour」本集第 4 次，共 4 次",
+   "[B/集內重複] 「miles an hour」本集第 6 次，共 6 次"
+  ],
+  "70": [
+   "[B/集內重複] 「right next to」本集第 3 次，共 4 次"
+  ],
+  "84": [
+   "[B/集內重複] 「right next to」本集第 4 次，共 4 次",
+   "[B/集內重複] 「too bad it's」本集第 2 次，共 3 次"
+  ],
+  "77": [
+   "[B/集內重複] 「on your phone」本集第 4 次，共 4 次"
+  ],
+  "119": [
+   "[B/集內重複] 「miles an hour」本集第 3 次，共 6 次"
+  ],
+  "132": [
+   "[B/集內重複] 「miles an hour」本集第 4 次，共 6 次"
+  ],
+  "15": [
+   "[B/集內重複] 「on your desk」本集第 2 次，共 3 次"
+  ],
+  "201": [
+   "[B/集內重複] 「on your desk」本集第 3 次，共 3 次"
+  ],
+  "35": [
+   "[B/集內重複] 「the stun gun」本集第 2 次，共 4 次"
+  ],
+  "133": [
+   "[B/集內重複] 「the stun gun」本集第 3 次，共 4 次"
+  ],
+  "136": [
+   "[B/集內重複] 「the stun gun」本集第 4 次，共 4 次"
+  ],
+  "184": [
+   "[B/集內重複] 「bag of chips」本集第 2 次，共 3 次"
+  ],
+  "185": [
+   "[B/集內重複] 「bag of chips」本集第 3 次，共 3 次"
+  ],
+  "150": [
+   "[B/集內重複] 「too bad it's」本集第 3 次，共 3 次"
+  ],
+  "146": [
+   "[B/集內重複] 「and it's not」本集第 3 次，共 4 次"
+  ],
+  "155": [
+   "[B/集內重複] 「and it's not」本集第 4 次，共 4 次"
+  ],
+  "156": [
+   "[B/集內重複] 「to the side」本集第 2 次，共 3 次"
+  ],
+  "171": [
+   "[B/集內重複] 「to the side」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {
+  "163": 1,
+  "164": 2,
+  "165": 3,
+  "166": 4
+ },
+ "c_flags": [
+  "句首連接詞 91/425 = 21% > 10%（行 1, 2, 3, 8, 10, 11, 12, 14, 21, 24, 25, 26, 38, 39, 40, 41, 42, 44, 46, 47, 50, 52, 63, 64, 65, 66, 69, 71, 72, 73, 74, 76, 78, 81, 82, 83, 91, 92, 93, 95, 97, 102, 104, 105, 107, 108, 110, 112, 114, 117, 119, 120, 121, 123, 124, 127, 130, 136, 141, 145, 146, 147, 154, 155, 158, 159, 161, 171, 173, 174, 176, 179, 183, 184, 185, 189, 190, 193, 195, 198, 201, 202, 204）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-001",
+   "pattern": "\\b[Ww]hich means\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    72,
+    91
+   ]
+  },
+  {
+   "id": "en-A-002",
+   "pattern": "\\b[Tt]hat means\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    104
+   ]
+  },
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    49
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    25,
+    111
+   ]
+  },
+  {
+   "id": "en-A-006",
+   "pattern": "\\b[Ss]ure enough\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    188
+   ]
+  },
+  {
+   "id": "en-A-007",
+   "pattern": "\\b[Jj]ust like that\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    161
+   ]
+  },
+  {
+   "id": "en-B-001",
+   "pattern": "\\bplain as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    95
+   ]
+  },
+  {
+   "id": "en-B-002",
+   "pattern": "\\bclear as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    85
+   ]
+  },
+  {
+   "id": "en-B-003",
+   "pattern": "\\boff the charts\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    79
+   ]
+  },
+  {
+   "id": "en-B-004",
+   "pattern": "\\bnot even close\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    111
+   ]
+  },
+  {
+   "id": "en-B-005",
+   "pattern": "\\bevery single\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    8,
+    85
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 3,
+   "quota": 2,
+   "lids": [
+    59,
+    69,
+    81
+   ]
+  }
+ ],
+ "repeats": {
+  "that's when you remember": [
+   133,
+   187
+  ],
+  "scrolling on your phone": [
+   21,
+   26,
+   30
+  ],
+  "then the rock blinks": [
+   52,
+   179
+  ],
+  "a little faster than": [
+   116,
+   153
+  ],
+  "oh and it's gaining": [
+   5,
+   167
+  ],
+  "and it's gaining on": [
+   5,
+   167
+  ],
+  "it's gaining on you": [
+   5,
+   167
+  ],
+  "just the right size": [
+   27,
+   51,
+   109,
+   128
+  ],
+  "about miles an hour": [
+   29,
+   98,
+   147,
+   172
+  ],
+  "a four year degree": [
+   9,
+   123
+  ],
+  "the faster you run": [
+   31,
+   170
+  ],
+  "faster you run the": [
+   31,
+   170
+  ],
+  "you run the harder": [
+   31,
+   170
+  ],
+  "right next to your": [
+   70,
+   84
+  ],
+  "you don't want to": [
+   19,
+   74
+  ],
+  "run the harder it": [
+   31,
+   170
+  ],
+  "a good hard smack": [
+   42,
+   187
+  ],
+  "there's no signal": [
+   49,
+   135
+  ],
+  "your backpack and": [
+   55,
+   186
+  ],
+  "your water bottle": [
+   55,
+   84
+  ],
+  "about the size of": [
+   57,
+   182
+  ],
+  "if you don't move": [
+   80,
+   89
+  ],
+  "going too fast to": [
+   156,
+   161
+  ],
+  "and it overshoots": [
+   171,
+   172
+  ],
+  "the harder it is": [
+   31,
+   170
+  ],
+  "got the stun gun": [
+   35,
+   133
+  ],
+  "the stun gun you": [
+   35,
+   133
+  ],
+  "in the lab right": [
+   55,
+   84
+  ],
+  "take off running": [
+   87,
+   145
+  ],
+  "the fastest ones": [
+   109,
+   128
+  ],
+  "about as fast as": [
+   119,
+   132
+  ],
+  "hard to the side": [
+   156,
+   171
+  ],
+  "that's just the": [
+   27,
+   80
+  ],
+  "harder it is to": [
+   31,
+   170
+  ],
+  "along the river": [
+   65,
+   122
+  ],
+  "more leg muscle": [
+   105,
+   106
+  ],
+  "all of a sudden": [
+   127,
+   171
+  ],
+  "cut hard to the": [
+   156,
+   171
+  ],
+  "in year six of": [
+   9,
+   123
+  ],
+  "of a four year": [
+   9,
+   123
+  ],
+  "and a stun gun": [
+   11,
+   196
+  ],
+  "along with the": [
+   40,
+   55
+  ],
+  "and the tunnel": [
+   46,
+   188
+  ],
+  "and humid here": [
+   47,
+   65
+  ],
+  "year six of a": [
+   9,
+   123
+  ],
+  "six of a four": [
+   9,
+   123
+  ],
+  "right next to": [
+   18,
+   51,
+   70,
+   84
+  ],
+  "on your phone": [
+   21,
+   26,
+   30,
+   77
+  ],
+  "twice as tall": [
+   25,
+   104
+  ],
+  "miles an hour": [
+   29,
+   98,
+   119,
+   132,
+   147,
+   172
+  ],
+  "can hit about": [
+   29,
+   147
+  ],
+  "it is to turn": [
+   31,
+   170
+  ],
+  "then he pulls": [
+   41,
+   198
+  ],
+  "in the forest": [
+   45,
+   65
+  ],
+  "the river and": [
+   65,
+   124
+  ],
+  "on the ground": [
+   66,
+   190
+  ],
+  "just then the": [
+   73,
+   129
+  ],
+  "can't see you": [
+   80,
+   89
+  ],
+  "its leg bones": [
+   107,
+   118
+  ],
+  "this time you": [
+   148,
+   204
+  ],
+  "on your desk": [
+   7,
+   15,
+   201
+  ],
+  "the stun gun": [
+   13,
+   35,
+   133,
+   136
+  ],
+  "lying to you": [
+   23,
+   80
+  ],
+  "for a second": [
+   33,
+   59
+  ],
+  "bag of chips": [
+   39,
+   184,
+   185
+  ],
+  "you look for": [
+   50,
+   72
+  ],
+  "too bad it's": [
+   58,
+   84,
+   150
+  ],
+  "and it's not": [
+   66,
+   111,
+   146,
+   155
+  ],
+  "right in the": [
+   81,
+   136
+  ],
+  "you turn and": [
+   99,
+   138
+  ],
+  "out how fast": [
+   108,
+   112
+  ],
+  "how long its": [
+   113,
+   114
+  ],
+  "out a little": [
+   116,
+   175
+  ],
+  "its head and": [
+   137,
+   140
+  ],
+  "look at the": [
+   39,
+   94
+  ],
+  "in this era": [
+   47,
+   50
+  ],
+  "and you can": [
+   65,
+   85
+  ],
+  "back in the": [
+   84,
+   113
+  ],
+  "you and the": [
+   102,
+   169
+  ],
+  "to the side": [
+   140,
+   156,
+   171
+  ],
+  "as tall as": [
+   25,
+   76
+  ],
+  "a huge sea": [
+   44,
+   64
+  ],
+  "you snap a": [
+   58,
+   125
+  ],
+  "to you a": [
+   34,
+   80
+  ]
+ }
+}

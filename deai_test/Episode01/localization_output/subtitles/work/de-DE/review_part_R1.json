@@ -1,0 +1,99 @@
+{
+  "locale": "de-DE",
+  "reviewer": "claude-reviewer-de-R1",
+  "scope": "REV-ZH 2026-12-18: nur die 24 neu gefassten Cues (001, 019, 039-01, 042, 044, 051, 070, 071, 145, 163, 166). Alle anderen Cues nur als Kontext gelesen, nicht bewertet.",
+  "cues": [
+    {
+      "cue_id": "019-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "Unverändert, 28/18 Zeichen. Doppelpunkt am Ende leitet korrekt in Cue .2 über (kein Auslassungszeichen, de-DE-Regel)."
+    },
+    {
+      "cue_id": "019-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'66 Millionen' korrekt, kein '66,5' mehr. 36/30 Zeichen. 喔 als Ausrufezeichen, 超級興奮 'total aus dem Häuschen' unverändert und passend."
+    },
+    {
+      "cue_id": "039-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'Nordamerika vor 66 Millionen Jahren' wortgleich mit 019-01.2 (gute Wiederholung, wie im Chinesischen). 22/36 Zeichen. Kein '66,5'."
+    },
+    {
+      "cue_id": "044-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "Unverändert, 28 Zeichen, eine Zeile."
+    },
+    {
+      "cue_id": "044-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'Vor 66 Millionen Jahren' korrekt. 哪來的基地台 → 'gibt's ja auch noch keinen Funkmast' natürlich-gesprochen, Pointe sitzt. 29/36 Zeichen."
+    },
+    {
+      "cue_id": "166-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "Unverändert, 22 Zeichen."
+    },
+    {
+      "cue_id": "166-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 4,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "'seit 66 Millionen Jahren' korrekt, kein '66,5'. 六千六百萬年來，地球上的第一包洋芋片 vollständig. 可是…呢 ('immerhin') bleibt wie bisher weggelassen; Platz wäre da (28/38), aber das war schon vor der Revision so und ist keine Folge der Änderung. 28/38 Zeichen."
+    }
+  ],
+  "global_comments": [
+    "Alle 24 Cues: keine Zeile über 42 Zeichen, nirgends mehr als 2 Zeilen, kein '66,5' mehr in Cue-Texten (auch in full_translation und terms geprüft, nur noch in notes/condensation als Änderungsprotokoll).",
+    "001-01.1/.2 und 145-01.1/.2 sind byteweise identisch (inkl. Zeilenbruch).",
+    "Zahlen: '66 Millionen' einheitlich in 019, 039, 042, 044, 166 und (unverändert) 022, 054-03, 059, 183.",
+    "Konsistenz der Rückgriffe geprüft: 071-01.1 = Zitat 080-01.1; 'Adler' in 071-01.3 und 081-01.2; 'Nase' in 070 und 083.",
+    "Einziger REVISE: 070-01.2 ('riecht unglaublich gut' doppeldeutig = 'duftet gut'). Vorgeschlagener Ersatz: \"Denn ein T. rex hat\\neine unglaublich feine Nase.\"",
+    "Nicht geprüft (außerhalb des Auftrags): ob das englische Voice-over bereits auf 66 Mio. / drei Stockwerke / Banane aktualisiert ist; av_consistency bewertet nur gegen das neue Chinesische und das Bild."
+  ]
+}

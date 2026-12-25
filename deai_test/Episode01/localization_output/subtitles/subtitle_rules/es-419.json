@@ -1,0 +1,54 @@
+{
+  "locale": "es-419",
+  "language": "Spanish (Latin America)",
+  "sources": [
+    {
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217349997-Spanish-Latin-America-Spain-Timed-Text-Style-Guide",
+      "read": "2026-12-06"
+    }
+  ],
+  "general_sources": {
+    "general_requirements": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+    "timing_guidelines": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+  },
+  "max_chars_per_line": 42,
+  "char_count_method": "all characters incl. spaces and punctuation count 1 (guide does not specify; Netflix default)",
+  "cps_adult": 20,
+  "cps_children": 13,
+  "max_lines": 2,
+  "min_duration_s": 0.833,
+  "max_duration_s": 7.0,
+  "min_gap_frames": 2,
+  "program_type": "adult",
+  "assumptions": [
+    "program_type=adult: general-audience YouTube science comedy; switch to children's limits if the user says the target is kids",
+    "min/max duration from General Requirements (5/6 s to 7 s) because the language guide defers to it"
+  ],
+  "ellipsis": "…",
+  "dual_speaker": "n/a (single narrator)",
+  "forbidden_chars": [
+    ";"
+  ],
+  "forbidden_sequences": [
+    "?!",
+    "!?"
+  ],
+  "rules": [
+    "neutral Latin American Spanish, avoid regionalisms",
+    "opening ¿ and ¡",
+    "no semicolons; never ?! together",
+    "1–10 written out (and cien, mil), above 10 numerals",
+    "decimal point for LatAm (2.50); 4 digits no separator (2000), 5+ digits non-breaking space (50 000)",
+    "units with non-breaking space, no period, no plural: 2000 kg, 15 %",
+    "SI units",
+    "quotes open and close the whole quotation; period after the closing quote",
+    "narrator addresses 'you' with tú unless decided otherwise"
+  ],
+  "episode_override": {
+    "keys": {
+      "cps_adult": 20
+    },
+    "reason": "2026-12-21 使用者決定：EP1 三語字幕讀速放寬到 YouTube 寬鬆標準（日文 6 字／秒、德西文 20 字元／秒；原 Netflix 4／17）。時間軸照英文配音版。",
+    "file": "/Volumes/Fish/personal/manga_localization/Episode01/localization_output/subtitles/rules_override.json"
+  }
+}

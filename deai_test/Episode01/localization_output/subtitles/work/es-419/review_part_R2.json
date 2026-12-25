@@ -1,0 +1,11 @@
+{
+  "locale": "es-419",
+  "reviewer": "claude-reviewer-es-R2",
+  "scope": "REV-ZH 2026-12-21: 083-01 only",
+  "global_comments": [
+    "bulbo olfatorio coherente; T. rex según terms. Todas las líneas ≤ 42 caracteres, sin ';'.",
+    "est_audio_seconds del master refleja el inglés anterior; cps no evaluado.",
+    "Sin problemas bloqueantes."
+  ],
+  "cues": []
+}

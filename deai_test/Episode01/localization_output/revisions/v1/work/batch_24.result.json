@@ -1,0 +1,64 @@
+{
+  "batch_id": "batch_24",
+  "translator": "claude-subagent-T4",
+  "lines": [
+    {
+      "shot_id": "181",
+      "line_id": "181-01",
+      "source_zh": "而你的桌上，又多了一張帳單。",
+      "draft_en": "And on your desk, there is one more bill.",
+      "target_en_us": "And on your desk, there's yet another bill.",
+      "visual_checked": true,
+      "image_reasoning": "Stack of papers with a red warning stamp, like 008.",
+      "change_reason": "CALLBACK: 帳單 → 'bill' (style sheet; pays off 008). 又多了一張 → 'yet another'.",
+      "delivery_notes": "Weary.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": 5,
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "'bill' pays off 008; 'yet another' carries 又多了一張.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    },
+    {
+      "shot_id": "182",
+      "line_id": "182-01",
+      "source_zh": "不過還好，手機的電是充飽的。",
+      "draft_en": "But luckily, the phone's battery is fully charged.",
+      "target_en_us": "But hey, at least your phone's fully charged.",
+      "visual_checked": true,
+      "image_reasoning": "Phone on the desk, plugged into the charging cable, full green battery icon.",
+      "change_reason": "CALLBACK: 'charged' links back to 011 (one charging cable, given to the phone) and 121. 還好 → 'But hey, at least'.",
+      "delivery_notes": "Wry silver lining.",
+      "notes": "",
+      "alternatives": [],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": 5,
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "'fully charged' audibly ties back to 011 (one charging cable) and 121 (100 percent). 還好 → 'But hey, at least' keeps the wry silver lining.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    }
+  ]
+}

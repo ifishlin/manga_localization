@@ -1,0 +1,110 @@
+{
+  "batch_id": "batch_21",
+  "episode": "Episode01",
+  "scene": "EP1R-17",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/157.png",
+    "images/158.png",
+    "images/159.png",
+    "images/160.png",
+    "images/161.png",
+    "images/162.png",
+    "images/163.png",
+    "images/164.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "154-01",
+      "source_zh": "這下牠狠狠摔了一大跤。（停）"
+    },
+    {
+      "line_id": "155-01",
+      "source_zh": "可是牠又爬了起來。"
+    },
+    {
+      "line_id": "156-01",
+      "source_zh": "其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "157",
+      "line_id": "157-01",
+      "image_path": "images/157.png",
+      "speaker": "旁白",
+      "source_zh": "可是你真的沒力了，只想找個地方躲起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "158",
+      "line_id": "158-01",
+      "image_path": "images/158.png",
+      "speaker": "旁白",
+      "source_zh": "你整個人滾到一顆大石頭後面，縮成一團，能躲多小，就躲多小。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "159",
+      "line_id": "159-01",
+      "image_path": "images/159.png",
+      "speaker": "旁白",
+      "source_zh": "牠來不及煞車，一頭直直撞上那顆石頭。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "160",
+      "line_id": "160-01",
+      "image_path": "images/160.png",
+      "speaker": "旁白",
+      "source_zh": "結果那顆石頭，眨了一下眼睛——甲龍被吵醒了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "161",
+      "line_id": "161-01",
+      "image_path": "images/161.png",
+      "speaker": "旁白",
+      "source_zh": "牠一尾錘揮過去，把青少年暴龍整隻打飛。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "162",
+      "line_id": "162-01",
+      "image_path": "images/162.png",
+      "speaker": "旁白",
+      "source_zh": "你早就不記得那顆石頭了，（停）但是石頭，還記得你喔。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "163",
+      "line_id": "163-01",
+      "image_path": "images/163.png",
+      "speaker": "旁白",
+      "source_zh": "這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "164",
+      "line_id": "164-01",
+      "image_path": "images/164.png",
+      "speaker": "旁白",
+      "source_zh": "牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "165-01",
+      "source_zh": "你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。"
+    },
+    {
+      "line_id": "166-01",
+      "source_zh": "牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。"
+    },
+    {
+      "line_id": "167-01",
+      "source_zh": "好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。"
+    }
+  ]
+}

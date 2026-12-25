@@ -1,0 +1,100 @@
+{
+  "locale": "ja-JP",
+  "reviewer": "claude-reviewer-ja-R1",
+  "scope": "REV-ZH 2026-12-18 re-translated cues only (23 cues: 001, 019, 039-01, 042, 044, 051, 070, 071, 145, 163, 166). Other cues read for context, not scored.",
+  "cues": [
+    {
+      "cue_id": "019-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "6600万 正確，無 6650万 殘留；4 位半形數字＋万 的寫法與 022-01.4、054-03.1、059-01.1、183-01.1 一致。白亜紀、博士、北米 用語一致。11.5／9 字。"
+    },
+    {
+      "cue_id": "019-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "中文只改數字，本 cue 無變動，「他講得超級興奮」→「博士は大興奮だ」正確。"
+    },
+    {
+      "cue_id": "039-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "6600万 正確。「時はさかのぼり／6600万年前の北米」斷行在語意單位。validator 估計 4.3 cps 屬舊有估值（非本次改動造成），實測時間出來後再看。7／8 字。"
+    },
+    {
+      "cue_id": "044-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "未改動 cue。「圏外だった」簡潔正確。"
+    },
+    {
+      "cue_id": "044-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "6600万 正確；「哪來的基地台」→「基地局なんかあるもんか」口語自然、反問語氣保留。11.5／11 字。"
+    },
+    {
+      "cue_id": "166-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "未改動 cue。「ひと口食べた」正確。"
+    },
+    {
+      "cue_id": "166-01.2",
+      "fidelity": 4,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "6600万 正確，無 6650万 殘留。「六千六百萬年來…第一包」譯為「6600万年前の地球で／史上初のポテチだ」是譯者既有的詮釋（見 lines notes），笑點（時空錯置的史上第一包洋芋片）完整保留；本次只改數字，不因詮釋角度要求改動。9／8 字。"
+    }
+  ],
+  "global_comments": [
+    "23 則 REV-ZH cue 全部：每行 ≤13 全形字（最長 13：042-01.1 第二行）、≤2 行、無「。」「、」，頓號一律以半形空格取代，符合 ja-JP.json。",
+    "五處「六千六百萬」均為 6600万，全集未再出現 6650万（已 grep part_01/02/04）。",
+    "001-01.1/001-01.2 與 145-01.1/145-01.2 程式逐字比對相同。",
+    "用語一致：ティラノサウルス（070-01.2、071-01.3）、博士（019-01.1）、白亜紀、北米、シダ、ワシ（與 part_03 081 一致）。",
+    "唯一 REVISE 是 051-01.1 的結構：建議拆回（停）前後兩則，文字不變。其餘 22 則 PASS。",
+    "validate_subtitles.py --locales ja-JP：0 errors；本範圍內的 cps 警告（039、042、044、070、071）全是依英文配音長度估算的舊有值，與本次改字無關，待實測時間再處理。",
+    "051-01 的 lines[].notes 仍寫「（停）後を別キュー」，與目前合併做法不一致；拆開後即可消除矛盾（僅提醒，不屬字幕文字問題）。"
+  ]
+}

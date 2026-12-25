@@ -1,0 +1,108 @@
+{
+  "locale": "ja-JP",
+  "reviewer": "claude-reviewer-ja-R3",
+  "scope": "R3 2026-12-21",
+  "global_comments": [
+    "088-01 三個 cue 都不再提噸數；全檔唯一的「約８トン」在 067（00:08:44），不是 088。",
+    "subtitle_master.json 的 088-01 final_audio_text 仍是舊英文 \"A body that weighs nearly eight tons just can't run\"；依任務說明，配音已改為 \"A body carrying all that weight just can't run\"，字幕不提噸數與新配音一致。master 該欄應更新（只回報）。",
+    "所有 cue ≤ 13 全形字／行、≤ 6 字／秒（最高 107-01.5 6.0）；無 。、；―― 用法與本集其他句一致。"
+  ],
+  "cues": [
+    {
+      "cue_id": "079-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 4,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "等一下，先暫停 → 「いったんストップ」，合併兩個停頓語可接受；5.8 cps。"
+    },
+    {
+      "cue_id": "079-01.2",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "「あの秘訣２つは」略生硬，「あの２つの秘訣は」較自然（8/11 字，5.6 cps 仍合格），可選擇採用，不強制。秘訣與 073 的「秘訣その２／３」一致。"
+    },
+    {
+      "cue_id": "088-01.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "追著追著，速度慢了下來 → 「でも追ううちに\\nだんだん遅くなる」正確。"
+    },
+    {
+      "cue_id": "088-01.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "那麼重的身體，根本跑不起來 → 「あれほど重い体では\\nとても走れない」無噸數，忠實自然。"
+    },
+    {
+      "cue_id": "088-01.3",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "腿只要一跑，骨頭就撐不住 → 「走ろうとすれば\\n骨がもたない」正確。"
+    },
+    {
+      "cue_id": "107-01.3",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "轉彎更慢 → 「曲がるのはもっと遅い」正確；5.9 cps。"
+    },
+    {
+      "cue_id": "107-01.4",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "腳程不錯的人 → 「足に自信があれば」自然；句末 ―― 接下一 cue，符合規則。5.5 cps。"
+    },
+    {
+      "cue_id": "107-01.5",
+      "fidelity": 4,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "很有機會…甩在後面 → 「十分振り切れる」（十分＝十分可能），語氣稍比「很有機會」肯定但可接受；1.17 s、6.0 cps 剛好在上限。"
+    }
+  ]
+}

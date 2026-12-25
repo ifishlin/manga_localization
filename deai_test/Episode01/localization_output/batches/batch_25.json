@@ -1,0 +1,43 @@
+{
+  "batch_id": "batch_25",
+  "episode": "Episode01",
+  "scene": "EP1R-20",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/183.png",
+    "images/184.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "180-01",
+      "source_zh": "博士說，下次一定會付錢。（停）他上次，也是這麼說的。"
+    },
+    {
+      "line_id": "181-01",
+      "source_zh": "你的桌上，又多了一張帳單。"
+    },
+    {
+      "line_id": "182-01",
+      "source_zh": "不過還好，手機的電是充飽的。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "183",
+      "line_id": "183-01",
+      "image_path": "images/183.png",
+      "speaker": "旁白",
+      "source_zh": "下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "184",
+      "line_id": "184-01",
+      "image_path": "images/184.png",
+      "speaker": "旁白",
+      "source_zh": "萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": []
+}

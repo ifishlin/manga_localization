@@ -1,0 +1,8 @@
+{
+  "dest": "/Volumes/Fish/personal/stickman_pipeline/episodes/001_trex_run_revise/localization_en",
+  "storyboard": "/Volumes/Fish/personal/stickman_pipeline/studio/data/how_to_survive_history/EP1/storyboard.json",
+  "locales": ["ja-JP", "de-DE", "es-419"],
+  "fps": 25,
+  "ratio": 0,
+  "handoff_files": ["README.md", "VIDEO_HANDOFF.md"]
+}

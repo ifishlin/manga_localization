@@ -1,0 +1,201 @@
+locale,cue_id,source_line_ids,subtitle_text,fidelity,naturalness,humor,completeness,av_consistency,readability,language_rules,status,comments
+de-DE,001-01.1,001-01,"Du rennst, und unter deinen Füßen
+ist nichts als Schlamm.",5,5,5,5,5,5,5,PASS,OK. Muss in 145-01 wortgleich wiederkehren.
+de-DE,001-01.2,001-01,"Und die Bäume links und rechts
+sind höher als Hochhäuser.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,002-01.1,002-01,"Und noch nie in deinem Leben
+bist du so schnell gerannt.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,003-01.1,003-01,"Aber das Ding hinter dir
+ist noch schneller.",5,5,5,5,5,5,5,PASS,"OK. 'das Ding' hält das Tier bewusst unbenannt, nichts wird vorweggenommen."
+de-DE,004-01.1,004-01,"Allein sein Maul
+ist größer als dein ganzer Körper.",5,5,5,5,5,5,5,PASS,OK. 'sein Maul' passt grammatisch zu 'das Ding'.
+de-DE,005-01.1,005-01,Und obendrein kommt es immer näher.,5,4,4,4,5,5,5,PASS,"Das nachgeschobene 而且啊 (EN: 'Oh, and ...') fehlt, so verliert die Zeile ihren trockenen Nachsatz. Optional mit Platz: ""Und obendrein kommt es immer näher."" (35 Zeichen) oder ""Ach ja, und es kommt immer näher."""
+de-DE,006-01.1,006-01,"Jetzt fragst du dich bestimmt:
+Wie bin ich bloß hier gelandet?",5,5,5,5,5,5,5,PASS,OK. 'hier gelandet' für den Rückgriff in 149-01 festhalten.
+de-DE,006-01.2,006-01,"Immer mit der Ruhe.
+Das fing alles heute Morgen an.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,007-01.1,007-01,"Also: Auf deinem Schreibtisch
+liegen drei Dinge.",5,4,5,5,5,5,4,PASS,"'Also:' mit Doppelpunkt wirkt im Deutschen ungewohnt. Optional: ""Also, auf deinem Schreibtisch\nliegen drei Dinge."""
+de-DE,008-01.1,008-01,"Erstens: Rechnungen.
+Strom, Miete, Studienkredit.",5,5,5,5,5,5,5,PASS,OK. Studienkredit ist für deutsche Zuschauer verständlich.
+de-DE,008-01.2,008-01,"Und auf jeder prangt
+ein knallroter Mahnstempel.",5,5,5,4,5,5,5,PASS,"每一張都 ('jede einzelne') ist leicht abgeschwächt. Optional: ""Und auf jeder einzelnen prangt\nein knallroter Mahnstempel."" (30/27)"
+de-DE,009-01.1,009-01,"Zweitens: ein Schreiben, dass dir
+Leistungspunkte für den Abschluss fehlen.",5,3,5,5,5,3,5,REVISE,"'Leistungspunkte zum Abschluss fehlen' lässt sich auch als 'zum Schluss' lesen und klingt holprig. Idiomatisch ist 'für den Abschluss'. Vorschlag: ""Zweitens: ein Schreiben, dass dir\nLeistungspunkte für den Abschluss fehlen."" (33/40)"
+de-DE,009-01.2,009-01,"Genau, du hättest schon vor
+zwei Jahren fertig sein sollen.",5,5,4,5,5,5,5,PASS,"Die Funktion passt, aber 'zwei Jahre über der Regelstudienzeit' ist in Deutschland verbreitet und kaum peinlich, der Witz wird also schwächer als 延畢兩年 im Original oder 'year six of a four-year degree' im Englischen. Wer mehr Biss will: ""Genau: Du bist schon im zehnten Semester\neines Sechs-Semester-Bachelors."" (zu lang, bräuchte Kürzung) oder ""Genau, du bist schon Langzeitstudent:\nzwei Jahre über der Regelstudienzeit."" Was auch immer gewählt wird, muss in 110-01 kurz wiederkehren."
+de-DE,009-02.1,009-02,"Wer sich gerade am meisten um dich sorgt?
+Jemand vom Prüfungsamt.",4,3,3,3,5,5,5,REVISE,"Ohne 'um dich' fehlt der Bezug: Es heißt nur noch 'am meisten sorgt sich die Sachbearbeiterin', aber worum? Der Witz ist gerade, dass ausgerechnet sie diejenige ist, die sich um DICH sorgt. Vorschlag: ""Wer sich gerade am meisten um dich sorgt?\nDie Sachbearbeiterin im Prüfungsamt."" (41/36). Damit bekommt die Pointe einen eigenen Schlag. Zum Geschlecht: Die Quelle nennt keins. Wer die Festlegung vermeiden will, nimmt ""Das Prüfungsamt."" (verliert aber 'Mensch')."
+de-DE,010-01.1,010-01,"Und drittens: ein Handy
+und ein Elektroschocker.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,010-01.2,010-01,"Den hat dir der Doc gegeben,
+als du zuletzt für ihn gejobbt hast.",5,5,5,5,5,5,5,PASS,OK. 'Den' bezieht sich eindeutig (maskulin) auf den Elektroschocker.
+de-DE,011-01.1,011-01,"Dummerweise hast du
+nur ein Ladekabel.",5,5,5,5,5,4,5,PASS,"37 Zeichen passen in eine Zeile. Nach der Netflix-Grundregel optional einzeilig: ""Dummerweise hast du nur ein Ladekabel."""
+de-DE,011-01.2,011-01,"Also lädst du damit
+natürlich dein Handy.",5,5,5,5,5,4,5,PASS,"Optional einzeilig (40 Zeichen): ""Also lädst du damit natürlich dein Handy."" Pointe als eigener Cue nach (停) ist richtig."
+de-DE,012-01.1,012-01,"Genau da leuchtet dein Handy auf.
+Eine Nachricht vom Doc:",5,5,5,5,5,5,5,PASS,OK.
+de-DE,012-01.2,012-01,"""Wieder Arbeit für dich!
+Super Stundenlohn.""",5,4,5,5,5,5,5,PASS,"OK. Lockerer im SMS-Ton wäre optional ""Hab wieder 'nen Job für dich!""; die jetzige Fassung ist aber in Ordnung."
+de-DE,012-01.3,012-01,"""Denk an den Elektroschocker!""",5,5,5,5,5,5,5,PASS,OK.
+de-DE,013-01.1,013-01,"Es ist nicht das erste Mal,
+dass du für den Doc jobbst.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,013-01.2,013-01,"Und letztes Mal hat er auch gesagt,
+dass er zahlt.",5,4,5,5,5,3,5,REVISE,"Der Umbruch trennt 'hat er auch' von 'gesagt' (Verbkomplex), dadurch stolpert man vor der Pointe. Vorschlag: ""Und letztes Mal hat er auch gesagt,\ndass er zahlt."" (35/14). Passt zum Rückgriff in 180-01 'Das hat er letztes Mal auch gesagt.'"
+de-DE,014-01.1,014-01,Du schaust auf den Stapel Rechnungen.,5,4,5,5,5,3,5,REVISE,"Der Umbruch reißt 'den Stapel | Rechnungen' auseinander, und 'auf ... auf' klingt doppelt. Vorschlag einzeilig: ""Du schaust auf den Stapel Rechnungen."" (37). Dass der Stapel auf dem Schreibtisch liegt, steht schon in 007/008 und im Bild. Alternativ: ""Du schaust auf\nden Rechnungsstapel auf deinem Tisch."""
+de-DE,015-01.1,015-01,"Ach, was soll's. Dann eben hin.",5,5,5,5,5,5,5,PASS,OK. Klingt wie ein natürlicher innerer Seufzer.
+de-DE,016-01.1,016-01,"Das Labor vom Doc
+liegt direkt auf dem Campus.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,017-01.1,017-01,"Gleich neben dem Verwaltungsgebäude:
+eine alte, klapprige Holzhütte.",5,5,5,5,5,5,5,PASS,OK. 'klein' ist in 'Hütte' mit drin.
+de-DE,018-01.1,018-01,"Die Warnschilder an der Tür?
+Was die bedeuten, willst du nicht wissen.",5,3,5,5,5,3,5,REVISE,"'Du willst' hängt am Ende von Zeile 1, und 'bei keinem wissen, was es bedeutet' ist steif. Vorschlag: ""Die Warnschilder an der Tür?\nWas die bedeuten, willst du nicht wissen."" (28/42). Wer 一個都 betonen will: ""Was die bedeuten,\nwillst du bei keinem wissen."""
+de-DE,019-01.1,019-01,"Der Doc sagt, diesmal geht's
+in die Kreidezeit:",5,5,5,5,5,5,5,PASS,"OK. Der Satz läuft ohne Auslassungspunkte in den nächsten Cue weiter, das ist regelkonform."
+de-DE,019-01.2,019-01,"Nordamerika vor 66,5 Millionen Jahren!
+Er ist total aus dem Häuschen.",5,5,5,5,5,5,5,PASS,"OK. 66,5 mit Dezimalkomma ist korrekt."
+de-DE,020-01.1,020-01,"Aber du scrollst nur auf dem Handy
+und schaust nicht mal auf.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,020-02.1,020-02,"Du stellst ihm nur eine Frage:
+""Warum nicht in die Jurazeit?""",5,5,5,5,5,5,5,PASS,OK.
+de-DE,020-02.2,020-02,"Den Film hast du schließlich
+fünfmal gesehen.",5,5,5,5,5,5,5,PASS,"OK. 'Den Film' bleibt wie im Original unbenannt. Im Englischen hört man 'Jurassic' heraus, im Deutschen ('Jurazeit') ist die Verbindung etwas schwächer. Deutsche Zuschauer kennen 'Jurassic Park' aber, und 021 löst es auf."
+de-DE,021-01.1,021-01,Das passt dem Doc gar nicht.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,021-01.2,021-01,"""In der Jurazeit gab es
+überhaupt keinen T. rex!""",5,5,5,5,5,5,5,PASS,OK. 'Er sagt:' darf wegfallen.
+de-DE,021-01.3,021-01,"""Dein liebster Dinofilm lügt dich
+schon mit dem Titel an.""",5,4,5,5,5,4,5,PASS,"Optional mit besserem Umbruch und idiomatischer: ""\""Dein liebster Dinofilm\nlügt dich schon im Titel an.\"""" (23/30)"
+de-DE,022-01.1,022-01,"Also zeichnet der Doc
+eine lange Zeitleiste an die Tafel.",5,5,5,5,5,2,5,REVISE,"Der Umbruch trennt 'eine lange | Zeitleiste', also Artikel und Adjektiv vom Nomen, was ausdrücklich zu vermeiden ist. Vorschlag: ""Also zeichnet der Doc\neine lange Zeitleiste an die Tafel."" (21/35)"
+de-DE,022-01.2,022-01,"Die Jurazeit reicht von vor 200 Millionen
+bis vor 145 Millionen Jahren.",5,4,5,5,5,3,5,REVISE,"Endet Zeile 1 auf 'vor 200', liest man kurz '200 Jahre'. 'geht von' ist zudem salopp. Vorschlag: ""Die Jurazeit reicht von vor 200 Millionen\nbis vor 145 Millionen Jahren."" (41/29). Zahlen wie im Original."
+de-DE,022-01.3,022-01,Da lebte der Stegosaurus.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,022-01.4,022-01,"Erst danach kommt die Kreidezeit,
+bis vor 66 Millionen Jahren.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,022-01.5,022-01,Und der T. rex steht ganz am Ende.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,023-01.1,023-01,"Dann fängt der Doc
+mit dem Unterricht an.",5,5,5,5,5,4,5,PASS,"Optional einzeilig (40 Zeichen): ""Dann fängt der Doc mit dem Unterricht an."""
+de-DE,023-01.2,023-01,"Lektion eins: Je größer das Tier,
+desto langsamer läuft es.",5,5,5,5,5,5,5,PASS,OK. 'Lektion eins' für die Rückgriffe festhalten.
+de-DE,023-01.3,023-01,"In einer Hand hält er einen großen,
+in der anderen einen kleinen Dino.",5,4,5,5,5,5,5,PASS,"Idiomatischer ist 'In der einen Hand': ""In der einen Hand hält er einen großen,\nin der anderen einen kleinen Dino."" (39/34)"
+de-DE,023-01.4,023-01,"Der große ist doppelt so groß
+wie der kleine.",5,5,5,5,5,5,5,PASS,"OK. 'doppelt so groß' heißt hier die Körperhöhe (身高). Das bleibt verständlich und hält die Rechnung zwei-, vier-, achtfach intakt."
+de-DE,023-01.5,023-01,"Aber seine Beine halten nur
+viermal so viel Kraft aus.",5,5,5,5,5,5,5,PASS,"OK. 'viermal' ausgeschrieben, wie die Regel für 1–12 verlangt."
+de-DE,023-01.6,023-01,Dabei wiegt er ganze achtmal so viel.,5,5,5,5,5,5,5,PASS,OK.
+de-DE,023-01.7,023-01,"Wenn die Beine ihn nicht tragen,
+kann er natürlich nicht schnell laufen.",5,5,5,5,5,5,5,PASS,OK.
+de-DE,024-01.1,024-01,Und du? Du scrollst auf dem Handy.,5,5,4,5,5,5,5,PASS,"Optional mit dem trockenen Schlag des Originals (而你，在滑手機 / EN 'And you? You're scrolling...'): ""Und du? Du scrollst auf dem Handy."" (34)"
+de-DE,025-01.1,025-01,"Lektion zwei: Das schnellste Tier
+ist weder das größte noch das kleinste,",5,5,5,5,5,5,5,PASS,"OK. Das Komma am Zeilenende führt in den nächsten Cue, das ist korrekt."
+de-DE,025-01.2,025-01,"sondern eins mit
+genau der richtigen Größe: etwa 90 kg.",5,4,5,4,5,3,5,REVISE,"Der Umbruch trennt 'genau | der richtigen Größe'. Vorschlag: ""sondern eins mit\ngenau der richtigen Größe: etwa 90 kg."" (16/38). Dass 不大不小 wegfällt, ist vertretbar, weil 'weder das größte noch das kleinste' den Sinn trägt. 'genau die richtige Größe' in 099/115 wortgleich zurückholen."
+de-DE,025-01.3,025-01,"Wiegt ein Tier mehr als 2700 kg,
+bremst es sein eigenes Gewicht aus.",5,5,5,5,5,5,5,PASS,OK. 2700 vierstellig ohne Tausenderpunkt (Punkt erst ab fünf Stellen) und mit Leerzeichen vor kg.
+de-DE,026-01.1,026-01,Du gähnst einmal ganz herzhaft.,5,4,5,5,5,5,5,PASS,"OK. Optional kürzer: ""Du gähnst herzhaft."""
+de-DE,027-01.1,027-01,"Der Doc zückt eine Stoppuhr:
+Du sollst eine Strecke für ihn laufen.",5,4,5,5,5,5,5,PASS,"OK. 'eine Strecke' ist etwas unscharf, optional: ""Du sollst eine Runde für ihn laufen."""
+de-DE,027-01.2,027-01,"Ein normaler Mensch läuft etwa 24 km/h,
+Olympiasportler schaffen bis zu 44 km/h.",5,5,5,5,5,5,5,PASS,OK. 24 und 44 km/h entsprechen der Quelle (EN-Audio: 15/27 mph). Leerzeichen vor km/h ist korrekt.
+ja-JP,001-01.1,001-01,"君は走っている
+足元はぬかるみだらけ",5,5,5,5,5,5,5,PASS,自然。145-01 で同一字幕を再利用すること。
+ja-JP,001-01.2,001-01,"両側の木は
+ビルよりも高い",5,5,5,5,5,5,5,PASS,「而」の省略は問題なし。
+ja-JP,002-01.1,002-01,"こんな全力疾走は
+人生初だ",5,5,5,5,5,5,5,PASS,「こんな全力疾走は人生初だ」は口語として自然で原文の誇張も保持。146-01 で再利用。
+ja-JP,003-01.1,003-01,"後ろのヤツは
+もっと速い",4,5,5,4,5,5,5,PASS,名前を出さない「ヤツ」は原文の意図どおり。比較対象（比你）が省略されているが文脈で伝わる。より明確にするなら「後ろのヤツは\n君より速い」（11字）も可。147-01 で同一にすること。
+ja-JP,004-01.1,004-01,"口だけで
+君の全身より大きい",5,4,5,5,5,4,5,PASS,主語なしの「口だけで」は前キューの「ヤツ」から推測可能だが一瞬読み迷う可能性あり。任意案：「ヤツの口は\n君の全身よりデカい」。148-01 で同一にすること。
+ja-JP,005-01.1,005-01,"しかも
+どんどん迫る",5,4,5,5,5,5,5,PASS,「迫る」終止形はやや硬い。任意案：「しかも\nどんどん迫ってくる」（11字、2.3秒でやや超過）または「しかも\n距離が縮まる」。149-01 前半で同一にすること。
+ja-JP,006-01.1,006-01,"きっと今こう思ってる
+「なんでこんな所に？」",5,5,5,5,5,5,5,PASS,「なんでこんな所に？」は自然。149-01 の呼応は「こんな所」で。
+ja-JP,006-01.2,006-01,"まあ慌てずに
+話は今朝にさかのぼる",5,5,5,5,5,5,5,PASS,語り手の口調が自然に切り替わっている。
+ja-JP,007-01.1,007-01,"机の上には
+３つの物",5,4,5,5,5,5,5,PASS,「３つの物」は「三樣東西」の直訳調でやや硬い。任意案：「机の上には\n物が３つ」。
+ja-JP,008-01.1,008-01,"１つ目は請求書
+電気代 家賃 奨学金",5,5,5,5,5,5,5,PASS,學貸→奨学金は機能的に妥当（日本の貸与型奨学金の返還）。次キューの「延滞」で返済の請求だと分かる。列挙の半角スペースは規則どおり。
+ja-JP,008-01.2,008-01,"全部に真っ赤な
+延滞のハンコ",5,5,5,5,5,5,5,PASS,「延滞のハンコ」は自然で英語の past-due stamp とも一致。
+ja-JP,009-01.1,009-01,"２つ目は
+単位不足の通知",5,5,5,5,5,5,5,PASS,「単位不足の通知」で卒業単位不足の意味は十分伝わる。
+ja-JP,009-01.2,009-01,"そう 君はもう
+２年も留年している",5,5,5,5,5,5,5,PASS,延畢兩年→「２年も留年」は日本の視聴者に機能的に同等で、英語の year six of a four-year degree とも矛盾しない。110-01 の回収と用語を合わせること。
+ja-JP,009-02.1,009-02,"今 一番君を心配してるのは
+教務課の職員だ",5,4,5,5,5,4,5,PASS,皮肉の構造は保持。「一番君を心配してる」は語順がやや不自然。修正案：「今 君を一番心配してるのは\n教務課の職員だ」（12.5/7）。教務課の職員は単位不足通知を出す窓口として適切なローカライズ。
+ja-JP,010-01.1,010-01,"３つ目は
+スマホとスタンガン",5,5,5,5,5,5,5,PASS,
+ja-JP,010-01.2,010-01,"スタンガンは前回のバイトで
+博士にもらった",3,4,5,4,5,4,5,REVISE,主語（そのスタンガン）が落ちているため、直前の「スマホとスタンガン」の両方を博士にもらったように読める。原文では博士がくれたのはスタンガンだけ。修正案：「スタンガンは前回のバイトで\n博士にもらった」（13/7）。
+ja-JP,011-01.1,011-01,"なのに充電ケーブルは
+１本だけ",5,5,5,5,5,5,5,PASS,（停）前のフリとして適切に分割。推定 4.2 cps は英語推定秒数によるもので実測後に再確認。さらに詰めるなら「でも充電ケーブルは\n１本だけ」。
+ja-JP,011-01.2,011-01,"だから当然
+スマホを充電した",5,5,5,5,5,5,5,PASS,オチが別キューで遅れて出るのは正しい。「充電」は 120–121・182 の回収と対応。
+ja-JP,012-01.1,012-01,"スマホが光る
+博士からのメッセージだ",5,5,5,4,5,5,5,PASS,「就在這時候」の省略は許容範囲。
+ja-JP,012-01.2,012-01,"「また仕事あるぞ 高時給だ
+スタンガン忘れずに」",4,3,5,5,5,4,5,REVISE,「また仕事だ」は文句（「また仕事か」）にも聞こえ、仕事を持ちかける博士の明るいメッセージに合わない。「ぞ」も二重。修正案：「「また仕事あるぞ 高時給だ\nスタンガン忘れずに」」（12.5/10）。
+ja-JP,013-01.1,013-01,"博士のバイトは
+初めてじゃない",5,5,5,5,5,5,5,PASS,口語として自然。
+ja-JP,013-01.2,013-01,"前回も 博士は
+払うと言っていた",5,5,5,5,5,5,5,PASS,「前回も 博士は払うと言っていた」で「払わなかった」含意がそのまま伝わる。180-01 の回収は「前回もそう言っていた」で合わせること。
+ja-JP,014-01.1,014-01,"机の上の
+請求書の山を見る",5,4,5,5,5,5,5,PASS,英語は glance。任意案：「机の上の\n請求書の山に目をやる」（4/10）。
+ja-JP,015-01.1,015-01,はぁ やっぱり行くか,5,5,5,5,5,5,5,PASS,諦めのため息として自然。
+ja-JP,016-01.1,016-01,博士の研究室は学内,5,4,5,5,5,5,5,PASS,名詞止めはやや電報調。任意案：「博士の研究室は学内にある」（12字、2.7秒で推定 4.4 cps のため現状でも可）。實驗室→研究室は日本の大学文脈で自然。
+ja-JP,017-01.1,017-01,"本部棟の隣の
+ボロい木造小屋",5,5,5,5,5,5,5,PASS,校務大樓→本部棟、「ボロい」の口語も語り口に合う。
+ja-JP,018-01.1,018-01,"ドアの警告マークの意味は
+１つも知りたくない",5,5,5,5,5,5,5,PASS,
+ja-JP,019-01.1,019-01,"博士いわく 今回は白亜紀
+6650万年前の北米だ",5,5,5,5,5,5,5,PASS,6650万年（六千六百五十萬）で原文どおり。半角数字の規則も遵守。
+ja-JP,019-01.2,019-01,博士は大興奮だ,5,5,5,5,5,5,5,PASS,次キューの無関心と対比になる。
+ja-JP,020-01.1,020-01,"でも君はずっとスマホ
+顔も上げない",5,5,5,5,5,5,5,PASS,「ずっとスマホ」は口語として自然。024 は「スマホをいじってる」なので、反復ギャグとしては表現がややずれるが許容。
+ja-JP,020-02.1,020-02,"質問は１つだけ
+「なぜジュラ紀じゃない？」",5,4,5,5,5,4,5,PASS,「なぜジュラ紀じゃない？」はやる気のない学生の口調としてやや硬い。任意案：「質問は１つだけ\n「ジュラ紀じゃダメなの？」」（7/13）。推定 4.6 cps は実測タイミング後に再確認（REVIEW at timing）。
+ja-JP,020-02.2,020-02,"あの映画を
+５回も観たから",5,4,5,5,5,4,5,PASS,「観たから」より「観たんだから」が自然だが字数増。映画名を出さないのは原文どおりで、021 のオチ（タイトルからして嘘）が成立する。
+ja-JP,021-01.1,021-01,博士はムッとする,5,5,5,5,5,5,5,PASS,
+ja-JP,021-01.2,021-01,"「ジュラ紀に
+ティラノサウルスはいない",5,4,5,4,5,5,5,PASS,「根本就沒有」の強調（なんて）が落ちているが、「ティラノサウルスなんていない」は14字で収まらないため現状維持で可。
+ja-JP,021-01.3,021-01,"君の好きな恐竜映画は
+タイトルからして嘘だ」",5,5,5,5,5,5,5,PASS,「最愛」→「大好きな」にしても11字で収まる：「君の大好きな恐竜映画は」。笑いは邦題『ジュラシック・パーク』でもそのまま成立。
+ja-JP,022-01.1,022-01,"博士は黒板に
+長い年表を描く",5,5,5,5,5,5,5,PASS,
+ja-JP,022-01.2,022-01,"ジュラ紀は２億年前から
+１億4500万年前まで",5,5,5,5,5,5,5,PASS,２億・１億4500万は数値・表記規則とも正しい。
+ja-JP,022-01.3,022-01,"ステゴサウルスは
+この時代",5,5,5,5,5,5,5,PASS,
+ja-JP,022-01.4,022-01,"次が白亜紀で
+6600万年前まで",5,5,5,5,5,5,5,PASS,6600万年（019 の 6650万年とは別の値で原文どおり）。
+ja-JP,022-01.5,022-01,"ティラノサウルスは
+その一番最後だ",5,5,5,5,5,5,5,PASS,
+ja-JP,023-01.1,023-01,"博士の講義が始まる
+その１ 大きいほど足が遅い",5,3,5,5,5,4,5,REVISE,1キュー内で「講義」が2回続いてくどい。修正案：「博士の講義が始まる\nその１ 大きいほど足が遅い」（9/12.5）。025・029 は「講義その２／その３」のままでよい。
+ja-JP,023-01.2,023-01,"片手に大きな恐竜
+もう片手に小さな恐竜",5,5,5,5,5,5,5,PASS,画面ではおもちゃだが英語も dinosaur なので「恐竜」で可。
+ja-JP,023-01.3,023-01,"大きい方は
+身長が小さい方の２倍",5,5,5,5,5,5,5,PASS,
+ja-JP,023-01.4,023-01,"でも脚が支えられる力は
+４倍にしかならない",5,5,5,5,5,5,5,PASS,４倍は原文・英語と一致。
+ja-JP,023-01.5,023-01,"なのに体重は
+なんと８倍",5,5,5,5,5,5,5,PASS,８倍 OK。
+ja-JP,023-01.6,023-01,"脚が支えきれなければ
+速く走れるわけがない",5,5,5,5,5,5,5,PASS,
+ja-JP,024-01.1,024-01,君はスマホをいじってる,5,5,5,5,5,5,5,PASS,（停）後の淡々としたオチとして機能。「一方」を付けると対比がより明確だが不要。
+ja-JP,025-01.1,025-01,"講義その２ 最速なのは
+最大でも最小でもない",5,5,5,5,5,5,5,PASS,
+ja-JP,025-01.2,025-01,"ちょうどいいサイズ
+約90キロのものだ",5,4,5,5,5,5,5,PASS,「ちょうどいいサイズ」は 099・115 の回収語として適切。「約90キロのものだ」はやや硬い。任意案：「ちょうどいいサイズ\n体重約90キロだ」。
+ja-JP,025-01.3,025-01,"2700キロを超えると
+自分の重さで遅くなる",5,5,5,5,5,5,5,PASS,2700キロは原文どおり（ポンドに換算していない）。
+ja-JP,026-01.1,026-01,君は大あくびをする,5,5,5,5,5,5,5,PASS,
+ja-JP,027-01.1,027-01,"博士がストップウォッチを
+出して 走ってみろと言う",5,4,5,5,5,4,5,PASS,「ストップウォッチを／出して」の改行は文節境界なので許容だが、目的語と動詞が離れて読みにくい。任意案：「ストップウォッチを手に\n博士が「走ってみろ」」（11/10）。
+ja-JP,027-01.2,027-01,"普通の人は時速約24キロ
+五輪選手なら44キロ",5,5,5,5,5,5,5,PASS,時速24キロ・44キロは原文どおり。末尾の（停）の後、028 のオチを別キューにすること。

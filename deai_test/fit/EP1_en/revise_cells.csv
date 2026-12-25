@@ -1,0 +1,43 @@
+cid,zh_old,zh_new,text_now,budget,cap90,reason
+EP1R-01-01d,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。,You're running through nothing but mud. And the trees on either side are three stories tall.,19,17,潤稿（使通順）
+EP1R-02-N01,話說，你的書桌上，擺著三樣東西。,你的書桌上，就擺著三樣東西。,"So. On your desk, there are three things.",10,9,潤稿（使通順）
+EP1R-02-N03,（停）而現在最關心你的人，是系辦的助理。,（停）現在最關心你的人，是系辦的助理。,"Item two: a notice. Not enough credits to graduate. Yep, year six of a four-year degree.
+(pause) And the person who cares about you most now? The department admin.",32,28,潤稿（使通順）
+EP1R-02-N07,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,其實啊，這已經不是你第一次幫博士打工了。上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)",22,19,潤稿（使通順）
+c47d2a5,可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,可是牠的腿，能撐的力氣只多了四倍，體重卻重了八倍。腿撐不住，當然就跑不快啦。,"But its legs only get four times stronger, while it's eight times heavier. Legs that can't hold it up can't run fast.",24,21,潤稿（使通順）
+EP1R-04-N17,博士還給了你一本生存指南，又厚又重。,博士另外給了你一本生存指南，又厚又重。,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!""
+And he hands you a survival guide, too. It's thick and heavy.",30,27,潤稿（使通順）
+EP1R-04-18f,機器卻沒反應，博士就往機器上用力拍了一下。,機器卻沒反應，博士就往上面用力拍了一下。,"But the machine does nothing, so the Doc gives it a good, hard smack.",13,11,潤稿（使通順）
+EP1R-06-01,你是臉先著地的，而身後的隧道，也跟著關了起來。,你是臉先著地的，身後的隧道，也跟著關了起來。,You land face-first. And the tunnel behind you closes right after.,14,12,潤稿（使通順）
+EP1R-06-02,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than today. Even the poles have no big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.",45,40,潤稿（使通順）
+EP1R-06-11d,這時候，你聽到了水聲。（停）今天終於有一件好事了。,然後你聽到了水聲。（停）今天終於有一件好事了。,"Just then, you hear running water. (pause) Finally, one good thing today.",17,15,[A/tier2] 「這時候，?你」本集第 2 行（quota 1）
+EP1R-08-01,先停一下。你知道你現在在哪裡嗎？,你知道你現在站的地方是哪裡嗎？,"Let's stop here for a second. Do you know where you are right now?
+This place is called Hell Creek, in what's now eastern Montana.
+Except you're 66 million years early.",34,30,潤稿（使通順）
+EP1R-09-02d,你想找下一個腳印，可是，沒有下一個。（停）也就是說，牠就停在這裡。,你想找下一個腳印，可是，沒有下一個。（停）牠走到這裡，就沒再往前走了。,You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.,21,18,（停）短收尾改成不是俏皮話的接法；第二輪：（停）短收尾改成不是俏皮話的接法
+EP1R-09-03,這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。,對岸的鴨嘴龍，同時抬起頭，不喝水了。而牠們，全都在看你的後面。,Then the Edmontosaurus across the river all lift their heads at once and stop drinking. And they're all looking behind you.,22,19,潤稿（使通順）
+EP1R-09-09,蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。,蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，非常靈。,"The ferns hide you from its eyes, but not its nose. A T. rex's sense of smell is off the charts.",22,19,潤稿（使通順）
+EP1R-09-10,秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。,秘訣二：只要不動，牠就看不到你。那是電影騙你的。暴龍的眼睛，說不定比老鷹還要好。,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.",36,32,[A/tier2] 「其實啊」本集第 2 行（quota 1）
+EP1R-10-02,先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,『你不動，暴龍就看不到你』這句話，是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.",31,27,潤稿（使通順）
+EP1R-10-04,所以啊，牠很會判斷，你離牠到底有多遠。,所以牠很會判斷，你離牠到底有多遠。,Which means it's really good at judging exactly how far away you are.,13,11,潤稿（使通順）
+EP1R-10-05,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，在所有恐龍裡，鼻子算是最靈的那一群。,"And its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.",36,32,潤稿（使通順）
+EP1R-10-09,所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。,所以你剛剛那一招……（停）牠看得一清二楚，鼻子也早就聞到了。,That move of yours... (pause) It saw you plain as day. Smelled you plain as day.,19,17,潤稿（使通順）
+EP1R-11-03,牠最快，大概只有時速十九公里。（停）這個速度啊，叫做快走。,牠最快，大概只有時速十九公里。（停）這個速度，人用快走就跟得上。,"Its top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) That's called power walking.",21,18,（停）短收尾改成不是俏皮話的接法
+EP1R-11-05d,照片有點糊，但看得出來是暴龍。（停）任務，總算完成一半啦。,照片有點糊，但看得出來是暴龍。（停）任務，完成了一半。,"The photo's blurry, but it's clearly a T. rex. (pause) Mission: finally half done.",21,18,（停）短收尾改成不是俏皮話的接法
+EP1R-12-01,好，現在來回答這一集最重要的問題：牠為什麼追不上你？答案，跟牠的體型有關。,現在來回答這一集最重要的問題：牠為什麼追不上你？答案，就在牠的體型。,"Okay, now for the biggest question of this episode: why couldn't it catch you? The answer has to do with its size.",22,19,潤稿（使通順）
+EP1R-12-11d,暴龍腿上的肌肉，比例幾乎比歷史上任何動物都高。,暴龍腿上的肌肉比例，幾乎比歷史上任何動物都高。,"Proportionally, a T. rex has more leg muscle than almost any animal ever.
+But all that muscle doesn't help. If it pushes past a power walk, its leg bones break. (pause)",34,30,潤稿（使通順）
+EP1R-12-18d,那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，,暴龍有多快，科學家又是怎麼算出來的呢？一九七〇年代，英國的動物學家亞歷山大，,"So how did scientists figure out how fast a T. rex was?
+Back in the 1970s, a British zoologist named Alexander,",24,21,潤稿（使通順）
+EP1R-12-28,所以啊，剛剛那隻……不是不想追你，是追不動。,所以剛剛那隻……不是不想追你，是追不動。,That T. rex back there wanted to chase you. It just couldn't.,13,11,潤稿（使通順）
+EP1R-13-06f,就在這時，你背後的蕨類，動了一下。（停）,你背後那叢蕨類，忽然動了一下。（停）,"Just then, the ferns behind you rustle. (pause)
+But there's no wind at all today.",22,19,[A/tier2] 「就在這時」本集第 2 行（quota 1）
+EP1R-14-03,這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。,你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。,"That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.",16,14,潤稿（使通順）
+EP1R-14-05,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）而那支手機，到現在還是沒有訊號。,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal.",28,25,（停）短收尾改成不是俏皮話的接法
+EP1R-15-02,這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。,照理說，你該翻開生存指南了。（停）但它還躺在實驗室的桌上。,"This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.
+Oh well. Guess we'll have to do this ourselves.",29,26,[A/tier2] 「這時候，?你」本集第 3 行（quota 1）；第二輪：（停）短收尾改成不是俏皮話的接法
+EP1R-15-05d,牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。,牠們靠的，其實不是速度。黑斑羚明明可以跑得更快，被追的時候，反而不跑到最快。,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.",23,20,潤稿（使通順）
+EP1R-16-P01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。,You're running through nothing but mud. And the trees on either side are three stories tall.,19,17,同句回放行，跟著 1 改
+EP1R-17-07,這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。,有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。,"Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.",26,23,（停）短收尾改成不是俏皮話的接法
+EP1R-17-12,這時候，你想起博士修東西的那一招，往膠帶上用力拍了一下。,你想起了博士修東西的那一招，往膠帶上用力拍了一下。,"That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.",18,16,[A/tier2] 「這時候，?你」本集第 4 行（quota 1）
+EP1R-19-01d,而你的桌上，又多了一張帳單。,你的桌上，又多了一張帳單。,"And on your desk, there's yet another bill.",9,8,潤稿（使通順）

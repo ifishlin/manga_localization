@@ -1,0 +1,101 @@
+{
+  "batch_id": "batch_13",
+  "episode": "Episode01",
+  "scene": "EP1R-11",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/087.png",
+    "images/088.png",
+    "images/089.png",
+    "images/090.png",
+    "images/091.png",
+    "images/092.png",
+    "images/093.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "084-01",
+      "source_zh": "那科學家，又是怎麼知道這些的？"
+    },
+    {
+      "line_id": "085-01",
+      "source_zh": "他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。"
+    },
+    {
+      "line_id": "086-01",
+      "source_zh": "所以你剛剛那一招……（停）牠看得一清二楚，鼻子也早就聞到了。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "087",
+      "line_id": "087-01",
+      "image_path": "images/087.png",
+      "speaker": "旁白",
+      "source_zh": "牠追上來了，地面每震動一下，你就覺得自己死定了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "088",
+      "line_id": "088-01",
+      "image_path": "images/088.png",
+      "speaker": "旁白",
+      "source_zh": "可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-01",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "牠最快，大概只有時速十九公里。（停）這個速度，人用快走就跟得上。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "090",
+      "line_id": "090-01",
+      "image_path": "images/090.png",
+      "speaker": "旁白",
+      "source_zh": "你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "091",
+      "line_id": "091-01",
+      "image_path": "images/091.png",
+      "speaker": "旁白",
+      "source_zh": "照片有點糊，但看得出來是暴龍。（停）任務，完成了一半。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "092",
+      "line_id": "092-01",
+      "image_path": "images/092.png",
+      "speaker": "旁白",
+      "source_zh": "你站上倒下來的樹幹，跟牠揮手說再見。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "093",
+      "line_id": "093-01",
+      "image_path": "images/093.png",
+      "speaker": "旁白",
+      "source_zh": "牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "094-01",
+      "source_zh": "現在來回答這一集最重要的問題：牠為什麼追不上你？答案，就在牠的體型。"
+    },
+    {
+      "line_id": "095-01",
+      "source_zh": "如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。"
+    },
+    {
+      "line_id": "096-01",
+      "source_zh": "所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。"
+    }
+  ]
+}

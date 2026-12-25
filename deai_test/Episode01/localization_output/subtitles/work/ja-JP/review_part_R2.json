@@ -1,0 +1,11 @@
+{
+  "locale": "ja-JP",
+  "reviewer": "claude-reviewer-ja-R2",
+  "scope": "REV-ZH 2026-12-21: 083-01 only",
+  "global_comments": [
+    "嗅球 は .2 .3 で表記統一、ティラノサウルス は terms 通り。句読点なし、全行 13 字以内。",
+    "est_audio_seconds は旧英語のまま；cps は評価対象外。",
+    "問題は .4 の文末のみ：主語ティラノサウルス（一種）＝「グループだ」はやや不自然。"
+  ],
+  "cues": []
+}

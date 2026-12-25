@@ -1,0 +1,120 @@
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "就在這時", "tic": "zh-A-002", "lines": ["c1087cd", "cd5da72"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "這時候，?你", "tic": "zh-A-003", "lines": ["c1087cd"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "先說(一個|清楚|好)", "tic": "zh-A-006", "lines": ["cd3af26", "c4f72b2"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "不過話要?說清楚", "tic": "zh-A-007", "lines": ["c813004"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "順便一提", "tic": "zh-A-008", "lines": ["c36b861"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "我們先暫停|先暫停一下", "tic": "zh-A-011", "lines": ["cd19d63"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "好，(知識|科普|故事|課)(講完|上完)", "tic": "zh-A-012", "lines": ["c7375ee"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "就這樣[^，。]{0,4}了", "tic": "zh-A-013", "lines": ["c892852", "cdffd2d"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "得出了?一個結論", "tic": "zh-A-014", "lines": ["c35c90d"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "從這一刻起", "tic": "zh-A-015", "lines": ["c318d3b"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "說不定", "tic": "zh-A-019", "lines": ["c950753"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "A", "tier": 2, "phrase": "嚴格來(講|說)", "tic": "zh-A-020", "lines": ["cd3af26"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "D", "tier": 0, "phrase": "翻譯成人話", "tic": "zh-D-001", "lines": ["c1087cd"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "一清二楚", "tic": "zh-B-002", "lines": ["cdea2f3"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "清清楚楚", "tic": "zh-B-003", "lines": ["c1a977b"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "少得可憐", "tic": "zh-B-004", "lines": ["c0ad521", "cfeba2c"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "熱鬧得很", "tic": "zh-B-005", "lines": ["ce29a0a"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "整整齊齊", "tic": "zh-B-006", "lines": ["ca3f93e"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 3, "phrase": "像是?排練過", "tic": "zh-B-007", "lines": ["ca3f93e"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 2, "phrase": "一動也不動", "tic": "zh-B-009", "lines": ["c984903", "c34d9b8"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "B", "tier": 3, "phrase": "走錯(片場|季節)", "tic": "zh-B-010", "lines": ["c37071c"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "帽子上的兩顆眼睛", "lines": ["ce51fb9", "c3cab43"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "排白白的尖牙", "lines": ["c6fbf3d", "c3cab43"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "穿著怪獸外套", "lines": ["c37071c", "c7375ee"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "斯堪地那維亞", "lines": ["c618eba", "c421578"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "是隔壁部落的", "lines": ["c35c90d", "cd6839f"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "把帽子往下拉", "lines": ["ce51fb9", "c6c813f"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "的根莖和種子", "lines": ["ce66108", "cbf47cd"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "頭丟進火堆裡", "lines": ["cfeba2c", "cb1a3f4"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "就在這時候", "lines": ["c1087cd", "cd5da72"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "棕色的眼睛", "lines": ["ca4fd85", "ca4fd85"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "那頭長毛象", "lines": ["cdffd2d", "cf0afb1"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "全營地的人", "lines": ["ce23727", "c61ef22"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "背上那排刺", "lines": ["c2c9886", "cb48b5b"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "熟透的野莓", "lines": ["c34d9b8#1", "c34d9b8#1"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "了那罐煉乳", "lines": ["cc05f74", "c9dac3f"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "大家圍著火", "lines": ["cbf47cd", "cd6839f"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "REP", "phrase": "在火堆旁邊", "lines": ["c2846f7", "cc298c3"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "SIM", "phrase": "沙漠", "full": "跟沙漠差不多", "lines": ["c421578"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "SIM", "phrase": "排練過", "full": "像是排練過一樣", "lines": ["ca3f93e"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "SIM", "phrase": "今天全世界最高的荷蘭人", "full": "跟今天全世界最高的荷蘭人差不多", "lines": ["c988dd6"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP3", "lang": "zh", "cat": "SIM", "phrase": "大衣", "full": "像大衣一樣保暖的衣", "lines": ["c3e2cc2"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "A", "tier": 2, "phrase": "這時候，?你", "tic": "zh-A-003", "lines": ["ca6f560"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "A", "tier": 2, "phrase": "順便一提", "tic": "zh-A-008", "lines": ["ceaed15"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "A", "tier": 2, "phrase": "老實說", "tic": "zh-A-009", "lines": ["cfcac9f"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "A", "tier": 2, "phrase": "就這樣[^，。]{0,4}了", "tic": "zh-A-013", "lines": ["c5ae4db"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "B", "tier": 2, "phrase": "一動也不動", "tic": "zh-B-009", "lines": ["c1c69d0"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "B", "tier": 3, "phrase": "走錯(片場|季節)", "tic": "zh-B-010", "lines": ["c26fba6"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "絕對不能纏在手上", "lines": ["c67bb63", "cb612eb"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "你的腿還在抖", "lines": ["c1550c8", "c6d5a8a"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "白色石灰岩", "lines": ["cddb1c7", "c2def55", "cb3b34a"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "整座金字塔", "lines": ["c321c84", "c6d4e04", "cb3b34a"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "到底是怎麼", "lines": ["c321c84", "c68b8fb"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "法老的名字", "lines": ["ce89187", "c2def55"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "你低頭看看", "lines": ["cf4a252", "c90c4ec", "c7fb1b8"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "金字塔工地", "lines": ["c26fba6", "ce51df0"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "去蓋金字塔", "lines": ["c87a53a", "c36eb07"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "還沒有定論", "lines": ["c291f91", "c31767e"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "你是可樂人", "lines": ["c3661db", "c63950b"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "能喝的麵包", "lines": ["c84e78a", "cf903ec"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "REP", "phrase": "還有人替他", "lines": ["cdc613e", "c42b56d"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "SIM", "phrase": "鞭子", "full": "像鞭子一樣彈了回去", "lines": ["ced3e86"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP4", "lang": "zh", "cat": "SIM", "phrase": "結婚蛋糕", "full": "像結婚蛋糕一樣", "lines": ["c8993fc"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "A", "tier": 2, "phrase": "就在這時", "tic": "zh-A-002", "lines": ["c0af570"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "A", "tier": 2, "phrase": "這時候，?你", "tic": "zh-A-003", "lines": ["c0af570"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "A", "tier": 2, "phrase": "老實說", "tic": "zh-A-009", "lines": ["ca6ccef#1"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "A", "tier": 2, "phrase": "某種程度上", "tic": "zh-A-021", "lines": ["c88d042"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "B", "tier": 2, "phrase": "一清二楚", "tic": "zh-B-002", "lines": ["ccb7268"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "B", "tier": 2, "phrase": "你這輩子", "tic": "zh-B-008", "lines": ["c21eff7"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "這位法醫人類學家", "lines": ["c691ade", "c587f0e"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "的龐貝城紀錄片", "lines": ["c554a69", "ce3ed33"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "的噴氣口衝出來", "lines": ["cb32054", "cf2605c"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "個背著空布袋的", "lines": ["c373498", "cf41ab2"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "位法醫人類學家", "lines": ["c0d0f98", "c691ade", "c587f0e"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "那張破沙發上", "lines": ["c3ea2c5", "c0a4b06"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "火山學家說過", "lines": ["c7a58f4", "c6c66b6"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "龐貝東邊大約", "lines": ["c483bb5", "c7e7141"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "火山灰和浮石", "lines": ["c626710", "c739875"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "你按下按鈕", "lines": ["cab0f53", "c3ff801"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "的努凱里亞", "lines": ["c02c5a7", "c02c5a7"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "努凱里亞門", "lines": ["c02c5a7", "c06e85d"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "到現在還在", "lines": ["c846269", "c587f0e", "c662984"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "在墓地旁邊", "lines": ["ca0f595", "ca0f595#1"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "得東倒西歪", "lines": ["ca84cc9", "c705e43"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "安靜了好幾", "lines": ["cfd0a95", "c8dbb83"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "了別的東西", "lines": ["cb62c08", "cbdfff8"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "背著空布袋", "lines": ["c373498", "cf41ab2", "c3710da"], "n": 3, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "的那個方向", "lines": ["c48088f#1", "c90abc1"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "好幾個鐘頭", "lines": ["cf21170", "c0ce00a"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "等落灰過去", "lines": ["c83e881", "c5c2bf4"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "的火山灰和", "lines": ["c6a9022", "c739875"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "REP", "phrase": "米塞努姆的", "lines": ["cfbc179", "c304db9"], "n": 2, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "SIM", "phrase": "神話", "full": "跟神話差不多", "lines": ["c142831"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "SIM", "phrase": "室溫的蜂蜜", "full": "跟室溫的蜂蜜一樣黏", "lines": ["c1b4f85#1"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "SIM", "phrase": "巨雷", "full": "像巨雷一樣的轟隆聲", "lines": ["c179907"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "SIM", "phrase": "下雪", "full": "像下雪一樣", "lines": ["caae32c"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP5", "lang": "zh", "cat": "SIM", "phrase": "玻璃", "full": "像玻璃一樣的碎片", "lines": ["c7c3ec7"], "n": 1, "draft": true, "finished_at": "2026-12-25T20:19", "ingested": "2026-12-25T20:19"}
+{"ep": "EP1", "lang": "zh", "cat": "A", "tier": 2, "phrase": "就在這時", "tic": "zh-A-002", "lines": ["EP1R-02-N06"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "A", "tier": 2, "phrase": "這時候，?你", "tic": "zh-A-003", "lines": ["EP1R-01-06d"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "A", "tier": 2, "phrase": "其實啊", "tic": "zh-A-004", "lines": ["EP1R-02-N07"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "A", "tier": 2, "phrase": "說不定", "tic": "zh-A-019", "lines": ["EP1R-09-10", "EP1R-12-25d"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "B", "tier": 2, "phrase": "得不得了", "tic": "zh-B-001", "lines": ["EP1R-18-N01#1"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "B", "tier": 2, "phrase": "一清二楚", "tic": "zh-B-002", "lines": ["EP1R-10-09"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "B", "tier": 2, "phrase": "清清楚楚", "tic": "zh-B-003", "lines": ["EP1R-09-14"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "B", "tier": 2, "phrase": "你這輩子", "tic": "zh-B-008", "lines": ["EP1R-01-02"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "牠還越追越近", "lines": ["EP1R-01-05", "EP1R-16-P05"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "年前的北美洲", "lines": ["EP1R-04-N01", "EP1R-05-01d"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "不是最大隻", "lines": ["EP1R-04-N07", "EP1R-13-05f"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "是不大不小", "lines": ["EP1R-04-N07", "EP1R-12-16"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "就越難轉彎", "lines": ["EP1R-04-N11", "EP1R-16-05"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "是沒有訊號", "lines": ["EP1R-06-04d", "EP1R-14-05"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "你現在站的", "lines": ["EP1R-08-01", "EP1R-08-12"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "就看不到你", "lines": ["EP1R-09-10", "EP1R-10-02"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "REP", "phrase": "比老鷹還要", "lines": ["EP1R-09-10", "EP1R-10-03"], "n": 2, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "大象", "full": "跟大象差不多大", "lines": ["EP1R-07-01"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "長頸鹿", "full": "跟長頸鹿一樣高", "lines": ["EP1R-09-06d"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "大象", "full": "跟大象一樣重", "lines": ["EP1R-09-06d"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "腳踏車", "full": "跟腳踏車差不多", "lines": ["EP1R-12-25d"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "彎刀", "full": "像彎刀一樣的爪子", "lines": ["EP1R-14-01"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}
+{"ep": "EP1", "lang": "zh", "cat": "SIM", "phrase": "香蕉", "full": "跟香蕉差不多大", "lines": ["EP1R-17-07"], "n": 1, "draft": false, "finished_at": "2026-12-25T20:21", "ingested": "2026-12-25T20:21"}

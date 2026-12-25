@@ -1,0 +1,211 @@
+scene,cell,image,line_id,source_zh,target_en_us
+EP1R-01,EP1R-01-01d,001,001-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall."
+EP1R-01,EP1R-01-02,002,002-01,而你這輩子，從來沒跑得這麼快過。,And you've never run this fast in your life.
+EP1R-01,EP1R-01-03,003,003-01,可是後面那個東西，跑得比你還快。,But the thing behind you is even faster.
+EP1R-01,EP1R-01-04,004,004-01,牠光是一張嘴，就比你整個人還大。,Its mouth alone is bigger than your whole body.
+EP1R-01,EP1R-01-05,005,005-01,而且啊，牠還越追越近。,"Oh, and it's gaining on you."
+EP1R-01,EP1R-01-06d,006,006-01,這時候你一定很想問：我到底是怎麼跑到這裡來的？別急，這件事要從今天早上說起。,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning."
+EP1R-02,EP1R-02-N01,007,007-01,話說，你的書桌上，擺著三樣東西。,"So. On your desk, there are three things."
+EP1R-02,EP1R-02-N02,008,008-01,第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。,"Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it."
+EP1R-02,EP1R-02-N03,009,009-01,第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。,Item two: a notice that you don't have enough credits to graduate. That's right. You're in year six of a four-year degree.
+EP1R-02,EP1R-02-N03,009,009-02,（停）而現在最關心你的人，是系辦的助理。,"(pause) And these days, the person who cares about you most is your department's admin assistant."
+EP1R-02,EP1R-02-N04,010,010-01,第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him."
+EP1R-02,EP1R-02-N05,011,011-01,偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone."
+EP1R-02,EP1R-02-N06,012,012-01,就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun."""
+EP1R-02,EP1R-02-N07,013,013-01,其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)"
+EP1R-02,EP1R-02-N08,014,014-01,你看了看桌上那一疊帳單。,You glance at the pile of bills on your desk.
+EP1R-02,EP1R-02-N09,015,015-01,唉，還是去吧。,"Oh, fine. Might as well go."
+EP1R-03,EP1R-03-N01,016,016-01,博士的實驗室，就在學校裡。,The Doc's lab is right on campus.
+EP1R-03,EP1R-03-N02f,017,017-01,就在校務大樓旁邊，一間老舊的木頭小屋。,Right next to the administration building. A run-down little wooden shack.
+EP1R-03,EP1R-03-N03f,018,018-01,門上那些警告標誌，你一個都不想知道是什麼意思。,The warning signs on the door? You don't want to know what any of them mean.
+EP1R-04,EP1R-04-N01,019,019-01,博士說，這一次要去白堊紀，六千六百萬年前的北美洲喔。他講得超級興奮。,"The Doc says this time, you're headed to the Cretaceous: North America, 66 million years ago! He's super excited about it."
+EP1R-04,EP1R-04-N02,020,020-01,可是你一直低頭滑手機，連頭都沒抬一下。,"But you just keep your head down, scrolling on your phone. You don't even look up."
+EP1R-04,EP1R-04-N02,020,020-02,你只問了他一個問題：為什麼不去侏羅紀呢？畢竟那部電影，你都看了五遍耶。,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times."
+EP1R-04,EP1R-04-N03,021,021-01,這下博士可不高興了，他說：侏羅紀根本就沒有暴龍啦。你最愛的那部恐龍電影，光是片名就在騙你。,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title."""
+EP1R-04,EP1R-04-04f,022,022-01 (1/3),於是博士在黑板上，畫了一條長長的時間線。,So the Doc draws a long timeline on the chalkboard.
+EP1R-04,cffdb77,022,022-01 (2/3),侏羅紀是從兩億年前，到一億四千五百萬年前，劍龍就住在這一段。,The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived.
+EP1R-04,c884cfa,022,022-01 (3/3),再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。,"After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end."
+EP1R-04,EP1R-04-N05,023,023-01 (1/2),接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one."
+EP1R-04,c47d2a5,023,023-01 (2/2),可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。,"But its legs can only handle four times the force, while it weighs a whole eight times as much. If its legs can't hold it up, then of course it can't run fast."
+EP1R-04,EP1R-04-N06,024,024-01,（停）而你，在滑手機。,(pause) And you? You're scrolling on your phone.
+EP1R-04,EP1R-04-N07,025,025-01,第二課：跑最快的，不是最大隻，也不是最小隻。而是不大不小、剛剛好的，大概九十公斤。只要超過兩千七百公斤，就會被自己的體重拖慢。,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down."
+EP1R-04,EP1R-04-N08,026,026-01,（停）你打了一個大哈欠。,(pause) You let out a huge yawn.
+EP1R-04,EP1R-04-N09,027,027-01,博士拿出碼表，叫你跑一趟給他看。一般人跑步時速大概二十四公里，奧運選手可以到四十四公里。（停）,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)
+EP1R-04,EP1R-04-N10,028,028-01,結果你一邊滑手機，一邊慢慢走完，博士的碼表根本沒按下去。,"Instead, you stroll the whole way, scrolling on your phone, and the Doc never even gets to click his stopwatch."
+EP1R-04,EP1R-04-N11,029,029-01,第三課：跑得越快，就越難轉彎。你看獵豹追羚羊，三次裡面，羚羊能逃掉兩次呢。,"Lesson three: The faster you run, the harder it is to turn. Look at cheetahs chasing antelope. Two times out of three, the antelope gets away."
+EP1R-04,EP1R-04-N12,030,030-01,博士自己示範急轉彎，結果差點閃到腰。,"The Doc demonstrates a sharp turn himself, and nearly throws out his back."
+EP1R-04,EP1R-04-N13,031,031-01,你抬起頭看了一眼，然後又低頭繼續滑。,"You glance up for a second, then go right back to scrolling."
+EP1R-04,EP1R-04-N14,032,032-01,出發前，博士推過來三樣東西：一台相機、一個樣本袋，還有一個用膠帶纏得亂七八糟的按鈕。,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape."
+EP1R-04,EP1R-04-N15,033,033-01,他問你：電擊槍有帶嗎？你拍拍口袋：有啦。,"He asks you, ""Got the stun gun?"" You pat your pocket. ""Yeah, yeah."""
+EP1R-04,EP1R-04-N16,034,034-01,這東西上面只有一顆按鈕，按下去，就能回家。,"This thing has just one button on it. Press it, and you go home."
+EP1R-04,EP1R-04-N17,035,035-01,博士還說：沒拍到暴龍、沒帶回牙齒，就不付錢喔。,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!"""
+EP1R-04,EP1R-04-N17,035,035-02,博士還給了你一本生存指南，又厚又重。,"And he hands you a survival guide, too. It's thick and heavy."
+EP1R-04,EP1R-04-N18,036,036-01,你看看指南，再看看旁邊那包洋芋片，最後你選了洋芋片。,"You look at the guide. Then at the bag of chips next to it. And in the end, you go with the chips."
+EP1R-04,EP1R-04-N18,036,036-02,然後把它跟按鈕一起，塞進背包裡。,"Then you stuff them into your backpack, along with the button."
+EP1R-04,EP1R-04-17f,037,037-01,博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。,The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.
+EP1R-04,EP1R-04-18f,038,038-01,機器卻沒反應，博士就往機器上用力拍了一下。,"But the machine does nothing, so the Doc gives it a good, hard smack."
+EP1R-05,EP1R-05-01d,039,039-01,時間，回到六千六百萬年前的北美洲。,"Time rolls back to North America, 66 million years ago."
+EP1R-05,EP1R-05-01d,039,039-02,那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。,"Back then, North America had a huge sea running down the middle. And you land in the western half."
+EP1R-05,EP1R-05-02d,040,040-01,你看，森林裡閃了一下藍光。,See that? A flash of blue light in the forest.
+EP1R-06,EP1R-06-01,041,041-01,你是臉先著地的，而身後的隧道，也跟著關了起來。,You land face-first. And the tunnel behind you closes right after.
+EP1R-06,EP1R-06-02,042,042-01,這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit."
+EP1R-06,EP1R-06-03,043,043-01,你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。,"You open Google and search, ""How do I survive the Cretaceous?"" And it just keeps spinning, and spinning."
+EP1R-06,EP1R-06-04d,044,044-01,原來是沒有訊號。（停）對啊，六千六百萬年前，哪來的基地台。,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.
+EP1R-06,EP1R-06-05d,045,045-01,你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。,"You look for a patch of grass to sit down and rest. But in this era, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist."
+EP1R-06,EP1R-06-06r,046,046-01,還好旁邊剛好有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。,"Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad."
+EP1R-06,EP1R-06-07d,047,047-01,然後，那顆石頭，眨了一下眼睛。,Then the rock blinks.
+EP1R-06,EP1R-06-08dr,048,048-01,原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。,"That's an Ankylosaurus, armor all over, with a bony club on the end of its tail. One swing of that club could knock you into next month. Luckily, all it wants to do is keep sleeping."
+EP1R-06,EP1R-06-09Wr,049,049-01,你踮著腳尖，偷偷溜走。,"You tiptoe away, nice and quiet."
+EP1R-06,EP1R-06-10,050,050-01,走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。,"After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide."
+EP1R-06,EP1R-06-11d,051,051-01,這時候，你聽到了水聲。（停）今天終於有一件好事了。,"Just then, you hear running water. (pause) Finally, one good thing today."
+EP1R-07,EP1R-07-01,052,052-01,河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。,"On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing."
+EP1R-07,EP1R-07-02d,053,053-01,你拍了一張照片。（停）可惜不是暴龍，不算數。,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.
+EP1R-08,EP1R-08-01,054,054-01,先停一下。你知道你現在在哪裡嗎？,Let's stop here for a second. Do you know where you are right now?
+EP1R-08,EP1R-08-01,054,054-02,這裡叫做地獄溪，就在今天美國蒙大拿州的東邊。,"This place is called Hell Creek, in what's now eastern Montana."
+EP1R-08,EP1R-08-01,054,054-03,只不過啊，你早到了六千六百萬年。,Except you're 66 million years early.
+EP1R-08,EP1R-08-03d,055,055-01,來，我們把鏡頭拉高一點。,"Okay, let's pull the camera up a little."
+EP1R-08,EP1R-08-04,056,056-01,西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。,"Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising."
+EP1R-08,EP1R-08-04,056,056-02,再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south."
+EP1R-08,EP1R-08-05d,057,057-01,那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。,"And the weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too."
+EP1R-08,EP1R-08-08,058,058-01,住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)"
+EP1R-08,EP1R-08-09,059,059-01,再過六千六百萬年，這裡會變成一片乾巴巴的荒地。,"Sixty-six million years from now, this place will be a bone-dry wasteland."
+EP1R-08,EP1R-08-11d,060,060-01,一九〇二年，人類挖到的第一具暴龍骨頭，就是在這裡。,"In 1902, the very first T. rex skeleton anyone ever dug up was found right here."
+EP1R-08,EP1R-08-12,061,061-01,所以啊，你現在站的這個地方……（停）就是暴龍的老家。,So the spot you're standing on right now... (pause) is T. rex's hometown.
+EP1R-09,EP1R-09-01,062,062-01,你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。,"You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg."
+EP1R-09,EP1R-09-01,062,062-02,而且邊緣的泥巴，還在慢慢滲水。,And the mud around the edges is still slowly oozing water.
+EP1R-09,EP1R-09-02d,063,063-01,你想找下一個腳印，可是，沒有下一個。（停）也就是說，牠就停在這裡。,You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.
+EP1R-09,EP1R-09-03,064,064-01,這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。,"Just then, the Edmontosaurus across the river all lift their heads at once and stop drinking. And every one of them is looking behind you."
+EP1R-09,EP1R-09-04,065,065-01,你不想回頭。（停）但你還是回頭了。,You don't want to turn around. (pause) But you do anyway.
+EP1R-09,EP1R-09-05d,066,066-01,樹的後面，慢慢探出一顆頭。牠沒有吼叫，牠在聞。,"Slowly, a head pokes out from behind a tree. It isn't roaring. It's sniffing."
+EP1R-09,EP1R-09-06d,067,067-01,牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.
+EP1R-09,EP1R-09-07d,068,068-01,你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart."
+EP1R-09,EP1R-09-08,069,069-01,秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。,"Tip one: hide. So you dive into the ferns, but your butt's still sticking out."
+EP1R-09,EP1R-09-09,070,070-01,蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。,"The ferns can hide you from its eyes, but not from its nose. Because a T. rex's sense of smell is off the charts."
+EP1R-09,EP1R-09-10,071,071-01,秘訣二：只要不動，牠就看不到你。其實啊，那是電影在騙你的。暴龍的眼睛，說不定比老鷹還要好。,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle."
+EP1R-09,c74f09a,072,072-01,而牠現在，正盯著你的眼睛看。,"And right now, it's staring you right in the eye."
+EP1R-09,EP1R-09-11,073,073-01,秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）,Tip three: climb a tree. So you climb the nearest one. (pause)
+EP1R-09,EP1R-09-12,074,074-01,沒想到，這棵樹比你想的還要軟。,But this tree is a lot bendier than you thought.
+EP1R-09,EP1R-09-13d,075,075-01,至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle."
+EP1R-09,EP1R-09-14,076,076-01,牠張開了大嘴，你連牠的每一顆牙，都看得清清楚楚。,"It opens its huge jaws, and you can see every single tooth, clear as day."
+EP1R-09,EP1R-09-15,077,077-01,牠這一口，咬了個空。不是你反應快，是運氣好。每天只敲鍵盤的那雙手，早就沒力了。,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out."
+EP1R-09,EP1R-09-16,078,078-01,一落地，你拔腿就跑。,"The second you hit the ground, you take off running."
+EP1R-10,EP1R-10-01,079,079-01,等一下，先暫停。剛剛那兩招，為什麼一點用都沒有？,Hold on. Time out. Why didn't either of those two tricks work at all?
+EP1R-10,EP1R-10-02,080,080-01,先說『你不動，暴龍就看不到你』。這句話是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all."
+EP1R-10,EP1R-10-03,081,081-01,暴龍的兩隻眼睛，都朝向前面。兩邊看到的範圍，重疊了大約五十五度，比老鷹還要寬。,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's."
+EP1R-10,EP1R-10-04,082,082-01,所以啊，牠很會判斷，你離牠到底有多遠。,Which means it's really good at judging exactly how far away you are.
+EP1R-10,EP1R-10-05,083,083-01,鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，讓牠成為所有恐龍裡，鼻子最靈的那一群。,"And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all."
+EP1R-10,EP1R-10-07,084,084-01,那科學家，又是怎麼知道這些的？,So how do scientists know all this?
+EP1R-10,EP1R-10-08d,085,085-01,他們把暴龍的頭骨，拿去做斷層掃描，看腦袋裡面留下來的形狀，就能推出牠的眼睛和鼻子，到底有多好。,"They run T. rex skulls through a CT scanner and look at the shape the brain left behind inside. From that, they can work out just how good its eyes and nose really are."
+EP1R-10,EP1R-10-09,086,086-01,所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。,So that little move of yours... (pause) It saw you plain as day. And smelled you plain as day.
+EP1R-11,EP1R-11-01d,087,087-01,牠追上來了，地面每震動一下，你就覺得自己死定了。,"It's closing in on you, and every time the ground shakes, you're sure you're done for."
+EP1R-11,EP1R-11-02,088,088-01,可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。,"But as the chase goes on, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it."
+EP1R-11,EP1R-11-03,089,089-01,牠最快，大概只有時速十九公里。（停）這個速度啊，叫做快走。,"Its top speed is only about 12 miles an hour, or 19 kilometers an hour. (pause) There's a name for that: power walking."
+EP1R-11,EP1R-11-04d,090,090-01,你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。,"Still running, you turn and raise the camera. Your hands won't stop shaking, but you press the shutter anyway."
+EP1R-11,EP1R-11-05d,091,091-01,照片有點糊，但看得出來是暴龍。（停）任務，總算完成一半啦。,"The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: finally half done."
+EP1R-11,EP1R-11-06,092,092-01,你站上倒下來的樹幹，跟牠揮手說再見。,You climb up on a fallen log and wave it goodbye.
+EP1R-11,EP1R-11-07,093,093-01,牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。,"It stands way off in the distance, panting, watching you. And the look in its eyes? It almost seems a little hurt."
+EP1R-12,EP1R-12-01,094,094-01,好，現在來回答這一集最重要的問題：牠為什麼追不上你？答案，跟牠的體型有關。,"Okay, now for the biggest question of this episode: why couldn't it catch you? The answer has to do with its size."
+EP1R-12,EP1R-12-06d,095,095-01 (1/2),如果把你放大成兩倍高，你不只變高，也會變寬、變厚，整個人的重量會變成八倍。,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier."
+EP1R-12,c7ef3d7,095,095-01 (2/2),可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。,"But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load."
+EP1R-12,EP1R-12-09d,096,096-01,所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。,"So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible."
+EP1R-12,EP1R-12-11d,097,097-01,暴龍腿上的肌肉，比例幾乎比歷史上任何動物都高。,"Proportionally, a T. rex has more leg muscle than almost any animal that's ever lived."
+EP1R-12,EP1R-12-11d,097,097-02,可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）,"But all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)"
+EP1R-12,EP1R-12-15d,098,098-01,那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。,"So how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight."
+EP1R-12,EP1R-12-16,099,099-01,結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。,"The result: the smallest animals aren't fast, the biggest aren't fast either, and the fastest ones are not too big, not too small, just the right size."
+EP1R-12,EP1R-12-16,099,099-02,只要超過大約兩千七百公斤的恐龍，年輕、體能好的人，大概都跑得掉。,"So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it."
+EP1R-12,EP1R-12-17d,100,100-01,當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）,"Of course, body shape matters too. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)"
+EP1R-12,EP1R-12-18d,101,101-01,那科學家，又是怎麼算出暴龍有多快的呢？,So how did scientists figure out how fast a T. rex was?
+EP1R-12,EP1R-12-18d,101,101-02 (1/2),？一九七〇年代，英國的動物學家亞歷山大，,"Back in the 1970s, a British zoologist named Alexander,"
+EP1R-12,ce76e78,101,101-02 (2/2),發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。,"noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes."
+EP1R-12,EP1R-12-19,102,102-01,所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。,"So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings."
+EP1R-12,EP1R-12-19,102,102-02,不過呢，這只是很粗略的算法，誤差可能很大。,"Now, this is a pretty rough method, and it could be way off."
+EP1R-12,EP1R-12-20,103,103-01,用這種方法算，大型的肉食恐龍，大概跑得比人快一點。,"Run the numbers this way, and big meat-eating dinosaurs probably come out a little faster than people."
+EP1R-12,EP1R-12-21,104,104-01,到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。,"Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired."
+EP1R-12,EP1R-12-24,105,105-01,另外，二〇一七年也有科學家用電腦，把暴龍的骨頭和肌肉，整個模擬出來。結果是：牠只能快走，真的跑起來，腿骨會撐不住。,"Also in 2017, other scientists used a computer to build a full simulation of a T. rex's bones and muscles. The result: it could only power walk. If it actually tried to run, its leg bones would give out."
+EP1R-12,EP1R-12-25d,106,106-01,不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。,"Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike."
+EP1R-12,EP1R-12-26d,107,107-01,但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。,"But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind."
+EP1R-12,EP1R-12-28,108,108-01,所以啊，剛剛那隻……不是不想追你，是追不動。,So that T. rex back there... it's not that it didn't want to chase you. It just couldn't.
+EP1R-13,EP1R-13-01d,109,109-01,逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。,"Fresh off your narrow escape, you head downstream along the river, whistling. You've got the photo. Now all you need is a tooth. With this many T. rexes around, one of them's bound to lose a tooth sooner or later."
+EP1R-13,EP1R-13-02d,110,110-01,而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。,"And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree."
+EP1R-13,EP1R-13-02b,111,111-01 (1/2),你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)"
+EP1R-13,c0a31e6,111,111-01 (2/2),於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。,"So you head into the woods. Well, at least the woods look a little less like a restaurant."
+EP1R-13,EP1R-13-03f,112,112-01,你開心地自拍了一張。（停）,"Feeling pretty great, you snap a selfie. (pause)"
+EP1R-13,c9a21c5,113,113-01,這張照片，應該可以放進履歷了吧。,"This one could totally go on your resume, right?"
+EP1R-13,EP1R-13-04f,114,114-01,結果突然間，你的笑容僵住了。,"Then, all of a sudden, your smile freezes."
+EP1R-13,EP1R-13-05f,115,115-01,你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size."
+EP1R-13,EP1R-13-06f,116,116-01,就在這時，你背後的蕨類，動了一下。（停）,"Just then, the ferns behind you rustle. (pause)"
+EP1R-13,EP1R-13-06f,116,116-02,可是，今天根本沒有風啊。,But there's no wind at all today.
+EP1R-14,EP1R-14-01,117,117-01,第一隻，是盜龍。牠比你還高，全身都是羽毛，腳上還有一根像彎刀一樣的爪子。,"First up: a raptor. It's taller than you, it's covered in feathers, and it's got a claw on its foot shaped like a curved blade."
+EP1R-14,EP1R-14-02d,118,118-01,牠時速大概二十四到三十二公里，跟你跑得差不多快。,It can run about 15 to 20 miles an hour. That's about as fast as you.
+EP1R-14,EP1R-14-03,119,119-01,這時你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。,"That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch."
+EP1R-14,EP1R-14-04,120,120-01,（停）喀。電量，零。,(pause) Click. Battery: zero.
+EP1R-14,EP1R-14-05,121,121-01,因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）可惜，手機沒有訊號。,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal."
+EP1R-14,EP1R-14-06,122,122-01,你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）,"So you just throw the stun gun at it, and nail it right in the head. (pause)"
+EP1R-14,EP1R-14-07,123,123-01,牠歪著頭看你，好像在問：就這樣喔？,"It tilts its head and looks at you, like it's asking, ""That's it?"""
+EP1R-14,EP1R-14-08d,124,124-01,你轉身就跑，跳過一根倒在地上的樹幹。你跳過去了，牠沒有。,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't."
+EP1R-14,EP1R-14-09,125,125-01,第二隻，是腫頭龍。牠的頭頂上，有一塊又圓又厚的骨頭，（停）活像是戴了一頂安全帽出門。,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet."
+EP1R-14,EP1R-14-10,126,126-01,牠低著頭，直直朝你衝過來，你往旁邊一閃。（停）,It lowers its head and charges straight at you. You dodge to the side. (pause)
+EP1R-14,EP1R-14-11,127,127-01,結果牠撞上的，是你後面那根大樹幹。,And what it slams into instead is the big tree trunk behind you.
+EP1R-14,EP1R-14-12d,128,128-01,第三隻，是似鴕龍，長得像一隻沒有翅膀的大鴕鳥，腿又細又長。,"Third up: a Struthiomimus. It looks like a big ostrich with no wings, and long, skinny legs."
+EP1R-14,EP1R-14-13d,129,129-01,牠衝到你身邊，一口叼走了你的帽子。（停）看起來，牠好像只想要那頂帽子。,"It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted."
+EP1R-14,EP1R-14-14,130,130-01,沒多久，牠們又追上來，把你團團圍在中間。,"Before long, they catch up again and surround you."
+EP1R-14,EP1R-14-15,131,131-01,然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）,"Then, suddenly, they all take off, running in three different directions. (pause)"
+EP1R-14,EP1R-14-16,132,132-01,而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。,And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.
+EP1R-14,EP1R-14-17d,133,133-01,黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size."
+EP1R-14,EP1R-14-18,134,134-01,你跟牠，對上了眼。這一次，不用博士教你，你直接拔腿就跑。,"You and it lock eyes. This time, you don't need the Doc to tell you. You just run."
+EP1R-15,EP1R-15-01,135,135-01,定格。,Freeze frame.
+EP1R-15,EP1R-15-02,136,136-01,這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。,This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.
+EP1R-15,EP1R-15-02,136,136-02,那沒辦法，只好我們自己來。,Oh well. Guess we'll have to do this ourselves.
+EP1R-15,EP1R-15-03,137,137-01,有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn."
+EP1R-15,EP1R-15-04d,138,138-01,結果發現，獵豹跑起來，比黑斑羚快很多；獅子，也比斑馬快一些。,"What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras."
+EP1R-15,EP1R-15-04d,138,138-02,可是呢，黑斑羚和斑馬，每三次被追，有兩次都逃掉了。,But impalas and zebras got away two out of every three times they were chased.
+EP1R-15,EP1R-15-05d,139,139-01,牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed."
+EP1R-15,EP1R-15-06d,140,140-01,牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。,"They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away."
+EP1R-15,EP1R-15-07nr3,141,141-01,這些雖然是在草原上，研究獅子和獵豹得到的，不過放到恐龍身上，道理也是一樣。,"Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too."
+EP1R-15,EP1R-15-07nr3,141,141-02,所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。,"So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next."
+EP1R-15,EP1R-15-09nW,142,142-01,第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。,"Move one: while it's still far away, keep zigzagging left and right. But don't stop, and don't slow down. Put some distance between you first."
+EP1R-15,EP1R-15-10n,143,143-01,第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again."
+EP1R-15,EP1R-15-10n,143,143-02,牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。,"It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead."
+EP1R-15,EP1R-15-13,144,144-01,好，解除定格。,Okay. Unfreeze.
+EP1R-16,EP1R-16-P01,145,145-01,你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。,"You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall."
+EP1R-16,EP1R-16-P02,146,146-01,而你這輩子，從來沒跑得這麼快過。,And you've never run this fast in your life.
+EP1R-16,EP1R-16-P03,147,147-01,可是後面那個東西，跑得比你還快。,But the thing behind you is even faster.
+EP1R-16,EP1R-16-P04,148,148-01,牠光是一張嘴，就比你整個人還大。,Its mouth alone is bigger than your whole body.
+EP1R-16,EP1R-16-P05,149,149-01,而且啊，牠還越追越近。現在，你終於知道自己為什麼會在這裡了吧。,"Oh, and it's gaining on you. Now you finally know how you ended up here, right?"
+EP1R-16,EP1R-16-04,150,150-01,你一落地，就繼續跑。,"You land, and you keep right on running."
+EP1R-16,EP1R-16-04,150,150-02,你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。,"You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages."
+EP1R-16,EP1R-16-05,151,151-01,博士講過的話，這一次，你好像有聽進去一點點：跑得越快，就越難轉彎。,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn."
+EP1R-16,EP1R-16-06,152,152-01,於是你突然急轉彎，牠就衝過頭了。,"So all of a sudden you cut hard to the side, and it overshoots."
+EP1R-16,EP1R-16-07d,153,153-01,你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。,"You cut again, and it overshoots again. At about 33 miles an hour? No way it can make that turn."
+EP1R-16,EP1R-16-08,154,154-01,這下牠狠狠摔了一大跤。（停）,"And this time, it wipes out. Hard. (pause)"
+EP1R-16,EP1R-16-09,155,155-01,可是牠又爬了起來。,But it gets right back up.
+EP1R-16,EP1R-16-10d,156,156-01,其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。,"See, humans are born distance runners. You just have to hold out a little longer. (pause) Problem is, you haven't even finished your PE credits."
+EP1R-17,EP1R-17-01d,157,157-01,可是你真的沒力了，只想找個地方躲起來。,But you're completely out of gas. All you want is somewhere to hide.
+EP1R-17,EP1R-17-02,158,158-01,你整個人滾到一顆大石頭後面，縮成一團，能躲多小，就躲多小。,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself."
+EP1R-17,EP1R-17-03d,159,159-01,牠來不及煞車，一頭直直撞上那顆石頭。,It can't stop in time and slams headfirst right into the rock.
+EP1R-17,EP1R-17-04,160,160-01,結果那顆石頭，眨了一下眼睛——甲龍被吵醒了。,Then the rock blinks. The Ankylosaurus is awake.
+EP1R-17,EP1R-17-05,161,161-01,牠一尾錘揮過去，把青少年暴龍整隻打飛。,It swings its tail club and sends the teenage T. rex flying.
+EP1R-17,EP1R-17-06,162,162-01,你早就不記得那顆石頭了，（停）但是石頭，還記得你喔。,"You'd forgotten all about that rock, (pause) but the rock sure remembers you."
+EP1R-17,EP1R-17-07,163,163-01,這時有個東西，彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。,"Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours."
+EP1R-17,EP1R-17-08,164,164-01,牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。,"Tooth: check. Photo: check. Mission: finally complete! And then, in all the excitement, your camera goes crashing to the ground."
+EP1R-17,EP1R-17-09,165,165-01,你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。,"Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. ""Thanks, rock."""
+EP1R-17,EP1R-17-10,166,166-01,牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。,It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.
+EP1R-17,EP1R-17-11,167,167-01,好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing."
+EP1R-17,EP1R-17-12,168,168-01,這時候，你想起博士修東西的那一招，往膠帶上用力拍了一下。,"That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack."
+EP1R-17,EP1R-17-13,169,169-01,按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。,"The button lights up, and the tunnel opens. Sure enough, everything the Doc builds needs a smack before it works."
+EP1R-17,EP1R-17-14d,170,170-01,然後，隧道關了起來。（停）,Then the tunnel closes. (pause)
+EP1R-17,EP1R-17-15d,171,171-01,可是你的背包，還留在地上，裡面有你的錢包，還有學生證。,"But your backpack is still sitting on the ground, with your wallet and your student ID inside."
+EP1R-18,EP1R-18-N01,172,172-01,你終於回來了，全身是泥巴，躺在實驗室的地上。,"You're finally back, covered in mud, lying on the lab floor."
+EP1R-18,EP1R-18-N01,172,172-02,你把牙齒跟照片交給博士，博士開心得不得了。,"You hand the tooth and the photo to the Doc, and he's absolutely thrilled."
+EP1R-18,EP1R-18-N02,173,173-01,接著，博士把相機翻過來看。,Then the Doc turns the camera over and takes a look.
+EP1R-18,EP1R-18-N03,174,174-01,照片還在，（停）不過相機嘛，已經不太算是相機了。,"The photo's still there, (pause) but the camera isn't really much of a camera anymore."
+EP1R-18,EP1R-18-N04,175,175-01,然後，他從信封裡把鈔票抽走，換成一張收據。,Then he slides the cash out of the envelope and swaps in a receipt.
+EP1R-18,EP1R-18-N05,176,176-01,收據上畫著：一台壞掉的相機，還有一把電擊槍。（停）,"The receipt has drawings on it: a broken camera, and a stun gun. (pause)"
+EP1R-18,EP1R-18-N06,177,177-01,這樣算下來，你反而還倒欠博士錢。,"Add it all up, and you're the one who owes the Doc money."
+EP1R-18,EP1R-18-N07,178,178-01,接著，他又拿出下一張任務單。,Then he pulls out your next assignment.
+EP1R-18,EP1R-18-N08,179,179-01,上面畫著一顆拖著長尾巴的亮星星。,On it is a drawing of a bright star with a long tail.
+EP1R-18,EP1R-18-N09,180,180-01,博士說，下次一定會付錢。（停）他上次，也是這麼說的。,"The Doc says he'll definitely pay next time. (pause) That's what he said last time, too."
+EP1R-19,EP1R-19-01d,181,181-01,而你的桌上，又多了一張帳單。,"And on your desk, there's yet another bill."
+EP1R-19,EP1R-19-02d,182,182-01,不過還好，手機的電是充飽的。,"But hey, at least your phone's fully charged."
+EP1R-20,EP1R-20-01f,183,183-01,下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。,"Next time: 66 million years ago, an asteroid is heading straight for Earth."
+EP1R-20,EP1R-20-02f,184,184-01,萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？,"So what happens if, this time, you run into the one that wiped out the dinosaurs?"

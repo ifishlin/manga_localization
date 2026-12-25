@@ -1,0 +1,109 @@
+{
+  "batch_id": "batch_15",
+  "episode": "Episode01",
+  "scene": "EP1R-12",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/102.png",
+    "images/103.png",
+    "images/104.png",
+    "images/105.png",
+    "images/106.png",
+    "images/107.png",
+    "images/108.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "100-01",
+      "source_zh": "當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）"
+    },
+    {
+      "line_id": "101-01",
+      "source_zh": "那科學家，又是怎麼算出暴龍有多快的呢？"
+    },
+    {
+      "line_id": "101-02",
+      "source_zh": "一九七〇年代，英國的動物學家亞歷山大，發現了一件事：不管是雪貂還是犀牛，動物跑起來，都遵守同一套規律，跟腿有多長、一步跨多遠有關。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "102",
+      "line_id": "102-01",
+      "image_path": "images/102.png",
+      "speaker": "旁白",
+      "source_zh": "所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "102",
+      "line_id": "102-02",
+      "image_path": "images/102.png",
+      "speaker": "旁白",
+      "source_zh": "不過呢，這只是很粗略的算法，誤差可能很大。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "103",
+      "line_id": "103-01",
+      "image_path": "images/103.png",
+      "speaker": "旁白",
+      "source_zh": "用這種方法算，大型的肉食恐龍，大概跑得比人快一點。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "104",
+      "line_id": "104-01",
+      "image_path": "images/104.png",
+      "speaker": "旁白",
+      "source_zh": "到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "105",
+      "line_id": "105-01",
+      "image_path": "images/105.png",
+      "speaker": "旁白",
+      "source_zh": "另外，二〇一七年也有科學家用電腦，把暴龍的骨頭和肌肉，整個模擬出來。結果是：牠只能快走，真的跑起來，腿骨會撐不住。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "106",
+      "line_id": "106-01",
+      "image_path": "images/106.png",
+      "speaker": "旁白",
+      "source_zh": "不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "107",
+      "line_id": "107-01",
+      "image_path": "images/107.png",
+      "speaker": "旁白",
+      "source_zh": "但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "108",
+      "line_id": "108-01",
+      "image_path": "images/108.png",
+      "speaker": "旁白",
+      "source_zh": "所以啊，剛剛那隻……不是不想追你，是追不動。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "109-01",
+      "source_zh": "逃過一劫的你，沿著河往下游走，還吹起了口哨。照片已經到手，現在只差一顆牙齒了。暴龍那麼多，總會有一隻掉牙吧。"
+    },
+    {
+      "line_id": "110-01",
+      "source_zh": "而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。"
+    },
+    {
+      "line_id": "111-01",
+      "source_zh": "你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。"
+    }
+  ]
+}

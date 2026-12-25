@@ -1,0 +1,10 @@
+[
+  {
+    "line_id": "051-01",
+    "severity": "should",
+    "problem": "\"some good news today\" is a slight calque of 今天終於有一件好事了; hearing water isn't really \"news\", and the tacked-on \"today\" sounds flat. A native narrator would phrase the relief as something finally going right.",
+    "current": "Finally, some good news today.",
+    "suggested": "Finally, something's going right today.",
+    "full_line": "Just then, you hear running water. (pause) Finally, something's going right today."
+  }
+]

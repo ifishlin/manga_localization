@@ -1,0 +1,57 @@
+{
+  "locale": "de-DE",
+  "reviewer": "claude-subagent-review-cut",
+  "cues": [
+    {
+      "cue_id": "101-02.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 3,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "Inhalt korrekt (1970er, britischer Zoologe Alexander), Schnitt passt zur Bildzelle. Aber der Zeilenumbruch trennt Artikel und Adjektiv-Nominalgruppe ('der | britische Zoologe'). Ersatz (gleiche Länge, 24/31 Zeichen): \"In den 1970er-Jahren hat\\nder britische Zoologe Alexander\""
+    },
+    {
+      "cue_id": "101-02.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. Die Satzklammer 'hat … etwas entdeckt:' über den Cue-Wechsel liest sich natürlich, keine Auslassungspunkte. 發現了一件事 vollständig; Perfekt passt zum Erzählton."
+    },
+    {
+      "cue_id": "101-02.3",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 'Ob Frettchen oder Nashorn, alle Tiere laufen …' ist grammatisch korrekt (Konzessivsatz ohne Inversion). 跑起來 / 遵守同一套規律 abgedeckt."
+    },
+    {
+      "cue_id": "101-02.4",
+      "fidelity": 5,
+      "naturalness": 4,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 跟腿有多長、一步跨多遠有關 vollständig. Optional: 'Das hängt …' statt 'Es hängt …' klingt im Anschluss an den vorigen Cue etwas idiomatischer (gleiche Länge+1, nicht nötig)."
+    }
+  ],
+  "global_comments": [
+    "Split am Bildschnitt sauber: cell_piece 1 endet mit 'Alexander', cell_piece 2 beginnt mit 'etwas entdeckt:'. Keine Ellipsen, keine direkte Anrede (du/Sie) betroffen."
+  ]
+}

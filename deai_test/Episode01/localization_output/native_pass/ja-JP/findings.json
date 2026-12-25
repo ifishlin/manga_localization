@@ -1,0 +1,63 @@
+{
+  "target": "ja-JP",
+  "created": "2026-12-15",
+  "reviewers": [
+    "claude-subagent-native-ja (all cues)",
+    "claude-native-ja-R1"
+  ],
+  "status": "done",
+  "decided_by": "user (2026-12-15: 全部採用)",
+  "note": "Recorded retroactively on 2026-12-18; applied 2026-12-15 by hand (marker NATIVE-PASS in condensation). 033-01.1 after the kana change was 14 chars > 13, so 「あるって」 was shortened to 「あるよ」 (same meaning, 有啦).",
+  "findings": [
+    {
+      "id": "020-02.2",
+      "severity": "should",
+      "problem": "bare から reads as a stiff literal reason; source is a teasing 'after all you saw it five times'",
+      "current": "あの映画を\n５回も観たから",
+      "suggested": "あの映画を\n５回も観たのに",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "039-02.1",
+      "severity": "should",
+      "problem": "two stacked time markers read as translationese",
+      "current": "当時の北米は もともと\n真ん中が大きな海だった",
+      "suggested": "北米には もともと\n真ん中に大きな海があった",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "048-01.4",
+      "severity": "should",
+      "problem": "寝続けたい unidiomatic",
+      "current": "幸い 向こうは\n寝続けたいだけ",
+      "suggested": "幸い 向こうは\nまだ寝ていたいだけ",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "068-01.3",
+      "severity": "should",
+      "problem": "しかもオフライン alone unclear",
+      "current": "しかもオフライン\n我ながら賢い",
+      "suggested": "しかもオフライン保存\n我ながら賢い",
+      "decision": "accept",
+      "reason": "user approved",
+      "applied": true
+    },
+    {
+      "id": "033-01.1",
+      "severity": "should",
+      "problem": "kanji 叩き inconsistent with glossary kana たたく",
+      "current": "「スタンガンは？」\nポケットを叩き「あるって」",
+      "suggested": "「スタンガンは？」\nポケットをたたき「あるって」",
+      "decision": "accept",
+      "reason": "user approved; final text 「ポケットをたたき「あるよ」」 to stay within 13 chars/line",
+      "applied": true
+    }
+  ]
+}

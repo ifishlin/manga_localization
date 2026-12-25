@@ -1,0 +1,127 @@
+{
+  "batch_id": "batch_10",
+  "episode": "Episode01",
+  "scene": "EP1R-09",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/062.png",
+    "images/063.png",
+    "images/064.png",
+    "images/065.png",
+    "images/066.png",
+    "images/067.png",
+    "images/068.png",
+    "images/069.png",
+    "images/070.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "059-01",
+      "source_zh": "再過六千六百萬年，這裡會變成一片乾巴巴的荒地。"
+    },
+    {
+      "line_id": "060-01",
+      "source_zh": "一九〇二年，人類挖到的第一具暴龍骨頭，就是在這裡。"
+    },
+    {
+      "line_id": "061-01",
+      "source_zh": "所以啊，你現在站的這個地方……（停）就是暴龍的老家。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "062",
+      "line_id": "062-01",
+      "image_path": "images/062.png",
+      "speaker": "旁白",
+      "source_zh": "你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "062",
+      "line_id": "062-02",
+      "image_path": "images/062.png",
+      "speaker": "旁白",
+      "source_zh": "而且邊緣的泥巴，還在慢慢滲水。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "063",
+      "line_id": "063-01",
+      "image_path": "images/063.png",
+      "speaker": "旁白",
+      "source_zh": "你想找下一個腳印，可是，沒有下一個。（停）牠走到這裡，就沒再往前走了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "064",
+      "line_id": "064-01",
+      "image_path": "images/064.png",
+      "speaker": "旁白",
+      "source_zh": "對岸的鴨嘴龍，同時抬起頭，不喝水了。而牠們，全都在看你的後面。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "065",
+      "line_id": "065-01",
+      "image_path": "images/065.png",
+      "speaker": "旁白",
+      "source_zh": "你不想回頭。（停）但你還是回頭了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "066",
+      "line_id": "066-01",
+      "image_path": "images/066.png",
+      "speaker": "旁白",
+      "source_zh": "樹的後面，慢慢探出一顆頭。牠沒有吼叫，牠在聞。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "067",
+      "line_id": "067-01",
+      "image_path": "images/067.png",
+      "speaker": "旁白",
+      "source_zh": "牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "068",
+      "line_id": "068-01",
+      "image_path": "images/068.png",
+      "speaker": "旁白",
+      "source_zh": "你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "069",
+      "line_id": "069-01",
+      "image_path": "images/069.png",
+      "speaker": "旁白",
+      "source_zh": "秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "070",
+      "line_id": "070-01",
+      "image_path": "images/070.png",
+      "speaker": "旁白",
+      "source_zh": "蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，非常靈。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "071-01",
+      "source_zh": "秘訣二：只要不動，牠就看不到你。那是電影騙你的。暴龍的眼睛，說不定比老鷹還要好。"
+    },
+    {
+      "line_id": "072-01",
+      "source_zh": "而牠現在，正盯著你的眼睛看。"
+    },
+    {
+      "line_id": "073-01",
+      "source_zh": "秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）"
+    }
+  ]
+}

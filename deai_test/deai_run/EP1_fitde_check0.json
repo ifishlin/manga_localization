@@ -1,0 +1,246 @@
+{
+ "ep": "EP1",
+ "lang": "de",
+ "summary": {
+  "callbacks": 2,
+  "tic_hits": 5,
+  "tic_over": 3,
+  "repeat_over": 2,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 188,
+  "sentences": 438,
+  "pause_lines": 46,
+  "pause_short": 29,
+  "pause_short_ratio": 0.63,
+  "opener_ratio": 0.1,
+  "sent_len_sd": 3.0,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 10": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": false,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {
+  "26": [
+   "[A/tier2] 「\\bAlso\\b」本集第 3 行（quota 2）"
+  ],
+  "85": [
+   "[A/tier2] 「\\bAlso\\b」本集第 4 行（quota 2）"
+  ],
+  "117": [
+   "[A/tier2] 「\\bAlso\\b」本集第 5 行（quota 2）"
+  ],
+  "103": [
+   "[B/集內重複] 「am schnellsten ist」本集第 2 次，共 3 次"
+  ],
+  "121": [
+   "[B/集內重複] 「am schnellsten ist」本集第 3 次，共 3 次"
+  ],
+  "83": [
+   "[B/集內重複] 「er dich nicht」本集第 2 次，共 3 次"
+  ],
+  "97": [
+   "[B/集內重複] 「er dich nicht」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {
+  "152": 2,
+  "153": 3
+ },
+ "c_flags": [
+  "（停）短收尾 29/46 = 63% > 60%：把一部分改成不是俏皮話的接法（行 11, 13, 27, 29, 30, 40, 54, 56, 61, 68, 92, 94, 101, 104, 116, 118, 122, 126, 127, 128, 131, 135, 137, 160, 168, 169, 173, 176, 186）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 5,
+   "quota": 2,
+   "lids": [
+    11,
+    22,
+    26,
+    85,
+    117
+   ]
+  }
+ ],
+ "repeats": {
+  "schneller desto schwerer die": [
+   32,
+   157
+  ],
+  "je schneller desto schwerer": [
+   32,
+   157
+  ],
+  "schnellsten ist nicht das": [
+   28,
+   121
+  ],
+  "am schnellsten ist nicht": [
+   28,
+   121
+  ],
+  "desto schwerer die kurve": [
+   32,
+   157
+  ],
+  "nicht bewegen dann sieht": [
+   74,
+   83
+  ],
+  "und ein elektroschocker": [
+   10,
+   182
+  ],
+  "sondern das mittelgroße": [
+   28,
+   121
+  ],
+  "unter dir nur schlamm": [
+   1,
+   151
+  ],
+  "bewegen dann sieht er": [
+   74,
+   83
+  ],
+  "drei stockwerke hoch": [
+   1,
+   151
+  ],
+  "rennst unter dir nur": [
+   1,
+   151
+  ],
+  "allein sein maul ist": [
+   4,
+   154
+  ],
+  "sein maul ist größer": [
+   4,
+   154
+  ],
+  "es kommt immer näher": [
+   5,
+   155
+  ],
+  "ist nicht das größte": [
+   28,
+   121
+  ],
+  "du rennst unter dir": [
+   1,
+   151
+  ],
+  "maul ist größer als": [
+   4,
+   154
+  ],
+  "nur viermal so viel": [
+   26,
+   99
+  ],
+  "sieht er dich nicht": [
+   74,
+   83
+  ],
+  "etwas schneller als": [
+   108,
+   144
+  ],
+  "und es kommt immer": [
+   5,
+   155
+  ],
+  "am schnellsten ist": [
+   28,
+   103,
+   121
+  ],
+  "blinzelt der stein": [
+   50,
+   166
+  ],
+  "dann sieht er dich": [
+   74,
+   83
+  ],
+  "scrollst am handy": [
+   20,
+   27
+  ],
+  "er dich nicht das": [
+   74,
+   83
+  ],
+  "er rauscht vorbei": [
+   135,
+   158
+  ],
+  "links und rechts": [
+   1,
+   151
+  ],
+  "da fällt dir der": [
+   125,
+   174
+  ],
+  "im rucksack ist": [
+   53,
+   171
+  ],
+  "ist zu schnell": [
+   146,
+   149
+  ],
+  "zwei von drei": [
+   32,
+   144
+  ],
+  "groß wie eine": [
+   70,
+   169
+  ],
+  "dir fällt ein": [
+   71,
+   121
+  ],
+  "er dich nicht": [
+   74,
+   83,
+   97
+  ],
+  "das tempo von": [
+   102,
+   109
+  ],
+  "größer als du": [
+   123,
+   154
+  ],
+  "du bist das": [
+   57,
+   116
+  ],
+  "den doc er": [
+   21,
+   178
+  ]
+ }
+}

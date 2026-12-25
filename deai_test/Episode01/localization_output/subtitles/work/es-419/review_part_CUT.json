@@ -1,0 +1,57 @@
+{
+  "locale": "es-419",
+  "reviewer": "claude-subagent-review-cut",
+  "cues": [
+    {
+      "cue_id": "101-02.1",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 3,
+      "language_rules": 5,
+      "status": "REVISE",
+      "comments": "Contenido completo (años 70, zoólogo británico Alexander) y el corte coincide con la celda. Pero el salto de línea separa sustantivo y adjetivo ('el zoólogo | británico'). Reemplazo (misma longitud, 15/30 caracteres): \"En los años 70,\\nel zoólogo británico Alexander\""
+    },
+    {
+      "cue_id": "101-02.2",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 'notó algo:' continúa con naturalidad la oración del cue anterior. 發現 se podría dar como 'descubrió', pero 'notó' es fiel al inglés ('noticed') y natural. 'del hurón al rinoceronte' cubre 不管是雪貂還是犀牛."
+    },
+    {
+      "cue_id": "101-02.3",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 動物跑起來，都遵守同一套規律 completo; salto en límite de frase."
+    },
+    {
+      "cue_id": "101-02.4",
+      "fidelity": 5,
+      "naturalness": 5,
+      "humor": 5,
+      "completeness": 5,
+      "av_consistency": 5,
+      "readability": 5,
+      "language_rules": 5,
+      "status": "PASS",
+      "comments": "OK. 跟腿有多長、一步跨多遠有關 completo; 'patas' correcto para animales; salto en límite de frase."
+    }
+  ],
+  "global_comments": [
+    "Corte en la celda bien hecho: cell_piece 1 termina en 'Alexander', cell_piece 2 empieza con 'notó algo:'. No hay tratamiento de 'tú/usted' en estos cues."
+  ]
+}

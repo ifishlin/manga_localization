@@ -1,0 +1,330 @@
+{
+  "batch_id": "batch_R1",
+  "episode": "Episode01",
+  "scene": "revision",
+  "instructions": "REVISION: translate focus_lines only (Chinese changed after delivery). Keep callbacks consistent with the delivered script (see revisions/v4). See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/001.png",
+    "images/007.png",
+    "images/009.png",
+    "images/013.png",
+    "images/023.png",
+    "images/035.png",
+    "images/038.png",
+    "images/041.png",
+    "images/042.png",
+    "images/051.png",
+    "images/054.png",
+    "images/063.png",
+    "images/064.png",
+    "images/070.png",
+    "images/071.png",
+    "images/080.png",
+    "images/082.png",
+    "images/083.png",
+    "images/086.png",
+    "images/089.png",
+    "images/091.png",
+    "images/094.png",
+    "images/101.png",
+    "images/108.png",
+    "images/116.png",
+    "images/119.png",
+    "images/121.png",
+    "images/136.png",
+    "images/139.png",
+    "images/145.png",
+    "images/163.png",
+    "images/168.png",
+    "images/181.png"
+  ],
+  "context_before": [],
+  "focus_lines": [
+    {
+      "shot_id": "001",
+      "line_id": "001-01",
+      "image_path": "images/001.png",
+      "speaker": "旁白",
+      "source_zh": "你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "007",
+      "line_id": "007-01",
+      "image_path": "images/007.png",
+      "speaker": "旁白",
+      "source_zh": "你的書桌上，就擺著三樣東西。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "009",
+      "line_id": "009-01",
+      "image_path": "images/009.png",
+      "speaker": "旁白",
+      "source_zh": "第二樣，是畢業學分不足的通知。你已經延畢兩年了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "009",
+      "line_id": "009-02",
+      "image_path": "images/009.png",
+      "speaker": "旁白",
+      "source_zh": "（停）現在最關心你的人，是系辦的助理。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "013",
+      "line_id": "013-01",
+      "image_path": "images/013.png",
+      "speaker": "旁白",
+      "source_zh": "其實啊，這已經不是你第一次幫博士打工了。上一次，他也說會付錢。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "023",
+      "line_id": "023-01",
+      "image_path": "images/023.png",
+      "speaker": "旁白",
+      "source_zh": "接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。可是牠的腿，能撐的力氣只多了四倍，體重卻重了八倍。腿撐不住，當然就跑不快啦。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "035",
+      "line_id": "035-02",
+      "image_path": "images/035.png",
+      "speaker": "旁白",
+      "source_zh": "博士另外給了你一本生存指南，又厚又重。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "038",
+      "line_id": "038-01",
+      "image_path": "images/038.png",
+      "speaker": "旁白",
+      "source_zh": "機器卻沒反應，博士就往上面用力拍了一下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "041",
+      "line_id": "041-01",
+      "image_path": "images/041.png",
+      "speaker": "旁白",
+      "source_zh": "你是臉先著地的，身後的隧道，也跟著關了起來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "042",
+      "line_id": "042-01",
+      "image_path": "images/042.png",
+      "speaker": "旁白",
+      "source_zh": "這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "051",
+      "line_id": "051-01",
+      "image_path": "images/051.png",
+      "speaker": "旁白",
+      "source_zh": "然後你聽到了水聲。（停）今天終於有一件好事了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "054",
+      "line_id": "054-01",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "你知道你現在站的地方是哪裡嗎？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "063",
+      "line_id": "063-01",
+      "image_path": "images/063.png",
+      "speaker": "旁白",
+      "source_zh": "你想找下一個腳印，可是，沒有下一個。（停）牠走到這裡，就沒再往前走了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "064",
+      "line_id": "064-01",
+      "image_path": "images/064.png",
+      "speaker": "旁白",
+      "source_zh": "對岸的鴨嘴龍，同時抬起頭，不喝水了。而牠們，全都在看你的後面。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "070",
+      "line_id": "070-01",
+      "image_path": "images/070.png",
+      "speaker": "旁白",
+      "source_zh": "蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，非常靈。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "071",
+      "line_id": "071-01",
+      "image_path": "images/071.png",
+      "speaker": "旁白",
+      "source_zh": "秘訣二：只要不動，牠就看不到你。那是電影騙你的。暴龍的眼睛，說不定比老鷹還要好。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "080",
+      "line_id": "080-01",
+      "image_path": "images/080.png",
+      "speaker": "旁白",
+      "source_zh": "『你不動，暴龍就看不到你』這句話，是從電影《侏羅紀公園》來的，科學上，根本沒有任何根據。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "082",
+      "line_id": "082-01",
+      "image_path": "images/082.png",
+      "speaker": "旁白",
+      "source_zh": "所以牠很會判斷，你離牠到底有多遠。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "083",
+      "line_id": "083-01",
+      "image_path": "images/083.png",
+      "speaker": "旁白",
+      "source_zh": "鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，在所有恐龍裡，鼻子算是最靈的那一群。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "086",
+      "line_id": "086-01",
+      "image_path": "images/086.png",
+      "speaker": "旁白",
+      "source_zh": "所以你剛剛那一招……（停）牠看得一清二楚，鼻子也早就聞到了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "089",
+      "line_id": "089-01",
+      "image_path": "images/089.png",
+      "speaker": "旁白",
+      "source_zh": "牠最快，大概只有時速十九公里。（停）這個速度，人用快走就跟得上。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "091",
+      "line_id": "091-01",
+      "image_path": "images/091.png",
+      "speaker": "旁白",
+      "source_zh": "照片有點糊，但看得出來是暴龍。（停）任務，完成了一半。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "094",
+      "line_id": "094-01",
+      "image_path": "images/094.png",
+      "speaker": "旁白",
+      "source_zh": "現在來回答這一集最重要的問題：牠為什麼追不上你？答案，就在牠的體型。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "101",
+      "line_id": "101-01",
+      "image_path": "images/101.png",
+      "speaker": "旁白",
+      "source_zh": "暴龍有多快，科學家又是怎麼算出來的呢？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "108",
+      "line_id": "108-01",
+      "image_path": "images/108.png",
+      "speaker": "旁白",
+      "source_zh": "所以剛剛那隻……不是不想追你，是追不動。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "116",
+      "line_id": "116-01",
+      "image_path": "images/116.png",
+      "speaker": "旁白",
+      "source_zh": "你背後那叢蕨類，忽然動了一下。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "119",
+      "line_id": "119-01",
+      "image_path": "images/119.png",
+      "speaker": "旁白",
+      "source_zh": "你想起來，身上還有電擊槍嘛。你把它掏出來，按下開關。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "121",
+      "line_id": "121-01",
+      "image_path": "images/121.png",
+      "speaker": "旁白",
+      "source_zh": "因為昨天晚上，那條充電線你拿去充手機了，手機電量，百分之百。（停）而那支手機，到現在還是沒有訊號。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "136",
+      "line_id": "136-01",
+      "image_path": "images/136.png",
+      "speaker": "旁白",
+      "source_zh": "照理說，你該翻開生存指南了。（停）但它還躺在實驗室的桌上。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "139",
+      "line_id": "139-01",
+      "image_path": "images/139.png",
+      "speaker": "旁白",
+      "source_zh": "牠們靠的，其實不是速度。黑斑羚明明可以跑得更快，被追的時候，反而不跑到最快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "145",
+      "line_id": "145-01",
+      "image_path": "images/145.png",
+      "speaker": "旁白",
+      "source_zh": "你正在跑，腳下全是爛泥巴。兩旁的樹，有三層樓這麼高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "163",
+      "line_id": "163-01",
+      "image_path": "images/163.png",
+      "speaker": "旁白",
+      "source_zh": "有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "168",
+      "line_id": "168-01",
+      "image_path": "images/168.png",
+      "speaker": "旁白",
+      "source_zh": "你想起了博士修東西的那一招，往膠帶上用力拍了一下。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "181",
+      "line_id": "181-01",
+      "image_path": "images/181.png",
+      "speaker": "旁白",
+      "source_zh": "你的桌上，又多了一張帳單。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "182-01",
+      "source_zh": "不過還好，手機的電是充飽的。"
+    },
+    {
+      "line_id": "183-01",
+      "source_zh": "下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。"
+    },
+    {
+      "line_id": "184-01",
+      "source_zh": "萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "locale": "de-DE",
+  "language": "German",
+  "sources": [
+    {
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/217351587-German-Timed-Text-Style-Guide",
+      "read": "2026-12-06"
+    }
+  ],
+  "general_sources": {
+    "general_requirements": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+    "timing_guidelines": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+  },
+  "max_chars_per_line": 42,
+  "char_count_method": "all characters incl. spaces and punctuation count 1 (guide does not specify; Netflix default)",
+  "cps_adult": 17,
+  "cps_children": 13,
+  "max_lines": 2,
+  "min_duration_s": 0.833,
+  "max_duration_s": 7.0,
+  "min_gap_frames": 2,
+  "program_type": "adult",
+  "assumptions": [
+    "program_type=adult: general-audience YouTube science comedy; switch to children's limits if the user says the target is kids",
+    "min/max duration from General Requirements (5/6 s to 7 s) because the language guide defers to it"
+  ],
+  "ellipsis": "…",
+  "dual_speaker": "n/a (single narrator)",
+  "rules": [
+    "1–12 spelled out, above 12 numerals",
+    "metric; space between number and unit/symbol: 6 km, 5 °C, 14 %",
+    "period as thousands separator for 5+ digits (50.300), decimal comma (1,5)",
+    "straight double quotes without inner spaces; single quotes nested",
+    "no ellipsis or dash when a sentence continues into the next subtitle",
+    "'Ok' spelling only",
+    "du is not capitalized; narrator addresses 'you' with du"
+  ]
+}

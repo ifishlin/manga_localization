@@ -1,0 +1,134 @@
+{
+  "batch_id": "batch_09",
+  "episode": "Episode01",
+  "scene": "EP1R-08",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/054.png",
+    "images/055.png",
+    "images/056.png",
+    "images/057.png",
+    "images/058.png",
+    "images/059.png",
+    "images/060.png",
+    "images/061.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "051-01",
+      "source_zh": "然後你聽到了水聲。（停）今天終於有一件好事了。"
+    },
+    {
+      "line_id": "052-01",
+      "source_zh": "河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。"
+    },
+    {
+      "line_id": "053-01",
+      "source_zh": "你拍了一張照片。（停）可惜不是暴龍，不算數。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "054",
+      "line_id": "054-01",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "你知道你現在站的地方是哪裡嗎？",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "054",
+      "line_id": "054-02",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "這裡叫做地獄溪，就在今天美國蒙大拿州的東邊。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "054",
+      "line_id": "054-03",
+      "image_path": "images/054.png",
+      "speaker": "旁白",
+      "source_zh": "只不過啊，你早到了六千六百萬年。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "055",
+      "line_id": "055-01",
+      "image_path": "images/055.png",
+      "speaker": "旁白",
+      "source_zh": "來，我們把鏡頭拉高一點。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "056",
+      "line_id": "056-01",
+      "image_path": "images/056.png",
+      "speaker": "旁白",
+      "source_zh": "西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "056",
+      "line_id": "056-02",
+      "image_path": "images/056.png",
+      "speaker": "旁白",
+      "source_zh": "再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "057",
+      "line_id": "057-01",
+      "image_path": "images/057.png",
+      "speaker": "旁白",
+      "source_zh": "那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "058",
+      "line_id": "058-01",
+      "image_path": "images/058.png",
+      "speaker": "旁白",
+      "source_zh": "住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "059",
+      "line_id": "059-01",
+      "image_path": "images/059.png",
+      "speaker": "旁白",
+      "source_zh": "再過六千六百萬年，這裡會變成一片乾巴巴的荒地。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "060",
+      "line_id": "060-01",
+      "image_path": "images/060.png",
+      "speaker": "旁白",
+      "source_zh": "一九〇二年，人類挖到的第一具暴龍骨頭，就是在這裡。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "061",
+      "line_id": "061-01",
+      "image_path": "images/061.png",
+      "speaker": "旁白",
+      "source_zh": "所以啊，你現在站的這個地方……（停）就是暴龍的老家。",
+      "pause_count": "1"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "062-01",
+      "source_zh": "你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。"
+    },
+    {
+      "line_id": "062-02",
+      "source_zh": "而且邊緣的泥巴，還在慢慢滲水。"
+    },
+    {
+      "line_id": "063-01",
+      "source_zh": "你想找下一個腳印，可是，沒有下一個。（停）牠走到這裡，就沒再往前走了。"
+    }
+  ]
+}

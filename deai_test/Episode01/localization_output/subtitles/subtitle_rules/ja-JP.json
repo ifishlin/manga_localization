@@ -1,0 +1,52 @@
+{
+  "locale": "ja-JP",
+  "language": "Japanese",
+  "sources": [
+    {
+      "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215767517-Japanese-Timed-Text-Style-Guide",
+      "read": "2026-12-06"
+    }
+  ],
+  "general_sources": {
+    "general_requirements": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements",
+    "timing_guidelines": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360051554394-Timed-Text-Style-Guide-Subtitle-Timing-Guidelines"
+  },
+  "max_chars_per_line": 13,
+  "char_count_method": "full-width char/space/punct = 1, half-width = 0.5 (horizontal)",
+  "cps_adult": 6,
+  "cps_children": null,
+  "max_lines": 2,
+  "min_duration_s": 0.5,
+  "max_duration_s": 7.0,
+  "min_gap_frames": 2,
+  "program_type": "adult",
+  "assumptions": [
+    "program_type=adult: general-audience YouTube science comedy; switch to children's limits if the user says the target is kids",
+    "min/max duration from General Requirements (5/6 s to 7 s) because the language guide defers to it"
+  ],
+  "ellipsis": "…",
+  "dual_speaker": "n/a (single narrator)",
+  "forbidden_chars": [
+    "。",
+    "、"
+  ],
+  "rules": [
+    "horizontal subtitles, max 13 full-width chars per line (vertical 11: not used)",
+    "no 。 or 、: use a half-width space for 、 and a full-width space for 。",
+    "full-width ？ and ！, followed by a full-width space when a new sentence starts on the same line",
+    "single digits full-width (１), two or more digits half-width; no thousands commas; above 4 digits use kanji (１万2345)",
+    "measurements in metric; dates 年月日",
+    "foreign names joined with half-width nakaguro (･)",
+    "split sentence across events with two-em dash ―― (max two per sentence); ellipsis only for pauses/interruptions",
+    "narration and voice-over are italicized in Netflix delivery; SRT for YouTube has no italics: ignore",
+    "ruby only at first instance; never use kanji as ruby (ruby not supported in SRT: avoid needing it)"
+  ],
+  "notes": "cps 4 is very strict: condense hard",
+  "episode_override": {
+    "keys": {
+      "cps_adult": 6
+    },
+    "reason": "2026-12-21 使用者決定：EP1 三語字幕讀速放寬到 YouTube 寬鬆標準（日文 6 字／秒、德西文 20 字元／秒；原 Netflix 4／17）。時間軸照英文配音版。",
+    "file": "/Volumes/Fish/personal/manga_localization/Episode01/localization_output/subtitles/rules_override.json"
+  }
+}

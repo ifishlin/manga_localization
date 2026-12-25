@@ -1,0 +1,68 @@
+{
+  "batch_id": "batch_25",
+  "translator": "claude-subagent-T4",
+  "lines": [
+    {
+      "shot_id": "183",
+      "line_id": "183-01",
+      "source_zh": "下一集。六千六百萬年前，有一顆小行星，正朝著地球飛過來。",
+      "draft_en": "Next episode. 66 million years ago, an asteroid is flying toward Earth.",
+      "target_en_us": "Next time: 66 million years ago, an asteroid is heading straight for Earth.",
+      "visual_checked": true,
+      "image_reasoning": "Night sky over a Cretaceous forest with a small fiery streak, the asteroid.",
+      "change_reason": "下一集 → 'Next time:' (standard US episode-teaser phrasing). Number kept as in source: 66 million here, not 66.5.",
+      "delivery_notes": "Teaser voice, ominous.",
+      "notes": "Source uses 66 million (the impact date), unlike the 66.5 million used for the trip; kept as in source.",
+      "alternatives": [
+        "Next episode. 66 million years ago, an asteroid is hurtling toward Earth."
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "66 million kept as in source (not 66.5). 'Next time:' is standard US teaser phrasing; 'heading straight for' is a normal idiom for 正朝著…飛過來, not an intensification.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    },
+    {
+      "shot_id": "184",
+      "line_id": "184-01",
+      "source_zh": "萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？",
+      "draft_en": "If what you encounter this time is exactly the one that made the dinosaurs go extinct, what will happen?",
+      "target_en_us": "So what happens if, this time, you run into the one that wiped out the dinosaurs?",
+      "visual_checked": true,
+      "image_reasoning": "Huge flaming asteroid over the forest.",
+      "change_reason": "萬一 ... 會怎麼樣呢 → 'So what happens if ...?' 讓恐龍滅絕 → 'wiped out the dinosaurs'.",
+      "delivery_notes": "Cliffhanger, end on the question.",
+      "notes": "",
+      "alternatives": [
+        "What if the one you run into this time is the one that wiped out the dinosaurs?"
+      ],
+      "review": {
+        "fidelity": 5,
+        "naturalness": 5,
+        "humor": "N/A",
+        "visual_fit": 5,
+        "structure": 5,
+        "speakability": 5,
+        "consistency": 5,
+        "intent_pass": "PASS",
+        "register_pass": "PASS",
+        "terminology_status": "OK",
+        "status": "PASS",
+        "comments": "萬一 … 會怎麼樣呢 → 'So what happens if ...?' keeps the cliffhanger question; 'wiped out the dinosaurs' is natural.",
+        "rounds": 1,
+        "reviewer": "claude-subagent-R4"
+      }
+    }
+  ]
+}

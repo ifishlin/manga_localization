@@ -1,0 +1,64 @@
+{
+  "batch_id": "batch_06",
+  "episode": "Episode01",
+  "scene": "EP1R-05",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/039.png",
+    "images/040.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "036-02",
+      "source_zh": "然後把它跟按鈕一起，塞進背包裡。"
+    },
+    {
+      "line_id": "037-01",
+      "source_zh": "博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。"
+    },
+    {
+      "line_id": "038-01",
+      "source_zh": "機器卻沒反應，博士就往機器上用力拍了一下。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "039",
+      "line_id": "039-01",
+      "image_path": "images/039.png",
+      "speaker": "旁白",
+      "source_zh": "時間，回到六千六百萬年前的北美洲。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "039",
+      "line_id": "039-02",
+      "image_path": "images/039.png",
+      "speaker": "旁白",
+      "source_zh": "那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "040",
+      "line_id": "040-01",
+      "image_path": "images/040.png",
+      "speaker": "旁白",
+      "source_zh": "你看，森林裡閃了一下藍光。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "041-01",
+      "source_zh": "你是臉先著地的，而身後的隧道，也跟著關了起來。"
+    },
+    {
+      "line_id": "042-01",
+      "source_zh": "這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。"
+    },
+    {
+      "line_id": "043-01",
+      "source_zh": "你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "batch_id": "batch_19",
+  "episode": "Episode01",
+  "scene": "EP1R-15",
+  "instructions": "Translate focus_lines only. context_before/context_after are REFERENCE ONLY. See prompts/01_translate_batch.md in the narration-localization skill.",
+  "images": [
+    "images/135.png",
+    "images/136.png",
+    "images/137.png",
+    "images/138.png",
+    "images/139.png",
+    "images/140.png",
+    "images/141.png",
+    "images/142.png",
+    "images/143.png",
+    "images/144.png"
+  ],
+  "context_before": [
+    {
+      "line_id": "132-01",
+      "source_zh": "而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你突然懂了：牠們不是在追你，而是在逃命。"
+    },
+    {
+      "line_id": "133-01",
+      "source_zh": "黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。"
+    },
+    {
+      "line_id": "134-01",
+      "source_zh": "你跟牠，對上了眼。這一次，不用博士教你，你直接拔腿就跑。"
+    }
+  ],
+  "focus_lines": [
+    {
+      "shot_id": "135",
+      "line_id": "135-01",
+      "image_path": "images/135.png",
+      "speaker": "旁白",
+      "source_zh": "定格。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "136",
+      "line_id": "136-01",
+      "image_path": "images/136.png",
+      "speaker": "旁白",
+      "source_zh": "這時候，你應該翻開生存指南。（停）可惜啊，它又留在實驗室了。",
+      "pause_count": "1"
+    },
+    {
+      "shot_id": "136",
+      "line_id": "136-02",
+      "image_path": "images/136.png",
+      "speaker": "旁白",
+      "source_zh": "那沒辦法，只好我們自己來。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "137",
+      "line_id": "137-01",
+      "image_path": "images/137.png",
+      "speaker": "旁白",
+      "source_zh": "有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "138",
+      "line_id": "138-01",
+      "image_path": "images/138.png",
+      "speaker": "旁白",
+      "source_zh": "結果發現，獵豹跑起來，比黑斑羚快很多；獅子，也比斑馬快一些。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "138",
+      "line_id": "138-02",
+      "image_path": "images/138.png",
+      "speaker": "旁白",
+      "source_zh": "可是呢，黑斑羚和斑馬，每三次被追，有兩次都逃掉了。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "139",
+      "line_id": "139-01",
+      "image_path": "images/139.png",
+      "speaker": "旁白",
+      "source_zh": "牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "140",
+      "line_id": "140-01",
+      "image_path": "images/140.png",
+      "speaker": "旁白",
+      "source_zh": "牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "141",
+      "line_id": "141-01",
+      "image_path": "images/141.png",
+      "speaker": "旁白",
+      "source_zh": "這些雖然是在草原上，研究獅子和獵豹得到的，不過放到恐龍身上，道理也是一樣。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "141",
+      "line_id": "141-02",
+      "image_path": "images/141.png",
+      "speaker": "旁白",
+      "source_zh": "所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "142",
+      "line_id": "142-01",
+      "image_path": "images/142.png",
+      "speaker": "旁白",
+      "source_zh": "第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "143",
+      "line_id": "143-01",
+      "image_path": "images/143.png",
+      "speaker": "旁白",
+      "source_zh": "第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "143",
+      "line_id": "143-02",
+      "image_path": "images/143.png",
+      "speaker": "旁白",
+      "source_zh": "牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。",
+      "pause_count": "0"
+    },
+    {
+      "shot_id": "144",
+      "line_id": "144-01",
+      "image_path": "images/144.png",
+      "speaker": "旁白",
+      "source_zh": "好，解除定格。",
+      "pause_count": "0"
+    }
+  ],
+  "context_after": [
+    {
+      "line_id": "145-01",
+      "source_zh": "你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。"
+    },
+    {
+      "line_id": "146-01",
+      "source_zh": "而你這輩子，從來沒跑得這麼快過。"
+    },
+    {
+      "line_id": "147-01",
+      "source_zh": "可是後面那個東西，跑得比你還快。"
+    }
+  ]
+}

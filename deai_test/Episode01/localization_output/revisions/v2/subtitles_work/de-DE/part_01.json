@@ -1,0 +1,676 @@
+{
+ "locale": "de-DE",
+ "translator": "claude-subagent-de-DE",
+ "terms": [
+  {
+   "zh": "暴龍",
+   "en": "T. rex",
+   "target": "T. rex"
+  },
+  {
+   "zh": "劍龍",
+   "en": "Stegosaurus",
+   "target": "Stegosaurus"
+  },
+  {
+   "zh": "白堊紀",
+   "en": "Cretaceous",
+   "target": "Kreidezeit"
+  },
+  {
+   "zh": "侏羅紀",
+   "en": "Jurassic",
+   "target": "Jurazeit"
+  },
+  {
+   "zh": "博士",
+   "en": "the Doc",
+   "target": "der Doc"
+  },
+  {
+   "zh": "系辦的助理",
+   "en": "department admin assistant",
+   "target": "jemand vom Prüfungsamt"
+  },
+  {
+   "zh": "延畢兩年",
+   "en": "year six of a four-year degree",
+   "target": "zwei Jahre länger als vorgesehen (hätte fertig sein sollen)"
+  },
+  {
+   "zh": "學分",
+   "en": "credits",
+   "target": "Leistungspunkte"
+  },
+  {
+   "zh": "學貸",
+   "en": "student loan",
+   "target": "Studienkredit"
+  },
+  {
+   "zh": "時薪",
+   "en": "hourly pay",
+   "target": "Stundenlohn"
+  },
+  {
+   "zh": "電擊槍",
+   "en": "stun gun",
+   "target": "Elektroschocker"
+  },
+  {
+   "zh": "充電線",
+   "en": "charging cable",
+   "target": "Ladekabel"
+  },
+  {
+   "zh": "逾期章",
+   "en": "past-due stamp",
+   "target": "Mahnstempel"
+  },
+  {
+   "zh": "碼表",
+   "en": "stopwatch",
+   "target": "Stoppuhr"
+  },
+  {
+   "zh": "北美洲",
+   "en": "North America",
+   "target": "Nordamerika"
+  },
+  {
+   "zh": "校務大樓",
+   "en": "administration building",
+   "target": "Verwaltungsgebäude"
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "001-01",
+   "full_translation": "Du rennst, und unter deinen Füßen ist nichts als Schlamm. Und die Bäume links und rechts sind höher als Hochhäuser.",
+   "notes": "Wird in 145-01 wiederholt: dort dieselben Cues verwenden."
+  },
+  {
+   "line_id": "002-01",
+   "full_translation": "Und noch nie in deinem Leben bist du so schnell gerannt.",
+   "notes": "Wiederholt in 146-01."
+  },
+  {
+   "line_id": "003-01",
+   "full_translation": "Aber das Ding hinter dir ist noch schneller als du.",
+   "notes": "那個東西 bewusst als 'das Ding' (nicht benannt). Wiederholt in 147-01."
+  },
+  {
+   "line_id": "004-01",
+   "full_translation": "Allein sein Maul ist größer als dein ganzer Körper.",
+   "notes": "'sein' bezieht sich auf 'das Ding' (Neutrum). Wiederholt in 148-01."
+  },
+  {
+   "line_id": "005-01",
+   "full_translation": "Und obendrein kommt es immer näher.",
+   "notes": "Wiederholt in 149-01 (erster Satz)."
+  },
+  {
+   "line_id": "006-01",
+   "full_translation": "Spätestens jetzt fragst du dich bestimmt: Wie bin ich bloß hier gelandet? Immer mit der Ruhe, die Geschichte fängt heute Morgen an.",
+   "notes": "'hier gelandet' für den Rückgriff in 149-01 festhalten."
+  },
+  {
+   "line_id": "007-01",
+   "full_translation": "Also: Auf deinem Schreibtisch liegen drei Dinge.",
+   "notes": "話說 als Erzähl-Einstieg 'Also:'."
+  },
+  {
+   "line_id": "008-01",
+   "full_translation": "Erstens: Rechnungen. Strom, Miete, Studienkredit. Und auf jeder einzelnen prangt ein knallroter Mahnstempel.",
+   "notes": "學貸 → Studienkredit (für deutsche Zuschauer verständlich; BAföG wäre spezifischer, ist aber nur teilweise ein Darlehen). 逾期章 → Mahnstempel (Mahnung = deutsches Pendant zum Überfällig-Hinweis). Die drei Posten bleiben vollständig."
+  },
+  {
+   "line_id": "009-01",
+   "full_translation": "Zweitens: ein Schreiben, dass dir Leistungspunkte zum Abschluss fehlen. Genau, du bist schon zwei Jahre über der Regelstudienzeit.",
+   "notes": "延畢兩年 → 'zwei Jahre über der Regelstudienzeit': das deutsche Konzept mit derselben Funktion (sollte längst fertig sein, hängt noch an der Uni). Rückgriff in 110-01 mit derselben Formulierung. 學分 → Leistungspunkte (ECTS)."
+  },
+  {
+   "line_id": "009-02",
+   "full_translation": "Und der Mensch, der sich zurzeit am meisten um dich sorgt, ist die Sachbearbeiterin im Prüfungsamt.",
+   "notes": "系辦的助理 → Sachbearbeiterin im Prüfungsamt: in Deutschland verschickt das Prüfungsamt solche Leistungspunkte-Bescheide, daher funktioniert der trockene Witz (die einzige 'Fürsorge' kommt von der Stelle, die den Brief schickt). Das Chinesische nennt kein Geschlecht; Alternative: 'das Sekretariat deines Instituts'. Ein Cue statt Teilung, weil das （停） am Zeilenanfang steht (keine Pointe mitten in der Zeile)."
+  },
+  {
+   "line_id": "010-01",
+   "full_translation": "Und drittens: ein Handy und ein Elektroschocker. Den Elektroschocker hat dir der Doc gegeben, als du das letzte Mal für ihn gejobbt hast.",
+   "notes": "博士 → 'der Doc' (wie Doc Brown in der deutschen Fassung von 'Zurück in die Zukunft'; im ganzen Film einheitlich). 電擊槍 → Elektroschocker (Gattungsbegriff, 'Taser' ist eine Marke). 打工 → jobben."
+  },
+  {
+   "line_id": "011-01",
+   "full_translation": "Dummerweise hast du nur ein Ladekabel. Also lädst du damit natürlich dein Handy.",
+   "notes": "Mittleres （停） → Aufbau (011-01.1) und Pointe (011-01.2) getrennt. 'Ladekabel' für Rückgriffe in 121-01 und 182-01 festhalten."
+  },
+  {
+   "line_id": "012-01",
+   "full_translation": "Genau in dem Moment leuchtet dein Handy auf. Eine Nachricht vom Doc: \"Wieder Arbeit für dich! Super Stundenlohn. Denk an den Elektroschocker!\"",
+   "notes": "Die Kurznachricht steht in geraden Anführungszeichen; jeder Cue schließt die Anführung."
+  },
+  {
+   "line_id": "013-01",
+   "full_translation": "Eigentlich ist es ja nicht das erste Mal, dass du für den Doc jobbst. Und letztes Mal hat er auch gesagt, dass er zahlt.",
+   "notes": "Aufbau für 180-01: dort 'Das hat er letztes Mal auch gesagt.' verwenden. Das （停） am Zeilenende wird nicht geschrieben."
+  },
+  {
+   "line_id": "014-01",
+   "full_translation": "Du schaust auf den Stapel Rechnungen auf deinem Schreibtisch.",
+   "notes": ""
+  },
+  {
+   "line_id": "015-01",
+   "full_translation": "Ach, was soll's. Dann gehst du eben hin.",
+   "notes": "唉 als resigniertes 'Ach, was soll's'. Im Cue ohne Subjekt ('Dann eben hin.'), damit es wie ein innerer Seufzer wirkt."
+  },
+  {
+   "line_id": "016-01",
+   "full_translation": "Das Labor vom Doc liegt direkt auf dem Campus.",
+   "notes": ""
+  },
+  {
+   "line_id": "017-01",
+   "full_translation": "Gleich neben dem Verwaltungsgebäude: eine alte, klapprige kleine Holzhütte.",
+   "notes": "校務大樓 → Verwaltungsgebäude."
+  },
+  {
+   "line_id": "018-01",
+   "full_translation": "Die ganzen Warnschilder an der Tür? Du willst bei keinem einzigen wissen, was es bedeutet.",
+   "notes": ""
+  },
+  {
+   "line_id": "019-01",
+   "full_translation": "Der Doc sagt, diesmal geht es in die Kreidezeit: Nordamerika vor 66,5 Millionen Jahren! Er ist total aus dem Häuschen.",
+   "notes": "66,5 mit deutschem Dezimalkomma. 超級興奮 → 'total aus dem Häuschen' (gleiche Umgangssprachlichkeit)."
+  },
+  {
+   "line_id": "020-01",
+   "full_translation": "Aber du hältst den Kopf gesenkt, scrollst auf dem Handy und schaust nicht ein einziges Mal auf.",
+   "notes": ""
+  },
+  {
+   "line_id": "020-02",
+   "full_translation": "Du stellst ihm nur eine einzige Frage: \"Warum nicht in die Jurazeit?\" Schließlich hast du den Film fünfmal gesehen.",
+   "notes": "'den Film' bleibt wie im Original unbenannt; gemeint ist 'Jurassic Park' (auch in Deutschland unter diesem Titel). 侏羅紀 → Jurazeit (geläufiger als das Fachwort 'Jura')."
+  },
+  {
+   "line_id": "021-01",
+   "full_translation": "Das passt dem Doc gar nicht. Er sagt: \"In der Jurazeit gab es überhaupt keinen T. rex! Dein liebster Dinosaurierfilm lügt dich schon mit seinem Titel an.\"",
+   "notes": "Der Titel-Witz funktioniert auf Deutsch: 'Jurassic Park' ist im Deutschen unverändert, und 'Jurassic' ist für deutsche Zuschauer klar als Jura erkennbar. 'Er sagt:' im Untertitel weggelassen, die Anführungszeichen zeigen das Zitat an."
+  },
+  {
+   "line_id": "022-01",
+   "full_translation": "Also zeichnet der Doc eine lange Zeitleiste an die Tafel. Die Jurazeit reicht von vor 200 Millionen bis vor 145 Millionen Jahren, und in dieser Zeit lebte der Stegosaurus. Erst danach kommt die Kreidezeit, bis vor 66 Millionen Jahren. Und der T. rex steht ganz am Ende.",
+   "notes": "Zahlen wie im Original (200, 145, 66 Millionen)."
+  },
+  {
+   "line_id": "023-01",
+   "full_translation": "Dann fängt der Doc mit dem Unterricht an. Lektion eins: Je größer das Tier, desto langsamer läuft es. In der einen Hand hält er einen großen Dinosaurier, in der anderen einen kleinen. Der große ist doppelt so groß wie der kleine. Aber seine Beine halten nur viermal so viel Kraft aus, dabei wiegt er ganze achtmal so viel. Wenn die Beine ihn nicht tragen, kann er natürlich nicht schnell laufen.",
+   "notes": "Quadrat-Würfel-Gesetz: 'doppelt', 'viermal', 'achtmal' exakt erhalten. 'Lektion eins/zwei/drei' für die Rückgriffe (099, 115, 151) festhalten."
+  },
+  {
+   "line_id": "024-01",
+   "full_translation": "Und du scrollst auf dem Handy.",
+   "notes": ""
+  },
+  {
+   "line_id": "025-01",
+   "full_translation": "Lektion zwei: Das schnellste Tier ist weder das größte noch das kleinste, sondern eins, das nicht zu groß und nicht zu klein ist, mit genau der richtigen Größe: etwa 90 Kilogramm. Wiegt ein Tier mehr als 2700 Kilogramm, bremst es sein eigenes Gewicht aus.",
+   "notes": "Metrisch wie im Original (90 kg, 2700 kg; vierstellig ohne Tausenderpunkt laut de-DE-Regel). 'genau die richtige Größe' für 099-01 und 115-01 festhalten."
+  },
+  {
+   "line_id": "026-01",
+   "full_translation": "Du gähnst einmal ganz herzhaft.",
+   "notes": ""
+  },
+  {
+   "line_id": "027-01",
+   "full_translation": "Der Doc holt eine Stoppuhr heraus und sagt, du sollst eine Strecke für ihn laufen. Ein normaler Mensch läuft etwa 24 km/h, Olympiasportler schaffen bis zu 44 km/h.",
+   "notes": "Metrisch nach dem Chinesischen (24 und 44 km/h), nicht aus den Meilen des englischen Voice-overs zurückgerechnet."
+  }
+ ],
+ "cues": [
+  {
+   "cue_id": "001-01.1",
+   "source_line_ids": [
+    "001-01"
+   ],
+   "text": "Du rennst, und unter deinen Füßen\nist nichts als Schlamm.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "001-01.2",
+   "source_line_ids": [
+    "001-01"
+   ],
+   "text": "Und die Bäume links und rechts\nsind höher als Hochhäuser.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "002-01.1",
+   "source_line_ids": [
+    "002-01"
+   ],
+   "text": "Und noch nie in deinem Leben\nbist du so schnell gerannt.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "003-01.1",
+   "source_line_ids": [
+    "003-01"
+   ],
+   "text": "Aber das Ding hinter dir\nist noch schneller.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "004-01.1",
+   "source_line_ids": [
+    "004-01"
+   ],
+   "text": "Allein sein Maul\nist größer als dein ganzer Körper.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "005-01.1",
+   "source_line_ids": [
+    "005-01"
+   ],
+   "text": "Und obendrein kommt es immer näher.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "006-01.1",
+   "source_line_ids": [
+    "006-01"
+   ],
+   "text": "Jetzt fragst du dich bestimmt:\nWie bin ich bloß hier gelandet?",
+   "condensation": ""
+  },
+  {
+   "cue_id": "006-01.2",
+   "source_line_ids": [
+    "006-01"
+   ],
+   "text": "Immer mit der Ruhe.\nDas fing alles heute Morgen an.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "007-01.1",
+   "source_line_ids": [
+    "007-01"
+   ],
+   "text": "Also: Auf deinem Schreibtisch\nliegen drei Dinge.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "008-01.1",
+   "source_line_ids": [
+    "008-01"
+   ],
+   "text": "Erstens: Rechnungen.\nStrom, Miete, Studienkredit.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "008-01.2",
+   "source_line_ids": [
+    "008-01"
+   ],
+   "text": "Und auf jeder prangt\nein knallroter Mahnstempel.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "009-01.1",
+   "source_line_ids": [
+    "009-01"
+   ],
+   "text": "Zweitens: ein Schreiben, dass dir\nLeistungspunkte für den Abschluss fehlen.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "009-01.2",
+   "source_line_ids": [
+    "009-01"
+   ],
+   "text": "Genau, du hättest schon\nvor zwei Jahren fertig sein sollen.",
+   "condensation": "REV1: main-agent change (Regelstudienzeit overrun is common in DE, joke too weak); needs re-review | REV2: reviewer fix adopted"
+  },
+  {
+   "cue_id": "009-02.1",
+   "source_line_ids": [
+    "009-02"
+   ],
+   "text": "Wer sich gerade am meisten um dich sorgt?\nJemand vom Prüfungsamt.",
+   "condensation": "'um dich' weggelassen; aus dem Kontext (Brief an dich) eindeutig. | REV1: reviewer fix adopted; gender-neutral \"Jemand vom Prüfungsamt\" instead of Sachbearbeiterin (source has no gender)"
+  },
+  {
+   "cue_id": "010-01.1",
+   "source_line_ids": [
+    "010-01"
+   ],
+   "text": "Und drittens: ein Handy\nund ein Elektroschocker.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "010-01.2",
+   "source_line_ids": [
+    "010-01"
+   ],
+   "text": "Den hat dir der Doc gegeben,\nals du zuletzt für ihn gejobbt hast.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "011-01.1",
+   "source_line_ids": [
+    "011-01"
+   ],
+   "text": "Dummerweise hast du\nnur ein Ladekabel.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "011-01.2",
+   "source_line_ids": [
+    "011-01"
+   ],
+   "text": "Also lädst du damit\nnatürlich dein Handy.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "012-01.1",
+   "source_line_ids": [
+    "012-01"
+   ],
+   "text": "Genau da leuchtet dein Handy auf.\nEine Nachricht vom Doc:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "012-01.2",
+   "source_line_ids": [
+    "012-01"
+   ],
+   "text": "\"Wieder Arbeit für dich!\nSuper Stundenlohn.\"",
+   "condensation": ""
+  },
+  {
+   "cue_id": "012-01.3",
+   "source_line_ids": [
+    "012-01"
+   ],
+   "text": "\"Denk an den Elektroschocker!\"",
+   "condensation": ""
+  },
+  {
+   "cue_id": "013-01.1",
+   "source_line_ids": [
+    "013-01"
+   ],
+   "text": "Es ist nicht das erste Mal,\ndass du für den Doc jobbst.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "013-01.2",
+   "source_line_ids": [
+    "013-01"
+   ],
+   "text": "Und letztes Mal hat er auch gesagt,\ndass er zahlt.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "014-01.1",
+   "source_line_ids": [
+    "014-01"
+   ],
+   "text": "Du schaust auf den Stapel Rechnungen.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "015-01.1",
+   "source_line_ids": [
+    "015-01"
+   ],
+   "text": "Ach, was soll's. Dann eben hin.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "016-01.1",
+   "source_line_ids": [
+    "016-01"
+   ],
+   "text": "Das Labor vom Doc\nliegt direkt auf dem Campus.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "017-01.1",
+   "source_line_ids": [
+    "017-01"
+   ],
+   "text": "Gleich neben dem Verwaltungsgebäude:\neine alte, klapprige Holzhütte.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "018-01.1",
+   "source_line_ids": [
+    "018-01"
+   ],
+   "text": "Die Warnschilder an der Tür?\nWas die bedeuten, willst du nicht wissen.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "019-01.1",
+   "source_line_ids": [
+    "019-01"
+   ],
+   "text": "Der Doc sagt, diesmal geht's\nin die Kreidezeit:",
+   "condensation": ""
+  },
+  {
+   "cue_id": "019-01.2",
+   "source_line_ids": [
+    "019-01"
+   ],
+   "text": "Nordamerika vor 66,5 Millionen Jahren!\nEr ist total aus dem Häuschen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "020-01.1",
+   "source_line_ids": [
+    "020-01"
+   ],
+   "text": "Aber du scrollst nur auf dem Handy\nund schaust nicht mal auf.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "020-02.1",
+   "source_line_ids": [
+    "020-02"
+   ],
+   "text": "Du stellst ihm nur eine Frage:\n\"Warum nicht in die Jurazeit?\"",
+   "condensation": ""
+  },
+  {
+   "cue_id": "020-02.2",
+   "source_line_ids": [
+    "020-02"
+   ],
+   "text": "Den Film hast du schließlich\nfünfmal gesehen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "021-01.1",
+   "source_line_ids": [
+    "021-01"
+   ],
+   "text": "Das passt dem Doc gar nicht.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "021-01.2",
+   "source_line_ids": [
+    "021-01"
+   ],
+   "text": "\"In der Jurazeit gab es\nüberhaupt keinen T. rex!\"",
+   "condensation": "'Er sagt:' weggelassen; die Anführungszeichen markieren das Zitat."
+  },
+  {
+   "cue_id": "021-01.3",
+   "source_line_ids": [
+    "021-01"
+   ],
+   "text": "\"Dein liebster Dinofilm lügt dich\nschon mit dem Titel an.\"",
+   "condensation": ""
+  },
+  {
+   "cue_id": "022-01.1",
+   "source_line_ids": [
+    "022-01"
+   ],
+   "text": "Also zeichnet der Doc\neine lange Zeitleiste an die Tafel.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "022-01.2",
+   "source_line_ids": [
+    "022-01"
+   ],
+   "text": "Die Jurazeit reicht von vor 200 Millionen\nbis vor 145 Millionen Jahren.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "022-01.3",
+   "source_line_ids": [
+    "022-01"
+   ],
+   "text": "Da lebte der Stegosaurus.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "022-01.4",
+   "source_line_ids": [
+    "022-01"
+   ],
+   "text": "Erst danach kommt die Kreidezeit,\nbis vor 66 Millionen Jahren.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "022-01.5",
+   "source_line_ids": [
+    "022-01"
+   ],
+   "text": "Und der T. rex steht ganz am Ende.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.1",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Dann fängt der Doc\nmit dem Unterricht an.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.2",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Lektion eins: Je größer das Tier,\ndesto langsamer läuft es.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.3",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "In einer Hand hält er einen großen,\nin der anderen einen kleinen Dino.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.4",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Der große ist doppelt so groß\nwie der kleine.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.5",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Aber seine Beine halten nur\nviermal so viel aus.",
+   "condensation": "NATIVE-PASS 2026-12-15"
+  },
+  {
+   "cue_id": "023-01.6",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Dabei wiegt er ganze achtmal so viel.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "023-01.7",
+   "source_line_ids": [
+    "023-01"
+   ],
+   "text": "Wenn die Beine ihn nicht tragen,\nkann er natürlich nicht schnell laufen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "024-01.1",
+   "source_line_ids": [
+    "024-01"
+   ],
+   "text": "Und du? Du scrollst auf dem Handy.",
+   "condensation": "REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "025-01.1",
+   "source_line_ids": [
+    "025-01"
+   ],
+   "text": "Lektion zwei: Das schnellste Tier\nist weder das größte noch das kleinste,",
+   "condensation": ""
+  },
+  {
+   "cue_id": "025-01.2",
+   "source_line_ids": [
+    "025-01"
+   ],
+   "text": "sondern eins mit\ngenau der richtigen Größe: etwa 90 kg.",
+   "condensation": "不大不小 ('nicht zu groß, nicht zu klein') steckt in 'weder das größte noch das kleinste' + 'genau der richtigen Größe'; als Doppelung gestrichen. | REV1: reviewer fix adopted"
+  },
+  {
+   "cue_id": "025-01.3",
+   "source_line_ids": [
+    "025-01"
+   ],
+   "text": "Wiegt ein Tier mehr als 2700 kg,\nbremst es sein eigenes Gewicht aus.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "026-01.1",
+   "source_line_ids": [
+    "026-01"
+   ],
+   "text": "Du gähnst einmal ganz herzhaft.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "027-01.1",
+   "source_line_ids": [
+    "027-01"
+   ],
+   "text": "Der Doc zückt eine Stoppuhr:\nDu sollst eine Strecke für ihn laufen.",
+   "condensation": ""
+  },
+  {
+   "cue_id": "027-01.2",
+   "source_line_ids": [
+    "027-01"
+   ],
+   "text": "Ein normaler Mensch läuft etwa 24 km/h,\nOlympiasportler schaffen bis zu 44 km/h.",
+   "condensation": ""
+  }
+ ],
+ "omitted_line_ids": []
+}
