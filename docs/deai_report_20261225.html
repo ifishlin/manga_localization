@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EP1～EP5 中文旁白去 AI 腔報告</title>
+<meta name="claude:search" content="科普動畫中文旁白五集的去 AI 腔報告。有一張總表和五個分頁，每一集列出改前改後的數字、改了幾句、為什麼改（用字、頻率、節奏、通順、回放五類），每一句改動都顯示原句和改句，差異處標紅刪、綠加。也列出資料庫跨集擋到的說法和要人決定的事。像一份編輯校對報告。">
+<style>
+:root{--ink:#1d1d1b;--mute:#6b6b6b;--line:#e4e1da;--bg:#faf9f6;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;gap:6px;height:52px;overflow-x:auto}
+header .t{font-weight:700;margin-right:12px;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute);padding:6px 12px;border-radius:999px;white-space:nowrap}nav a.on{background:var(--ink);color:#fff}
+main .wrap{padding:24px 20px 80px}.view{display:none}.view.on{display:block}
+h1{font-size:22px;margin:0 0 16px}h2{font-size:17px;margin:32px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px;margin:8px 0 16px}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}th{background:#f1efe9;font-weight:600}tr.total td{font-weight:700;background:#f7f6f2}
+.pass{color:#2e7d32;font-weight:700}.fail{color:#b3261e;font-weight:700}
+.cat{display:inline-block;color:#fff;font-size:12px;padding:1px 8px;border-radius:999px;vertical-align:middle}
+.chg{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0}
+.chg-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:6px}.lid{font-weight:700;color:var(--ink);font-size:15px}.cid{font-family:ui-monospace,Menlo,monospace;font-size:12px}
+.row{display:flex;gap:10px;margin:3px 0}.lab{flex:0 0 1.4em;color:var(--mute);font-size:13px;padding-top:2px}.txt{flex:1}
+del{background:#fde2e0;color:#8b1a12;text-decoration:line-through}ins{background:#dcf2dd;color:#1b5e20;text-decoration:none}
+ul{padding-left:22px}li{margin:3px 0}code{background:#f1efe9;padding:0 4px;border-radius:4px;font-size:13px}
+.legend{font-size:13px;color:var(--mute);margin:0 0 12px}
+</style></head><body>
+<header><div class="wrap"><span class="t">去 AI 腔報告 2026-12-25</span><nav><a href="#summary" data-v="summary">總表</a><a href="#ep1" data-v="ep1">EP1</a><a href="#ep2" data-v="ep2">EP2</a><a href="#ep3" data-v="ep3">EP3</a><a href="#ep4" data-v="ep4">EP4</a><a href="#ep5" data-v="ep5">EP5</a></nav></div></header>
+<main><div class="wrap"><p class="legend">改動的句子：<del>紅色刪除線</del>是拿掉的字，<ins>綠底</ins>是加上去的字。類別：<span class="cat" style="background:#b3261e">用字</span> AI 句型／機器字，不管用幾次都改　<span class="cat" style="background:#1f5fbf">頻率</span> 說法沒錯但用太多或前兩集用過　<span class="cat" style="background:#7a4e00">節奏</span>　<span class="cat" style="background:#2e7d32">通順</span> 純潤稿　<span class="cat" style="background:#6b6b6b">回放</span> 跟著原行改的重播行</p>
+<section id="v-summary" class="view"><h1>EP1～EP5 中文旁白去 AI 腔 總表（2026-12-25，v2：含 E 類句型與通順審稿）</h1>
+<p>做法：依 EP1→EP5 順序，每集「檢查→編輯子代理→程式核對→通順審稿子代理→再檢查→登記資料庫→報告」。後做的集避開先做的兩集。每集的逐行報告在同資料夾 <code>EPx_zh_20261225_v2.md</code>，改動清單在 <code>../changes/EPx_zh_20261225_v2.csv</code>。</p>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>集</th><th>句數</th><th>必改行（超額度＋跨集）</th><th>AI 句型 E 命中行</th><th>口頭禪 A/B 命中行</th><th>集內重複片段</th><th>跨集撞到</th><th>結果</th></tr></thead><tbody>
+<tr><td>EP1</td><td>205</td><td>5 → 0</td><td>2 → 1</td><td>15 → 9</td><td>0 → 0</td><td>0 → 0</td><td><span class="pass">PASS</span></td></tr>
+<tr><td>EP2</td><td>207</td><td>2 → 0</td><td>0 → 0</td><td>10 → 6</td><td>1 → 0</td><td>0 → 0</td><td><span class="pass">PASS</span></td></tr>
+<tr><td>EP3</td><td>186</td><td>7 → 0</td><td>1 → 1</td><td>25 → 16</td><td>0 → 0</td><td>1 → 0</td><td><span class="pass">PASS</span></td></tr>
+<tr><td>EP4</td><td>197</td><td>2 → 0</td><td>1 → 0</td><td>6 → 3</td><td>3 → 0</td><td>1 → 0</td><td><span class="pass">PASS</span></td></tr>
+<tr><td>EP5</td><td>213</td><td>2 → 0</td><td>3 → 1</td><td>6 → 5</td><td>3 → 0</td><td>0 → 0</td><td><span class="pass">PASS</span></td></tr>
+</tbody></table>
+<h2>改了幾句、為什麼（不含回放行）</h2>
+<table><thead><tr><th>集</th><th>用字（AI 句型／機器字）</th><th>頻率（口頭禪超額度、集內重複、跨集）</th><th>節奏</th><th>通順</th><th>合計</th><th>另有回放行</th></tr></thead><tbody>
+<tr><td>EP1</td><td>4</td><td>7</td><td>4</td><td>2</td><td>17</td><td>0</td></tr>
+<tr><td>EP2</td><td>1</td><td>8</td><td>0</td><td>2</td><td>11</td><td>0</td></tr>
+<tr><td>EP3</td><td>7</td><td>6</td><td>8</td><td>3</td><td>24</td><td>19</td></tr>
+<tr><td>EP4</td><td>6</td><td>10</td><td>10</td><td>1</td><td>27</td><td>27</td></tr>
+<tr><td>EP5</td><td>7</td><td>9</td><td>0</td><td>2</td><td>18</td><td>1</td></tr>
+<tr class="total"><td>合計</td><td>25</td><td>40</td><td>22</td><td>10</td><td>97</td><td>47</td></tr>
+</tbody></table>
+<h2>資料庫（跨集）實際擋到的</h2>
+<ul>
+<li>EP1（比對 無）：0 句</li>
+<li>EP2（比對 EP1）：0 句</li>
+<li>EP3（比對 EP2, EP1）：「忘了關的烤箱」行 1，EP2 用過 → 改掉</li>
+<li>EP4（比對 EP3, EP2）：「走錯(片場|季節)」行 48，EP3 用過 → 改掉</li>
+<li>EP5（比對 EP4, EP3）：0 句</li>
+</ul>
+<h2>這次跑出來要注意的事</h2>
+<ul>
+<li><b>E 類句型靠程式抓到的很少</b>（五集加起來 regex 命中 7 行）：stickman 的中文稿本來就不太用「這意味著／說到底／綜上所述」這類句型。「用字」欄裡的 25 句多半是編輯子代理自己判斷的（否定對比「不是A而是B」改成直述、替觀眾講情緒、書面語改口語），不是程式數出來的。所以報告裡「量出來的」只有超額度和重複，「判斷的」是用字和通順。</li>
+<li><b>（停）短收尾的算法跑到 EP4 才發現有錯</b>：EP4 的（停）全在行尾，舊算法拿下一行第一分句當收尾，每句都算短，比例 100%。已改成看整個下一行（標準 §9 (p)）。EP1、EP3、EP4 的「節奏」改動是編輯照舊算法的提示做的，改了也不壞（（停）後面改接動作或事實），但其中一部分不是非改不可。</li>
+<li><b>EP1 第 133 行我退回原句</b>：「跑最快的，不是最大隻的，而是剛剛好的」是回放第 30 行博士的第二課，編輯把「不是…而是」當 AI 句型改掉了。規則已補：回放句照原文留。</li>
+<li><b>EP1 第 155 行</b>：通順審稿把「它又留在實驗室了」的「又」拿掉，我改回來，「又」是回指第 58 行水壺和指南一起留在實驗室。</li>
+<li><b>要看圖的</b>：EP3 第 1 行「忘了關的烤箱」換成「忘了關的烤麵包機」（EP2 用過烤箱）。畫面若畫的是烤箱，這句不能採，要換別的本體（上一輪我提議「蒸籠／包子」）。</li>
+<li><b>譯名</b>：EP2 第 142 行「阿拉摩龍」和其他地方的「阿拉莫龍」不一致，編輯沒動，要你決定統一成哪個。</li>
+<li><b>EP1、EP2 已配音</b>：這兩集的改動採用就等於重配。</li>
+<li><b>資料庫狀態</b>：這次是測試，跑完後 <code>history.jsonl</code> 已還原成測試前的狀態（<code>history_backup_20261225_pre_v2.jsonl</code>）；測試版的登記另存 <code>history_test_v2_20261225.jsonl</code>。</li>
+</ul></section><section id="v-ep1" class="view"><h1>EP1 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
+<tr><td>行數</td><td>205</td><td>205</td><td>回放行 4 不計</td></tr>
+<tr><td>AI 句型（E）命中行</td><td>2</td><td>1</td><td>不管用幾次都要改（有額度的句型例外）</td></tr>
+<tr><td>口頭禪／招牌說法（A、B）命中行</td><td>15</td><td>9</td><td>本身可以用，只是不能用太多；參考值</td></tr>
+<tr><td>超過額度、必須改的行</td><td>5</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>集內重複片段（≥3 次）</td><td>0</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>跨集撞到（最近做完的兩集：無）</td><td>0</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>草稿撞到（無）</td><td>0</td><td>0</td><td>只提醒</td></tr>
+<tr><td>（停）短收尾比例</td><td>37%</td><td>33%</td><td>門檻 ≤60%</td></tr>
+<tr><td>句首連接詞比例</td><td>0%</td><td>0%</td><td>門檻 ≤10%（中文不算）</td></tr>
+<tr class="total"><td>結果</td><td><span class="fail">FAIL</span></td><td><span class="pass">PASS</span></td><td></td></tr>
+</tbody></table>
+<h2>改了幾行、為什麼</h2>
+<table><thead><tr><th>類別</th><th>行數</th><th>意思</th></tr></thead><tbody>
+<tr><td><span class="cat" style="background:#b3261e">用字</span></td><td>4</td><td>AI 用字／句型：不管用幾次都要改（不是而是、這意味著、說到底、金句收尾、替觀眾講情緒、機器字、書面語）</td></tr>
+<tr><td><span class="cat" style="background:#1f5fbf">頻率</span></td><td>7</td><td>頻率太高：這個說法本身沒錯，但這集用超過額度、同一片段用了三次以上、或最近兩集用過</td></tr>
+<tr><td><span class="cat" style="background:#7a4e00">節奏</span></td><td>4</td><td>節奏：（停）後面老是接俏皮話、句首老是連接詞</td></tr>
+<tr><td><span class="cat" style="background:#2e7d32">通順</span></td><td>2</td><td>通順：純潤稿，念起來拗口、贅字、主詞不清</td></tr>
+<tr><td><span class="cat" style="background:#6b6b6b">回放</span></td><td>0</td><td>回放行：和前面某行一字不差的重播，跟著原行改</td></tr>
+<tr class="total"><td>合計</td><td>17</td><td></td></tr>
+</tbody></table>
+<h2><span class="cat" style="background:#b3261e">用字</span> 4 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">89</span><span class="cid">EP1R-09-15</span><span class="why">用字；通順審稿：運氣好跟手沒力接不上</span></div><div class="row"><span class="lab">原</span><span class="txt">：牠這一口，咬了個空。不是你反應快，是運氣好<del>。</del>每天只敲鍵盤的那雙手，早就沒力了。</span></div><div class="row"><span class="lab">改</span><span class="txt">：牠這一口，咬了個空。不是你反應快，是運氣好<ins>，</ins>每天只敲鍵盤的那雙手，早就沒力了。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">95</span><span class="cid">EP1R-10-05</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，<del>讓牠成為</del>所有恐龍裡，鼻子最靈的那一群。</span></div><div class="row"><span class="lab">改</span><span class="txt">：鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡<ins>面</ins>，<ins>牠的</ins>鼻子<ins>排在</ins>最靈的那一群。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">117</span><span class="cid">ce76e78</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：發現了一件事：不管是雪貂還是犀牛，動物跑<del>起來</del>，都<del>遵守</del>同一套規律，<del>跟</del>腿有多長、一步跨多遠<del>有關</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：發現了一件事：不管是雪貂還是犀牛，動物跑<ins>多快</ins>，都<ins>有</ins>同一套規律，<ins>看</ins>腿有多長、一步跨多遠。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">151</span><span class="cid">EP1R-14-16</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你<del>突然</del>懂了：牠們<del>不</del>是在追你，<del>而</del>是在逃命。</span></div><div class="row"><span class="lab">改</span><span class="txt">：而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你<ins>這才</ins>懂了：牠們<ins>哪</ins>是在追你，<ins>牠們</ins>是在逃命。</span></div></div>
+<h2><span class="cat" style="background:#1f5fbf">頻率</span> 7 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">59</span><span class="cid">EP1R-06-11d</span><span class="why">[A/tier2] 「這時候，?你」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，<del>你</del>聽到了水聲。（停）今天終於有一件好事了。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你還在懊惱</ins>，<ins>就</ins>聽到了水聲。（停）今天終於有一件好事了。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">83</span><span class="cid">EP1R-09-10</span><span class="why">[A/tier2] 「其實啊」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：秘訣二：只要不動，牠就看不到你。<del>其實啊</del>，<del>那</del>是電影在騙你<del>的</del>。暴龍的眼睛，說不定比老鷹還要好。</span></div><div class="row"><span class="lab">改</span><span class="txt">：秘訣二：只要不動，牠就看不到你。<ins>這一招</ins>，<ins>又</ins>是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">116</span><span class="cid">EP1R-12-18d</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：那<del>科學家</del>，<del>又是怎</del>麼算<del>出暴龍有多快的</del>呢？一九七〇年代，英國的動物學家亞歷山大，</span></div><div class="row"><span class="lab">改</span><span class="txt">：那<ins>除了看體重</ins>，<ins>還有什</ins>麼算<ins>法</ins>呢？一九七〇年代，英國的動物學家亞歷山大，</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">134</span><span class="cid">EP1R-13-06f</span><span class="why">[A/tier2] 「就在這時」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>就在這時</del>，你背後的蕨類，動了一下。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>想到一半</ins>，你背後的蕨類，動了一下。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">138</span><span class="cid">EP1R-14-03</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時</del>你<del>想起來</del>，<del>身上還有</del>電擊槍嘛。你把它掏出來，按下開關。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>一摸口袋</ins>，電擊槍<ins>還在</ins>嘛。你把它掏出來，按下開關。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">155</span><span class="cid">EP1R-15-02</span><span class="why">[A/tier2] 「這時候，?你」本集第 3 行（quota 1）；頻率；通順審稿：「又」像第二次留；主 session：「又」是回指第 58 行水壺和指南一起留在實驗室，保留</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，你<del>應</del>該翻開生存指南。（停）可惜啊，它又留在實驗室了。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>照理說</ins>，你該翻開生存指南<ins>了</ins>。（停）可惜啊，它又留在實驗室了。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">192</span><span class="cid">EP1R-17-12</span><span class="why">[A/tier2] 「這時候，?你」本集第 4 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候，</del>你想起博士修東西的那一招，往膠帶上用力拍了一下。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你想起博士修東西的那一招，<ins>照樣</ins>往膠帶上用力拍了一下。</span></div></div>
+<h2><span class="cat" style="background:#7a4e00">節奏</span> 4 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">75</span><span class="cid">EP1R-09-02d</span><span class="why">（停）短收尾改成不是俏皮話的接法；節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：你想找下一個腳印，可是，沒有下一個。（停）<del>也就是說</del>，<del>牠</del>就停在這裡。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你想找下一個腳印，可是，沒有下一個。（停）<ins>留下腳印的那傢伙</ins>，就停在這裡。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">94</span><span class="cid">EP1R-10-04</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>所以啊</del>，牠很會判斷，你離牠到底有多遠。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>這樣一來</ins>，牠很會判斷，你離牠到底有多遠。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">103</span><span class="cid">EP1R-11-05d</span><span class="why">（停）短收尾改成不是俏皮話的接法；節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：照片有點糊，但看得出來是暴龍。（停）任務<del>，總算</del>完成一半<del>啦</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：照片有點糊，但看得出來是暴龍。（停）任務完成一半<ins>，還差一顆牙齒</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">187</span><span class="cid">EP1R-17-07</span><span class="why">（停）短收尾改成不是俏皮話的接法；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時</del>有個東西<del>，</del>彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>緊接著，</ins>有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。</span></div></div>
+<h2><span class="cat" style="background:#2e7d32">通順</span> 2 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">54</span><span class="cid">EP1R-06-06r</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：還好旁邊<del>剛好</del>有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。</span></div><div class="row"><span class="lab">改</span><span class="txt">：還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">114</span><span class="cid">EP1R-12-16</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：只要超過大約兩千七百公斤<del>的恐龍</del>，年輕、體能好的人，大概都跑得掉。</span></div><div class="row"><span class="lab">改</span><span class="txt">：只要<ins>恐龍</ins>超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。</span></div></div>
+<h2>資料庫發揮了什麼作用</h2>
+<ul>
+<li>跨集比對對象（最近做完的兩集）：無；草稿：無</li>
+<li>因為前兩集用過而要改的：0 行</li>
+<li>和草稿撞到（只提醒，不改）：0 行</li>
+<li>集內重複三次以上、靠資料庫的計次抓到的片段：0 個</li>
+<li>口頭禪超過額度、靠計次抓到的：3 種：</li>
+<ul>
+<li>「就在這時」2 行（額度 1）行 13, 134</li>
+<li>「這時候，?你」4 行（額度 1）行 6, 59, 155, 192</li>
+<li>「其實啊」2 行（額度 1）行 14, 83</li>
+</ul>
+</ul>
+<h2>退回、待使用者決定</h2>
+<ul>
+<li>（無）</li>
+</ul></section><section id="v-ep2" class="view"><h1>EP2 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
+<tr><td>行數</td><td>207</td><td>207</td><td>回放行 0 不計</td></tr>
+<tr><td>AI 句型（E）命中行</td><td>0</td><td>0</td><td>不管用幾次都要改（有額度的句型例外）</td></tr>
+<tr><td>口頭禪／招牌說法（A、B）命中行</td><td>10</td><td>6</td><td>本身可以用，只是不能用太多；參考值</td></tr>
+<tr><td>超過額度、必須改的行</td><td>2</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>集內重複片段（≥3 次）</td><td>1</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>跨集撞到（最近做完的兩集：EP1）</td><td>0</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>草稿撞到（無）</td><td>0</td><td>0</td><td>只提醒</td></tr>
+<tr><td>（停）短收尾比例</td><td>46%</td><td>46%</td><td>門檻 ≤60%</td></tr>
+<tr><td>句首連接詞比例</td><td>0%</td><td>0%</td><td>門檻 ≤10%（中文不算）</td></tr>
+<tr class="total"><td>結果</td><td><span class="fail">FAIL</span></td><td><span class="pass">PASS</span></td><td></td></tr>
+</tbody></table>
+<h2>改了幾行、為什麼</h2>
+<table><thead><tr><th>類別</th><th>行數</th><th>意思</th></tr></thead><tbody>
+<tr><td><span class="cat" style="background:#b3261e">用字</span></td><td>1</td><td>AI 用字／句型：不管用幾次都要改（不是而是、這意味著、說到底、金句收尾、替觀眾講情緒、機器字、書面語）</td></tr>
+<tr><td><span class="cat" style="background:#1f5fbf">頻率</span></td><td>8</td><td>頻率太高：這個說法本身沒錯，但這集用超過額度、同一片段用了三次以上、或最近兩集用過</td></tr>
+<tr><td><span class="cat" style="background:#7a4e00">節奏</span></td><td>0</td><td>節奏：（停）後面老是接俏皮話、句首老是連接詞</td></tr>
+<tr><td><span class="cat" style="background:#2e7d32">通順</span></td><td>2</td><td>通順：純潤稿，念起來拗口、贅字、主詞不清</td></tr>
+<tr><td><span class="cat" style="background:#6b6b6b">回放</span></td><td>0</td><td>回放行：和前面某行一字不差的重播，跟著原行改</td></tr>
+<tr class="total"><td>合計</td><td>11</td><td></td></tr>
+</tbody></table>
+<h2><span class="cat" style="background:#b3261e">用字</span> 1 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">24</span><span class="cid">S02-6</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：你還帶了洋芋片、食物和水。不過這些<del>不是給你自己的</del>，是要帶給一位老朋友。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你還帶了洋芋片、食物和水。不過這些，<ins>全都</ins>是要帶給一位老朋友<ins>的</ins>。</span></div></div>
+<h2><span class="cat" style="background:#1f5fbf">頻率</span> 8 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">4</span><span class="cid">S00-4</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>你一<del>定很想</del>問：</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>心裡大概只有</ins>一<ins>個</ins>問<ins>題</ins>：</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">94</span><span class="cid">S08-1</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：這<del>是你這輩子，第一次那</del>麼想看生存指南。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你從來沒有一刻，像現在</ins>這麼想看生存指南。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">121</span><span class="cid">S11-1</span><span class="why">[B/集內重複] 「撞擊後大約」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：撞擊<del>後大約</del>十五分鐘，</span></div><div class="row"><span class="lab">改</span><span class="txt">：撞擊<ins>過了</ins>十五分鐘<ins>左右</ins>，</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">147</span><span class="cid">S12-1</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：你們<del>終於</del>爬到了那個大山洞。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你們<ins>一路</ins>爬到了那個大山洞。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">148</span><span class="cid">S12-2</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，南邊的地平線傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>才剛到</ins>，南邊的地平線<ins>就</ins>傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">149</span><span class="cid">S12-2</span><span class="why">[B/集內重複] 「撞擊後大約」本集第 3 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：是撞擊的衝擊波（音爆）。<del>撞擊後大約</del>兩個半小時，<del>它</del>才<del>終於</del>傳到地獄溪。</span></div><div class="row"><span class="lab">改</span><span class="txt">：是撞擊的衝擊波（音爆）。<ins>它走了</ins>兩個半小時<ins>左右</ins>，才傳到地獄溪。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">187</span><span class="cid">S13-16</span><span class="why">[A/tier2] 「對了，」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：（停）<del>對了，</del>書上還<del>說</del>：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。</span></div><div class="row"><span class="lab">改</span><span class="txt">：（停）書上還<ins>有一條提醒</ins>：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">201</span><span class="cid">S15-1</span><span class="why">[B/tier2] 「得不得了」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：回來以後，你把照片交給博士，博士開心<del>得</del>不<del>得了</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：回來以後，你把照片交給博士，博士開心<ins>到</ins>不<ins>行</ins>。</span></div></div>
+<h2><span class="cat" style="background:#2e7d32">通順</span> 2 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">88</span><span class="cid">S07-9</span><span class="why">通順；通順審稿：把字句受詞被逗號切斷</span></div><div class="row"><span class="lab">原</span><span class="txt">：這一撞，等於<del>把</del>一座山那麼重的石頭的速度，一瞬間<del>，</del>全<del>部</del>變成熱。</span></div><div class="row"><span class="lab">改</span><span class="txt">：這一撞，等於一座山那麼重的石頭<ins>衝下來</ins>的速度，一瞬間全變成熱。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">119</span><span class="cid">S10-5</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：博士上課說過，<del>太</del>大隻的，跑得越慢。</span></div><div class="row"><span class="lab">改</span><span class="txt">：博士上課說過，<ins>越</ins>大隻的，跑得越慢。</span></div></div>
+<h2>資料庫發揮了什麼作用</h2>
+<ul>
+<li>跨集比對對象（最近做完的兩集）：EP1；草稿：無</li>
+<li>因為前兩集用過而要改的：0 行</li>
+<li>和草稿撞到（只提醒，不改）：0 行</li>
+<li>集內重複三次以上、靠資料庫的計次抓到的片段：1 個：</li>
+<ul>
+<li>「撞擊後大約」行 113, 121, 149</li>
+</ul>
+<li>口頭禪超過額度、靠計次抓到的：2 種：</li>
+<ul>
+<li>「對了，」2 行（額度 1）行 184, 187</li>
+<li>「得不得了」2 行（額度 1）行 86, 201</li>
+</ul>
+</ul>
+<h2>退回、待使用者決定</h2>
+<ul>
+<li>13（S01-4）編輯的改法不合規則，退回原句：長度 23→19（±15% 外）。編輯想改成：沒了學生證，你連學校餐廳的飯都吃不到。</li>
+</ul></section><section id="v-ep3" class="view"><h1>EP3 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
+<tr><td>行數</td><td>186</td><td>186</td><td>回放行 169 不計</td></tr>
+<tr><td>AI 句型（E）命中行</td><td>1</td><td>1</td><td>不管用幾次都要改（有額度的句型例外）</td></tr>
+<tr><td>口頭禪／招牌說法（A、B）命中行</td><td>25</td><td>16</td><td>本身可以用，只是不能用太多；參考值</td></tr>
+<tr><td>超過額度、必須改的行</td><td>6</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>集內重複片段（≥3 次）</td><td>0</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>跨集撞到（最近做完的兩集：EP2, EP1）</td><td>1</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>草稿撞到（無）</td><td>0</td><td>0</td><td>只提醒</td></tr>
+<tr><td>（停）短收尾比例</td><td>0%</td><td>0%</td><td>門檻 ≤60%</td></tr>
+<tr><td>句首連接詞比例</td><td>0%</td><td>0%</td><td>門檻 ≤10%（中文不算）</td></tr>
+<tr class="total"><td>結果</td><td><span class="fail">FAIL</span></td><td><span class="pass">PASS</span></td><td></td></tr>
+</tbody></table>
+<h2>改了幾行、為什麼</h2>
+<table><thead><tr><th>類別</th><th>行數</th><th>意思</th></tr></thead><tbody>
+<tr><td><span class="cat" style="background:#b3261e">用字</span></td><td>7</td><td>AI 用字／句型：不管用幾次都要改（不是而是、這意味著、說到底、金句收尾、替觀眾講情緒、機器字、書面語）</td></tr>
+<tr><td><span class="cat" style="background:#1f5fbf">頻率</span></td><td>6</td><td>頻率太高：這個說法本身沒錯，但這集用超過額度、同一片段用了三次以上、或最近兩集用過</td></tr>
+<tr><td><span class="cat" style="background:#7a4e00">節奏</span></td><td>8</td><td>節奏：（停）後面老是接俏皮話、句首老是連接詞</td></tr>
+<tr><td><span class="cat" style="background:#2e7d32">通順</span></td><td>3</td><td>通順：純潤稿，念起來拗口、贅字、主詞不清</td></tr>
+<tr><td><span class="cat" style="background:#6b6b6b">回放</span></td><td>19</td><td>回放行：和前面某行一字不差的重播，跟著原行改</td></tr>
+<tr class="total"><td>合計</td><td>43</td><td></td></tr>
+</tbody></table>
+<h2><span class="cat" style="background:#b3261e">用字</span> 7 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">75</span><span class="cid">cb0dfac</span><span class="why">用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：空氣裡的二氧化碳，就像地球的棉被，會把本來要跑掉的熱留住。棉被越厚，地球就越暖。<del>它不是唯一</del>的原因，<del>卻是</del>很重要<del>的一個</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：空氣裡的二氧化碳，就像地球的棉被，會把本來要跑掉的熱留住。棉被越厚，地球就越暖。<ins>讓地球變暖</ins>的原因<ins>不只這一個</ins>，<ins>不過它</ins>很重要。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">77</span><span class="cid">c892852</span><span class="why">用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：大約三百萬年前，這條棉被開始越蓋越薄，地球越來越冷，北邊一片接一片結起冰來。這個冰河期，就<del>這樣登場了</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：大約三百萬年前，這條棉被開始越蓋越薄，地球越來越冷，北邊一片接一片結起冰來。這個冰河期，就<ins>是從那時候開始的</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">104</span><span class="cid">c36b861</span><span class="why">用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：不遠的草叢裡，一頭豹正<del>悄悄地潛行</del>。順便一提，獵豹早在幾十萬年前就從歐洲消失了，所以在這裡，看得到豹，看不到獵豹。</span></div><div class="row"><span class="lab">改</span><span class="txt">：不遠的草叢裡，一頭豹正<ins>壓低身子慢慢靠近</ins>。順便一提，獵豹早在幾十萬年前就從歐洲消失了，所以在這裡，看得到豹，看不到獵豹。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">110</span><span class="cid">c1087cd</span><span class="why">[D/tier0] 「翻譯成人話」本集第 1 行（quota 0）；用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>就</del>在這<del>時候，你</del>對著整片草原，仰天發出一聲又長又悲慘的哀嚎。<del>翻譯成人話，</del>大概是：說好的冰呢？</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你偏偏挑</ins>在這<ins>一秒</ins>對著整片草原，仰天發出一聲又長又悲慘的哀嚎。<ins>意思</ins>大概是：說好的冰呢？</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">126</span><span class="cid">c35c90d</span><span class="why">用字；通順審稿：「上下看一眼身高」拗口；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>再</del>看看你的身高，<del>獵人們得出</del>了<del>一個結論</del>：這是隔壁部落的孩子，是今晚慶典先到的小客人，身上還穿著家裡最好的一件皮。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>獵人們</ins>看<ins>了</ins>看你的身高，<ins>心裡就有數</ins>了：這是隔壁部落的孩子，是今晚慶典先到的小客人，身上還穿著家裡最好的一件皮。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">135</span><span class="cid">c630c0c</span><span class="why">用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：他們用的燧石，有些是從一百公里以外的地方來的。<del>這表示</del>他們<del>會</del>走很遠的路，<del>或</del>是跟遠方的人群有來往。</span></div><div class="row"><span class="lab">改</span><span class="txt">：他們用的燧石，有些是從一百公里以外的地方來的。<ins>所以</ins>他們<ins>要不是</ins>走<ins>了</ins>很遠的路，<ins>就</ins>是跟遠方的人群有來往。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">155</span><span class="cid">c6ba7aa</span><span class="why">用字；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：可是獵長毛象，<del>不是</del>一個人做<del>得</del>來<del>的事</del>，得要很多人一起合作。</span></div><div class="row"><span class="lab">改</span><span class="txt">：可是獵長毛象<ins>這種事</ins>，一個人做<ins>不</ins>來，得要很多人一起合作。</span></div></div>
+<h2><span class="cat" style="background:#1f5fbf">頻率</span> 6 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">1</span><span class="cid">c9c10d1</span><span class="why">[tier3/跨集] 比喻或招牌句「忘了關的烤箱」EP2 用過（最近做完的兩集），換一個；頻率；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：盛夏，正中午。研究小屋一樓的實驗室熱得像一台<del>忘了關</del>的烤<del>箱</del>，而你，就是裡面那片吐司。</span></div><div class="row"><span class="lab">改</span><span class="txt">：盛夏，正中午。研究小屋一樓的實驗室熱得像一台<ins>卡住彈不起來</ins>的烤<ins>麵包機</ins>，而你，就是裡面那片吐司。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">132</span><span class="cid">c4f72b2</span><span class="why">[A/tier2] 「先說(一個|清楚|好)」本集第 2 行（quota 1）；頻率；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>先說清楚</del>，<del>這些人</del>跟卡通裡那種披著虎皮、揮著大棍子的笨蛋野人，完全<del>不</del>是<del>同一</del>回事。他們會織布，也會做陶，技術先進到考古學家原本以為，要再晚好幾千年才會出現。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>收留你的這群人</ins>，跟卡通裡那種披著虎皮、揮著大棍子的笨蛋野人，完全是<ins>兩</ins>回事。他們會織布，也會做陶，技術先進到考古學家原本以為，要再晚好幾千年才會出現。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">165</span><span class="cid">cdffd2d</span><span class="why">[A/tier2] 「就這樣[^，。]{0,4}了」本集第 2 行（quota 1）；頻率；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：族人們看著那頭長毛象，長毛象也抬頭看了他們一眼，然後繼續吃草。這個念頭，<del>就這樣被放棄</del>了。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：族人們看著那頭長毛象，長毛象也抬頭看了他們一眼，然後繼續吃草。這個念頭，<ins>沒有人再提</ins>了。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">178</span><span class="cid">cfeba2c</span><span class="why">[B/tier2] 「少得可憐」本集第 2 行（quota 1）；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：第三組負責生火。這裡幾乎沒有樹，木柴<del>少得可憐</del>，所以除了撿來的一點木頭，他們還會把骨頭丟進火堆裡當燃料。</span></div><div class="row"><span class="lab">改</span><span class="txt">：第三組負責生火。這裡幾乎沒有樹，木柴<ins>沒幾根</ins>，所以除了撿來的一點木頭，他們還會把骨頭丟進火堆裡當燃料。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">197</span><span class="cid">c34d9b8</span><span class="why">[B/tier2] 「一動也不動」本集第 2 行（quota 1）；頻率；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：少年舔了一口，接著整個人就定在原地，<del>一動也不動</del>。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：少年舔了一口，接著整個人就定在原地，<ins>半天沒有反應</ins>。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">302</span><span class="cid">cd5da72</span><span class="why">[A/tier2] 「就在這時」本集第 2 行（quota 1）；頻率；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>就在這時候，</del>營地邊傳來一陣急促的腳步聲，一個人影全副武裝地衝了進來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：營地邊<ins>忽然</ins>傳來一陣急促的腳步聲，一個人影全副武裝地衝了進來。</span></div></div>
+<h2><span class="cat" style="background:#7a4e00">節奏</span> 8 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">13</span><span class="cid">c1a14ba</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：你癱在椅子上<del>，</del>盯著牆上那張「冰原歷險記」的海報。海報上只有片名，可是光看那個「冰」字，你就覺得涼快了一度。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你癱在椅子上盯著牆上那張「冰原歷險記」的海報。海報上只有片名，可是光看那個「冰」字，你就覺得涼快了一度。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">40</span><span class="cid">c068ea7</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：不只<del>是</del>實驗室<del>，是整個學校</del>。圖書館、宿舍，還有正在考期末考的教室，全都<del>一起</del>陷入黑暗。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>停電的範圍遠遠</ins>不只實驗室<ins>這一間</ins>。圖書館、宿舍，還有正在考期末考的教室，<ins>整個學校</ins>全都陷入黑暗。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">88</span><span class="cid">c984903</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：你沒注意到<del>的是，</del>河谷邊的草叢裡<del>，</del>有一群人正趴得低低的，一動也不動。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你沒注意到河谷邊的草叢裡有一群人<ins>，</ins>正趴得低低的，一動也不動。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">116</span><span class="cid">cf9a5b8</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：獵人們一個個站了起來，你這才發現他們有多高。你得把頭仰得很高很高，才看得到他們那一張張生氣的臉。</span></div><div class="row"><span class="lab">改</span><span class="txt">：獵人們一個<ins>接一</ins>個站了起來，你這才發現他們有多高。你得把頭仰得很高很高，才看得到他們那一張張生氣的臉。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">214</span><span class="cid">c1d09df</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：長毛象慢慢走上坡來。等牠走近了，你才看清楚，牠的肩膀離地大約三公尺，比小屋的屋頂還高，整個身體大約有六噸重。</span></div><div class="row"><span class="lab">改</span><span class="txt">：長毛象<ins>邁開步子</ins>慢慢走上坡來。等牠走近了，你才看清楚，牠的肩膀離地大約三公尺，比小屋的屋頂還高，整個身體大約有六噸重。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">235</span><span class="cid">cc6907e</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>如果</del>長毛象把人撞倒，牠大概會用象牙刺，不然就用腳踩。這個知識，你現在一點都不想複習。</span></div><div class="row"><span class="lab">改</span><span class="txt">：長毛象<ins>要是真的</ins>把人撞倒<ins>在地</ins>，牠大概會用象牙刺，不然就用腳踩。這個知識，你現在一點都不想複習。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">308</span><span class="cid">c9f900d</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：博士舉著鍋子的手<del>，</del>慢慢地放了下來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：博士舉著鍋子的手慢慢地放了下來。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">326</span><span class="cid">c19c047</span><span class="why">節奏；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：這個問題聽起來<del>很</del>簡單，你卻一時之間答不上來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：這個問題聽起來<ins>再</ins>簡單<ins>不過</ins>，你卻一時之間答不上來。</span></div></div>
+<h2><span class="cat" style="background:#2e7d32">通順</span> 3 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">78</span><span class="cid">cf60b83</span><span class="why">通順；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：棉被為什麼會變薄？科學家很重視的一個說法是，熱帶的大陸撞上火山島，把會吸收二氧化碳的岩石推出了地表。不過這只是<del>很受注目的</del>一種說法，<del>並</del>不是每一次都一<del>定是這</del>個原因。</span></div><div class="row"><span class="lab">改</span><span class="txt">：棉被為什麼會變薄？科學家很重視的一個說法是，熱帶的大陸撞上火山島，把會吸收二氧化碳的岩石推出了地表。不過這只是<ins>其中</ins>一種說法，<ins>也</ins>不是每一次<ins>變薄</ins>都<ins>是同</ins>一個原因。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">141</span><span class="cid">cdea2f3</span><span class="why">通順；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：營地蓋在河谷上方的高處。從這裡往下看，整片草原和河谷<del>一覽無遺</del>，誰在吃草、誰在走動，都看得一清二楚。</span></div><div class="row"><span class="lab">改</span><span class="txt">：營地蓋在河谷上方的高處。從這裡往下看，整片草原和河谷，誰在吃草、誰在走動，都看得一清二楚。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">327</span><span class="cid">c812e6d</span><span class="why">通順；通順審稿：接不上「答不上來」，硬切；潤稿（使通順）</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>在</del>人類<del>開始</del>燒煤、燒油以前，<del>會</del>把大量<del>讓地球變暖的</del>二氧化碳噴進空氣裡的，主要是火山。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>這得從二氧化碳說起。</ins>人類燒煤、燒油以前，把大量二氧化碳噴進空氣裡<ins>、讓地球變暖</ins>的，主要是火山。</span></div></div>
+<h2><span class="cat" style="background:#6b6b6b">回放</span> 19 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">2</span><span class="cid">c799f9c</span><span class="why">同句回放行，跟著 1 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：盛夏，正中午。研究小屋一樓的實驗室熱得像一台<del>忘了關</del>的烤<del>箱</del>，而你，就是裡面那片吐司。</span></div><div class="row"><span class="lab">改</span><span class="txt">：盛夏，正中午。研究小屋一樓的實驗室熱得像一台<ins>卡住彈不起來</ins>的烤<ins>麵包機</ins>，而你，就是裡面那片吐司。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">76</span><span class="cid">cf01170</span><span class="why">同句回放行，跟著 75 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：空氣裡的二氧化碳，就像地球的棉被，會把本來要跑掉的熱留住。棉被越厚，地球就越暖。<del>它不是唯一</del>的原因，<del>卻是</del>很重要<del>的一個</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：空氣裡的二氧化碳，就像地球的棉被，會把本來要跑掉的熱留住。棉被越厚，地球就越暖。<ins>讓地球變暖</ins>的原因<ins>不只這一個</ins>，<ins>不過它</ins>很重要。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">79</span><span class="cid">c8813e6</span><span class="why">同句回放行，跟著 78 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：棉被為什麼會變薄？科學家很重視的一個說法是，熱帶的大陸撞上火山島，把會吸收二氧化碳的岩石推出了地表。不過這只是<del>很受注目的</del>一種說法，<del>並</del>不是每一次都一<del>定是這</del>個原因。</span></div><div class="row"><span class="lab">改</span><span class="txt">：棉被為什麼會變薄？科學家很重視的一個說法是，熱帶的大陸撞上火山島，把會吸收二氧化碳的岩石推出了地表。不過這只是<ins>其中</ins>一種說法，<ins>也</ins>不是每一次<ins>變薄</ins>都<ins>是同</ins>一個原因。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">89</span><span class="cid">c087492</span><span class="why">同句回放行，跟著 88 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你沒注意到<del>的是，</del>河谷邊的草叢裡<del>，</del>有一群人正趴得低低的，一動也不動。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你沒注意到河谷邊的草叢裡有一群人<ins>，</ins>正趴得低低的，一動也不動。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">105</span><span class="cid">cab6e4f</span><span class="why">同句回放行，跟著 104 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：不遠的草叢裡，一頭豹正<del>悄悄地潛行</del>。順便一提，獵豹早在幾十萬年前就從歐洲消失了，所以在這裡，看得到豹，看不到獵豹。</span></div><div class="row"><span class="lab">改</span><span class="txt">：不遠的草叢裡，一頭豹正<ins>壓低身子慢慢靠近</ins>。順便一提，獵豹早在幾十萬年前就從歐洲消失了，所以在這裡，看得到豹，看不到獵豹。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">111</span><span class="cid">ca8aa2d</span><span class="why">同句回放行，跟著 110 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>就</del>在這<del>時候，你</del>對著整片草原，仰天發出一聲又長又悲慘的哀嚎。<del>翻譯成人話，</del>大概是：說好的冰呢？</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你偏偏挑</ins>在這<ins>一秒</ins>對著整片草原，仰天發出一聲又長又悲慘的哀嚎。<ins>意思</ins>大概是：說好的冰呢？</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">117</span><span class="cid">c08f235</span><span class="why">同句回放行，跟著 116 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：獵人們一個個站了起來，你這才發現他們有多高。你得把頭仰得很高很高，才看得到他們那一張張生氣的臉。</span></div><div class="row"><span class="lab">改</span><span class="txt">：獵人們一個<ins>接一</ins>個站了起來，你這才發現他們有多高。你得把頭仰得很高很高，才看得到他們那一張張生氣的臉。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">127</span><span class="cid">ccc2668</span><span class="why">同句回放行，跟著 126 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>再</del>看看你的身高，<del>獵人們得出</del>了<del>一個結論</del>：這是隔壁部落的孩子，是今晚慶典先到的小客人，身上還穿著家裡最好的一件皮。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>獵人們</ins>看<ins>了</ins>看你的身高，<ins>心裡就有數</ins>了：這是隔壁部落的孩子，是今晚慶典先到的小客人，身上還穿著家裡最好的一件皮。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">133</span><span class="cid">c82e6d1</span><span class="why">同句回放行，跟著 132 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>先說清楚</del>，<del>這些人</del>跟卡通裡那種披著虎皮、揮著大棍子的笨蛋野人，完全<del>不</del>是<del>同一</del>回事。他們會織布，也會做陶，技術先進到考古學家原本以為，要再晚好幾千年才會出現。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>收留你的這群人</ins>，跟卡通裡那種披著虎皮、揮著大棍子的笨蛋野人，完全是<ins>兩</ins>回事。他們會織布，也會做陶，技術先進到考古學家原本以為，要再晚好幾千年才會出現。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">136</span><span class="cid">cfecd37</span><span class="why">同句回放行，跟著 135 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：他們用的燧石，有些是從一百公里以外的地方來的。<del>這表示</del>他們<del>會</del>走很遠的路，<del>或</del>是跟遠方的人群有來往。</span></div><div class="row"><span class="lab">改</span><span class="txt">：他們用的燧石，有些是從一百公里以外的地方來的。<ins>所以</ins>他們<ins>要不是</ins>走<ins>了</ins>很遠的路，<ins>就</ins>是跟遠方的人群有來往。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">142</span><span class="cid">cb95746</span><span class="why">同句回放行，跟著 141 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：營地蓋在河谷上方的高處。從這裡往下看，整片草原和河谷<del>一覽無遺</del>，誰在吃草、誰在走動，都看得一清二楚。</span></div><div class="row"><span class="lab">改</span><span class="txt">：營地蓋在河谷上方的高處。從這裡往下看，整片草原和河谷，誰在吃草、誰在走動，都看得一清二楚。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">156</span><span class="cid">cf5c14c</span><span class="why">同句回放行，跟著 155 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：可是獵長毛象，<del>不是</del>一個人做<del>得</del>來<del>的事</del>，得要很多人一起合作。</span></div><div class="row"><span class="lab">改</span><span class="txt">：可是獵長毛象<ins>這種事</ins>，一個人做<ins>不</ins>來，得要很多人一起合作。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">166</span><span class="cid">ca183c9</span><span class="why">同句回放行，跟著 165 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：族人們看著那頭長毛象，長毛象也抬頭看了他們一眼，然後繼續吃草。這個念頭，<del>就這樣被放棄</del>了。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：族人們看著那頭長毛象，長毛象也抬頭看了他們一眼，然後繼續吃草。這個念頭，<ins>沒有人再提</ins>了。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">179</span><span class="cid">c2923c1</span><span class="why">同句回放行，跟著 178 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：第三組負責生火。這裡幾乎沒有樹，木柴<del>少得可憐</del>，所以除了撿來的一點木頭，他們還會把骨頭丟進火堆裡當燃料。</span></div><div class="row"><span class="lab">改</span><span class="txt">：第三組負責生火。這裡幾乎沒有樹，木柴<ins>沒幾根</ins>，所以除了撿來的一點木頭，他們還會把骨頭丟進火堆裡當燃料。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">199</span><span class="cid">c82d596</span><span class="why">同句回放行，跟著 197 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：少年舔了一口，接著整個人就定在原地，<del>一動也不動</del>。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：少年舔了一口，接著整個人就定在原地，<ins>半天沒有反應</ins>。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">215</span><span class="cid">cf9014c</span><span class="why">同句回放行，跟著 214 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：長毛象慢慢走上坡來。等牠走近了，你才看清楚，牠的肩膀離地大約三公尺，比小屋的屋頂還高，整個身體大約有六噸重。</span></div><div class="row"><span class="lab">改</span><span class="txt">：長毛象<ins>邁開步子</ins>慢慢走上坡來。等牠走近了，你才看清楚，牠的肩膀離地大約三公尺，比小屋的屋頂還高，整個身體大約有六噸重。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">236</span><span class="cid">ce11027</span><span class="why">同句回放行，跟著 235 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>如果</del>長毛象把人撞倒，牠大概會用象牙刺，不然就用腳踩。這個知識，你現在一點都不想複習。</span></div><div class="row"><span class="lab">改</span><span class="txt">：長毛象<ins>要是真的</ins>把人撞倒<ins>在地</ins>，牠大概會用象牙刺，不然就用腳踩。這個知識，你現在一點都不想複習。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">304</span><span class="cid">cbafffc</span><span class="why">同句回放行，跟著 302 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>就在這時候，</del>營地邊傳來一陣急促的腳步聲，一個人影全副武裝地衝了進來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：營地邊<ins>忽然</ins>傳來一陣急促的腳步聲，一個人影全副武裝地衝了進來。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">309</span><span class="cid">c84a18d</span><span class="why">同句回放行，跟著 308 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：博士舉著鍋子的手<del>，</del>慢慢地放了下來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：博士舉著鍋子的手慢慢地放了下來。</span></div></div>
+<h2>資料庫發揮了什麼作用</h2>
+<ul>
+<li>跨集比對對象（最近做完的兩集）：EP2, EP1；草稿：無</li>
+<li>因為前兩集用過而要改的：1 行：</li>
+<ul>
+<li>「忘了關的烤箱」行 1 ← EP2 用過</li>
+</ul>
+<li>和草稿撞到（只提醒，不改）：0 行</li>
+<li>集內重複三次以上、靠資料庫的計次抓到的片段：0 個</li>
+<li>口頭禪超過額度、靠計次抓到的：5 種：</li>
+<ul>
+<li>「就在這時」2 行（額度 1）行 110, 302</li>
+<li>「先說(一個|清楚|好)」2 行（額度 1）行 74, 132</li>
+<li>「就這樣[^，。]{0,4}了」2 行（額度 1）行 77, 165</li>
+<li>「少得可憐」2 行（額度 1）行 66, 178</li>
+<li>「一動也不動」2 行（額度 1）行 88, 197</li>
+</ul>
+</ul>
+<h2>退回、待使用者決定</h2>
+<ul>
+<li>149（cde065d）編輯的改法不合規則，退回原句：長度 30→35（±15% 外）。編輯想改成：帽子才剛拉下來，就有人指著河谷。下面有一頭長毛象，正慢條斯理地吃著草。</li>
+<li>178（cfeba2c）編輯的改法不合規則，退回原句：長度 51→42（±15% 外）。編輯想改成：這裡幾乎沒有樹，木柴撿不到幾根，所以除了那一點木頭，他們還會把骨頭丟進火堆裡當燃料。</li>
+</ul></section><section id="v-ep4" class="view"><h1>EP4 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
+<tr><td>行數</td><td>197</td><td>197</td><td>回放行 187 不計</td></tr>
+<tr><td>AI 句型（E）命中行</td><td>1</td><td>0</td><td>不管用幾次都要改（有額度的句型例外）</td></tr>
+<tr><td>口頭禪／招牌說法（A、B）命中行</td><td>6</td><td>3</td><td>本身可以用，只是不能用太多；參考值</td></tr>
+<tr><td>超過額度、必須改的行</td><td>1</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>集內重複片段（≥3 次）</td><td>3</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>跨集撞到（最近做完的兩集：EP3, EP2）</td><td>1</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>草稿撞到（無）</td><td>0</td><td>0</td><td>只提醒</td></tr>
+<tr><td>（停）短收尾比例</td><td>0%</td><td>0%</td><td>門檻 ≤60%</td></tr>
+<tr><td>句首連接詞比例</td><td>0%</td><td>0%</td><td>門檻 ≤10%（中文不算）</td></tr>
+<tr class="total"><td>結果</td><td><span class="fail">FAIL</span></td><td><span class="pass">PASS</span></td><td></td></tr>
+</tbody></table>
+<h2>改了幾行、為什麼</h2>
+<table><thead><tr><th>類別</th><th>行數</th><th>意思</th></tr></thead><tbody>
+<tr><td><span class="cat" style="background:#b3261e">用字</span></td><td>6</td><td>AI 用字／句型：不管用幾次都要改（不是而是、這意味著、說到底、金句收尾、替觀眾講情緒、機器字、書面語）</td></tr>
+<tr><td><span class="cat" style="background:#1f5fbf">頻率</span></td><td>10</td><td>頻率太高：這個說法本身沒錯，但這集用超過額度、同一片段用了三次以上、或最近兩集用過</td></tr>
+<tr><td><span class="cat" style="background:#7a4e00">節奏</span></td><td>10</td><td>節奏：（停）後面老是接俏皮話、句首老是連接詞</td></tr>
+<tr><td><span class="cat" style="background:#2e7d32">通順</span></td><td>1</td><td>通順：純潤稿，念起來拗口、贅字、主詞不清</td></tr>
+<tr><td><span class="cat" style="background:#6b6b6b">回放</span></td><td>27</td><td>回放行：和前面某行一字不差的重播，跟著原行改</td></tr>
+<tr class="total"><td>合計</td><td>54</td><td></td></tr>
+</tbody></table>
+<h2><span class="cat" style="background:#b3261e">用字</span> 6 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">33</span><span class="cid">cfe70ab</span><span class="why">[E/tier1] 「這意味著|換言之|這代表著?|這說明了?|說白了|簡單說」本集第 1 行（quota 0）；用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>簡單說，</del>博士<del>做了</del>一張還沒發明的身分證。</span></div><div class="row"><span class="lab">改</span><span class="txt">：博士<ins>手上拿的，是</ins>一張還沒發明的身分證。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">46</span><span class="cid">c7c74ea</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：孟菲斯也問得太早了。這個名字<del>源</del>自後來一位法老的金字塔，而那座金字塔，要再過兩百多年才會出現。拿來稱呼整座城，還要更晚。</span></div><div class="row"><span class="lab">改</span><span class="txt">：孟菲斯也問得太早了。這個名字<ins>來</ins>自後來一位法老的金字塔，而那座金字塔，要再過兩百多年才會出現。拿來稱呼整座城，還要更晚。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">70</span><span class="cid">cf010ae</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：後來有一座墓，牆上就刻著這樣的畫面：市場裡，一隻狒狒咬住一個男人的腿。<del>這常被</del>解釋<del>成</del>，警衛帶著狒狒抓小偷。</span></div><div class="row"><span class="lab">改</span><span class="txt">：後來有一座墓，牆上就刻著這樣的畫面：市場裡，一隻狒狒咬住一個男人的腿。<ins>一般的</ins>解釋<ins>是</ins>，警衛帶著狒狒抓小偷。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">104</span><span class="cid">c551a8d</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：等你喘過氣來，才發現船上坐的多半是農民。<del>他們不</del>是來玩的，是被徵召來的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：等你喘過氣來，才發現船上坐的多半是農民。<ins>沒有一個</ins>是來玩的，<ins>全都</ins>是被徵召來的。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">260</span><span class="cid">c71f474</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：可是，很多骨折後來都癒合了，還有人截肢以後活了下來。<del>這表示，真的</del>有人<del>在</del>照顧<del>他們</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：可是，很多骨折後來都癒合了，還有人截肢以後活了下來。<ins>沒</ins>有人照顧<ins>，是撐不過來的</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">365</span><span class="cid">c1eba4c</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：你把那塊白石頭握在手心裡，<del>覺</del>得<del>心滿意足</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你把那塊白石頭握在手心裡，<ins>握</ins>得<ins>緊緊的</ins>。</span></div></div>
+<h2><span class="cat" style="background:#1f5fbf">頻率</span> 10 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">48</span><span class="cid">c26fba6</span><span class="why">[tier3/跨集] 比喻或招牌句「走錯(片場|季節)」EP3 用過（最近做完的兩集），換一個；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：你們打算混進金字塔工地。問題是，你們現在看<del>起來，</del>就<del>像</del>兩個<del>走錯片場</del>的觀光客。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你們打算混進金字塔工地。問題是，你們現在<ins>這個樣子，一</ins>看就<ins>是</ins>兩個<ins>迷路</ins>的觀光客。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">62</span><span class="cid">c90c4ec</span><span class="why">[B/集內重複] 「你低頭看看」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>低頭看看</del>自己的短裙。風，有點大。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>拉了拉</ins>自己的短裙。風，有點大。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">74</span><span class="cid">ca6f560</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：逛到中午，你肚子餓了。<del>這時候你</del>才想起來，你沒有埃及的錢。其實你也沒什麼現代的錢，口袋裡只有一堆銅板。</span></div><div class="row"><span class="lab">改</span><span class="txt">：逛到中午，你肚子餓了。<ins>想買東西吃，</ins>才想起來，你沒有埃及的錢。其實你也沒什麼現代的錢，口袋裡只有一堆銅板。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">84</span><span class="cid">c22051b</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以攤販把銅板當成銅收下，<del>其實很合理</del>。不過這是推論，畢竟沒有人留下收據。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以攤販把銅板當成銅收下，<ins>也說得通</ins>。不過這是推論，畢竟沒有人留下收據。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">151</span><span class="cid">cf97fa2</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，佩提提跟你解釋上班時間。白天要做到天黑，而且一連做好多天，才能歇一天。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>回到工班</ins>，佩提提跟你解釋上班時間。白天要做到天黑，而且一連做好多天，才能歇一天。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">191</span><span class="cid">c58d7d5</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以工人<del>其實</del>吃得不差。只是你，剛好分到牛腳。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以工人吃得<ins>並</ins>不差。只是你，剛好分到牛腳。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">206</span><span class="cid">c7fb1b8</span><span class="why">[B/集內重複] 「你低頭看看」本集第 3 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>低頭看看腳趾，</del>趕緊把<del>它們</del>縮起來，再找塊亞麻布，披好披滿。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你趕緊把<ins>涼鞋裡的腳趾</ins>縮起來，再找塊亞麻布，披好披滿。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">239</span><span class="cid">c2def55</span><span class="why">[B/集內重複] 「白色石灰岩」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：他們的紀錄，真的留下來了。有一份日誌，記著船隊怎麼把<del>白色</del>石灰岩運過河。工人城也挖出大量蓋過印的泥塊，上面有法老的名字，和官員的頭銜。</span></div><div class="row"><span class="lab">改</span><span class="txt">：他們的紀錄，真的留下來了。有一份日誌，記著船隊怎麼把石灰岩運過河。工人城也挖出大量蓋過印的泥塊，上面有法老的名字，和官員的頭銜。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">249</span><span class="cid">c6d4e04</span><span class="why">[B/集內重複] 「整座金字塔」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：如果用一條緩緩的斜坡直通塔頂，用掉的材料，會比<del>整座</del>金字塔還多。等於是為了蓋金字塔，先蓋一個更大的東西。</span></div><div class="row"><span class="lab">改</span><span class="txt">：如果用一條緩緩的斜坡直通塔頂，用掉的材料，會比金字塔<ins>本身</ins>還多。等於是為了蓋金字塔，先蓋一個更大的東西。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">339</span><span class="cid">cb3b34a</span><span class="why">[B/集內重複] 「白色石灰岩」本集第 3 次，共 3 次；[B/集內重複] 「整座金字塔」本集第 3 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：將來，這<del>種</del>白<del>色</del>石<del>灰岩</del>會<del>包住整座</del>金字塔，在陽光下閃閃發亮。</span></div><div class="row"><span class="lab">改</span><span class="txt">：將來，這<ins>樣的</ins>白石<ins>頭</ins>會<ins>把</ins>金字塔<ins>整個包起來</ins>，在陽光下閃閃發亮。</span></div></div>
+<h2><span class="cat" style="background:#7a4e00">節奏</span> 10 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">10</span><span class="cid">ce09ab1</span><span class="why">（停）短收尾改成不是俏皮話的接法；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，一個女生從你旁邊經過。她說，她也好想去埃及，可惜得先畢業才行。講完，她就走了。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你還在想外星人</ins>，一個女生從你旁邊經過。她說，她也好想去埃及，可惜得先畢業才行。講完，她就走了。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">54</span><span class="cid">c076fcb</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：布料<del>。</del>你慢慢轉過頭，看向博士的花襯衫。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>聽到</ins>布料<ins>，</ins>你慢慢轉過頭，看向博士的花襯衫。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">80</span><span class="cid">cc97238</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>他</del>收下了。博士假裝<del>自己</del>剛剛什麼都沒說。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>攤販把銅板</ins>收下了。博士假裝剛剛什麼都沒說。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">98</span><span class="cid">c72fb07</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>跳</del>起來<del>的</del>姿勢很好看，只是距離不太夠。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>飛了</ins>起來<ins>。</ins>姿勢很好看，只是距離不太夠。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">179</span><span class="cid">c48b7e6</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：麵包<del>一點</del>事<del>都沒有</del>，有事的是你的牙齒。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>喀的一聲。</ins>麵包<ins>沒</ins>事，有事的是你的牙齒。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">204</span><span class="cid">cba917e</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>而</del>今天，剛好就是你來上工的第一天。</span></div><div class="row"><span class="lab">改</span><span class="txt">：今天，剛好就是你來上工的第一天。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">214</span><span class="cid">c2e45b8</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>每</del>一條<del>都</del>記住了。<del>你</del>上課要是有這麼認真，早就畢業了。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你一條<ins>一條，全部</ins>記住了。上課要是有這麼認真，早就畢業了。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">268</span><span class="cid">c948bb6</span><span class="why">節奏</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>是墨水</del>，沾到了<del>手指</del>。他伸出手，請人幫他擦乾淨，表情非常堅強。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>他的手指</ins>，沾到了<ins>一點墨水</ins>。他伸出手，請人幫他擦乾淨，表情非常堅強。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">298</span><span class="cid">cddf15c</span><span class="why">（停）短收尾改成不是俏皮話的接法；用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：人一多，每個人出的力就會打點折扣。可是全部加起來，誇張一點說，連鋼筋都能拉斷。所以<del>真正</del>可怕的，是繩子。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：人一多，每個人出的力就會打點折扣。可是全部加起來，誇張一點說，連鋼筋都能拉斷。所以<ins>最</ins>可怕的，是繩子。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">306</span><span class="cid">c5ae4db</span><span class="why">（停）短收尾改成不是俏皮話的接法；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：然後，<del>你就這樣被排到了</del>隊伍的最前面。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：然後，隊伍<ins>排好了。你</ins>的<ins>位置，在</ins>最前面。（停）</span></div></div>
+<h2><span class="cat" style="background:#2e7d32">通順</span> 1 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">110</span><span class="cid">c87a53a</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：農民沒田可種，法老就說，太好了，你有空。於是大家輪班去蓋金字塔，一做就是好幾個月，<del>而</del>這也算是稅的一部分。</span></div><div class="row"><span class="lab">改</span><span class="txt">：農民沒田可種，法老就說，太好了，你有空。於是大家輪班去蓋金字塔，一做就是好幾個月，這也算是稅的一部分。</span></div></div>
+<h2><span class="cat" style="background:#6b6b6b">回放</span> 27 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">11</span><span class="cid">c4b6458</span><span class="why">同句回放行，跟著 10 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，一個女生從你旁邊經過。她說，她也好想去埃及，可惜得先畢業才行。講完，她就走了。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>你還在想外星人</ins>，一個女生從你旁邊經過。她說，她也好想去埃及，可惜得先畢業才行。講完，她就走了。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">34</span><span class="cid">c0d9333</span><span class="why">同句回放行，跟著 33 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>簡單說，</del>博士<del>做了</del>一張還沒發明的身分證。</span></div><div class="row"><span class="lab">改</span><span class="txt">：博士<ins>手上拿的，是</ins>一張還沒發明的身分證。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">47</span><span class="cid">cfb8509</span><span class="why">同句回放行，跟著 46 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：孟菲斯也問得太早了。這個名字<del>源</del>自後來一位法老的金字塔，而那座金字塔，要再過兩百多年才會出現。拿來稱呼整座城，還要更晚。</span></div><div class="row"><span class="lab">改</span><span class="txt">：孟菲斯也問得太早了。這個名字<ins>來</ins>自後來一位法老的金字塔，而那座金字塔，要再過兩百多年才會出現。拿來稱呼整座城，還要更晚。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">49</span><span class="cid">c8a3377</span><span class="why">同句回放行，跟著 48 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你們打算混進金字塔工地。問題是，你們現在看<del>起來，</del>就<del>像</del>兩個<del>走錯片場</del>的觀光客。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你們打算混進金字塔工地。問題是，你們現在<ins>這個樣子，一</ins>看就<ins>是</ins>兩個<ins>迷路</ins>的觀光客。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">55</span><span class="cid">cf537d7</span><span class="why">同句回放行，跟著 54 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：布料<del>。</del>你慢慢轉過頭，看向博士的花襯衫。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>聽到</ins>布料<ins>，</ins>你慢慢轉過頭，看向博士的花襯衫。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">63</span><span class="cid">c5e6885</span><span class="why">同句回放行，跟著 62 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>低頭看看</del>自己的短裙。風，有點大。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>拉了拉</ins>自己的短裙。風，有點大。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">71</span><span class="cid">cecb13c</span><span class="why">同句回放行，跟著 70 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：後來有一座墓，牆上就刻著這樣的畫面：市場裡，一隻狒狒咬住一個男人的腿。<del>這常被</del>解釋<del>成</del>，警衛帶著狒狒抓小偷。</span></div><div class="row"><span class="lab">改</span><span class="txt">：後來有一座墓，牆上就刻著這樣的畫面：市場裡，一隻狒狒咬住一個男人的腿。<ins>一般的</ins>解釋<ins>是</ins>，警衛帶著狒狒抓小偷。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">75</span><span class="cid">c6f5729</span><span class="why">同句回放行，跟著 74 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：逛到中午，你肚子餓了。<del>這時候你</del>才想起來，你沒有埃及的錢。其實你也沒什麼現代的錢，口袋裡只有一堆銅板。</span></div><div class="row"><span class="lab">改</span><span class="txt">：逛到中午，你肚子餓了。<ins>想買東西吃，</ins>才想起來，你沒有埃及的錢。其實你也沒什麼現代的錢，口袋裡只有一堆銅板。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">81</span><span class="cid">c580516</span><span class="why">同句回放行，跟著 80 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>他</del>收下了。博士假裝<del>自己</del>剛剛什麼都沒說。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>攤販把銅板</ins>收下了。博士假裝剛剛什麼都沒說。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">85</span><span class="cid">cc698a4</span><span class="why">同句回放行，跟著 84 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以攤販把銅板當成銅收下，<del>其實很合理</del>。不過這是推論，畢竟沒有人留下收據。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以攤販把銅板當成銅收下，<ins>也說得通</ins>。不過這是推論，畢竟沒有人留下收據。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">99</span><span class="cid">c3e4afb</span><span class="why">同句回放行，跟著 98 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>跳</del>起來<del>的</del>姿勢很好看，只是距離不太夠。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>飛了</ins>起來<ins>。</ins>姿勢很好看，只是距離不太夠。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">105</span><span class="cid">c4449a6</span><span class="why">同句回放行，跟著 104 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：等你喘過氣來，才發現船上坐的多半是農民。<del>他們不</del>是來玩的，是被徵召來的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：等你喘過氣來，才發現船上坐的多半是農民。<ins>沒有一個</ins>是來玩的，<ins>全都</ins>是被徵召來的。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">111</span><span class="cid">c77d6e8</span><span class="why">同句回放行，跟著 110 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：農民沒田可種，法老就說，太好了，你有空。於是大家輪班去蓋金字塔，一做就是好幾個月，<del>而</del>這也算是稅的一部分。</span></div><div class="row"><span class="lab">改</span><span class="txt">：農民沒田可種，法老就說，太好了，你有空。於是大家輪班去蓋金字塔，一做就是好幾個月，這也算是稅的一部分。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">152</span><span class="cid">cf5048e</span><span class="why">同句回放行，跟著 151 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這時候</del>，佩提提跟你解釋上班時間。白天要做到天黑，而且一連做好多天，才能歇一天。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>回到工班</ins>，佩提提跟你解釋上班時間。白天要做到天黑，而且一連做好多天，才能歇一天。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">180</span><span class="cid">c485bb6</span><span class="why">同句回放行，跟著 179 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：麵包<del>一點</del>事<del>都沒有</del>，有事的是你的牙齒。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>喀的一聲。</ins>麵包<ins>沒</ins>事，有事的是你的牙齒。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">192</span><span class="cid">c3763f4</span><span class="why">同句回放行，跟著 191 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以工人<del>其實</del>吃得不差。只是你，剛好分到牛腳。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以工人吃得<ins>並</ins>不差。只是你，剛好分到牛腳。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">205</span><span class="cid">cff8a2a</span><span class="why">同句回放行，跟著 204 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>而</del>今天，剛好就是你來上工的第一天。</span></div><div class="row"><span class="lab">改</span><span class="txt">：今天，剛好就是你來上工的第一天。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">207</span><span class="cid">cc9dd40</span><span class="why">同句回放行，跟著 206 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>低頭看看腳趾，</del>趕緊把<del>它們</del>縮起來，再找塊亞麻布，披好披滿。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你趕緊把<ins>涼鞋裡的腳趾</ins>縮起來，再找塊亞麻布，披好披滿。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">215</span><span class="cid">cb937f3</span><span class="why">同句回放行，跟著 214 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>每</del>一條<del>都</del>記住了。<del>你</del>上課要是有這麼認真，早就畢業了。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你一條<ins>一條，全部</ins>記住了。上課要是有這麼認真，早就畢業了。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">240</span><span class="cid">c70ba74</span><span class="why">同句回放行，跟著 239 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：他們的紀錄，真的留下來了。有一份日誌，記著船隊怎麼把<del>白色</del>石灰岩運過河。工人城也挖出大量蓋過印的泥塊，上面有法老的名字，和官員的頭銜。</span></div><div class="row"><span class="lab">改</span><span class="txt">：他們的紀錄，真的留下來了。有一份日誌，記著船隊怎麼把石灰岩運過河。工人城也挖出大量蓋過印的泥塊，上面有法老的名字，和官員的頭銜。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">250</span><span class="cid">c668b95</span><span class="why">同句回放行，跟著 249 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：如果用一條緩緩的斜坡直通塔頂，用掉的材料，會比<del>整座</del>金字塔還多。等於是為了蓋金字塔，先蓋一個更大的東西。</span></div><div class="row"><span class="lab">改</span><span class="txt">：如果用一條緩緩的斜坡直通塔頂，用掉的材料，會比金字塔<ins>本身</ins>還多。等於是為了蓋金字塔，先蓋一個更大的東西。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">261</span><span class="cid">c666dcf</span><span class="why">同句回放行，跟著 260 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：可是，很多骨折後來都癒合了，還有人截肢以後活了下來。<del>這表示，真的</del>有人<del>在</del>照顧<del>他們</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：可是，很多骨折後來都癒合了，還有人截肢以後活了下來。<ins>沒</ins>有人照顧<ins>，是撐不過來的</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">269</span><span class="cid">cdc431a</span><span class="why">同句回放行，跟著 268 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>是墨水</del>，沾到了<del>手指</del>。他伸出手，請人幫他擦乾淨，表情非常堅強。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>他的手指</ins>，沾到了<ins>一點墨水</ins>。他伸出手，請人幫他擦乾淨，表情非常堅強。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">299</span><span class="cid">c126f7e</span><span class="why">同句回放行，跟著 298 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：人一多，每個人出的力就會打點折扣。可是全部加起來，誇張一點說，連鋼筋都能拉斷。所以<del>真正</del>可怕的，是繩子。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：人一多，每個人出的力就會打點折扣。可是全部加起來，誇張一點說，連鋼筋都能拉斷。所以<ins>最</ins>可怕的，是繩子。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">307</span><span class="cid">c432ba3</span><span class="why">同句回放行，跟著 306 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：然後，<del>你就這樣被排到了</del>隊伍的最前面。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：然後，隊伍<ins>排好了。你</ins>的<ins>位置，在</ins>最前面。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">340</span><span class="cid">ce9aa1f</span><span class="why">同句回放行，跟著 339 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：將來，這<del>種</del>白<del>色</del>石<del>灰岩</del>會<del>包住整座</del>金字塔，在陽光下閃閃發亮。</span></div><div class="row"><span class="lab">改</span><span class="txt">：將來，這<ins>樣的</ins>白石<ins>頭</ins>會<ins>把</ins>金字塔<ins>整個包起來</ins>，在陽光下閃閃發亮。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">366</span><span class="cid">c8280a9</span><span class="why">同句回放行，跟著 365 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：你把那塊白石頭握在手心裡，<del>覺</del>得<del>心滿意足</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你把那塊白石頭握在手心裡，<ins>握</ins>得<ins>緊緊的</ins>。</span></div></div>
+<h2>資料庫發揮了什麼作用</h2>
+<ul>
+<li>跨集比對對象（最近做完的兩集）：EP3, EP2；草稿：無</li>
+<li>因為前兩集用過而要改的：1 行：</li>
+<ul>
+<li>「走錯(片場|季節)」行 48 ← EP3 用過</li>
+</ul>
+<li>和草稿撞到（只提醒，不改）：0 行</li>
+<li>集內重複三次以上、靠資料庫的計次抓到的片段：3 個：</li>
+<ul>
+<li>「白色石灰岩」行 4, 239, 339</li>
+<li>「整座金字塔」行 8, 249, 339</li>
+<li>「你低頭看看」行 42, 62, 206</li>
+</ul>
+<li>口頭禪超過額度、靠計次抓到的：0 種</li>
+</ul>
+<h2>退回、待使用者決定</h2>
+<ul>
+<li>349（cfcd128）編輯的改法不合規則，退回原句：數字變了 []→[&#x27;兩&#x27;]。編輯想改成：你和博士對看一眼。要被揭穿了。兩個人踮起腳尖，一步一步往外溜，連印章也不要了。</li>
+</ul></section><section id="v-ep5" class="view"><h1>EP5 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+<h2>改前 → 改後</h2>
+<table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
+<tr><td>行數</td><td>213</td><td>213</td><td>回放行 32 不計</td></tr>
+<tr><td>AI 句型（E）命中行</td><td>3</td><td>1</td><td>不管用幾次都要改（有額度的句型例外）</td></tr>
+<tr><td>口頭禪／招牌說法（A、B）命中行</td><td>6</td><td>5</td><td>本身可以用，只是不能用太多；參考值</td></tr>
+<tr><td>超過額度、必須改的行</td><td>2</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>集內重複片段（≥3 次）</td><td>3</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>跨集撞到（最近做完的兩集：EP4, EP3）</td><td>0</td><td>0</td><td>硬門檻 = 0</td></tr>
+<tr><td>草稿撞到（無）</td><td>0</td><td>0</td><td>只提醒</td></tr>
+<tr><td>（停）短收尾比例</td><td>0%</td><td>0%</td><td>門檻 ≤60%</td></tr>
+<tr><td>句首連接詞比例</td><td>0%</td><td>0%</td><td>門檻 ≤10%（中文不算）</td></tr>
+<tr class="total"><td>結果</td><td><span class="fail">FAIL</span></td><td><span class="pass">PASS</span></td><td></td></tr>
+</tbody></table>
+<h2>改了幾行、為什麼</h2>
+<table><thead><tr><th>類別</th><th>行數</th><th>意思</th></tr></thead><tbody>
+<tr><td><span class="cat" style="background:#b3261e">用字</span></td><td>7</td><td>AI 用字／句型：不管用幾次都要改（不是而是、這意味著、說到底、金句收尾、替觀眾講情緒、機器字、書面語）</td></tr>
+<tr><td><span class="cat" style="background:#1f5fbf">頻率</span></td><td>9</td><td>頻率太高：這個說法本身沒錯，但這集用超過額度、同一片段用了三次以上、或最近兩集用過</td></tr>
+<tr><td><span class="cat" style="background:#7a4e00">節奏</span></td><td>0</td><td>節奏：（停）後面老是接俏皮話、句首老是連接詞</td></tr>
+<tr><td><span class="cat" style="background:#2e7d32">通順</span></td><td>2</td><td>通順：純潤稿，念起來拗口、贅字、主詞不清</td></tr>
+<tr><td><span class="cat" style="background:#6b6b6b">回放</span></td><td>1</td><td>回放行：和前面某行一字不差的重播，跟著原行改</td></tr>
+<tr class="total"><td>合計</td><td>19</td><td></td></tr>
+</tbody></table>
+<h2><span class="cat" style="background:#b3261e">用字</span> 7 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">63</span><span class="cid">c0a4031</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：這片板塊以前是海底，吸飽了水。它一鑽到又深又熱的地方，上面的地函就開始熔化，比較輕的岩漿<del>便</del>往上冒。</span></div><div class="row"><span class="lab">改</span><span class="txt">：這片板塊以前是海底，吸飽了水。它一鑽到又深又熱的地方，上面的地函就開始熔化，比較輕的岩漿<ins>會</ins>往上冒。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">77</span><span class="cid">c5e7d55</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：你<del>鬆了</del>一<del>口氣</del>，問他，那真正可怕的是什麼。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你<ins>屁股挪回來</ins>一<ins>點</ins>，問他，那真正可怕的是什麼。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">95</span><span class="cid">c82504c</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：你一邊走向城門，一邊告訴自己，進城只是為了救人，絕對不<del>是為了觀光</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你一邊走向城門，一邊告訴自己，進城只是為了救人，<ins>別的東西</ins>絕對不<ins>看</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">109</span><span class="cid">cbadc21</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：你嘴上說，你是來救人的，<del>不是來</del>吃東西<del>的</del>。（停）</span></div><div class="row"><span class="lab">改</span><span class="txt">：你嘴上說，你是來救人的，<ins>哪有時間</ins>吃東西。（停）</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">129</span><span class="cid">c590915</span><span class="why">用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：小助手在旁邊看了半天，終於鼓起勇氣，換了一個<del>比較接地氣</del>的說法。</span></div><div class="row"><span class="lab">改</span><span class="txt">：小助手在旁邊看了半天，終於鼓起勇氣，換了一個<ins>商人聽得進去</ins>的說法。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">156</span><span class="cid">c9ef591</span><span class="why">用字；通順審稿：「也因為」接不上前句</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>也因為</del>大家都躲進了屋裡，出城的路反而難得<del>地暢通</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>現在</ins>大家都躲進了屋裡，出城的路反而難得<ins>這麼空</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">200</span><span class="cid">c587f0e</span><span class="why">[E/tier1] 「這意味著|換言之|這代表著?|這說明了?|說白了|簡單說」本集第 1 行（quota 0）；[B/集內重複] 「位法醫人類學家」本集第 3 次，共 3 次；[B/集內重複] 「到現在還在」本集第 2 次，共 3 次；用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這</del>位<del>法醫人類</del>學<del>家</del>認為，<del>這代表</del>他們死得太快，來不及感覺到痛。不過也有研究認為，他們是被慢慢烤熱、悶死的，<del>科學家到現在還在爭論</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>那</ins>位<ins>研究遇難者的</ins>學<ins>者</ins>認為，他們死得太快，來不及感覺到痛。不過也有研究認為，他們是被慢慢烤熱、悶死的，<ins>兩派誰也說服不了誰</ins>。</span></div></div>
+<h2><span class="cat" style="background:#1f5fbf">頻率</span> 9 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">42</span><span class="cid">c88d042</span><span class="why">[A/tier2] 「某種程度上」本集第 1 行（quota 0）；用字</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以他現在靠歷史在你這裡賺時薪，<del>某種程度上，</del>也算證明了大人是錯的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以他現在靠歷史在你這裡賺時薪，<ins>多少</ins>也算證明了大人是錯的。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">100</span><span class="cid">cf41ab2</span><span class="why">[B/集內重複] 「背著空布袋」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：你們要找一個<del>背著空</del>布袋的商人，問題是，整條街的人都背著布袋。</span></div><div class="row"><span class="lab">改</span><span class="txt">：你們要找一個布袋<ins>空空</ins>的商人，問題是，整條街的人都背著布袋。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">115</span><span class="cid">c705e43</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：小助手跟他們從葡萄酒聊到天上的星星，從星星聊到海裡的魚，三個人笑<del>得東倒西歪</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：小助手跟他們從葡萄酒聊到天上的星星，從星星聊到海裡的魚，三個人笑<ins>到停不下來</ins>。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">165</span><span class="cid">c691ade</span><span class="why">[B/集內重複] 「位法醫人類學家」本集第 2 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：<del>這</del>位<del>法醫人類</del>學<del>家</del>說，往北往南都有人逃出去。但從倖存者留下的文字來看，逃出來的人多半往北走，遇難者的遺體則多半是在南邊找到的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：<ins>拿坡里那</ins>位學<ins>者</ins>說，往北往南都有人逃出去。但從倖存者留下的文字來看，逃出來的人多半往北走，遇難者的遺體則多半是在南邊找到的。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">170</span><span class="cid">c3710da</span><span class="why">[B/集內重複] 「背著空布袋」本集第 3 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：商人<del>背著空</del>布袋，你頂著一頭灰，小助手走在最前面，兩條腿一直在抖，可是一步都沒有慢下來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：商人<ins>的</ins>布袋<ins>還空著</ins>，你頂著一頭灰，小助手走在最前面，兩條腿一直在抖，可是一步都沒有慢下來。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">177</span><span class="cid">cfbcaa6</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：商人盯著那些大理石大宅，<del>眼神裡寫滿了</del>想在這裡住一晚<del>的渴望</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：商人盯著那些大理石大宅，<ins>一看就知道他</ins>想在這裡住一晚。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">186</span><span class="cid">c6ffb03</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：可是別以為這樣就沒事了。<del>就在這個時候</del>，撐不住的噴發柱，整個垮了下來。</span></div><div class="row"><span class="lab">改</span><span class="txt">：可是別以為這樣就沒事了。<ins>他話還沒說完</ins>，撐不住的噴發柱，整個垮了下來。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">188</span><span class="cid">cbd125f</span><span class="why">頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：這<del>就是</del>火山碎屑流，最燙可以到攝氏將近一千度，濃到能讓人窒息，一衝就是好幾公里。</span></div><div class="row"><span class="lab">改</span><span class="txt">：這<ins>叫</ins>火山碎屑流，最燙可以到攝氏將近一千度，濃到能讓人窒息，一衝就是好幾公里。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">202</span><span class="cid">c662984</span><span class="why">[B/集內重複] 「到現在還在」本集第 3 次，共 3 次；頻率</span></div><div class="row"><span class="lab">原</span><span class="txt">：超高的溫度，可能一瞬間就把腦燒成了玻璃。這是目前全世界唯一的例子，怎麼發生的，科學家<del>到現在</del>還<del>在研究</del>。</span></div><div class="row"><span class="lab">改</span><span class="txt">：超高的溫度，可能一瞬間就把腦燒成了玻璃。這是目前全世界唯一的例子，怎麼發生的，科學家還<ins>沒弄懂</ins>。</span></div></div>
+<h2><span class="cat" style="background:#2e7d32">通順</span> 2 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">54</span><span class="cid">c6a8f74</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：他要你別緊張。當時的人在信裡寫過，前幾天地<del>震</del>就<del>連著好幾天</del>，可是坎帕尼亞這一帶本來就常震，大家根本不放在心上。</span></div><div class="row"><span class="lab">改</span><span class="txt">：他要你別緊張。當時的人在信裡寫過，<ins>噴發</ins>前幾天<ins>，</ins>地就<ins>一直在搖</ins>，可是坎帕尼亞這一帶本來就常震，大家根本不放在心上。</span></div></div>
+<div class="chg"><div class="chg-h"><span class="lid">199</span><span class="cid">c35fb81</span><span class="why">通順</span></div><div class="row"><span class="lab">原</span><span class="txt">：那些骨骸，大多沒有<del>被火</del>燒<del>過的人</del>常見的那種，蜷縮起來的拳擊手姿勢。</span></div><div class="row"><span class="lab">改</span><span class="txt">：那些骨骸，大多沒有<ins>一般</ins>燒<ins>傷</ins>常見的那種，蜷縮起來的拳擊手姿勢。</span></div></div>
+<h2><span class="cat" style="background:#6b6b6b">回放</span> 1 行</h2>
+<div class="chg"><div class="chg-h"><span class="lid">43</span><span class="cid">c6a533e</span><span class="why">同句回放行，跟著 42 改</span></div><div class="row"><span class="lab">原</span><span class="txt">：所以他現在靠歷史在你這裡賺時薪，<del>某種程度上，</del>也算證明了大人是錯的。</span></div><div class="row"><span class="lab">改</span><span class="txt">：所以他現在靠歷史在你這裡賺時薪，<ins>多少</ins>也算證明了大人是錯的。</span></div></div>
+<h2>資料庫發揮了什麼作用</h2>
+<ul>
+<li>跨集比對對象（最近做完的兩集）：EP4, EP3；草稿：無</li>
+<li>因為前兩集用過而要改的：0 行</li>
+<li>和草稿撞到（只提醒，不改）：0 行</li>
+<li>集內重複三次以上、靠資料庫的計次抓到的片段：3 個：</li>
+<ul>
+<li>「位法醫人類學家」行 154, 165, 200</li>
+<li>「到現在還在」行 49, 200, 202</li>
+<li>「背著空布袋」行 80, 100, 170</li>
+</ul>
+<li>口頭禪超過額度、靠計次抓到的：1 種：</li>
+<ul>
+<li>「某種程度上」1 行（額度 0）行 42</li>
+</ul>
+</ul>
+<h2>退回、待使用者決定</h2>
+<ul>
+<li>（無）</li>
+</ul></section></div></main>
+<script>
+const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('nav a')];
+function show(){let k=location.hash.replace('#','');if(!document.getElementById('v-'+k))k='summary';
+views.forEach(v=>v.classList.toggle('on',v.id==='v-'+k));links.forEach(a=>a.classList.toggle('on',a.dataset.v===k));window.scrollTo(0,0);}
+addEventListener('hashchange',show);show();
+</script></body></html>
