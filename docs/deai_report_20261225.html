@@ -61,7 +61,18 @@ ul{padding-left:22px}li{margin:3px 0}code{background:#f1efe9;padding:0 4px;borde
 <li><b>譯名</b>：EP2 第 142 行「阿拉摩龍」和其他地方的「阿拉莫龍」不一致，編輯沒動，要你決定統一成哪個。</li>
 <li><b>EP1、EP2 已配音</b>：這兩集的改動採用就等於重配。</li>
 <li><b>資料庫狀態</b>：這次是測試，跑完後 <code>history.jsonl</code> 已還原成測試前的狀態（<code>history_backup_20261225_pre_v2.jsonl</code>）；測試版的登記另存 <code>history_test_v2_20261225.jsonl</code>。</li>
-</ul></section><section id="v-ep1" class="view"><h1>EP1 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
+</ul>
+<h2>丟進開源 AI 味偵測器的結果（使用者 2026-12-25 要求）</h2>
+<p>兩個 GitHub 開源中文偵測器（簡體，本機跑、稿子沒上傳；繁體先轉簡體）：hanyu-skill 的 14 維打分（0～100，越高越像 AI）、sloplint 的 14 條 regex 規則。</p>
+<table><thead><tr><th>集</th><th>hanyu 改前 → 改後</th><th>sloplint 改前 → 改後</th></tr></thead><tbody>
+<tr><td>EP1</td><td>11.1 → 11.1</td><td>0 → 0</td></tr>
+<tr><td>EP2</td><td>13.4 → 13.4</td><td>33.3 → 33.3</td></tr>
+<tr><td>EP3</td><td>10.4 → 10.3</td><td>0 → 0</td></tr>
+<tr><td>EP4</td><td>13.9 → 13.8</td><td>75.0 → 75.0</td></tr>
+<tr><td>EP5</td><td>15.8 → 15.8</td><td>50.0 → 50.0</td></tr>
+</tbody></table>
+<p><b>結論：分數幾乎不動，而且原稿本來就被判「乾淨」（hanyu 40 分以上才算有 AI 味）。</b> 原因是這兩個工具量的是文章式的 AI 味：「隨著…的發展」開場、「綜上所述」收尾、黑話大詞、破折號、句長過於均勻。stickman 的旁白本來就沒有這些。它們抓到的東西（「最後」當連接詞、「越來越」、「高度」、EP4 的「天花板」四次；sloplint 在 EP4 標的 6 次「翻譯腔」其實全是「當時」兩個字被 regex 誤判）我們的流程沒改，因為那些在口語旁白裡不是問題，或者是這集的梗。</p>
+<p>反過來，我們改的 97 句（口頭禪用太多次、前兩集用過的比喻、「不是A而是B」、替觀眾講情緒）這兩個工具一條都沒量到。所以<b>它們不能拿來當我們的成績單</b>，只能當一個「有沒有文章腔」的旁證：五集都沒有。商業偵測器（GPTZero 等）看的是統計困惑度、只對英文準，改過的稿還是模型寫的，預期也不會動；要跑得先開帳號拿 API 金鑰，而且稿子會上傳，這次沒做。</p></section><section id="v-ep1" class="view"><h1>EP1 台灣繁體中文 去 AI 腔報告（2026-12-25）</h1>
 <h2>改前 → 改後</h2>
 <table><thead><tr><th>項目</th><th>改前</th><th>改後</th><th>說明</th></tr></thead><tbody>
 <tr><td>行數</td><td>205</td><td>205</td><td>回放行 4 不計</td></tr>

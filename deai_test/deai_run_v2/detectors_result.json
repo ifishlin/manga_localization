@@ -1,0 +1,1949 @@
+[
+ [
+  "EP1",
+  {
+   "before": {
+    "sloplint": 0.0,
+    "sloplint_hits": {},
+    "hanyu": {
+     "score": 11.1,
+     "band": "干净",
+     "stats": {
+      "chars": 6255,
+      "cjk": 5215,
+      "paragraphs": 209,
+      "sentences": 321,
+      "avg_sent_len": 17.8
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.6,
+       "max": 20,
+       "hits": 4,
+       "per100": 0.08,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 26
+        },
+        {
+         "term": "最后",
+         "line": 42
+        },
+        {
+         "term": "最后",
+         "line": 128
+        },
+        {
+         "term": "最后",
+         "line": 161
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.0,
+       "max": 12,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.5,
+       "max": 10,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "长尾",
+         "line": 204
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "——",
+         "line": 184
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 4.6,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.46"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 0.9,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.50"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.34/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.5,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "狠狠",
+         "line": 178
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   },
+   "after": {
+    "sloplint": 0.0,
+    "sloplint_hits": {},
+    "hanyu": {
+     "score": 11.1,
+     "band": "干净",
+     "stats": {
+      "chars": 6251,
+      "cjk": 5212,
+      "paragraphs": 209,
+      "sentences": 320,
+      "avg_sent_len": 17.9
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.6,
+       "max": 20,
+       "hits": 4,
+       "per100": 0.08,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 26
+        },
+        {
+         "term": "最后",
+         "line": 42
+        },
+        {
+         "term": "最后",
+         "line": 128
+        },
+        {
+         "term": "最后",
+         "line": 161
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.0,
+       "max": 12,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.5,
+       "max": 10,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "长尾",
+         "line": 204
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "——",
+         "line": 184
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 4.6,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.45"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 0.9,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.50"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.34/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.5,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "狠狠",
+         "line": 178
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   }
+  }
+ ],
+ [
+  "EP2",
+  {
+   "before": {
+    "sloplint": 33.3,
+    "sloplint_hits": {
+     "翻译腔": 1
+    },
+    "hanyu": {
+     "score": 13.4,
+     "band": "干净",
+     "stats": {
+      "chars": 5067,
+      "cjk": 4208,
+      "paragraphs": 207,
+      "sentences": 263,
+      "avg_sent_len": 17.5
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 5.5,
+       "max": 20,
+       "hits": 7,
+       "per100": 0.17,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 28
+        },
+        {
+         "term": "最后",
+         "line": 28
+        },
+        {
+         "term": "最后",
+         "line": 68
+        },
+        {
+         "term": "最后",
+         "line": 93
+        },
+        {
+         "term": "最后",
+         "line": 157
+        },
+        {
+         "term": "最后",
+         "line": 159
+        },
+        {
+         "term": "最后",
+         "line": 179
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.7,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.05,
+       "samples": [
+        {
+         "term": "越来越",
+         "line": 66
+        },
+        {
+         "term": "高度",
+         "line": 108
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 3.2,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.55"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 0.7,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.52"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.6,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.12/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.7,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "绝了",
+         "line": 181
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   },
+   "after": {
+    "sloplint": 33.3,
+    "sloplint_hits": {
+     "翻译腔": 1
+    },
+    "hanyu": {
+     "score": 13.4,
+     "band": "干净",
+     "stats": {
+      "chars": 5065,
+      "cjk": 4208,
+      "paragraphs": 207,
+      "sentences": 263,
+      "avg_sent_len": 17.5
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 5.5,
+       "max": 20,
+       "hits": 7,
+       "per100": 0.17,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 28
+        },
+        {
+         "term": "最后",
+         "line": 28
+        },
+        {
+         "term": "最后",
+         "line": 68
+        },
+        {
+         "term": "最后",
+         "line": 93
+        },
+        {
+         "term": "最后",
+         "line": 157
+        },
+        {
+         "term": "最后",
+         "line": 159
+        },
+        {
+         "term": "最后",
+         "line": 179
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.7,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.05,
+       "samples": [
+        {
+         "term": "越来越",
+         "line": 66
+        },
+        {
+         "term": "高度",
+         "line": 108
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 3.2,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.55"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 0.7,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.51"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.6,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.14/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.7,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "绝了",
+         "line": 181
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   }
+  }
+ ],
+ [
+  "EP3",
+  {
+   "before": {
+    "sloplint": 0.0,
+    "sloplint_hits": {},
+    "hanyu": {
+     "score": 10.4,
+     "band": "干净",
+     "stats": {
+      "chars": 14472,
+      "cjk": 12368,
+      "paragraphs": 355,
+      "sentences": 604,
+      "avg_sent_len": 22.4
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.2,
+       "max": 20,
+       "hits": 8,
+       "per100": 0.06,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 172
+        },
+        {
+         "term": "最后",
+         "line": 173
+        },
+        {
+         "term": "最后",
+         "line": 254
+        },
+        {
+         "term": "最后",
+         "line": 255
+        },
+        {
+         "term": "最后",
+         "line": 312
+        },
+        {
+         "term": "最后",
+         "line": 313
+        },
+        {
+         "term": "最后",
+         "line": 341
+        },
+        {
+         "term": "最后",
+         "line": 342
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.1,
+       "max": 12,
+       "hits": 1,
+       "per100": 0.01,
+       "samples": [
+        {
+         "term": "越来越",
+         "line": 77
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 3.7,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.51"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.1,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.36"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.3,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.25/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.0,
+       "max": 20,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   },
+   "after": {
+    "sloplint": 0.0,
+    "sloplint_hits": {},
+    "hanyu": {
+     "score": 10.3,
+     "band": "干净",
+     "stats": {
+      "chars": 14489,
+      "cjk": 12395,
+      "paragraphs": 355,
+      "sentences": 605,
+      "avg_sent_len": 22.4
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.2,
+       "max": 20,
+       "hits": 8,
+       "per100": 0.06,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 172
+        },
+        {
+         "term": "最后",
+         "line": 173
+        },
+        {
+         "term": "最后",
+         "line": 254
+        },
+        {
+         "term": "最后",
+         "line": 255
+        },
+        {
+         "term": "最后",
+         "line": 312
+        },
+        {
+         "term": "最后",
+         "line": 313
+        },
+        {
+         "term": "最后",
+         "line": 341
+        },
+        {
+         "term": "最后",
+         "line": 342
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.1,
+       "max": 12,
+       "hits": 1,
+       "per100": 0.01,
+       "samples": [
+        {
+         "term": "越来越",
+         "line": 77
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 3.7,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.51"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.1,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.36"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.2,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.26/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.0,
+       "max": 20,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   }
+  }
+ ],
+ [
+  "EP4",
+  {
+   "before": {
+    "sloplint": 75.0,
+    "sloplint_hits": {
+     "翻译腔": 6
+    },
+    "hanyu": {
+     "score": 13.9,
+     "band": "干净",
+     "stats": {
+      "chars": 15527,
+      "cjk": 13171,
+      "paragraphs": 384,
+      "sentences": 804,
+      "avg_sent_len": 17.8
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.5,
+       "max": 20,
+       "hits": 10,
+       "per100": 0.08,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 40
+        },
+        {
+         "term": "最后",
+         "line": 41
+        },
+        {
+         "term": "最后",
+         "line": 56
+        },
+        {
+         "term": "最后",
+         "line": 57
+        },
+        {
+         "term": "最后",
+         "line": 325
+        },
+        {
+         "term": "最后",
+         "line": 326
+        },
+        {
+         "term": "最后",
+         "line": 331
+        },
+        {
+         "term": "最后",
+         "line": 332
+        },
+        {
+         "term": "最后",
+         "line": 377
+        },
+        {
+         "term": "最后",
+         "line": 378
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.2,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "高度",
+         "line": 251
+        },
+        {
+         "term": "高度",
+         "line": 252
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.8,
+       "max": 10,
+       "hits": 4,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 4.3,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.47"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.3,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.33"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.9,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.05/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.9,
+       "max": 20,
+       "hits": 4,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   },
+   "after": {
+    "sloplint": 75.0,
+    "sloplint_hits": {
+     "翻译腔": 6
+    },
+    "hanyu": {
+     "score": 13.8,
+     "band": "干净",
+     "stats": {
+      "chars": 15549,
+      "cjk": 13183,
+      "paragraphs": 384,
+      "sentences": 808,
+      "avg_sent_len": 17.8
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 2.5,
+       "max": 20,
+       "hits": 10,
+       "per100": 0.08,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 40
+        },
+        {
+         "term": "最后",
+         "line": 41
+        },
+        {
+         "term": "最后",
+         "line": 56
+        },
+        {
+         "term": "最后",
+         "line": 57
+        },
+        {
+         "term": "最后",
+         "line": 325
+        },
+        {
+         "term": "最后",
+         "line": 326
+        },
+        {
+         "term": "最后",
+         "line": 331
+        },
+        {
+         "term": "最后",
+         "line": 332
+        },
+        {
+         "term": "最后",
+         "line": 377
+        },
+        {
+         "term": "最后",
+         "line": 378
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.2,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.02,
+       "samples": [
+        {
+         "term": "高度",
+         "line": 251
+        },
+        {
+         "term": "高度",
+         "line": 252
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.8,
+       "max": 10,
+       "hits": 4,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 4.3,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.48"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.3,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.33"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.8,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.08/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 0.9,
+       "max": 20,
+       "hits": 4,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 169
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        },
+        {
+         "term": "天花板",
+         "line": 170
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   }
+  }
+ ],
+ [
+  "EP5",
+  {
+   "before": {
+    "sloplint": 50.0,
+    "sloplint_hits": {
+     "翻译腔": 2
+    },
+    "hanyu": {
+     "score": 15.8,
+     "band": "干净",
+     "stats": {
+      "chars": 7975,
+      "cjk": 6900,
+      "paragraphs": 245,
+      "sentences": 292,
+      "avg_sent_len": 25.5
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 3.4,
+       "max": 20,
+       "hits": 7,
+       "per100": 0.1,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 13
+        },
+        {
+         "term": "最后",
+         "line": 14
+        },
+        {
+         "term": "最后",
+         "line": 91
+        },
+        {
+         "term": "最后",
+         "line": 205
+        },
+        {
+         "term": "最后",
+         "line": 213
+        },
+        {
+         "term": "最后",
+         "line": 226
+        },
+        {
+         "term": "最后",
+         "line": 227
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.4,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "有效",
+         "line": 51
+        },
+        {
+         "term": "高度",
+         "line": 142
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 5.6,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.39"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.3,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.33"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.1,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.30/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 2.0,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.01,
+       "samples": [
+        {
+         "term": "收藏",
+         "line": 174
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   },
+   "after": {
+    "sloplint": 50.0,
+    "sloplint_hits": {
+     "翻译腔": 2
+    },
+    "hanyu": {
+     "score": 15.8,
+     "band": "干净",
+     "stats": {
+      "chars": 7958,
+      "cjk": 6884,
+      "paragraphs": 245,
+      "sentences": 292,
+      "avg_sent_len": 25.4
+     },
+     "dimensions": [
+      {
+       "name": "连接词",
+       "points": 3.4,
+       "max": 20,
+       "hits": 7,
+       "per100": 0.1,
+       "samples": [
+        {
+         "term": "最后",
+         "line": 13
+        },
+        {
+         "term": "最后",
+         "line": 14
+        },
+        {
+         "term": "最后",
+         "line": 91
+        },
+        {
+         "term": "最后",
+         "line": 205
+        },
+        {
+         "term": "最后",
+         "line": 213
+        },
+        {
+         "term": "最后",
+         "line": 226
+        },
+        {
+         "term": "最后",
+         "line": 227
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "万能开场",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "空洞副词",
+       "points": 0.4,
+       "max": 12,
+       "hits": 2,
+       "per100": 0.03,
+       "samples": [
+        {
+         "term": "有效",
+         "line": 51
+        },
+        {
+         "term": "高度",
+         "line": 142
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "黑话大词",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "递进排比",
+       "points": 0.0,
+       "max": 10,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "破折号滥用",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "emoji",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "结尾升华",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "无立场退让",
+       "points": 0.0,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      },
+      {
+       "name": "句长过均匀",
+       "points": 5.6,
+       "max": 7,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.39"
+      },
+      {
+       "name": "段落过均匀",
+       "points": 2.3,
+       "max": 3,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "变异系数 0.33"
+      },
+      {
+       "name": "缺乏具体细节",
+       "points": 2.1,
+       "max": 6,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": "具体信息 1.31/百字"
+      },
+      {
+       "name": "自媒体腔",
+       "points": 2.0,
+       "max": 20,
+       "hits": 1,
+       "per100": 0.01,
+       "samples": [
+        {
+         "term": "收藏",
+         "line": 174
+        }
+       ],
+       "unit": ""
+      },
+      {
+       "name": "公文学术套语",
+       "points": 0.0,
+       "max": 8,
+       "hits": 0,
+       "per100": 0.0,
+       "samples": [],
+       "unit": ""
+      }
+     ]
+    }
+   }
+  }
+ ]
+]
