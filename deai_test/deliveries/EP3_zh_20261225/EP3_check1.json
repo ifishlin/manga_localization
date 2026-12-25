@@ -1,0 +1,399 @@
+{
+ "ep": "EP3",
+ "lang": "zh",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 27,
+  "tic_over": 6,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 2,
+  "recent_eps": [],
+  "draft_eps": [
+   "EP1",
+   "EP2",
+   "EP4",
+   "EP5"
+  ],
+  "lines": 186,
+  "sentences": 317,
+  "pause_lines": 29,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.0,
+  "sent_len_sd": 11.4,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true
+ },
+ "flagged": {
+  "158": [
+   "[A/tier2] 「就在這時」本集第 2 行（quota 1）"
+  ],
+  "70": [
+   "[A/tier2] 「先說(一個|清楚|好)」本集第 2 行（quota 1）"
+  ],
+  "87": [
+   "[A/tier2] 「就這樣[^，。]{0,4}了」本集第 2 行（quota 1）"
+  ],
+  "59": [
+   "[D/tier0] 「翻譯成人話」本集第 1 行（quota 0）"
+  ],
+  "94": [
+   "[B/tier2] 「少得可憐」本集第 2 行（quota 1）"
+  ],
+  "104": [
+   "[B/tier2] 「一動也不動」本集第 2 行（quota 1）"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [
+  [
+   "忘了關的烤箱",
+   [
+    1
+   ],
+   [
+    "EP2"
+   ]
+  ],
+  [
+   "走錯(片場|季節)",
+   [
+    31
+   ],
+   [
+    "EP4"
+   ]
+  ]
+ ],
+ "tic_counts": [
+  {
+   "id": "zh-A-002",
+   "pattern": "就在這時",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    59,
+    158
+   ]
+  },
+  {
+   "id": "zh-A-003",
+   "pattern": "這時候，?你",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    59
+   ]
+  },
+  {
+   "id": "zh-A-006",
+   "pattern": "先說(一個|清楚|好)",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    40,
+    70
+   ]
+  },
+  {
+   "id": "zh-A-007",
+   "pattern": "不過話要?說清楚",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    51
+   ]
+  },
+  {
+   "id": "zh-A-008",
+   "pattern": "順便一提",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    56
+   ]
+  },
+  {
+   "id": "zh-A-011",
+   "pattern": "我們先暫停|先暫停一下",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    39
+   ]
+  },
+  {
+   "id": "zh-A-012",
+   "pattern": "好，(知識|科普|故事|課)(講完|上完)",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    47
+   ]
+  },
+  {
+   "id": "zh-A-013",
+   "pattern": "就這樣[^，。]{0,4}了",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    42,
+    87
+   ]
+  },
+  {
+   "id": "zh-A-014",
+   "pattern": "得出了?一個結論",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    67
+   ]
+  },
+  {
+   "id": "zh-A-015",
+   "pattern": "從這一刻起",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    69
+   ]
+  },
+  {
+   "id": "zh-A-019",
+   "pattern": "說不定",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 2,
+   "lids": [
+    8
+   ]
+  },
+  {
+   "id": "zh-A-020",
+   "pattern": "嚴格來(講|說)",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    40
+   ]
+  },
+  {
+   "id": "zh-D-001",
+   "pattern": "翻譯成人話",
+   "tier": 0,
+   "cat": "D",
+   "total": 1,
+   "quota": 0,
+   "lids": [
+    59
+   ]
+  },
+  {
+   "id": "zh-B-002",
+   "pattern": "一清二楚",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    75
+   ]
+  },
+  {
+   "id": "zh-B-003",
+   "pattern": "清清楚楚",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    38
+   ]
+  },
+  {
+   "id": "zh-B-004",
+   "pattern": "少得可憐",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    36,
+    94
+   ]
+  },
+  {
+   "id": "zh-B-005",
+   "pattern": "熱鬧得很",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    54
+   ]
+  },
+  {
+   "id": "zh-B-006",
+   "pattern": "整整齊齊",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    60
+   ]
+  },
+  {
+   "id": "zh-B-007",
+   "pattern": "像是?排練過",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    60
+   ]
+  },
+  {
+   "id": "zh-B-009",
+   "pattern": "一動也不動",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    48,
+    104
+   ]
+  },
+  {
+   "id": "zh-B-010",
+   "pattern": "走錯(片場|季節)",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    31
+   ]
+  },
+  {
+   "id": "zh-E-001",
+   "pattern": "不(?:是|只是|只|僅|光是|單是)[^，。！？]{1,15}[，,]?\\s*(?:而是|更是|而在於|才是真正)|與其說[^，。]{1,12}不如說",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 2,
+   "lids": [
+    168
+   ]
+  }
+ ],
+ "repeats": {
+  "帽子上的兩顆眼睛": [
+   78,
+   137
+  ],
+  "排白白的尖牙": [
+   14,
+   137
+  ],
+  "穿著怪獸外套": [
+   31,
+   47
+  ],
+  "斯堪地那維亞": [
+   34,
+   35
+  ],
+  "是隔壁部落的": [
+   67,
+   168
+  ],
+  "把帽子往下拉": [
+   78,
+   145
+  ],
+  "的根莖和種子": [
+   92,
+   143
+  ],
+  "頭丟進火堆裡": [
+   94,
+   155
+  ],
+  "就在這時候": [
+   59,
+   158
+  ],
+  "棕色的眼睛": [
+   64,
+   64
+  ],
+  "那頭長毛象": [
+   87,
+   109
+  ],
+  "全營地的人": [
+   88,
+   141
+  ],
+  "背上那排刺": [
+   91,
+   116
+  ],
+  "熟透的野莓": [
+   105,
+   105
+  ],
+  "了那罐煉乳": [
+   106,
+   112
+  ],
+  "大家圍著火": [
+   143,
+   168
+  ],
+  "在火堆旁邊": [
+   150,
+   160
+  ]
+ }
+}

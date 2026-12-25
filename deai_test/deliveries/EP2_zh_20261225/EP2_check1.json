@@ -1,0 +1,198 @@
+{
+ "ep": "EP2",
+ "lang": "zh",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 10,
+  "tic_over": 2,
+  "repeat_over": 1,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [
+   "EP1",
+   "EP3",
+   "EP4",
+   "EP5"
+  ],
+  "lines": 207,
+  "sentences": 257,
+  "pause_lines": 28,
+  "pause_short": 13,
+  "pause_short_ratio": 0.46,
+  "opener_ratio": 0.0,
+  "sent_len_sd": 9.9,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true
+ },
+ "flagged": {
+  "187": [
+   "[A/tier2] 「對了，」本集第 2 行（quota 1）"
+  ],
+  "201": [
+   "[B/tier2] 「得不得了」本集第 2 行（quota 1）"
+  ],
+  "121": [
+   "[B/集內重複] 「撞擊後大約」本集第 2 次，共 3 次"
+  ],
+  "149": [
+   "[B/集內重複] 「撞擊後大約」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "zh-A-002",
+   "pattern": "就在這時",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    141
+   ]
+  },
+  {
+   "id": "zh-A-003",
+   "pattern": "這時候，?你",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    4
+   ]
+  },
+  {
+   "id": "zh-A-005",
+   "pattern": "其實呢",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    18
+   ]
+  },
+  {
+   "id": "zh-A-010",
+   "pattern": "對了，",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    184,
+    187
+   ]
+  },
+  {
+   "id": "zh-A-018",
+   "pattern": "故事還沒完",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    199
+   ]
+  },
+  {
+   "id": "zh-A-019",
+   "pattern": "說不定",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 2,
+   "lids": [
+    188
+   ]
+  },
+  {
+   "id": "zh-B-001",
+   "pattern": "得不得了",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    86,
+    201
+   ]
+  },
+  {
+   "id": "zh-B-008",
+   "pattern": "你這輩子",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    94
+   ]
+  }
+ ],
+ "repeats": {
+  "台開到最強火的烤箱": [
+   103,
+   125
+  ],
+  "不要待在水邊": [
+   105,
+   139
+  ],
+  "比聖母峰還": [
+   19,
+   82
+  ],
+  "的最後幾天": [
+   28,
+   28
+  ],
+  "那顆大錘子": [
+   34,
+   117
+  ],
+  "炸出來的坑": [
+   58,
+   58
+  ],
+  "很高的地方": [
+   69,
+   124
+  ],
+  "公里的速度": [
+   78,
+   90
+  ],
+  "圈環狀的山": [
+   84,
+   197
+  ],
+  "可是石頭還": [
+   112,
+   153
+  ],
+  "撞擊後大約": [
+   113,
+   121,
+   149
+  ],
+  "那個大山洞": [
+   138,
+   147
+  ]
+ }
+}

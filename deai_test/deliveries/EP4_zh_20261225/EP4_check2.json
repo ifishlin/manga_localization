@@ -1,0 +1,127 @@
+{
+ "ep": "EP4",
+ "lang": "zh",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 3,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [
+   "EP1",
+   "EP2",
+   "EP3",
+   "EP5"
+  ],
+  "lines": 197,
+  "sentences": 414,
+  "pause_lines": 32,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.0,
+  "sent_len_sd": 8.6,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "zh-A-008",
+   "pattern": "順便一提",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    38
+   ]
+  },
+  {
+   "id": "zh-A-009",
+   "pattern": "老實說",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    191
+   ]
+  },
+  {
+   "id": "zh-B-009",
+   "pattern": "一動也不動",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    162
+   ]
+  }
+ ],
+ "repeats": {
+  "絕對不能纏在手上": [
+   109,
+   157
+  ],
+  "你的腿還在抖": [
+   163,
+   165
+  ],
+  "到底是怎麼": [
+   5,
+   128
+  ],
+  "法老的名字": [
+   17,
+   124
+  ],
+  "你低頭看看": [
+   23,
+   33
+  ],
+  "金字塔工地": [
+   26,
+   46
+  ],
+  "攤販把銅板": [
+   42,
+   44
+  ],
+  "去蓋金字塔": [
+   57,
+   186
+  ],
+  "還沒有定論": [
+   85,
+   130
+  ],
+  "你是可樂人": [
+   90,
+   148
+  ],
+  "能喝的麵包": [
+   93,
+   94
+  ],
+  "還有人替他": [
+   119,
+   138
+  ]
+ }
+}
