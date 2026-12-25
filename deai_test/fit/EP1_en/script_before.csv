@@ -1,0 +1,211 @@
+cid,en,changed,words,budget_words,note
+EP1R-01-01d,You're running through nothing but mud. And the trees on either side are three stories tall.,yes,16,19,over 1.09 -> shortened from 22 words; time-based target 20.2
+EP1R-01-02,And you've never run this fast in your life.,no,9,9,
+EP1R-01-03,But the thing behind you is even faster.,no,8,9,
+EP1R-01-04,Its mouth alone is bigger than your whole body.,no,9,10,
+EP1R-01-05,"Oh, and it's gaining on you.",no,6,8,
+EP1R-01-06d,"Right now, you're probably wondering: how on earth did I end up here? Hang on. That story starts this morning.",yes,20,22,over 1.15 -> shortened from 29 words; time-based target 25.2
+EP1R-02-N01,"So. On your desk, there are three things.",no,8,10,
+EP1R-02-N02,"Item one: bills. Electric, rent, student loans. All stamped past due in red.",yes,13,21,"over 1.19 -> shortened from 20 words; time-based target 16.8; round2: needed 1.304x at round1, shortened 15->13 words"
+EP1R-02-N03,"Item two: a notice. Not enough credits to graduate. Yep, year six of a four-year degree.
+(pause) And the person who cares about you most now? The department admin.",yes,29,32,over 1.24 -> shortened from 39 words; time-based target 31.5
+EP1R-02-N04,"And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.",no,25,23,
+EP1R-02-N05,"Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.",no,16,19,
+EP1R-02-N06,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun.""",no,25,24,
+EP1R-02-N07,"Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)",no,18,22,
+EP1R-02-N08,You glance at the pile of bills on your desk.,no,10,8,
+EP1R-02-N09,"Oh, fine. Might as well go.",no,6,8,
+EP1R-03-N01,The Doc's lab is right on campus.,no,7,8,
+EP1R-03-N02f,Right next to the administration building. A run-down little wooden shack.,no,11,13,
+EP1R-03-N03f,The warning signs on the door? You don't want to know what any of them mean.,no,16,13,
+EP1R-04-N01,"This time, the Doc says, it's the Cretaceous: North America, 66 million years ago! He's thrilled.",yes,16,22,over 1.13 -> shortened from 21 words; time-based target 18.6
+EP1R-04-N02,"But you're glued to your phone. You don't even look up.
+You ask him just one question: ""Why not the Jurassic?"" You've seen that movie five times.",yes,27,31,over 1.05 -> shortened from 34 words; time-based target 32.4
+EP1R-04-N03,"Now the Doc is not happy. ""There was no T. rex in the Jurassic! Your favorite dinosaur movie lies to you in the title.""",yes,24,26,over 1.02 -> shortened from 30 words; time-based target 29.4; revised after reviewer
+EP1R-04-04f,So the Doc draws a long timeline on the chalkboard.,no,10,13,
+cffdb77,The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived.,no,15,21,
+c884cfa,"After that, the Cretaceous, up to 66 million years ago. And T. rex comes last.",yes,15,18,over 1.17 -> shortened from 22 words; time-based target 18.8
+EP1R-04-N05,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.",no,41,38,
+c47d2a5,"But its legs only get four times stronger, while it's eight times heavier. Legs that can't hold it up can't run fast.",yes,22,24,over 1.12 -> shortened from 33 words; time-based target 29.5
+EP1R-04-N06,(pause) And you? You're scrolling on your phone.,no,8,9,
+EP1R-04-N07,"Lesson two: The fastest runner isn't the biggest or smallest. It's the one that's just right, about 200 pounds. Past 6,000 pounds, or 2,700 kilograms, its own weight slows it down.",yes,31,40,"over 1.29 -> shortened from 44 words; time-based target 34.1; round2: needed 1.265x at round1, shortened 33->31 words (revised after reviewer)"
+EP1R-04-N08,(pause) You let out a huge yawn.,no,7,8,
+EP1R-04-N09,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),no,29,30,
+EP1R-04-N10,"Instead, you just stroll, scrolling your phone, and the Doc never even clicks his stopwatch.",yes,15,18,over 1.07 -> shortened from 20 words; time-based target 18.7
+EP1R-04-N11,"Lesson three: The faster you run, the harder it is to turn. When cheetahs chase antelope, two out of three antelope escape.",yes,22,24,over 1.14 -> shortened from 26 words; time-based target 22.8; revised after reviewer
+EP1R-04-N12,"Demonstrating a sharp turn, the Doc nearly throws out his back.",yes,11,12,over 1.08 -> shortened from 13 words; time-based target 12.0; revised after reviewer
+EP1R-04-N13,"You glance up for a second, then go right back to scrolling.",no,12,11,
+EP1R-04-N14,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.",no,27,25,
+EP1R-04-N15,"""Got the stun gun?"" You pat your pocket. ""Yeah, yeah.""",yes,10,12,over 1.05 -> shortened from 13 words; time-based target 12.4; revised after reviewer
+EP1R-04-N16,"This thing has just one button on it. Press it, and you go home.",no,14,13,
+EP1R-04-N17,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!""
+And he hands you a survival guide, too. It's thick and heavy.",no,25,30,
+EP1R-04-N18,"You look at the guide. Then at the bag of chips next to it. And in the end, you go with the chips.
+Then you stuff them into your backpack, along with the button.",no,34,30,
+EP1R-04-17f,The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.,no,16,20,
+EP1R-04-18f,"But the machine does nothing, so the Doc gives it a good, hard smack.",no,14,13,
+EP1R-05-01d,"Time rolls back to North America, 66 million years ago.
+Back then, a huge sea ran down its middle. And you land in the western half.",yes,26,28,over 1.06 -> shortened from 29 words; time-based target 27.4
+EP1R-05-02d,Look: a blue flash in the forest.,yes,7,8,over 1.03 -> shortened from 10 words; time-based target 9.7
+EP1R-06-01,You land face-first. And the tunnel behind you closes right after.,no,11,14,
+EP1R-06-02,"It's hot and humid here, because Earth in this era is way hotter than today. Even the poles have no big ice sheets. And your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.",yes,38,45,over 1.04 -> shortened from 43 words; time-based target 41.3
+EP1R-06-03,"You open Google and search, ""How do I survive the Cretaceous?"" And it just keeps spinning, and spinning.",no,18,20,
+EP1R-06-04d,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.,no,17,21,
+EP1R-06-05d,"You look for some grass to sit and rest on. But in this era, grass hasn't spread into meadows yet. All you see are ferns, waist-high.",yes,26,27,over 1.07 -> shortened from 31 words; time-based target 29.0
+EP1R-06-06r,"Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.",yes,27,29,over 1.05 -> shortened from 31 words; time-based target 29.5
+EP1R-06-07d,Then the rock blinks.,no,4,10,
+EP1R-06-08dr,"That's an Ankylosaurus, armored all over, with a bony club on its tail. One swing of that club could knock you into next month. Luckily, all it wants is more sleep.",yes,31,33,over 1.01 -> shortened from 36 words; time-based target 35.6
+EP1R-06-09Wr,"You tiptoe away, nice and quiet.",no,6,8,
+EP1R-06-10,"After a while, you get thirsty. You open your backpack, and the water bottle pocket is empty. (pause) The bottle got left in the lab, along with the survival guide.",yes,30,32,over 1.04 -> shortened from 35 words; time-based target 33.7
+EP1R-06-11d,"Just then, you hear running water. (pause) Finally, one good thing today.",no,12,17,
+EP1R-07-01,"Across the river, duck-billed Edmontosaurus are drinking. Each one's elephant-sized, and they look pretty easygoing.",yes,15,21,"over 1.23 -> shortened from 29 words; time-based target 23.6; round2: needed 1.259x at round1, shortened 18->15 words"
+EP1R-07-02d,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.,no,14,15,
+EP1R-08-01,"Let's stop here for a second. Do you know where you are right now?
+This place is called Hell Creek, in what's now eastern Montana.
+Except you're 66 million years early.",no,31,34,
+EP1R-08-03d,"Okay, let's pull the camera up a little.",no,8,8,
+EP1R-08-04,"Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.
+Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.",no,61,56,
+EP1R-08-05d,"And the weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit year-round, a bit warmer than Montana today. Most trees are short flowering ones: palms, magnolias, and other broadleaf trees. Ferns cover the ground, dawn redwoods line the river, plus cycads and ginkgoes.",yes,44,59,"over 1.16 -> shortened from 66 words; time-based target 56.9; revised after reviewer; round2: needed 1.297x at round1, shortened 50->44 words"
+EP1R-08-08,"And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)",no,35,39,
+EP1R-08-09,"Sixty-six million years from now, this place will be a bone-dry wasteland.",no,12,14,
+EP1R-08-11d,"The first T. rex bones ever found? Dug up right here, in 1902.",yes,13,15,over 1.13 -> shortened from 16 words; time-based target 14.2
+EP1R-08-12,So the spot you're standing on right now... (pause) is T. rex's hometown.,no,13,17,
+EP1R-09-01,"You look down. Right by your shoe: a footprint. Three toes, about as long as your leg.
+And the mud around its edges is still slowly oozing water.",yes,28,29,over 1.08 -> shortened from 32 words; time-based target 29.6
+EP1R-09-02d,You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.,no,17,21,
+EP1R-09-03,Then the Edmontosaurus across the river all lift their heads at once and stop drinking. And they're all looking behind you.,yes,21,22,over 1.11 -> shortened from 25 words; time-based target 22.5
+EP1R-09-04,You don't want to turn around. (pause) But you do anyway.,no,11,12,
+EP1R-09-05d,"From behind a tree, a head slowly emerges. No roar. It's sniffing.",yes,12,15,over 1.15 -> shortened from 14 words; time-based target 12.2
+EP1R-09-06d,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.,no,33,34,
+EP1R-09-07d,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart.",no,27,28,
+EP1R-09-08,"Tip one: hide. So you dive into the ferns, but your butt's still sticking out.",no,15,19,
+EP1R-09-09,"The ferns hide you from its eyes, but not its nose. A T. rex's sense of smell is off the charts.",yes,21,22,over 1.03 -> shortened from 24 words; time-based target 23.3
+EP1R-09-10,"Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.",no,28,36,
+c74f09a,"And right now, it's staring you right in the eye.",no,10,10,
+EP1R-09-11,Tip three: climb a tree. So you climb the nearest one. (pause),no,12,19,
+EP1R-09-12,But this tree is a lot bendier than you thought.,no,10,9,
+EP1R-09-13d,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, right next to your water bottle.",no,31,30,
+EP1R-09-14,"It opens its huge jaws, and you can see every single tooth.",yes,12,14,over 1.1 -> shortened from 15 words; time-based target 13.6
+EP1R-09-15,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.",no,30,30,
+EP1R-09-16,You land and take off running.,yes,6,8,over 1.03 -> shortened from 10 words; time-based target 9.7
+EP1R-10-01,Hold on. Time out. Why didn't either of those two tricks work at all?,no,14,15,
+EP1R-10-02,"Let's start with ""If you don't move, the T. rex can't see you."" That idea comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.",no,29,31,
+EP1R-10-03,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.",no,23,24,
+EP1R-10-04,Which means it's really good at judging exactly how far away you are.,no,13,13,
+EP1R-10-05,"And its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.",yes,31,36,over 1.15 -> shortened from 40 words; time-based target 34.8
+EP1R-10-07,So how do scientists know all this?,no,7,9,
+EP1R-10-08d,They CT-scan T. rex skulls and look at the shape the brain left inside. That tells them just how good its eyes and nose really were.,yes,26,29,over 1.04 -> shortened from 34 words; time-based target 32.7
+EP1R-10-09,That move of yours... (pause) It saw you plain as day. Smelled you plain as day.,yes,16,19,over 1.07 -> shortened from 19 words; time-based target 17.8
+EP1R-11-01d,"It's closing in on you, and every time the ground shakes, you're sure you're done for.",no,16,14,
+EP1R-11-02,"But mid-chase, it starts to slow down. A body that heavy just can't run. The moment its legs try, the bones give out.",yes,23,24,over 1.14 -> shortened from 30 words; time-based target 26.3
+EP1R-11-03,"Its top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) That's called power walking.",yes,17,21,over 1.11 -> shortened from 23 words; time-based target 20.7
+EP1R-11-04d,"Still running, you turn and raise the camera. Hands shaking, you press the shutter anyway.",yes,15,19,over 1.03 -> shortened from 19 words; time-based target 18.4
+EP1R-11-05d,"The photo's blurry, but it's clearly a T. rex. (pause) Mission: finally half done.",yes,14,21,over 1.01 -> shortened from 16 words; time-based target 15.8
+EP1R-11-06,You climb up on a fallen log and wave it goodbye.,no,11,12,
+EP1R-11-07,"It stands far off, panting, watching you. And that look? It almost seems a little hurt.",yes,16,17,over 1.25 -> shortened from 22 words; time-based target 17.6; revised after reviewer
+EP1R-12-01,"Okay, now for the biggest question of this episode: why couldn't it catch you? The answer has to do with its size.",no,22,22,
+EP1R-12-06d,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier.",no,25,24,
+c7ef3d7,"But a bone's strength depends only on its thickness, so your bones would only get four times stronger. Every bone now carries twice the load.",yes,25,26,over 1.14 -> shortened from 34 words; time-based target 29.8
+EP1R-12-09d,"So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.",no,29,31,
+EP1R-12-11d,"Proportionally, a T. rex has more leg muscle than almost any animal ever.
+But all that muscle doesn't help. If it pushes past a power walk, its leg bones break. (pause)",yes,31,34,over 1.08 -> shortened from 35 words; time-based target 32.4; revised after reviewer
+EP1R-12-15d,"So how fast can a T. rex really run? In 2017, German scientist Hirt worked out animals' top speeds from body weight alone.",yes,23,27,over 1.06 -> shortened from 29 words; time-based target 27.4
+EP1R-12-16,"The result: the smallest aren't fast, the biggest aren't either. The fastest are in between, just the right size.
+So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.",yes,34,41,over 1.15 -> shortened from 43 words; time-based target 37.4
+EP1R-12-17d,"Of course, body shape matters too. At the same weight, a person and a cheetah? Not even close. (pause)",yes,19,22,over 1.12 -> shortened from 24 words; time-based target 21.4
+EP1R-12-18d,"So how did scientists figure out how fast a T. rex was?
+Back in the 1970s, a British zoologist named Alexander,",no,21,24,
+ce76e78,"noticed something: from a ferret to a rhino, every animal runs by the same basic rule, and it comes down to leg length and stride length.",yes,26,28,over 1.14 -> shortened from 35 words; time-based target 30.7
+EP1R-12-19,"So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+Now, this is a pretty rough method, and it could be way off.",no,51,44,
+EP1R-12-20,"By this method, big meat-eating dinosaurs were probably a bit faster than people.",yes,13,16,over 1.05 -> shortened from 18 words; time-based target 17.1
+EP1R-12-21,"Then in 2020, another team combined several of these methods with newly dug-up fossils and estimated speeds for over 70 kinds of dinosaurs at once. It turned out some dinosaurs had long legs for walking long distances without tiring.",yes,39,46,over 1.11 -> shortened from 48 words; time-based target 43.2
+EP1R-12-24,"Also in 2017, other scientists built a computer model of T. rex bones and muscles. The result: it could only power walk. If it really ran, its leg bones would give out.",yes,32,35,over 1.13 -> shortened from 39 words; time-based target 34.5
+EP1R-12-25d,"Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.",no,28,30,
+EP1R-12-26d,"Either way, one thing's for sure: a T. rex is slow to accelerate, and even slower to turn. A decent runner could well turn on the run and leave it behind.",yes,31,33,over 1.07 -> shortened from 41 words; time-based target 38.3; revised after reviewer
+EP1R-12-28,That T. rex back there wanted to chase you. It just couldn't.,yes,12,13,over 1.17 -> shortened from 18 words; time-based target 15.4; revised after reviewer | backcheck 修正
+EP1R-13-01d,"Fresh off your escape, you head downstream, whistling. You've got the photo. Now you just need a tooth. With this many T. rexes around, one's bound to lose a tooth.",yes,30,33,over 1.11 -> shortened from 40 words; time-based target 36.0
+EP1R-13-02d,"Hey, you outran a T. rex! First college student in history to do that. (pause) Also the first ever in year six of a four-year degree.",yes,26,27,over 1.11 -> shortened from 33 words; time-based target 29.7
+EP1R-13-02b,"You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)",no,40,35,
+c0a31e6,"So you head into the woods. Well, at least the woods look a little less like a restaurant.",no,18,18,
+EP1R-13-03f,"Grinning, you snap a selfie. (pause)",yes,6,9,over 1.15 -> shortened from 8 words; time-based target 7.0
+c9a21c5,"This one could totally go on your resume, right?",no,9,10,
+EP1R-13-04f,"Then suddenly, your smile freezes.",yes,5,9,over 1.07 -> shortened from 8 words; time-based target 7.5
+EP1R-13-05f,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.",no,28,26,
+EP1R-13-06f,"Just then, the ferns behind you rustle. (pause)
+But there's no wind at all today.",no,15,22,
+EP1R-14-01,"First up: a raptor. Taller than you, covered in feathers, with a curved, blade-like claw on its foot.",yes,18,22,over 1.06 -> shortened from 25 words; time-based target 23.6
+EP1R-14-02d,It can run about 15 to 20 miles an hour. That's about as fast as you.,no,16,14,
+EP1R-14-03,"That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.",no,19,16,
+EP1R-14-04,(pause) Click. Battery: zero.,no,4,9,
+EP1R-14-05,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) Too bad there's no signal.",no,20,28,
+EP1R-14-06,"So you just throw the stun gun at it, and nail it right in the head. (pause)",no,17,17,
+EP1R-14-07,"It tilts its head, like it's asking, ""That's it?""",yes,9,10,over 1.14 -> shortened from 13 words; time-based target 11.4
+EP1R-14-08d,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't.",no,17,18,
+EP1R-14-09,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet.",no,25,29,
+EP1R-14-10,It lowers its head and charges straight at you. You dodge to the side. (pause),no,15,16,
+EP1R-14-11,"Instead, it slams into the big tree trunk behind you.",yes,10,11,over 1.11 -> shortened from 13 words; time-based target 11.7
+EP1R-14-12d,"Third up: a Struthiomimus. Like a big, wingless ostrich with long, skinny legs.",yes,13,19,over 1.01 -> shortened from 17 words; time-based target 16.8
+EP1R-14-13d,"It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted.",no,21,23,
+EP1R-14-14,"Before long, they catch up again and surround you.",no,9,13,
+EP1R-14-15,"Then, suddenly, they all take off, running in three different directions. (pause)",no,12,18,
+EP1R-14-16,And it's not because of you. The bugs go quiet. So do the birds. Those three never looked back. (pause) It hits you: they weren't chasing. They were running for their lives.,yes,32,34,over 1.07 -> shortened from 35 words; time-based target 32.7; revised after reviewer
+EP1R-14-17d,"In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything your size.",yes,46,56,"over 1.07 -> shortened from 57 words; time-based target 53.3; round2: needed 1.277x at round1, shortened 50->46 words"
+EP1R-14-18,"You lock eyes. This time, you don't need the Doc's lesson. You just run.",yes,14,16,over 1.02 -> shortened from 18 words; time-based target 17.6
+EP1R-15-01,Freeze frame.,no,2,8,
+EP1R-15-02,"This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.
+Oh well. Guess we'll have to do this ourselves.",no,26,29,
+EP1R-15-03,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.",no,32,37,
+EP1R-15-04d,"What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras.
+But impalas and zebras got away two out of every three times they were chased.",no,32,34,
+EP1R-15-05d,"And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.",no,23,23,
+EP1R-15-06d,"They wait till the last second, then cut hard. The chaser's too fast to turn with them, and just watches them slip away.",yes,23,26,over 1.09 -> shortened from 35 words; time-based target 32.1; revised after reviewer
+EP1R-15-07nr3,"Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too.
+So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.",no,51,56,
+EP1R-15-09nW,"Move one: while it's still far off, keep zigzagging left and right. But don't stop or slow down. Get some distance first.",yes,22,24,over 1.08 -> shortened from 25 words; time-based target 23.1
+EP1R-15-10n,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again.
+It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.",no,49,45,
+EP1R-15-13,Okay. Unfreeze.,no,2,8,
+EP1R-16-P01,You're running through nothing but mud. And the trees on either side are three stories tall.,yes,16,19,over 1.1 -> shortened from 22 words; time-based target 20.0
+EP1R-16-P02,And you've never run this fast in your life.,no,9,10,
+EP1R-16-P03,But the thing behind you is even faster.,no,8,9,
+EP1R-16-P04,Its mouth alone is bigger than your whole body.,no,9,10,
+EP1R-16-P05,"Oh, and it's gaining on you. Now you finally know how you ended up here, right?",no,16,18,
+EP1R-16-04,"You land, and you keep right on running.
+You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages.",no,28,27,
+EP1R-16-05,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn.",no,24,19,
+EP1R-16-06,Suddenly you cut hard to the side. It overshoots.,yes,9,10,over 1.16 -> shortened from 14 words; time-based target 12.1
+EP1R-16-07d,"You cut again. It overshoots again. At about 33 miles an hour, it just can't turn.",yes,16,17,over 1.1 -> shortened from 20 words; time-based target 18.2
+EP1R-16-08,"And this time, it wipes out. Hard. (pause)",no,8,24,
+EP1R-16-09,But it gets right back up.,no,6,8,
+EP1R-16-10d,"See, humans are born distance runners. You just have to hold out longer. (pause) Problem is, you haven't even passed PE.",yes,21,27,over 1.06 -> shortened from 25 words; time-based target 23.6
+EP1R-17-01d,But you're totally spent. You just want to hide somewhere.,yes,10,11,over 1.1 -> shortened from 13 words; time-based target 11.8
+EP1R-17-02,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself.",no,20,19,
+EP1R-17-03d,"Too late to brake, it slams headfirst into the rock.",yes,10,11,over 1.06 -> shortened from 12 words; time-based target 11.3
+EP1R-17-04,Then the rock blinks. The Ankylosaurus is awake.,no,8,14,
+EP1R-17-05,It swings its tail club and sends the teenage T. rex flying.,no,12,14,
+EP1R-17-06,"You'd forgotten all about that rock, (pause) but the rock sure remembers you.",no,13,17,
+EP1R-17-07,"Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.",no,22,26,
+EP1R-17-08,"Tooth: check. Photo: check. Mission: finally complete! Too excited, you drop the camera.",yes,13,22,"over 1.29 -> shortened from 20 words; time-based target 15.5; revised after reviewer; round2: needed 1.275x at round1, shortened 14->13 words (revised after reviewer)"
+EP1R-17-09,"Then you remember one more thing in your backpack, something you've saved the whole trip. You hold out your chips to the Ankylosaurus. ""Thanks, rock.""",yes,25,28,over 1.01 -> shortened from 30 words; time-based target 29.7
+EP1R-17-10,It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.,no,18,22,
+EP1R-17-11,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.",no,25,29,
+EP1R-17-12,"That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.",no,18,18,
+EP1R-17-13,"The button lights up, and the tunnel opens. Sure enough, the Doc's gadgets all need a smack to work.",yes,19,20,over 1.02 -> shortened from 20 words; time-based target 19.6
+EP1R-17-14d,Then the tunnel closes. (pause),no,5,9,
+EP1R-17-15d,"But your backpack is still sitting on the ground, with your wallet and your student ID inside.",no,17,15,
+EP1R-18-N01,"You're finally back, covered in mud, lying on the lab floor.
+You hand the tooth and the photo to the Doc, and he's absolutely thrilled.",no,25,27,
+EP1R-18-N02,Then the Doc turns the camera over and takes a look.,no,11,9,
+EP1R-18-N03,"The photo's still there, (pause) but the camera isn't really much of a camera anymore.",no,15,17,
+EP1R-18-N04,Then he slides the cash out of the envelope and swaps in a receipt.,no,14,14,
+EP1R-18-N05,The receipt shows drawings: a broken camera and a stun gun. (pause),yes,12,17,over 1.02 -> shortened from 14 words; time-based target 13.7
+EP1R-18-N06,"Add it all up, and you're the one who owes the Doc money.",no,13,11,
+EP1R-18-N07,Then he pulls out your next assignment.,no,7,9,
+EP1R-18-N08,On it is a drawing of a bright star with a long tail.,no,13,12,
+EP1R-18-N09,"The Doc says he'll definitely pay next time. (pause) That's what he said last time, too.",no,16,18,
+EP1R-19-01d,"And on your desk, there's yet another bill.",no,8,9,
+EP1R-19-02d,"But hey, at least your phone's fully charged.",no,8,9,
+EP1R-20-01f,"Next time: 66 million years ago, an asteroid is heading straight for Earth.",no,13,18,
+EP1R-20-02f,"So what happens if, this time, you run into the one that wiped out the dinosaurs?",no,16,15,

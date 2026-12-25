@@ -1,0 +1,95 @@
+# deai_check EP1 en  (2026-12-25 20:33)
+
+## 總覽
+- FAIL  tic_hits ≤ 10
+- FAIL  tic_over_quota = 0
+- FAIL  repeat_over = 0
+- PASS  cross = 0
+- PASS  pause_short_ratio ≤ 60%
+- FAIL  opener_ratio ≤ 10%
+- 行數 200（回放行 4 不計）、句數 423、tics 命中 14、超標行 3、集內重複片段 13、跨集 0＋片段 0（比對 無）、草稿撞到 0（無）、（停）短收尾 16/46、句首連接詞 20%、句長 sd 5.6
+- 回放行（與前面某行一字不差，是劇情重播，不改）：163←1, 164←2, 165←3, 166←4
+
+## tics 命中（全部，含未超標）
+- en-B-006 [B/tier2] 「\b[Rr]ight now\b」×3（quota 2）行 59, 69, 81
+- en-A-005 [A/tier2] 「\b[Oo]f course\b」×2（quota 1）行 25, 111
+- en-B-005 [B/tier2] 「\bevery single\b」×2（quota 1）行 8, 85
+- en-A-002 [A/tier2] 「\b[Tt]hat means\b」×1（quota 1）行 104
+- en-A-004 [A/tier2] 「\b[Tt]urns out\b」×1（quota 1）行 49
+- en-A-006 [A/tier2] 「\b[Ss]ure enough\b」×1（quota 1）行 188
+- en-A-007 [A/tier2] 「\b[Jj]ust like that\b」×1（quota 1）行 161
+- en-B-001 [B/tier3] 「\bplain as day\b」×1（quota 1）行 95
+- en-B-002 [B/tier3] 「\bclear as day\b」×1（quota 1）行 85
+- en-B-004 [B/tier3] 「\bnot even close\b」×1（quota 1）行 111
+
+## 節奏（C 類）
+- 句首連接詞 85/423 = 20% > 10%（行 2, 3, 8, 11, 12, 21, 24, 25, 26, 39, 40, 41, 42, 44, 50, 52, 56, 63, 64, 65, 66, 69, 71, 72, 73, 74, 76, 78, 81, 82, 83, 91, 92, 93, 95, 97, 102, 104, 105, 107, 108, 110, 114, 117, 119, 120, 121, 123, 124, 127, 130, 135, 136, 141, 145, 146, 147, 150, 154, 155, 158, 159, 161, 171, 173, 174, 176, 179, 183, 184, 185, 189, 190, 193, 195, 198, 202, 204）
+
+## 要改的行（29）
+- 15 (014-01) You glance at the pile of bills on your desk.
+    - [B/集內重複] 「on your desk」本集第 2 次，共 3 次
+- 26 (024-01) (pause) And you? You're scrolling on your phone.
+    - [B/集內重複] 「scrolling on your phone」本集第 2 次，共 3 次
+    - [B/集內重複] 「on your phone」本集第 2 次，共 4 次
+- 30 (028-01) Instead, you stroll the whole way, scrolling on your phone, and the Doc never even gets to click his stopwatch.
+    - [B/集內重複] 「scrolling on your phone」本集第 3 次，共 3 次
+    - [B/集內重複] 「on your phone」本集第 3 次，共 4 次
+- 35 (033-01) He asks you, "Got the stun gun?" You pat your pocket. "Yeah, yeah."
+    - [B/集內重複] 「the stun gun」本集第 2 次，共 4 次
+- 51 (046-01) Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.
+    - [B/集內重複] 「just the right size」本集第 2 次，共 4 次
+    - [B/集內重複] 「right next to」本集第 2 次，共 4 次
+- 70 (062-01) You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg.
+    - [B/集內重複] 「right next to」本集第 3 次，共 4 次
+- 77 (068-01) Suddenly you remember an article you saved on your phone: "Three Tips for Surviving a T. rex." And you saved it offline, too. You feel so smart.
+    - [B/集內重複] 「on your phone」本集第 4 次，共 4 次
+- 81 (072-01) And right now, it's staring you right in the eye.
+    - [B/tier2] 「\b[Rr]ight now\b」本集第 3 行（quota 2）
+- 84 (075-01) As for the survival guide, the first page says just two words: "Run away." Too bad it's sitting on a table back in the lab, right next to your water bottle.
+    - [B/集內重複] 「right next to」本集第 4 次，共 4 次
+    - [B/集內重複] 「in the lab」本集第 2 次，共 3 次
+- 85 (076-01) It opens its huge jaws, and you can see every single tooth, clear as day.
+    - [B/tier2] 「\bevery single\b」本集第 2 行（quota 1）
+- 98 (089-01) Its top speed is only about 12 miles an hour, or 19 kilometers an hour. (pause) At that speed, a person could keep up just by power walking.
+    - [B/集內重複] 「about miles an hour」本集第 2 次，共 4 次
+    - [B/集內重複] 「miles an hour」本集第 2 次，共 6 次
+- 109 (099-01) The result: the smallest animals aren't fast, the biggest aren't fast either, and the fastest ones are not too big, not too small, just the right size.
+    - [B/集內重複] 「just the right size」本集第 3 次，共 4 次
+- 111 (100-01) Of course, body shape matters too. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)
+    - [A/tier2] 「\b[Oo]f course\b」本集第 2 行（quota 1）
+    - [B/集內重複] 「and it's not」本集第 2 次，共 4 次
+- 113 (101-02) Back in the 1970s, a British zoologist named Alexander, noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.
+    - [B/集內重複] 「back in the」本集第 2 次，共 3 次
+- 119 (106-01) Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.
+    - [B/集內重複] 「miles an hour」本集第 3 次，共 6 次
+- 128 (115-01) You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.
+    - [B/集內重複] 「just the right size」本集第 4 次，共 4 次
+- 132 (118-01) It can run about 15 to 20 miles an hour. That's about as fast as you.
+    - [B/集內重複] 「miles an hour」本集第 4 次，共 6 次
+- 133 (119-01) You remember you've still got the stun gun! You whip it out and hit the switch.
+    - [B/集內重複] 「the stun gun」本集第 3 次，共 4 次
+- 136 (122-01) So you just throw the stun gun at it, and nail it right in the head. (pause)
+    - [B/集內重複] 「the stun gun」本集第 4 次，共 4 次
+- 146 (132-01) And it's not because of you. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) Then it hits you: they weren't chasing you. They were running for their lives.
+    - [B/集內重複] 「and it's not」本集第 3 次，共 4 次
+- 147 (133-01) In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.
+    - [B/集內重複] 「about miles an hour」本集第 3 次，共 4 次
+    - [B/集內重複] 「miles an hour」本集第 5 次，共 6 次
+- 150 (136-01) This is where you'd open the survival guide. (pause) But it's still sitting on a table back in the lab.
+    - [B/集內重複] 「back in the」本集第 3 次，共 3 次
+    - [B/集內重複] 「in the lab」本集第 3 次，共 3 次
+- 155 (139-01) And it's not speed that saves them. Impalas could run faster, but when they're being chased, they actually don't go full speed.
+    - [B/集內重複] 「and it's not」本集第 4 次，共 4 次
+- 156 (140-01) They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away.
+    - [B/集內重複] 「to the side」本集第 2 次，共 3 次
+- 171 (152-01) So all of a sudden you cut hard to the side, and it overshoots.
+    - [B/集內重複] 「to the side」本集第 3 次，共 3 次
+- 172 (153-01) You cut again, and it overshoots again. At about 33 miles an hour? No way it can make that turn.
+    - [B/集內重複] 「about miles an hour」本集第 4 次，共 4 次
+    - [B/集內重複] 「miles an hour」本集第 6 次，共 6 次
+- 184 (165-01) Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. "Thanks, rock."
+    - [B/集內重複] 「bag of chips」本集第 2 次，共 3 次
+- 185 (166-01) It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.
+    - [B/集內重複] 「bag of chips」本集第 3 次，共 3 次
+- 201 (181-01) On your desk, there's yet another bill.
+    - [B/集內重複] 「on your desk」本集第 3 次，共 3 次

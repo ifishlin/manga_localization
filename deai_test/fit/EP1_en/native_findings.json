@@ -1,0 +1,180 @@
+[
+ {
+  "cid": "EP1R-09-09",
+  "severity": "must",
+  "problem": "'a sharp nose' means a pointy nose in American English; the sense is a keen sense of smell",
+  "current": "A T. rex's nose is extremely sharp.",
+  "suggested": "A T. rex's nose is extremely keen.",
+  "full_line": "The ferns hide you from its eyes, but not its nose. A T. rex's nose is extremely keen.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-16-07d",
+  "severity": "must",
+  "problem": "'mph' is an abbreviation the TTS may read letter by letter; every other speed in the script is spelled 'miles an hour'",
+  "current": "It overshoots again. At about 33 mph, it just can't turn.",
+  "suggested": "Overshoots again. At 33 miles an hour, it just can't turn.",
+  "full_line": "You cut again. Overshoots again. At 33 miles an hour, it just can't turn.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-02-N03",
+  "severity": "should",
+  "problem": "'Yep' has no source now that 沒錯 was cut; 'cares about you most now?' is clunky aloud",
+  "current": "Yep, year six of a four-year degree.\n(pause) The person who cares about you most now?",
+  "suggested": "Year six of a four-year degree.\n(pause) Who cares about you most these days?",
+  "full_line": "Item two: a notice. Not enough credits to graduate. Year six of a four-year degree.\n(pause) Who cares about you most these days? The department admin.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-04-N03",
+  "severity": "should",
+  "problem": "'lies to you in the title' is translationese; nobody says it that way",
+  "current": "Your favorite dinosaur movie lies to you in the title.",
+  "suggested": "Your favorite dinosaur movie's title is a lie.",
+  "full_line": "Now the Doc is not happy. \"There was no T. rex in the Jurassic! Your favorite dinosaur movie's title is a lie.\"",
+  "status": "done"
+ },
+ {
+  "cid": "c884cfa",
+  "severity": "should",
+  "problem": "'with T. rex last' is a clipped tag that sounds unfinished aloud",
+  "current": "up to 66 million years ago, with T. rex last.",
+  "suggested": "up to 66 million years ago. T. rex comes last.",
+  "full_line": "After that comes the Cretaceous, up to 66 million years ago. T. rex comes last.",
+  "status": "done"
+ },
+ {
+  "cid": "c47d2a5",
+  "severity": "should",
+  "problem": "'Legs that can't hold it can't run fast' makes the legs the runner; Chinese is 'if the legs can't hold it, it can't run fast'",
+  "current": "Its legs get only four times stronger, while it's eight times heavier. Legs that can't hold it can't run fast.",
+  "suggested": "Legs only four times stronger, body eight times heavier. If they can't hold it up, it can't run fast.",
+  "full_line": "Legs only four times stronger, body eight times heavier. If they can't hold it up, it can't run fast.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-04-N10",
+  "severity": "should",
+  "problem": "'scrolling your phone' drops the preposition; natural is 'scrolling on your phone' (as in N02, N06)",
+  "current": "you just stroll, scrolling your phone,",
+  "suggested": "you stroll, scrolling on your phone,",
+  "full_line": "Instead, you stroll, scrolling on your phone, and the Doc never even clicks his stopwatch.",
+  "status": "done"
+ },
+ {
+  "cid": "c74f09a",
+  "severity": "should",
+  "problem": "'Right this second ... right in the eye' doubles 'right' and trips the rhythm",
+  "current": "Right this second, it's staring you right in the eye.",
+  "suggested": "Right now, it's staring you straight in the eye.",
+  "full_line": "Right now, it's staring you straight in the eye."
+ },
+ {
+  "cid": "EP1R-09-14",
+  "severity": "should",
+  "problem": "'every single' is on the project's stock-phrase list and survived the pass; 'each tooth clearly' also recovers 清清楚楚",
+  "current": "you can see every single tooth.",
+  "suggested": "you can see each tooth clearly.",
+  "full_line": "It opens its huge jaws, and you can see each tooth clearly.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-10-04",
+  "severity": "should",
+  "problem": "dropping 所以 left this floating after the 55-degree fact; the causal link is gone",
+  "current": "It can tell exactly how far away you are.",
+  "suggested": "That tells it exactly how far away you are.",
+  "full_line": "That tells it exactly how far away you are.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-10-05",
+  "severity": "should",
+  "problem": "the appositive says the olfactory bulb 'is one of the keenest noses'; a period makes it a summary tag instead",
+  "current": "is especially well developed, one of the keenest noses of any dinosaur.",
+  "suggested": "is especially well developed. One of the keenest noses of any dinosaur.",
+  "full_line": "Its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed. One of the keenest noses of any dinosaur.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-10-09",
+  "severity": "should",
+  "problem": "'plain as day' is on the stock list and survived; 'Its nose had already smelled you' is nose-smells redundancy",
+  "current": "It saw you plain as day. Its nose had already smelled you, too.",
+  "suggested": "It saw the whole thing. It had already smelled you, too.",
+  "full_line": "That move of yours... (pause) It saw the whole thing. It had already smelled you, too.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-11-03",
+  "severity": "should",
+  "problem": "'A power walk keeps up with that' makes the walk the subject; Chinese says a person could keep up at a power walk",
+  "current": "A power walk keeps up with that.",
+  "suggested": "You'd keep up at a power walk.",
+  "full_line": "Top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) You'd keep up at a power walk.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-11d",
+  "severity": "should",
+  "problem": "'Push past a power walk' reads as an instruction to the listener; subject is the T. rex",
+  "current": "Push past a power walk, and its leg bones break.",
+  "suggested": "Anything past a power walk, and its leg bones break.",
+  "full_line": "Proportionally, a T. rex has more leg muscle than almost any animal ever. All that muscle doesn't help. Anything past a power walk, and its leg bones break. (pause)",
+  "status": "done"
+ },
+ {
+  "cid": "ce76e78",
+  "severity": "should",
+  "problem": "'runs by the same basic rule' is an odd collocation (one 'plays by' rules, 'follows' a rule)",
+  "current": "every animal runs by the same basic rule,",
+  "suggested": "every animal follows the same basic rule,",
+  "full_line": "noticed something: from a ferret to a rhino, every animal follows the same basic rule, and it comes down to leg length and stride length.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-26d",
+  "severity": "should",
+  "problem": "'could well' is British-leaning; US narrator would say 'has a real shot at'",
+  "current": "slow to accelerate, and even slower to turn. A decent runner could well turn on the run and leave it behind.",
+  "suggested": "slow to accelerate, even slower to turn. A decent runner has a real shot at turning mid-run and leaving it behind.",
+  "full_line": "Either way, a T. rex is slow to accelerate, even slower to turn. A decent runner has a real shot at turning mid-run and leaving it behind.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-28",
+  "severity": "should",
+  "problem": "it did chase you; what it couldn't do is catch you (matches 12-01 'why couldn't it catch you')",
+  "current": "That T. rex wanted to chase you.",
+  "suggested": "That T. rex wanted to catch you.",
+  "full_line": "That T. rex wanted to catch you. It just couldn't.",
+  "status": "done"
+ },
+ {
+  "cid": "c7ef3d7",
+  "severity": "should",
+  "problem": "'depends only on ... would only get' stacks two 'only's in one breath",
+  "current": "A bone's strength depends only on its thickness,",
+  "suggested": "A bone's strength depends on its thickness alone,",
+  "full_line": "A bone's strength depends on its thickness alone, so your bones would only get four times stronger. Every bone now carries twice the load."
+ },
+ {
+  "cid": "EP1R-14-16",
+  "severity": "should",
+  "problem": "'they weren't chasing' with no object sounds clipped; trimming 'It's' pays for 'you'",
+  "current": "It's not because of you. ... they weren't chasing. They were running for their lives.",
+  "suggested": "Not because of you. ... they weren't chasing you. They were running for their lives.",
+  "full_line": "Not because of you. The bugs go quiet. The birds, too. Those three never looked back. (pause) It hits you: they weren't chasing you. They were running for their lives.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-14-18",
+  "severity": "should",
+  "problem": "'You lock eyes.' needs a partner ('lock eyes with it'); 'Your eyes meet' stands alone",
+  "current": "You lock eyes.",
+  "suggested": "Your eyes meet.",
+  "full_line": "Your eyes meet. This time, you don't need the Doc's lesson. You just run.",
+  "status": "done"
+ }
+]

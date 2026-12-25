@@ -1,0 +1,277 @@
+
+
+你是美式英文母語的旁白編劇。下面是一支科普動畫的整集旁白（第二人稱「你」，會由 TTS 念出，畫面已經畫好、每一行的長度固定）。稿子是模型寫的，請改成真人編劇念稿的樣子。
+
+**只准做這六種改法：**
+1. 刪掉口頭禪式的轉場、預告、收尾、解釋標籤（報告 A 類列出的那些，以及你自己看到的同類）。刪了就直接接下一句，不要換成另一個口頭禪。
+2. 超過一次的招牌說法（B 類），第二次起換成平常的講法，或刪掉。
+3. 比喻後面又補一句解釋的，二選一留下。
+4. 節奏：報告標出的「（停）後面接十字以內俏皮收尾」太多時，把其中一部分改成不是俏皮話的接法（例如接動作、接事實），但**不能動（停）的數量和位置**。
+5. 書面語改成口語（登場→開始、得出結論→心裡有數、正悄悄地潛行→壓低身子慢慢靠近）。
+6. 潤稿：念起來拗口、贅字、主詞不清、一句塞兩件事的，改到念得順。這一項只管「順」，不管「好不好笑」「要不要多講」。
+
+**絕對不改：** 事實、數字、單位、專有名詞和固定譯名、笑點、行數、每行的（停）數量和位置、畫面上畫出來的東西（分鏡是照句子畫的）。每一行改後長度要在原來的 ±15% 以內。
+
+**換上去的說法要先對兩張清單：** 下面「黑名單」裡的不能用，「前兩集用過」裡的也不能用。如果想不到別的講法，就刪掉不要換。
+
+黑名單（這種語言的 tics，摘要）：
+- [Ww]hich means（A，一集 1 次）
+- [Tt]hat means（A，一集 1 次）
+- [Ii]n other words（A，一集 1 次）
+- [Tt]urns out（A，一集 1 次）
+- [Oo]f course（A，一集 1 次）
+- [Ss]ure enough（A，一集 1 次）
+- [Jj]ust like that（A，一集 1 次）
+- plain as day（B，最近兩集用過就避開）
+- clear as day（B，最近兩集用過就避開）
+- off the charts（B，最近兩集用過就避開）
+- not even close（B，最近兩集用過就避開）
+- every single（B，一集 1 次）
+- [Rr]ight now（B，一集 2 次）
+- [Nn]o choice but（B，一集 1 次）
+- crucial／delve／delves／pivotal／testament／showcase／showcases／vibrant／robust／landscape／enhance／additionally／tapestry／realm／embark／unleash／elevate／seamless／leverage（D，永遠不用）
+
+前兩集用過的招牌說法與比喻（避開）：
+比喻（換一個本體）：
+- （無）
+招牌句（換平常講法）：
+- （無）
+前兩集講過不只一次的片段（參考，不必刻意避，但別再加）：
+- （無）
+
+**這一輪的重點：** 這是有時間預算的配音稿（每格的秒數固定）：改後的每一行**不能比原句長**（字數或字元數只能相等或更少），其他規則照舊。輸出的全文照原語言寫。
+
+檢查報告（這一集超標的行與原因）：
+14｜[B/集內重複] 「on your desk」本集第 2 次，共 3 次
+36｜[B/集內重複] 「the stun gun」本集第 2 次，共 4 次
+64｜[B/tier2] 「\b[Rr]ight now\b」本集第 3 行（quota 2）
+75｜[B/tier2] 「\b[Rr]ight now\b」本集第 4 行（quota 2）
+78｜[B/集內重複] 「in the lab」本集第 2 次，共 3 次
+103｜[B/集內重複] 「just the right size」本集第 2 次，共 3 次
+111｜[B/集內重複] 「miles an hour」本集第 2 次，共 5 次
+121｜[B/集內重複] 「just the right size」本集第 3 次，共 3 次
+124｜[B/集內重複] 「miles an hour」本集第 3 次，共 5 次
+125｜[B/集內重複] 「the stun gun」本集第 3 次，共 4 次
+128｜[B/集內重複] 「the stun gun」本集第 4 次，共 4 次
+138｜[B/集內重複] 「and it's not」本集第 2 次，共 3 次
+139｜[B/集內重複] 「about miles an hour」本集第 2 次，共 3 次；[B/集內重複] 「miles an hour」本集第 4 次，共 5 次
+142｜[B/集內重複] 「in the lab」本集第 3 次，共 3 次
+145｜[B/集內重複] 「and it's not」本集第 3 次，共 3 次
+159｜[B/集內重複] 「about miles an hour」本集第 3 次，共 3 次；[B/集內重複] 「miles an hour」本集第 5 次，共 5 次
+187｜[B/集內重複] 「on your desk」本集第 3 次，共 3 次
+（整集）句首連接詞 76/422 = 18% > 10%（行 2, 3, 10, 11, 20, 22, 24, 25, 26, 27, 39, 40, 41, 42, 48, 50, 54, 59, 60, 61, 64, 65, 66, 67, 68, 70, 72, 75, 76, 77, 85, 86, 87, 91, 96, 99, 100, 101, 102, 103, 107, 109, 111, 113, 116, 117, 120, 122, 127, 128, 137, 138, 139, 142, 144, 145, 147, 148, 149, 160, 161, 163, 166, 171, 172, 176, 177, 179, 181, 184, 188, 190）
+
+輸出格式（純文字，不要表格）：
+- 先列「發現的痕跡」：`行號 | 哪個詞或句型 | A／B／C／D`，最多 40 條。
+- 再逐行輸出改稿，只列有改的行：`行號 | 改後全文`。
+- 最後一行：`改了 N 行`。
+
+整集旁白（行號 | 原文）：
+1｜You're running through nothing but mud. The trees on either side are three stories tall.
+2｜And you've never run this fast in your life.
+3｜But the thing behind you is even faster.
+4｜Its mouth alone is bigger than your whole body.
+5｜Oh, and it's gaining on you.
+6｜Right now, you're probably wondering: how on earth did I end up here? Hang on. That story starts this morning.
+7｜On your desk, there are just three things.
+8｜Item one: bills. Electric, rent, student loans. All stamped past due in red.
+9｜Item two: a notice. Not enough credits to graduate. Yep, year six of a four-year degree.
+(pause) The person who cares about you most now? The department admin.
+10｜And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.
+11｜Trouble is, you've only got one charging cable. (pause) So obviously, it went to the phone.
+12｜Just then, your phone lights up. It's a text from the Doc: "Got another job for you! Great hourly pay. Don't forget the stun gun."
+13｜Actually, this isn't your first job for the Doc. Last time, he said he'd pay, too. (pause)
+14｜You glance at the pile of bills on your desk.
+15｜Oh, fine. Might as well go.
+16｜The Doc's lab is right on campus.
+17｜Right next to the administration building. A run-down little wooden shack.
+18｜The warning signs on the door? You don't want to know what any of them mean.
+19｜This time, the Doc says, it's the Cretaceous: North America, 66 million years ago! He's thrilled.
+20｜But you're glued to your phone. You don't even look up.
+You ask him just one question: "Why not the Jurassic?" You've seen that movie five times.
+21｜Now the Doc is not happy. "There was no T. rex in the Jurassic! Your favorite dinosaur movie lies to you in the title."
+22｜So the Doc draws a long timeline on the chalkboard.
+23｜The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived.
+24｜After that, the Cretaceous, up to 66 million years ago. And T. rex comes last.
+25｜Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.
+26｜But its legs get only four times stronger, while it's eight times heavier. Legs that can't hold it can't run fast.
+27｜(pause) And you? You're scrolling on your phone.
+28｜Lesson two: The fastest runner isn't the biggest or smallest. It's the one that's just right, about 200 pounds. Past 6,000 pounds, or 2,700 kilograms, its own weight slows it down.
+29｜(pause) You let out a huge yawn.
+30｜The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)
+31｜Instead, you just stroll, scrolling your phone, and the Doc never even clicks his stopwatch.
+32｜Lesson three: The faster you run, the harder it is to turn. When cheetahs chase antelope, two out of three antelope escape.
+33｜Demonstrating a sharp turn, the Doc nearly throws out his back.
+34｜You glance up for a second, then go right back to scrolling.
+35｜Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.
+36｜"Got the stun gun?" You pat your pocket. "Yeah, yeah."
+37｜This thing has just one button on it. Press it, and you go home.
+38｜The Doc also tells you, "No T. rex photo, no tooth, no pay!"
+And he hands you a survival guide, too. It's thick and heavy.
+39｜You look at the guide. Then at the bag of chips next to it. And in the end, you go with the chips.
+Then you stuff them into your backpack, along with the button.
+40｜The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.
+41｜But nothing happens, so the Doc gives it a hard smack.
+42｜Time rolls back to North America, 66 million years ago.
+Back then, a huge sea ran down its middle. And you land in the western half.
+43｜Look: a blue flash in the forest.
+44｜You land face-first. The tunnel behind you closes right after.
+45｜It's hot and humid here, because Earth in this era is way hotter than today. Even the poles have no big ice sheets. Your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.
+46｜You open Google and search, "How do I survive the Cretaceous?" And it just keeps spinning, and spinning.
+47｜Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.
+48｜You look for some grass to sit and rest on. But in this era, grass hasn't spread into meadows yet. All you see are ferns, waist-high.
+49｜Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.
+50｜Then the rock blinks.
+51｜That's an Ankylosaurus, armored all over, with a bony club on its tail. One swing of that club could knock you into next month. Luckily, all it wants is more sleep.
+52｜You tiptoe away, nice and quiet.
+53｜After a while, you get thirsty. You open your backpack, and the water bottle pocket is empty. (pause) The bottle got left in the lab, along with the survival guide.
+54｜Then you hear running water. (pause) Finally, one good thing today.
+55｜Across the river, duck-billed Edmontosaurus are drinking. Each one's elephant-sized, and they look pretty easygoing.
+56｜You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.
+57｜Do you know where you're standing right now?
+This place is called Hell Creek, in what's now eastern Montana.
+Except you're 66 million years early.
+58｜Okay, let's pull the camera up a little.
+59｜Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.
+Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.
+60｜And the weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit year-round, a bit warmer than Montana today. Most trees are short flowering ones: palms, magnolias, and other broadleaf trees. Ferns cover the ground, dawn redwoods line the river, plus cycads and ginkgoes.
+61｜And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)
+62｜Sixty-six million years from now, this place will be a bone-dry wasteland.
+63｜The first T. rex bones ever found? Dug up right here, in 1902.
+64｜So the spot you're standing on right now... (pause) is T. rex's hometown.
+65｜You look down. Right by your shoe: a footprint. Three toes, about as long as your leg.
+And the mud around its edges is still slowly oozing water.
+66｜You look for the next footprint. But there isn't one. (pause) It walked this far, and no farther.
+67｜The Edmontosaurus across the river lift their heads at once and stop drinking. And they're all looking behind you.
+68｜You don't want to turn around. (pause) But you do anyway.
+69｜From behind a tree, a head slowly emerges. No roar. It's sniffing.
+70｜It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.
+71｜Suddenly you remember an article you saved on your phone: "Three Tips for Surviving a T. rex." And you saved it offline, too. You feel so smart.
+72｜Tip one: hide. So you dive into the ferns, but your butt's still sticking out.
+73｜The ferns hide you from its eyes, but not its nose. A T. rex's nose is extremely sharp.
+74｜Tip two: if you don't move, it can't see you. That's just the movies lying to you. A T. rex might even see better than an eagle.
+75｜And right now, it's staring you right in the eye.
+76｜Tip three: climb a tree. So you climb the nearest one. (pause)
+77｜But this tree is a lot bendier than you thought.
+78｜As for the survival guide, the first page says just two words: "Run away." Too bad it's sitting on a table back in the lab, right next to your water bottle.
+79｜It opens its huge jaws, and you can see every single tooth.
+80｜Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.
+81｜You land and take off running.
+82｜Hold on. Time out. Why didn't either of those two tricks work at all?
+83｜"If you don't move, the T. rex can't see you." That line comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.
+84｜A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.
+85｜So it can tell exactly how far away you are.
+86｜And its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.
+87｜So how do scientists know all this?
+88｜They CT-scan T. rex skulls and look at the shape the brain left inside. That tells them just how good its eyes and nose really were.
+89｜That move of yours... (pause) It saw you plain as day. Its nose had already smelled you, too.
+90｜It's closing in on you, and every time the ground shakes, you're sure you're done for.
+91｜But mid-chase, it starts to slow down. A body that heavy just can't run. The moment its legs try, the bones give out.
+92｜Top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) A power walk keeps up with that.
+93｜Still running, you turn and raise the camera. Hands shaking, you press the shutter anyway.
+94｜The photo's blurry, but it's clearly a T. rex. (pause) Mission: half done.
+95｜You climb up on a fallen log and wave it goodbye.
+96｜It stands far off, panting, watching you. And that look? It almost seems a little hurt.
+97｜Now for the biggest question of this episode: why couldn't it catch you? The answer's in its size.
+98｜Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier.
+99｜But a bone's strength depends only on its thickness, so your bones would only get four times stronger. Every bone now carries twice the load.
+100｜So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.
+101｜Proportionally, a T. rex has more leg muscle than almost any animal ever.
+But all that muscle doesn't help. Push past a power walk, and its leg bones break. (pause)
+102｜So how fast can a T. rex really run? In 2017, German scientist Hirt worked out animals' top speeds from body weight alone.
+103｜The result: the smallest aren't fast, the biggest aren't either. The fastest are in between, just the right size.
+So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+104｜Of course, body shape matters too. At the same weight, a person and a cheetah? Not even close. (pause)
+105｜How did scientists figure out how fast a T. rex was?
+Back in the 1970s, a British zoologist named Alexander,
+106｜noticed something: from a ferret to a rhino, every animal runs by the same basic rule, and it comes down to leg length and stride length.
+107｜So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+Now, this is a pretty rough method, and it could be way off.
+108｜By this method, big meat-eating dinosaurs were probably a bit faster than people.
+109｜Then in 2020, another team combined several of these methods with newly dug-up fossils and estimated speeds for over 70 kinds of dinosaurs at once. It turned out some dinosaurs had long legs for walking long distances without tiring.
+110｜Also in 2017, other scientists built a computer model of T. rex bones and muscles. The result: it could only power walk. If it really ran, its leg bones would give out.
+111｜Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.
+112｜Either way, one thing's for sure: a T. rex is slow to accelerate, and even slower to turn. A decent runner could well turn on the run and leave it behind.
+113｜So that T. rex wanted to chase you. It just couldn't.
+114｜Fresh off your escape, you head downstream, whistling. You've got the photo. Now you just need a tooth. With this many T. rexes around, one's bound to lose a tooth.
+115｜Hey, you outran a T. rex! First college student in history to do that. (pause) Also the first ever in year six of a four-year degree.
+116｜You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)
+117｜So you head into the woods. Well, at least the woods look a little less like a restaurant.
+118｜Grinning, you snap a selfie. (pause)
+119｜This one could totally go on your resume, right?
+120｜Then suddenly, your smile freezes.
+121｜You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.
+122｜The ferns behind you suddenly rustle. (pause)
+But there's no wind at all today.
+123｜First up: a raptor. Taller than you, covered in feathers, with a curved, blade-like claw on its foot.
+124｜It can run about 15 to 20 miles an hour. That's about as fast as you.
+125｜Oh right, the stun gun! You whip it out and hit the switch.
+126｜(pause) Click. Battery: zero.
+127｜Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) And that phone still has no signal.
+128｜So you just throw the stun gun at it, and nail it right in the head. (pause)
+129｜It tilts its head, like it's asking, "That's it?"
+130｜You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't.
+131｜Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet.
+132｜It lowers its head and charges straight at you. You dodge to the side. (pause)
+133｜Instead, it slams into the big tree trunk behind you.
+134｜Third up: a Struthiomimus. Like a big, wingless ostrich with long, skinny legs.
+135｜It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted.
+136｜Before long, they catch up again and surround you.
+137｜Then, suddenly, they all take off, running in three different directions. (pause)
+138｜And it's not because of you. The bugs go quiet. So do the birds. Those three never looked back. (pause) It hits you: they weren't chasing. They were running for their lives.
+139｜In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything your size.
+140｜You lock eyes. This time, you don't need the Doc's lesson. You just run.
+141｜Freeze frame.
+142｜Normally, you'd open the survival guide now. (pause) But it's still on that table in the lab.
+Oh well. Guess we'll have to do this ourselves.
+143｜There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.
+144｜What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras.
+But impalas and zebras got away two out of every three times they were chased.
+145｜And it's not speed that saves them. Impalas could run faster, but when chased, they don't even go full speed.
+146｜They wait till the last second, then cut hard. The chaser's too fast to turn with them, and just watches them slip away.
+147｜Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too.
+So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.
+148｜Move one: while it's still far off, keep zigzagging left and right. But don't stop or slow down. Get some distance first.
+149｜Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again.
+It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.
+150｜Okay. Unfreeze.
+155｜Oh, and it's gaining on you. Now you finally know how you ended up here, right?
+156｜You land, and you keep right on running.
+You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages.
+157｜This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn.
+158｜Suddenly you cut hard to the side. It overshoots.
+159｜You cut again. It overshoots again. At about 33 miles an hour, it just can't turn.
+160｜And this time, it wipes out. Hard. (pause)
+161｜But it gets right back up.
+162｜See, humans are born distance runners. You just have to hold out longer. (pause) Problem is, you haven't even passed PE.
+163｜But you're totally spent. You just want to hide somewhere.
+164｜You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself.
+165｜Too late to brake, it slams headfirst into the rock.
+166｜Then the rock blinks. The Ankylosaurus is awake.
+167｜It swings its tail club and sends the teenage T. rex flying.
+168｜You'd forgotten all about that rock, (pause) but the rock sure remembers you.
+169｜Something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.
+170｜Tooth: check. Photo: check. Mission: finally complete! Too excited, you drop the camera.
+171｜Then you remember one more thing in your backpack, something you've saved the whole trip. You hold out your chips to the Ankylosaurus. "Thanks, rock."
+172｜It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.
+173｜Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.
+174｜You remember the Doc's go-to repair move, and give the duct tape a good, hard smack.
+175｜The button lights up, and the tunnel opens. Sure enough, the Doc's gadgets all need a smack to work.
+176｜Then the tunnel closes. (pause)
+177｜But your backpack is still sitting on the ground, with your wallet and your student ID inside.
+178｜You're finally back, covered in mud, lying on the lab floor.
+You hand the tooth and the photo to the Doc, and he's absolutely thrilled.
+179｜Then the Doc turns the camera over and takes a look.
+180｜The photo's still there, (pause) but the camera isn't really much of a camera anymore.
+181｜Then he slides the cash out of the envelope and swaps in a receipt.
+182｜The receipt shows drawings: a broken camera and a stun gun. (pause)
+183｜Add it all up, and you're the one who owes the Doc money.
+184｜Then he pulls out your next assignment.
+185｜On it is a drawing of a bright star with a long tail.
+186｜The Doc says he'll definitely pay next time. (pause) That's what he said last time, too.
+187｜On your desk, there's yet another bill.
+188｜But hey, at least your phone's fully charged.
+189｜Next time: 66 million years ago, an asteroid is heading straight for Earth.
+190｜So what happens if, this time, you run into the one that wiped out the dinosaurs?
+（另有 4 行是前面某行的一字不差重播，已略去，會跟著原行一起改。）
+

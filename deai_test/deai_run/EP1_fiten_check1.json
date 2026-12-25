@@ -1,0 +1,449 @@
+{
+ "ep": "EP1",
+ "lang": "en",
+ "summary": {
+  "callbacks": 4,
+  "tic_hits": 10,
+  "tic_over": 2,
+  "repeat_over": 7,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 186,
+  "sentences": 422,
+  "pause_lines": 46,
+  "pause_short": 18,
+  "pause_short_ratio": 0.39,
+  "opener_ratio": 0.18,
+  "sent_len_sd": 4.9,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 10": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": false
+ },
+ "flagged": {
+  "64": [
+   "[B/tier2] 「\\b[Rr]ight now\\b」本集第 3 行（quota 2）"
+  ],
+  "75": [
+   "[B/tier2] 「\\b[Rr]ight now\\b」本集第 4 行（quota 2）"
+  ],
+  "139": [
+   "[B/集內重複] 「about miles an hour」本集第 2 次，共 3 次",
+   "[B/集內重複] 「miles an hour」本集第 4 次，共 5 次"
+  ],
+  "159": [
+   "[B/集內重複] 「about miles an hour」本集第 3 次，共 3 次",
+   "[B/集內重複] 「miles an hour」本集第 5 次，共 5 次"
+  ],
+  "103": [
+   "[B/集內重複] 「just the right size」本集第 2 次，共 3 次"
+  ],
+  "121": [
+   "[B/集內重複] 「just the right size」本集第 3 次，共 3 次"
+  ],
+  "111": [
+   "[B/集內重複] 「miles an hour」本集第 2 次，共 5 次"
+  ],
+  "124": [
+   "[B/集內重複] 「miles an hour」本集第 3 次，共 5 次"
+  ],
+  "14": [
+   "[B/集內重複] 「on your desk」本集第 2 次，共 3 次"
+  ],
+  "187": [
+   "[B/集內重複] 「on your desk」本集第 3 次，共 3 次"
+  ],
+  "36": [
+   "[B/集內重複] 「the stun gun」本集第 2 次，共 4 次"
+  ],
+  "125": [
+   "[B/集內重複] 「the stun gun」本集第 3 次，共 4 次"
+  ],
+  "128": [
+   "[B/集內重複] 「the stun gun」本集第 4 次，共 4 次"
+  ],
+  "138": [
+   "[B/集內重複] 「and it's not」本集第 2 次，共 3 次"
+  ],
+  "145": [
+   "[B/集內重複] 「and it's not」本集第 3 次，共 3 次"
+  ],
+  "78": [
+   "[B/集內重複] 「in the lab」本集第 2 次，共 3 次"
+  ],
+  "142": [
+   "[B/集內重複] 「in the lab」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {
+  "151": 1,
+  "152": 2,
+  "153": 3,
+  "154": 4
+ },
+ "c_flags": [
+  "句首連接詞 76/422 = 18% > 10%（行 2, 3, 10, 11, 20, 22, 24, 25, 26, 27, 39, 40, 41, 42, 48, 50, 54, 59, 60, 61, 64, 65, 66, 67, 68, 70, 72, 75, 76, 77, 85, 86, 87, 91, 96, 99, 100, 101, 102, 103, 107, 109, 111, 113, 116, 117, 120, 122, 127, 128, 137, 138, 139, 142, 144, 145, 147, 148, 149, 160, 161, 163, 166, 171, 172, 176, 177, 179, 181, 184, 188, 190）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    47
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    104
+   ]
+  },
+  {
+   "id": "en-A-006",
+   "pattern": "\\b[Ss]ure enough\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    175
+   ]
+  },
+  {
+   "id": "en-A-007",
+   "pattern": "\\b[Jj]ust like that\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    149
+   ]
+  },
+  {
+   "id": "en-B-001",
+   "pattern": "\\bplain as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    89
+   ]
+  },
+  {
+   "id": "en-B-005",
+   "pattern": "\\bevery single\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    79
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 4,
+   "quota": 2,
+   "lids": [
+    6,
+    57,
+    64,
+    75
+   ]
+  }
+ ],
+ "repeats": {
+  "then the rock blinks": [
+   50,
+   166
+  ],
+  "oh and it's gaining": [
+   5,
+   155
+  ],
+  "and it's gaining on": [
+   5,
+   155
+  ],
+  "it's gaining on you": [
+   5,
+   155
+  ],
+  "four times stronger": [
+   26,
+   99
+  ],
+  "eight times heavier": [
+   26,
+   98
+  ],
+  "about miles an hour": [
+   30,
+   139,
+   159
+  ],
+  "just the right size": [
+   49,
+   103,
+   121
+  ],
+  "a four year degree": [
+   9,
+   115
+  ],
+  "the faster you run": [
+   32,
+   157
+  ],
+  "faster you run the": [
+   32,
+   157
+  ],
+  "you run the harder": [
+   32,
+   157
+  ],
+  "you don't want to": [
+   18,
+   68
+  ],
+  "run the harder it": [
+   32,
+   157
+  ],
+  "your backpack and": [
+   53,
+   173
+  ],
+  "if you don't move": [
+   74,
+   83
+  ],
+  "the harder it is": [
+   32,
+   157
+  ],
+  "the stun gun you": [
+   36,
+   125
+  ],
+  "across the river": [
+   55,
+   67
+  ],
+  "take off running": [
+   81,
+   137
+  ],
+  "about as fast as": [
+   111,
+   124
+  ],
+  "harder it is to": [
+   32,
+   157
+  ],
+  "more leg muscle": [
+   100,
+   101
+  ],
+  "of a four year": [
+   9,
+   115
+  ],
+  "and a stun gun": [
+   10,
+   182
+  ],
+  "along with the": [
+   39,
+   53
+  ],
+  "now this place": [
+   57,
+   62
+  ],
+  "year six of a": [
+   9,
+   115
+  ],
+  "six of a four": [
+   9,
+   115
+  ],
+  "right next to": [
+   17,
+   78
+  ],
+  "to your phone": [
+   20,
+   127
+  ],
+  "twice as tall": [
+   25,
+   98
+  ],
+  "on your phone": [
+   27,
+   71
+  ],
+  "miles an hour": [
+   30,
+   111,
+   124,
+   139,
+   159
+  ],
+  "can hit about": [
+   30,
+   139
+  ],
+  "it is to turn": [
+   32,
+   157
+  ],
+  "then he pulls": [
+   40,
+   184
+  ],
+  "on the ground": [
+   61,
+   177
+  ],
+  "can't see you": [
+   74,
+   83
+  ],
+  "its leg bones": [
+   101,
+   110
+  ],
+  "this time you": [
+   140,
+   190
+  ],
+  "on your desk": [
+   7,
+   14,
+   187
+  ],
+  "the stun gun": [
+   12,
+   36,
+   125,
+   128
+  ],
+  "bag of chips": [
+   39,
+   172
+  ],
+  "you look for": [
+   48,
+   66
+  ],
+  "too bad it's": [
+   56,
+   78
+  ],
+  "and it's not": [
+   61,
+   138,
+   145
+  ],
+  "right in the": [
+   75,
+   128
+  ],
+  "you land and": [
+   81,
+   156
+  ],
+  "and take off": [
+   81,
+   149
+  ],
+  "a power walk": [
+   92,
+   101
+  ],
+  "you turn and": [
+   93,
+   130
+  ],
+  "look up you": [
+   20,
+   116
+  ],
+  "look at the": [
+   39,
+   88
+  ],
+  "in this era": [
+   45,
+   48
+  ],
+  "back in the": [
+   78,
+   105
+  ],
+  "to the side": [
+   132,
+   158
+  ],
+  "too fast to": [
+   146,
+   149
+  ],
+  "as tall as": [
+   25,
+   70
+  ],
+  "two out of": [
+   32,
+   144
+  ],
+  "a huge sea": [
+   42,
+   59
+  ],
+  "in the lab": [
+   53,
+   78,
+   142
+  ],
+  "you snap a": [
+   56,
+   118
+  ],
+  "to you a": [
+   35,
+   74
+  ]
+ }
+}

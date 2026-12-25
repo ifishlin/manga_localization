@@ -1,0 +1,37 @@
+發現的痕跡
+25 | Dann beginnt（與 24 連續兩個 Dann 開頭） | D
+26 | Also（本集第 3 次，quota 2） | A
+42 | einst（書面語） | C
+49 | Zum Glück（49/51 兩格連用） | B
+83 | er dich nicht（本集第 2 次） | B
+85 | Also（本集第 4 次） | A
+97 | Nun die wichtigste Frage（預告式開場） | A
+97 | er dich nicht（本集第 3 次） | B
+103 | Ergebnis:（解釋標籤，103/109/110 三次） | A
+103 | am schnellsten ist（本集第 2 次） | B
+109 | Ergebnis:（解釋標籤，第 2 次） | A
+112 | Egal wie, eins ist sicher（口頭禪式鋪墊） | A
+117 | Also（本集第 5 次） | A
+121 | am schnellsten ist（本集第 3 次） | B
+122 | plötzlich（120/122/137 三次） | B
+125 | Dir fällt … ein（71/121/125/174 四次） | B
+131 | als trüge er（虛擬式，書面語） | C
+162 | nur … Nur（贅字，前後句重複） | D
+
+25｜Die Vorlesung beginnt. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.
+26｜Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Kein Tempo.
+42｜Sechsundsechzig Millionen Jahre zurück, Nordamerika. Mittendrin lag mal ein großes Meer. Du landest in der Westhälfte.
+49｜Da: ein großer, bemooster Stein. Flach, kühl, genau richtig. Zum ersten Mal heute denkst du: Gar nicht übel, der Job.
+83｜Stillhalten, dann übersieht er dich. Der Satz stammt aus Jurassic Park. Wissenschaftlich ist da gar nichts dran.
+85｜Er schätzt sehr gut, wie weit du weg bist.
+97｜Die wichtigste Frage der Folge: Warum entkommst du ihm? Die Antwort: seine Größe.
+103｜Ganz Kleine sind langsam, ganz Große auch. Schnell ist nur die Mitte. Dinos über zweitausendsiebenhundert Kilo kann ein fitter junger Mensch wohl abhängen.
+109｜Zweitausendzwanzig kombinierte ein Team mehrere Methoden plus neue Fossilien und schätzte das Tempo von über siebzig Dinoarten. Manche langen Beine waren fürs ausdauernde Gehen gemacht.
+112｜Egal wie schnell: Ein T. rex beschleunigt langsam und dreht noch langsamer. Wer gut zu Fuß ist, hängt ihn mit Haken wohl ab.
+117｜Ab in den Wald. Der sieht wenigstens weniger nach Restaurant aus.
+121｜Dir fällt ein, was der Doc sagte, als du gähntest. Nicht das Größte ist das Schnellste, sondern das Mittelgroße.
+122｜Hinter dir bewegt sich der Farn. (pause) Dabei weht heute kein Wind.
+125｜Der Elektroschocker! Du ziehst ihn und drückst den Schalter.
+131｜Nummer zwei, ein Pachycephalosaurus. Auf dem Kopf eine dicke runde Knochenplatte, (pause) wie ein Helm.
+162｜Menschen sind geborene Langstreckenläufer. Halt länger durch. (pause) Nur fehlen dir sogar die Leistungspunkte in Sport.
+改了 16 行

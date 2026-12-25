@@ -1,0 +1,233 @@
+{
+ "ep": "EP1",
+ "lang": "en",
+ "summary": {
+  "callbacks": 4,
+  "tic_hits": 8,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 186,
+  "sentences": 419,
+  "pause_lines": 46,
+  "pause_short": 22,
+  "pause_short_ratio": 0.48,
+  "opener_ratio": 0.02,
+  "sent_len_sd": 4.9,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 10": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {
+  "151": 1,
+  "152": 2,
+  "153": 3,
+  "154": 4
+ },
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    47
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    104
+   ]
+  },
+  {
+   "id": "en-A-006",
+   "pattern": "\\b[Ss]ure enough\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    175
+   ]
+  },
+  {
+   "id": "en-A-007",
+   "pattern": "\\b[Jj]ust like that\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    149
+   ]
+  },
+  {
+   "id": "en-B-001",
+   "pattern": "\\bplain as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    89
+   ]
+  },
+  {
+   "id": "en-B-005",
+   "pattern": "\\bevery single\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    79
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    6,
+    57
+   ]
+  }
+ ],
+ "repeats": {
+  "four times stronger": [
+   26,
+   99
+  ],
+  "eight times heavier": [
+   26,
+   98
+  ],
+  "a four year degree": [
+   9,
+   115
+  ],
+  "across the river": [
+   55,
+   67
+  ],
+  "take off running": [
+   81,
+   137
+  ],
+  "the rock blinks": [
+   50,
+   166
+  ],
+  "more leg muscle": [
+   100,
+   101
+  ],
+  "you don't want": [
+   18,
+   68
+  ],
+  "faster you run": [
+   32,
+   157
+  ],
+  "run the harder": [
+   32,
+   157
+  ],
+  "you don't move": [
+   74,
+   83
+  ],
+  "miles per hour": [
+   111,
+   124
+  ],
+  "right next to": [
+   17,
+   78
+  ],
+  "don't want to": [
+   18,
+   68
+  ],
+  "twice as tall": [
+   25,
+   98
+  ],
+  "miles an hour": [
+   30,
+   139
+  ],
+  "your stun gun": [
+   36,
+   125
+  ],
+  "can't see you": [
+   74,
+   83
+  ],
+  "its leg bones": [
+   101,
+   110
+  ],
+  "about as fast": [
+   111,
+   124
+  ],
+  "stun gun you": [
+   36,
+   125
+  ],
+  "bag of chips": [
+   39,
+   172
+  ],
+  "and take off": [
+   81,
+   149
+  ],
+  "a power walk": [
+   92,
+   101
+  ],
+  "year six of": [
+   9,
+   115
+  ],
+  "a stun gun": [
+   10,
+   182
+  ],
+  "a huge sea": [
+   42,
+   59
+  ]
+ }
+}

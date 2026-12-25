@@ -1,0 +1,35 @@
+cid,text_new,chars,note
+EP1R-01-01d,"Du rennst. Unter dir nur Schlamm. Links und rechts Bäume, drei Stockwerke hoch.",79,"Und weg, wie 16-P01"
+EP1R-02-N01,Auf deinem Schreibtisch liegen drei Dinge.,42,unverändert
+EP1R-02-N03,"Zweitens, ein Brief. Dir fehlen Punkte. Zwei Jahre Verspätung. (pause) Wer sorgt sich am meisten um dich? Jemand vom Prüfungsamt.",121,Und gestrichen
+EP1R-02-N07,"Es ist nicht dein erster Job beim Doc. Letztes Mal hat er auch gesagt, er zahlt. (pause)",81,Und gestrichen
+c47d2a5,"Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Also kein Tempo.",116,unverändert
+EP1R-04-N17,"Der Doc sagt: Kein Foto vom T. rex, kein Zahn, kein Geld. Dazu gibt er dir ein Überlebenshandbuch, dick und schwer.",115,unverändert (Dazu=另外)
+EP1R-04-18f,Die Maschine reagiert nicht. Der Doc haut kräftig drauf.,56,unverändert (drauf=上面)
+EP1R-06-01,Gesicht voran. Hinter dir schließt sich der Tunnel.,51,unverändert
+EP1R-06-02,"Heiß und schwül. Die Erde war viel wärmer, selbst die Pole ohne großes Eis. Wer begrüßt dich zuerst? Die Mücken. (pause) Sechsundsechzig Millionen Jahre, und Mücken sind noch genau dieselben.",183,Und gestrichen
+EP1R-06-11d,Dann hörst du Wasser. (pause) Endlich mal was Gutes heute.,50,Da zu Dann
+EP1R-08-01,"Weißt du, wo du gerade stehst? Das ist Hell Creek, im Osten von Montana, in Amerika. Nur bist du sechsundsechzig Millionen Jahre zu früh.",137,"Einstieg weg, Frage neu"
+EP1R-09-02d,Du suchst den nächsten. Es gibt keinen. (pause) Es ist bis hier gekommen und keinen Schritt weiter.,91,Schluss neu
+EP1R-09-03,"Drüben heben alle Entenschnabelsaurier den Kopf, keiner trinkt mehr. Alle schauen hinter dich.",94,unverändert
+EP1R-09-09,"Die Farne täuschen seine Augen, aber nicht seine Nase. Ein T. rex kann sehr gut riechen.",88,extrem zu sehr
+EP1R-09-10,"Tipp zwei. Nicht bewegen, dann sieht er dich nicht. Das ist eine Lüge aus dem Kino. Ein T. rex sieht vielleicht besser als ein Adler.",133,unverändert
+EP1R-10-02,"Nicht bewegen, dann sieht er dich nicht. Der Satz stammt aus Jurassic Park. Wissenschaftlich ist da gar nichts dran.",116,Erstens gestrichen
+EP1R-10-04,"Also schätzt er sehr gut, wie weit du weg bist.",47,unverändert (所以 bleibt)
+EP1R-10-05,"Die Nase ist noch besser. Im Hirn gibt es ein Riechzentrum, den Riechkolben. Beim T. rex ist er riesig. Er hat wohl eine der besten Nasen aller Dinos.",150,wohl ergänzt
+EP1R-10-09,Dein Trick von eben? (pause) Er hat dich glasklar gesehen. Und längst gerochen.,71,längst ergänzt
+EP1R-11-03,"Sein Maximum: etwa neunzehn Stundenkilometer. (pause) Da reicht Powerwalking, um mitzuhalten.",85,Schluss neu
+EP1R-11-05d,"Etwas verwackelt, aber klar ein T. rex. (pause) Der Auftrag ist halb erfüllt.",69,unverändert
+EP1R-12-01,Nun die wichtigste Frage der Folge: Warum kriegt er dich nicht? Die Antwort: seine Größe.,89,Schluss neu
+EP1R-12-11d,"Kaum ein Tier hatte je anteilig so viel Beinmuskeln wie der T. rex. Nützt nichts. Alles über Powerwalking, und die Knochen brechen. (pause)",132,unverändert; (pause) laut budget.csv
+EP1R-12-18d,Woher kennt man das Tempo vom T. rex? In den Siebzigern entdeckte der britische Zoologe Alexander etwas.,104,Frage neu
+EP1R-12-28,Der von eben? Wollte schon. Konnte nur nicht.,45,unverändert
+EP1R-13-06f,Hinter dir bewegt sich plötzlich der Farn. (pause) Dabei weht heute kein Wind.,70,erster Satz neu
+EP1R-14-03,Dir fällt der Elektroschocker ein. Du ziehst ihn und drückst den Schalter.,74,Da gestrichen
+EP1R-14-05,Denn das Ladekabel hing gestern Nacht am Handy. Akku vom Handy: hundert Prozent. (pause) Und Empfang hat es bis jetzt keinen.,117,Schluss neu
+EP1R-15-02,Eigentlich wäre jetzt das Handbuch dran. (pause) Aber das liegt noch im Labor auf dem Tisch. Dann machen wir es eben selbst.,116,zwei Sätze neu
+EP1R-15-05d,"Nicht mit Tempo. Impalas könnten schneller, laufen auf der Flucht aber nicht mit Vollgas.",89,viel gestrichen
+EP1R-16-P01,"Du rennst. Unter dir nur Schlamm. Links und rechts Bäume, drei Stockwerke hoch.",79,"unverändert, = 01-01d"
+EP1R-17-07,"Vor deinen Füßen landet etwas. Ein Zahn, groß wie eine Banane. (pause) Keine Sorge, nicht deiner.",89,Da gestrichen
+EP1R-17-12,Dir fällt der Trick vom Doc ein. Du haust kräftig aufs Klebeband.,65,Da gestrichen
+EP1R-19-01d,Auf deinem Tisch: eine Rechnung mehr.,37,unverändert

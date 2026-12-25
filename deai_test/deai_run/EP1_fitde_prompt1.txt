@@ -1,0 +1,239 @@
+
+
+你是德語母語的旁白編劇。下面是一支科普動畫的整集旁白（第二人稱「你」，會由 TTS 念出，畫面已經畫好、每一行的長度固定）。稿子是模型寫的，請改成真人編劇念稿的樣子。
+
+**只准做這六種改法：**
+1. 刪掉口頭禪式的轉場、預告、收尾、解釋標籤（報告 A 類列出的那些，以及你自己看到的同類）。刪了就直接接下一句，不要換成另一個口頭禪。
+2. 超過一次的招牌說法（B 類），第二次起換成平常的講法，或刪掉。
+3. 比喻後面又補一句解釋的，二選一留下。
+4. 節奏：報告標出的「（停）後面接十字以內俏皮收尾」太多時，把其中一部分改成不是俏皮話的接法（例如接動作、接事實），但**不能動（停）的數量和位置**。
+5. 書面語改成口語（登場→開始、得出結論→心裡有數、正悄悄地潛行→壓低身子慢慢靠近）。
+6. 潤稿：念起來拗口、贅字、主詞不清、一句塞兩件事的，改到念得順。這一項只管「順」，不管「好不好笑」「要不要多講」。
+
+**絕對不改：** 事實、數字、單位、專有名詞和固定譯名、笑點、行數、每行的（停）數量和位置、畫面上畫出來的東西（分鏡是照句子畫的）。每一行改後長度要在原來的 ±15% 以內。
+
+**換上去的說法要先對兩張清單：** 下面「黑名單」裡的不能用，「前兩集用過」裡的也不能用。如果想不到別的講法，就刪掉不要換。
+
+黑名單（這種語言的 tics，摘要）：
+- Also（A，一集 2 次）
+- [Üü]brigens（A，一集 1 次）
+- [Tt]atsächlich（A，一集 1 次）
+- [Dd]as heißt（A，一集 1 次）
+- [Kk]urz gesagt／[Mm]it anderen Worten（A，一集 1 次）
+- Genau（B，一集 1 次）
+- und zwar（B，一集 1 次）
+
+前兩集用過的招牌說法與比喻（避開）：
+比喻（換一個本體）：
+- （無）
+招牌句（換平常講法）：
+- （無）
+前兩集講過不只一次的片段（參考，不必刻意避，但別再加）：
+- （無）
+
+**這一輪的重點：** 這是有時間預算的配音稿（每格的秒數固定）：改後的每一行**不能比原句長**（字數或字元數只能相等或更少），其他規則照舊。輸出的全文照原語言寫。
+
+檢查報告（這一集超標的行與原因）：
+26｜[A/tier2] 「\bAlso\b」本集第 3 行（quota 2）
+83｜[B/集內重複] 「er dich nicht」本集第 2 次，共 3 次
+85｜[A/tier2] 「\bAlso\b」本集第 4 行（quota 2）
+97｜[B/集內重複] 「er dich nicht」本集第 3 次，共 3 次
+103｜[B/集內重複] 「am schnellsten ist」本集第 2 次，共 3 次
+117｜[A/tier2] 「\bAlso\b」本集第 5 行（quota 2）
+121｜[B/集內重複] 「am schnellsten ist」本集第 3 次，共 3 次
+
+輸出格式（純文字，不要表格）：
+- 先列「發現的痕跡」：`行號 | 哪個詞或句型 | A／B／C／D`，最多 40 條。
+- 再逐行輸出改稿，只列有改的行：`行號 | 改後全文`。
+- 最後一行：`改了 N 行`。
+
+整集旁白（行號 | 原文）：
+1｜Du rennst. Unter dir nur Schlamm. Links und rechts Bäume, drei Stockwerke hoch.
+2｜So schnell bist du noch nie gerannt.
+3｜Aber das Ding hinter dir ist schneller.
+4｜Allein sein Maul ist größer als dein ganzer Körper.
+5｜Und es kommt immer näher.
+6｜Jetzt fragst du dich sicher: Wie bin ich hier gelandet? Ruhig. Das fing heute Morgen an.
+7｜Auf deinem Schreibtisch liegen drei Dinge.
+8｜Erstens, Rechnungen. Strom, Miete, Studienkredit. Jede mit knallrotem Mahnstempel.
+9｜Zweitens, ein Brief. Dir fehlen Punkte. Zwei Jahre Verspätung. (pause) Wer sorgt sich am meisten um dich? Jemand vom Prüfungsamt.
+10｜Drittens, ein Handy und ein Elektroschocker. Den hat dir der Doc gegeben, beim letzten Job.
+11｜Dummerweise hast du nur ein Ladekabel. (pause) Also lädst du natürlich das Handy.
+12｜Da leuchtet das Handy. Vom Doc: Wieder ein Job! Guter Stundenlohn. Elektroschocker mitbringen.
+13｜Es ist nicht dein erster Job beim Doc. Letztes Mal hat er auch gesagt, er zahlt. (pause)
+14｜Du schaust auf die Rechnungen.
+15｜Na gut. Dann gehst du eben.
+16｜Das Labor vom Doc liegt an der Uni.
+17｜Direkt neben der Verwaltung, eine alte Holzhütte.
+18｜Die Warnschilder an der Tür? Lieber nicht nachfragen.
+19｜Der Doc: Kreidezeit! Nordamerika, vor sechsundsechzig Millionen Jahren. Er ist Feuer und Flamme.
+20｜Du aber scrollst am Handy, ohne aufzuschauen. Deine einzige Frage: Warum nicht Jurazeit? Den Film hast du fünfmal gesehen.
+21｜Das ärgert den Doc. Er sagt: In der Jurazeit gab es gar keinen T. rex! Dein Lieblingsfilm lügt schon im Titel.
+22｜Also malt der Doc eine lange Zeitleiste an die Tafel.
+23｜Jurazeit: vor zweihundert bis hundertfünfundvierzig Millionen Jahren. Da lebte Stegosaurus.
+24｜Dann Kreidezeit, bis vor sechsundsechzig Millionen Jahren. Zuletzt: T. rex.
+25｜Dann beginnt die Vorlesung. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.
+26｜Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Also kein Tempo.
+27｜(pause) Und du scrollst am Handy.
+28｜Lektion zwei. Am schnellsten ist nicht das Größte, nicht das Kleinste, sondern das Mittelgroße, etwa neunzig Kilo. Ab zweitausendsiebenhundert Kilo bremst das Gewicht.
+29｜(pause) Du gähnst herzhaft.
+30｜Der Doc holt die Stoppuhr, du sollst eine Runde laufen. Normale Menschen: Tempo vierundzwanzig. Olympiasportler: vierundvierzig. (pause)
+31｜Du schlenderst, Blick aufs Handy. Die Stoppuhr drückt der Doc gar nicht erst.
+32｜Lektion drei. Je schneller, desto schwerer die Kurve. Zwei von drei Mal entkommt die Antilope dem Gepard.
+33｜Der Doc macht es vor. Zack, fast ein Hexenschuss.
+34｜Du schaust kurz hoch. Und scrollst weiter.
+35｜Vor dem Start schiebt dir der Doc drei Dinge zu. Kamera, Probenbeutel und einen wild verklebten Knopf.
+36｜Elektroschocker dabei? Du klopfst die Tasche ab. Ja.
+37｜Nur ein Knopf. Drückst du ihn, geht es nach Hause.
+38｜Der Doc sagt: Kein Foto vom T. rex, kein Zahn, kein Geld. Dazu gibt er dir ein Überlebenshandbuch, dick und schwer.
+39｜Du schaust das Handbuch an, dann die Chips daneben. Du nimmst die Chips. Und stopfst sie mit dem Knopf in den Rucksack.
+40｜Der Doc sagt, er zieht den Hebel, wenn du bereit bist. (pause) Und zieht ihn sofort.
+41｜Die Maschine reagiert nicht. Der Doc haut kräftig drauf.
+42｜Sechsundsechzig Millionen Jahre zurück, Nordamerika. Mittendrin lag einst ein großes Meer. Du landest in der Westhälfte.
+43｜Schau, im Wald blitzt es blau.
+44｜Gesicht voran. Hinter dir schließt sich der Tunnel.
+45｜Heiß und schwül. Die Erde war viel wärmer, selbst die Pole ohne großes Eis. Wer begrüßt dich zuerst? Die Mücken. (pause) Sechsundsechzig Millionen Jahre, und Mücken sind noch genau dieselben.
+46｜Du googelst: Wie überlebe ich die Kreidezeit? Das Rädchen dreht sich und dreht sich.
+47｜Kein Empfang. (pause) Klar, vor sechsundsechzig Millionen Jahren gibt es keinen Funkmast.
+48｜Du suchst Gras zum Hinsetzen. Aber Gras hat es damals noch nicht zur Wiese gebracht. Überall Farne, hüfthoch.
+49｜Zum Glück: ein großer, bemooster Stein. Flach, kühl, genau richtig. Zum ersten Mal heute denkst du: Gar nicht übel, der Job.
+50｜Dann blinzelt der Stein.
+51｜Ein Ankylosaurus. Rundum gepanzert, Knochenkeule am Schwanz. Ein Schlag damit, und du landest im nächsten Monat. Zum Glück will er nur schlafen.
+52｜Auf Zehenspitzen schleichst du weg.
+53｜Bald hast du Durst. Im Rucksack ist das Fach für die Trinkflasche leer. (pause) Sie liegt im Labor, neben dem Überlebenshandbuch.
+54｜Dann hörst du Wasser. (pause) Endlich mal was Gutes heute.
+55｜Am anderen Ufer trinken Entenschnabelsaurier. Groß wie Elefanten und ganz friedlich.
+56｜Du machst ein Foto. (pause) Leider kein T. rex. Zählt nicht.
+57｜Weißt du, wo du gerade stehst? Das ist Hell Creek, im Osten von Montana, in Amerika. Nur bist du sechsundsechzig Millionen Jahre zu früh.
+58｜Komm, wir ziehen die Kamera ein Stück hoch.
+59｜Die Berge im Westen sind die Rocky Mountains. Noch jung, sie wachsen gerade erst. Im Osten lag ein Meer, das Nordamerika in zwei Hälften teilte. Jetzt ist es fast weg, nur noch eine flache Bucht von Süden her.
+60｜Und das Wetter? Warm und feucht, im Jahresschnitt elf, zwölf Grad, etwas wärmer als heute in Montana. Im Wald vor allem blühende Bäume, Palmen, Magnolien, Laubbäume, alle niedrig. Am Boden Farne, am Fluss Urweltmammutbäume, dazu Palmfarne und Ginkgos.
+61｜Hier leben nicht nur Dinos. Im Fluss Krokodile, Schildkröten, Fische. Im hohen Gras Eidechsen und Schlangen, in den Bäumen Vögel. Am Boden wuseln kleine Säugetiere. (pause)
+62｜In sechsundsechzig Millionen Jahren: trockenes Ödland.
+63｜Neunzehnhundertzwei fand man hier das erste Skelett eines T. rex.
+64｜Wo du jetzt stehst, (pause) das ist die Heimat des T. rex.
+65｜Du schaust runter. Neben deinem Schuh ein Fußabdruck, so lang wie dein Bein. Drei Zehen. Am Rand sickert noch Wasser nach.
+66｜Du suchst den nächsten. Es gibt keinen. (pause) Es ist bis hier gekommen und keinen Schritt weiter.
+67｜Drüben heben alle Entenschnabelsaurier den Kopf, keiner trinkt mehr. Alle schauen hinter dich.
+68｜Du willst dich nicht umdrehen. (pause) Du tust es trotzdem.
+69｜Hinterm Baum taucht ein Kopf auf. Kein Brüllen. Er schnuppert.
+70｜Groß wie eine Giraffe, schwer wie ein Elefant, etwa acht Tonnen. Ein Biss knackt sogar Triceratops-Knochen. Und du reichst ihm bis zum Knie.
+71｜Dir fällt ein Artikel auf dem Handy ein. Drei Tipps, um einen T. rex zu überleben. Sogar offline! Du fühlst dich schlau.
+72｜Tipp eins. Verstecken. Du kriechst in die Farne, der Hintern guckt raus.
+73｜Die Farne täuschen seine Augen, aber nicht seine Nase. Ein T. rex kann sehr gut riechen.
+74｜Tipp zwei. Nicht bewegen, dann sieht er dich nicht. Das ist eine Lüge aus dem Kino. Ein T. rex sieht vielleicht besser als ein Adler.
+75｜Und jetzt starrt er dir in die Augen.
+76｜Tipp drei. Auf einen Baum. Du kletterst auf den nächsten. (pause)
+77｜Nur ist der Baum weicher als gedacht.
+78｜Und das Handbuch? Auf Seite eins nur zwei Wörter: Renn weg. Leider liegt es im Labor auf dem Tisch. Neben deiner Trinkflasche.
+79｜Er reißt das Maul auf. Du siehst jeden einzelnen Zahn.
+80｜Der Biss geht ins Leere. Kein Reflex, nur Glück. Deine Hände, die sonst nur tippen, haben längst schlappgemacht.
+81｜Kaum unten, rennst du los.
+82｜Stopp, kurz anhalten. Warum haben beide Tricks versagt?
+83｜Nicht bewegen, dann sieht er dich nicht. Der Satz stammt aus Jurassic Park. Wissenschaftlich ist da gar nichts dran.
+84｜Die Augen zeigen nach vorn. Ihr Blickfeld überlappt sich um rund fünfundfünfzig Grad, mehr als beim Adler.
+85｜Also schätzt er sehr gut, wie weit du weg bist.
+86｜Die Nase ist noch besser. Im Hirn gibt es ein Riechzentrum, den Riechkolben. Beim T. rex ist er riesig. Er hat wohl eine der besten Nasen aller Dinos.
+87｜Und woher wissen Forscher das?
+88｜Sie scannen Schädel vom T. rex im Tomografen. Die Form innen verrät, wie gut Augen und Nase waren.
+89｜Dein Trick von eben? (pause) Er hat dich glasklar gesehen. Und längst gerochen.
+90｜Er holt auf. Bei jedem Beben denkst du: Das war's.
+91｜Doch dann wird er langsamer. So viel Gewicht kann nicht rennen. Die Knochen würden brechen.
+92｜Sein Maximum: etwa neunzehn Stundenkilometer. (pause) Da reicht Powerwalking, um mitzuhalten.
+93｜Im Laufen drehst du dich um, hebst die Kamera. Die Hände zittern, du drückst ab.
+94｜Etwas verwackelt, aber klar ein T. rex. (pause) Der Auftrag ist halb erfüllt.
+95｜Du steigst auf einen Stamm und winkst zum Abschied.
+96｜Er steht weit weg, keucht und schaut. Fast ein bisschen gekränkt.
+97｜Nun die wichtigste Frage der Folge: Warum kriegt er dich nicht? Die Antwort: seine Größe.
+98｜Wärst du doppelt so groß, wärst du auch doppelt so breit und dick. Achtmal so schwer.
+99｜Doppelt so dicke Knochen halten aber nur viermal so viel aus. Jeder Knochen trägt also das Doppelte.
+100｜Größere Tiere brauchen stärkere Beinmuskeln und Beinknochen, zum Stehen, Gehen, Rennen. Irgendwann ist Rennen physikalisch unmöglich.
+101｜Kaum ein Tier hatte je anteilig so viel Beinmuskeln wie der T. rex. Nützt nichts. Alles über Powerwalking, und die Knochen brechen. (pause)
+102｜Wie schnell ist ein T. rex? Zweitausendsiebzehn schätzte die Forscherin Hirt das Tempo von Tieren nur aus dem Gewicht.
+103｜Ergebnis: Ganz Kleine sind langsam, ganz Große auch. Am schnellsten ist die Mitte. Dinos über zweitausendsiebenhundert Kilo kann ein fitter junger Mensch wohl abhängen.
+104｜Klar, der Körperbau zählt auch. Gleiches Gewicht, Mensch gegen Gepard, Welten dazwischen. (pause)
+105｜Woher kennt man das Tempo vom T. rex? In den Siebzigern entdeckte der britische Zoologe Alexander etwas.
+106｜Ob Frettchen oder Nashorn, alle laufen nach derselben Regel. Es hängt an Beinlänge und Schrittlänge.
+107｜Miss, wie hoch der Hintern ist und wie weit ein Schritt geht, und du hast das Tempo. Wie beim Pendel: Die Länge verrät, wie schnell es schwingt. Aber nur grob, der Fehler kann groß sein.
+108｜So gerechnet sind große Raubsaurier etwas schneller als Menschen.
+109｜Zweitausendzwanzig kombinierte ein Team mehrere Methoden plus neue Fossilien und schätzte das Tempo von über siebzig Dinoarten. Ergebnis: Manche langen Beine waren fürs ausdauernde Gehen gemacht.
+110｜Zweitausendsiebzehn simulierte man auch Knochen und Muskeln vom T. rex am Computer. Ergebnis: Nur Powerwalking. Beim Rennen halten die Knochen nicht.
+111｜Darüber wird aber bis heute gestritten. Manche kommen auf über dreißig Stundenkilometer, so schnell wie ein Fahrrad.
+112｜Egal wie, eins ist sicher: Ein T. rex beschleunigt langsam und dreht noch langsamer. Wer gut zu Fuß ist, hängt ihn mit Haken wohl ab.
+113｜Der von eben? Wollte schon. Konnte nur nicht.
+114｜Gerettet. Du gehst flussabwärts und pfeifst. Foto hast du. Fehlt nur ein Zahn. Bei so vielen T. rex verliert doch einer mal einen.
+115｜Und du bist der erste Student, der je einen T. rex abgehängt hat! (pause) Und der erste mit zwei Jahren Verspätung.
+116｜Am Fluss trinkst du endlich. (pause) Dann schaust du hoch. Keine Deckung, nirgends. Du bist das letzte Schnitzel am Buffet. (pause)
+117｜Also in den Wald. Der sieht wenigstens weniger nach Restaurant aus.
+118｜Fröhlich machst du ein Selfie. (pause)
+119｜Das passt doch in den Lebenslauf.
+120｜Plötzlich friert dein Lächeln ein.
+121｜Dir fällt ein, was der Doc sagte, als du gähntest. Am schnellsten ist nicht das Größte, sondern das Mittelgroße.
+122｜Hinter dir bewegt sich plötzlich der Farn. (pause) Dabei weht heute kein Wind.
+123｜Nummer eins, ein Raptor. Größer als du, voller Federn, und am Fuß eine Kralle wie ein Krummsäbel.
+124｜Tempo vierundzwanzig bis zweiunddreißig, etwa so wie du.
+125｜Dir fällt der Elektroschocker ein. Du ziehst ihn und drückst den Schalter.
+126｜(pause) Klick. Akku leer.
+127｜Denn das Ladekabel hing gestern Nacht am Handy. Akku vom Handy: hundert Prozent. (pause) Und Empfang hat es bis jetzt keinen.
+128｜Du wirfst den Elektroschocker einfach. Volltreffer am Kopf. (pause)
+129｜Kopf schief, als wollte er fragen: War's das?
+130｜Du rennst los, springst über einen Baumstamm. Du schaffst es. Er nicht.
+131｜Nummer zwei, ein Pachycephalosaurus. Auf dem Kopf eine dicke runde Knochenplatte, (pause) als trüge er einen Helm.
+132｜Kopf runter, er stürmt auf dich zu. Du springst zur Seite. (pause)
+133｜Er trifft den dicken Baumstamm hinter dir.
+134｜Nummer drei, ein Struthiomimus. Wie ein Strauß ohne Flügel, dünne lange Beine.
+135｜Er rauscht vorbei und schnappt dir den Hut vom Kopf. (pause) Anscheinend wollte er nur den Hut.
+136｜Bald holen sie dich ein und umzingeln dich.
+137｜Dann rennen plötzlich alle weg, in drei Richtungen. (pause)
+138｜Nicht wegen dir. Insekten und Vögel verstummen. Die drei drehen sich nicht mal um. (pause) Da begreifst du: Sie haben dich nie gejagt. Sie fliehen.
+139｜Im Schatten, zwei leuchtende gelbe Augen. Ein junger T. rex, vierzehn Jahre alt. Noch schlank, etwa neunhundert Kilo, schafft aber Tempo dreiundfünfzig. Erwachsene fressen Triceratops. Junge fressen am liebsten was in deiner Größe.
+140｜Dein Blick trifft seinen. Diesmal braucht es keinen Doc. Du rennst.
+141｜Standbild.
+142｜Eigentlich wäre jetzt das Handbuch dran. (pause) Aber das liegt noch im Labor auf dem Tisch. Dann machen wir es eben selbst.
+143｜Ein Forscher namens Wilson untersucht, wie Tiere rennen. Er hat Geparden, Löwen und ihrer Beute Sensoren verpasst und Tempo und Kurven gemessen.
+144｜Geparden sind viel schneller als Impalas, Löwen etwas schneller als Zebras. Trotzdem entkommen Impalas und Zebras bei zwei von drei Jagden.
+145｜Nicht mit Tempo. Impalas könnten schneller, laufen auf der Flucht aber nicht mit Vollgas.
+146｜Sie warten bis zuletzt, dann ein Haken. Der Jäger ist zu schnell für die Kurve und sieht sie nur entwischen.
+147｜Erforscht in der Savanne, an Löwen und Geparden. Bei Dinos gilt dasselbe. Ist der Gegner schneller, vergiss die Gerade. Benutz den Kopf, täusch an, damit er nie weiß, wohin du als Nächstes rennst.
+148｜Trick eins. Ist er noch weit weg, lauf Zickzack. Nicht stoppen, nicht bremsen. Erst Abstand gewinnen.
+149｜Trick zwei. Ist er fast dran, nur noch zwei, drei Schritte: Vollbremsung, Haken, Sprint. Er ist zu schnell zum Bremsen und muss einen weiten Bogen laufen. Das bringt dir ein, zwei Schritte.
+150｜Gut, Standbild aus.
+154｜Allein sein Maul ist größer als du.
+155｜Und es kommt immer näher. Jetzt weißt du, warum du hier bist.
+156｜Du landest und rennst weiter. Du hörst es hinter dir keuchen. (pause) Es riecht, als hätte es ewig nicht Zähne geputzt.
+157｜Diesmal ist vom Doc etwas hängen geblieben. Je schneller, desto schwerer die Kurve.
+158｜Du schlägst einen Haken. Er rauscht vorbei.
+159｜Noch ein Haken, wieder vorbei. Bei Tempo dreiundfünfzig geht keine Kurve.
+160｜Diesmal fällt er voll auf die Schnauze. (pause)
+161｜Aber er steht wieder auf.
+162｜Menschen sind geborene Langstreckenläufer. Halt nur länger durch. (pause) Nur fehlen dir sogar die Leistungspunkte in Sport.
+163｜Aber du kannst nicht mehr. Nur noch verstecken.
+164｜Du rollst hinter einen großen Stein und machst dich ganz klein.
+165｜Er kann nicht bremsen und knallt gegen den Stein.
+166｜Da blinzelt der Stein. Der Ankylosaurus ist wach.
+167｜Ein Hieb mit der Schwanzkeule, und der junge T. rex fliegt.
+168｜Du hast den Stein längst vergessen. (pause) Der Stein dich nicht.
+169｜Vor deinen Füßen landet etwas. Ein Zahn, groß wie eine Banane. (pause) Keine Sorge, nicht deiner.
+170｜Zahn da, Foto da. Auftrag erledigt! Vor Freude fällt dir die Kamera runter.
+171｜Im Rucksack ist noch etwas, das du dir die ganze Zeit aufgehoben hast. Du gibst dem Ankylosaurus die Chips. Danke, Stein.
+172｜Er beißt ab. (pause) Die erste Tüte Chips in sechsundsechzig Millionen Jahren Erdgeschichte.
+173｜Zeit für den Heimweg. Du kramst den Knopf aus dem Rucksack und drückst. (pause) Nichts. Noch mal. Wieder nichts.
+174｜Dir fällt der Trick vom Doc ein. Du haust kräftig aufs Klebeband.
+175｜Der Knopf leuchtet, der Tunnel geht auf. Alles vom Doc läuft erst nach einem Klaps.
+176｜Der Tunnel schließt sich. (pause)
+177｜Dein Rucksack liegt noch da. Mit Geldbeutel und Studentenausweis.
+178｜Endlich zurück, voller Schlamm, auf dem Laborboden. Zahn und Foto für den Doc. Er ist überglücklich.
+179｜Dann dreht er die Kamera um.
+180｜Das Foto ist noch da. (pause) Aber ob man das Ding noch Kamera nennen kann?
+181｜Scheine raus aus dem Umschlag, Quittung rein.
+182｜Darauf gemalt: eine kaputte Kamera und ein Elektroschocker. (pause)
+183｜Unterm Strich schuldest du dem Doc Geld.
+184｜Dann zückt er den nächsten Auftrag.
+185｜Darauf: ein heller Stern mit langem Schweif.
+186｜Nächstes Mal zahlt er bestimmt, sagt der Doc. (pause) Hat er letztes Mal auch gesagt.
+187｜Auf deinem Tisch: eine Rechnung mehr.
+188｜Immerhin: Das Handy ist voll geladen.
+189｜Nächste Folge. Vor sechsundsechzig Millionen Jahren rast ein Asteroid zur Erde.
+190｜Was, wenn du genau dem begegnest, der die Dinos auslöschte?
+（另有 3 行是前面某行的一字不差重播，已略去，會跟著原行一起改。）
+

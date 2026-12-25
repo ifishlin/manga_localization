@@ -1,0 +1,43 @@
+cid,text_new,words,note
+EP1R-01-01d,You're running through nothing but mud. The trees on either side are three stories tall.,15,dropped 'And' (而 removed); identical to EP1R-16-P01
+EP1R-02-N01,"On your desk, there are just three things.",8,dropped 'So.' (話說 removed); 'just' for 就
+EP1R-02-N03,"Item two: a notice. Not enough credits to graduate. Yep, year six of a four-year degree.
+(pause) The person who cares about you most now? The department admin.",27,dropped 'And' after (pause) (而 removed)
+EP1R-02-N07,"Actually, this isn't your first job for the Doc. Last time, he said he'd pay, too. (pause)",16,dropped 'And' (而 removed); kept 'Actually' as 其實啊 stays
+c47d2a5,"But its legs get only four times stronger, while it's eight times heavier. Legs that can't hold it can't run fast.",21,reworded to zh_new; cut 'up' for cap90
+EP1R-04-N17,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!""
+And he hands you a survival guide, too. It's thick and heavy.",25,unchanged (還→另外 already carried by 'too')
+EP1R-04-18f,"But nothing happens, so the Doc gives it a hard smack.",11,shortened for cap90 (14→11); 'smack' kept for EP1R-17-12 callback
+EP1R-06-01,You land face-first. The tunnel behind you closes right after.,10,dropped 'And' (而 removed)
+EP1R-06-02,"It's hot and humid here, because Earth in this era is way hotter than today. Even the poles have no big ice sheets. Your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.",36,dropped 'And' before welcoming committee (而 removed)
+EP1R-06-11d,"Then you hear running water. (pause) Finally, one good thing today.",10,'Just then' → 'Then' (這時候，你 → 然後你)
+EP1R-08-01,"Do you know where you're standing right now?
+This place is called Hell Creek, in what's now eastern Montana.
+Except you're 66 million years early.",25,removed 'Let's stop here for a second' (先停一下 removed); first question rewritten
+EP1R-09-02d,"You look for the next footprint. But there isn't one. (pause) It walked this far, and no farther.",17,post-pause line rewritten (牠走到這裡，就沒再往前走了); dropped 'Which means'
+EP1R-09-03,The Edmontosaurus across the river lift their heads at once and stop drinking. And they're all looking behind you.,19,dropped 'Then' (這時) and first 'all' (全都); kept 'And' as 而 stays
+EP1R-09-09,"The ferns hide you from its eyes, but not its nose. A T. rex's nose is extremely sharp.",18,超級靈→非常靈: 'off the charts' → 'extremely sharp'; shortened for cap90
+EP1R-09-10,"Tip two: if you don't move, it can't see you. That's just the movies lying to you. A T. rex might even see better than an eagle.",27,dropped 'Actually' (其實啊 removed)
+EP1R-10-02,"""If you don't move, the T. rex can't see you."" That line comes from the movie Jurassic Park. Scientifically, there's no basis for it at all.",26,dropped 'Let's start with' (先說 removed); 'idea' → 'line' (這句話)
+EP1R-10-04,So it can tell exactly how far away you are.,10,'Which means' → 'So'; cap90 forced 'really good at judging' → 'can tell'
+EP1R-10-05,"And its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.",31,unchanged (zh rewording already covered)
+EP1R-10-09,"That move of yours... (pause) It saw you plain as day. Its nose had already smelled you, too.",17,second post-pause sentence rewritten (鼻子也早就聞到了)
+EP1R-11-03,"Top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) A power walk keeps up with that.",18,post-pause line rewritten (人用快走就跟得上); dropped 'Its' for cap90; 'power walk' kept for 12-11d/12-24 callback
+EP1R-11-05d,"The photo's blurry, but it's clearly a T. rex. (pause) Mission: half done.",12,dropped 'finally' (總算 removed)
+EP1R-12-01,Now for the biggest question of this episode: why couldn't it catch you? The answer's in its size.,18,dropped 'Okay' (好 removed); 'has to do with' → 'in' (就在)
+EP1R-12-11d,"Proportionally, a T. rex has more leg muscle than almost any animal ever.
+But all that muscle doesn't help. Push past a power walk, and its leg bones break. (pause)",29,line 1 unchanged (zh reorder only); line 2 trimmed one word for cap90
+EP1R-12-18d,"How did scientists figure out how fast a T. rex was?
+Back in the 1970s, a British zoologist named Alexander,",20,dropped 'So' (那 removed)
+EP1R-12-28,So that T. rex wanted to chase you. It just couldn't.,11,所以啊→所以 kept as 'So'; cap90 forced dropping 'back there' (剛剛)
+EP1R-13-06f,"The ferns behind you suddenly rustle. (pause)
+But there's no wind at all today.",13,dropped 'Just then' (就在這時 removed); 'suddenly' for 忽然
+EP1R-14-03,"Oh right, the stun gun! You whip it out and hit the switch.",13,dropped 'That's when' (這時 removed); first sentence shortened for cap90 (19→13)
+EP1R-14-05,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) And that phone still has no signal.",21,post-pause line rewritten (而那支手機，到現在還是沒有訊號)
+EP1R-15-02,"Normally, you'd open the survival guide now. (pause) But it's still on that table in the lab.
+Oh well. Guess we'll have to do this ourselves.",25,first line rewritten (照理說／但它還躺在實驗室的桌上); dropped 'Again' (又 removed); shortened for cap90
+EP1R-15-05d,"And it's not speed that saves them. Impalas could run faster, but when chased, they don't even go full speed.",20,超級快→更快: 'super fast' → 'faster'; shortened for cap90 (23→20)
+EP1R-16-P01,You're running through nothing but mud. The trees on either side are three stories tall.,15,identical to EP1R-01-01d
+EP1R-17-07,"Something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.",19,dropped 'Just then' (這時 removed)
+EP1R-17-12,"You remember the Doc's go-to repair move, and give the duct tape a good, hard smack.",16,dropped 'That's when' (這時候 removed); 'smack' kept
+EP1R-19-01d,"On your desk, there's yet another bill.",7,dropped 'And' (而 removed)

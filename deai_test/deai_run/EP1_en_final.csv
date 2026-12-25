@@ -1,0 +1,205 @@
+ep,cid,idx,lid,text
+EP1,001-01,0,1,"You're running, and the ground under your feet is nothing but mud. The trees on either side are three stories tall."
+EP1,002-01,0,2,You've never run this fast in your life.
+EP1,003-01,0,3,But the thing behind you is even faster.
+EP1,004-01,0,4,Its mouth alone is bigger than your whole body.
+EP1,005-01,0,5,"Oh, and it's gaining on you."
+EP1,006-01,0,6,"Right about now, you've got to be wondering: how on earth did I end up here? Hang on. To answer that, we have to go back to this morning."
+EP1,007-01,0,7,"On your desk, there are three things."
+EP1,008-01,0,8,"Item one: bills. Electric, rent, student loans. Each one has a bright red past-due stamp on it."
+EP1,009-01,0,9,Item two: a notice that you don't have enough credits to graduate. You're in year six of a four-year degree.
+EP1,009-02,0,10,"(pause) These days, the person who cares about you most is your department's admin assistant."
+EP1,010-01,0,11,"Item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him."
+EP1,011-01,0,12,"Trouble is, you've only got one charging cable. (pause) Obviously, it went to the phone."
+EP1,012-01,0,13,"Just then, your phone lights up. It's a text from the Doc: ""Got another job for you! Great hourly pay. Don't forget the stun gun."""
+EP1,013-01,0,14,"Actually, this isn't your first job for the Doc. Last time, he said he'd pay, too. (pause)"
+EP1,014-01,0,15,You glance at the pile of bills on your desk.
+EP1,015-01,0,16,"Oh, fine. Might as well go."
+EP1,016-01,0,17,The Doc's lab is right on campus.
+EP1,017-01,0,18,Right next to the administration building. A run-down little wooden shack.
+EP1,018-01,0,19,The warning signs on the door? You don't want to know what any of them mean.
+EP1,019-01,0,20,"The Doc says this time, you're headed to the Cretaceous: North America, 66 million years ago! He's super excited about it."
+EP1,020-01,0,21,"You just keep your head down, scrolling on your phone. You don't even look up."
+EP1,020-02,0,22,"You only ask him one question: ""Why not the Jurassic?"" After all, you've seen that movie five times."
+EP1,021-01,0,23,"That does not make the Doc happy. He says, ""There was no T. rex in the Jurassic! Your favorite dinosaur movie is lying to you right there in the title."""
+EP1,022-01,0,24,"The Doc draws a long timeline on the chalkboard. The Jurassic runs from 200 million to 145 million years ago. That's when Stegosaurus lived. After that comes the Cretaceous, all the way up to 66 million years ago. T. rex comes in right at the very end."
+EP1,023-01,0,25,"Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. But its legs can only handle four times the force, while it weighs eight times as much. If its legs can't hold it up, then of course it can't run fast."
+EP1,024-01,0,26,(pause) You? Still scrolling on your phone.
+EP1,025-01,0,27,"Lesson two: The fastest runner isn't the biggest, and it isn't the smallest. It's the one that's just the right size, about 200 pounds. Once an animal tops about 6,000 pounds, or around 2,700 kilograms, its own weight starts slowing it down."
+EP1,026-01,0,28,(pause) You let out a huge yawn.
+EP1,027-01,0,29,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause)
+EP1,028-01,0,30,"Instead, you stroll the whole way, nose in your phone, and the Doc never even gets to click his stopwatch."
+EP1,029-01,0,31,"Lesson three: The faster you run, the harder it is to turn. Look at cheetahs chasing antelope. Two times out of three, the antelope gets away."
+EP1,030-01,0,32,"The Doc demonstrates a sharp turn himself, and nearly throws out his back."
+EP1,031-01,0,33,"You glance up for a second, then go right back to scrolling."
+EP1,032-01,0,34,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape."
+EP1,033-01,0,35,"He asks you, ""Got the stun gun?"" You pat your pocket. ""Yeah, yeah."""
+EP1,034-01,0,36,"This thing has just one button on it. Press it, and you go home."
+EP1,035-01,0,37,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!"""
+EP1,035-02,0,38,He also hands you a survival guide. It's thick and heavy.
+EP1,036-01,0,39,"You look at the guide, then at the bag of chips next to it. In the end, you go with the chips."
+EP1,036-02,0,40,"You stuff them into your backpack, along with the button."
+EP1,037-01,0,41,The Doc says he'll pull the lever once you're ready. (pause) He pulls it anyway.
+EP1,038-01,0,42,"The machine does nothing, so the Doc gives it a good, hard smack."
+EP1,039-01,0,43,"Time rolls back to North America, 66 million years ago."
+EP1,039-02,0,44,"Back then, North America had a huge sea running down the middle. You land in the western half."
+EP1,040-01,0,45,See that? A flash of blue light in the forest.
+EP1,041-01,0,46,You land face-first. The tunnel behind you closes right after.
+EP1,042-01,0,47,"It's hot and humid here, because Earth in this era is way hotter than it is today. Even the North and South Poles don't have big ice sheets. Your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit."
+EP1,043-01,0,48,"You open Google and search, ""How do I survive the Cretaceous?"" And it just keeps spinning, and spinning."
+EP1,044-01,0,49,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.
+EP1,045-01,0,50,"You look for a patch of grass to sit down and rest. In this era, though, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist."
+EP1,046-01,0,51,"Luckily, there's a big moss-covered rock right beside you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad."
+EP1,047-01,0,52,Then the rock blinks.
+EP1,048-01,0,53,"That's an Ankylosaurus, armor all over, with a bony club on the end of its tail. One swing of that club could knock you into next month. All it wants to do, thankfully, is keep sleeping."
+EP1,049-01,0,54,"You tiptoe away, nice and quiet."
+EP1,050-01,0,55,"After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide."
+EP1,051-01,0,56,"That's when you hear running water. (pause) Finally, one good thing today."
+EP1,052-01,0,57,"On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing."
+EP1,053-01,0,58,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.
+EP1,054-01,0,59,Do you know where you're standing right now?
+EP1,054-02,0,60,"This place is called Hell Creek, in what's now eastern Montana."
+EP1,054-03,0,61,Except you're 66 million years early.
+EP1,055-01,0,62,"Okay, let's pull the camera up a little."
+EP1,056-01,0,63,"Those mountains to the west are the Rockies. They're still young, and they've only just begun their slow climb."
+EP1,056-02,0,64,"Now look east. There used to be a huge sea that split North America into an eastern half and a western half. By now it's mostly drained away, and all that's left is a shallow bay reaching up from the south."
+EP1,057-01,0,65,"The weather? It's warm and humid here, averaging around 52 to 54 degrees Fahrenheit over the year, a little warmer than Montana today. Most of the trees in the forest are flowering trees: palms, magnolias, and other broadleaf trees, none of them very tall. The ground is covered in ferns, there are dawn redwoods along the river, and you can spot cycads and ginkgoes, too."
+EP1,058-01,0,66,"Dinosaurs aren't the only ones living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)"
+EP1,059-01,0,67,"Sixty-six million years from now, this place will be a bone-dry wasteland."
+EP1,060-01,0,68,"In 1902, the very first T. rex skeleton anyone ever dug up was found right here."
+EP1,061-01,0,69,So the spot you're standing on right now... (pause) is T. rex's hometown.
+EP1,062-01,0,70,"You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg."
+EP1,062-02,0,71,The mud around the edges is still slowly oozing water.
+EP1,063-01,0,72,"You look for the next footprint. There isn't one. (pause) It walked this far, and no farther."
+EP1,064-01,0,73,The Edmontosaurus across the river all lift their heads at once and stop drinking. Every one of them is looking behind you.
+EP1,065-01,0,74,You don't want to turn around. (pause) But you do anyway.
+EP1,066-01,0,75,"Slowly, a head pokes out from behind a tree. It isn't roaring. It's sniffing."
+EP1,067-01,0,76,It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.
+EP1,068-01,0,77,"Suddenly you remember an article you saved on your phone: ""Three Tips for Surviving a T. rex."" And you saved it offline, too. You feel so smart."
+EP1,069-01,0,78,"Tip one: hide. You dive into the ferns, but your butt's still sticking out."
+EP1,070-01,0,79,"The ferns can hide you from its eyes, but not from its nose. Because a T. rex's sense of smell is extremely sharp."
+EP1,071-01,0,80,"Tip two: if you don't move, it can't see you. That's just the movies lying to you. A T. rex might even see better than an eagle."
+EP1,072-01,0,81,"Right this moment, it's staring you straight in the eye."
+EP1,073-01,0,82,Tip three: climb a tree. You climb the nearest one. (pause)
+EP1,074-01,0,83,But this tree is a lot bendier than you thought.
+EP1,075-01,0,84,"As for the survival guide, the first page says just two words: ""Run away."" Too bad it's sitting on a table back in the lab, beside your water bottle."
+EP1,076-01,0,85,"It opens its huge jaws, and you get a good, long look at every tooth."
+EP1,077-01,0,86,"Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out."
+EP1,078-01,0,87,"The second you hit the ground, you take off running."
+EP1,079-01,0,88,Hold on. Time out. Why didn't either of those two tricks work at all?
+EP1,080-01,0,89,"The line ""If you don't move, the T. rex can't see you"" comes from the movie Jurassic Park. Scientifically, there's no basis for it at all."
+EP1,081-01,0,90,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's."
+EP1,082-01,0,91,All that overlap makes it really good at judging exactly how far away you are.
+EP1,083-01,0,92,"Its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed. Of all the dinosaurs, it has one of the sharpest noses around."
+EP1,084-01,0,93,How do scientists know all this?
+EP1,085-01,0,94,"They run T. rex skulls through a CT scanner and look at the shape the brain left behind inside. From that, they can work out just how good its eyes and nose really are."
+EP1,086-01,0,95,That little move of yours... (pause) It had a perfectly clear view of you. Its nose had picked you up long before that.
+EP1,087-01,0,96,"It's closing in on you, and every time the ground shakes, you're sure you're done for."
+EP1,088-01,0,97,"As the chase goes on, though, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it."
+EP1,089-01,0,98,"Its top speed is only about 12 miles an hour, or 19 kilometers an hour. (pause) At that speed, a person could keep up just by power walking."
+EP1,090-01,0,99,"Still running, you turn and raise the camera. Your hands won't stop shaking, but you press the shutter anyway."
+EP1,091-01,0,100,"The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: half done."
+EP1,092-01,0,101,You climb up on a fallen log and wave it goodbye.
+EP1,093-01,0,102,"It stands way off in the distance, panting, watching you. The look in its eyes? It almost seems a little hurt."
+EP1,094-01,0,103,Now for the biggest question of this episode: why couldn't it catch you? The answer lies in its size.
+EP1,095-01,0,104,"Say we made you twice as tall. You wouldn't just get taller. You'd get wider and thicker too, so you'd end up eight times heavier. Your bones, on the other hand, would only get four times stronger, because how much a bone can hold up depends only on how thick it is. That means every bone has to carry twice the load."
+EP1,096-01,0,105,"The bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible."
+EP1,097-01,0,106,"Proportionally, a T. rex has more leg muscle than almost any animal that's ever lived."
+EP1,097-02,0,107,"Even all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)"
+EP1,098-01,0,108,"Just how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight."
+EP1,099-01,0,109,"The result: the smallest animals aren't fast, the biggest aren't fast either, and the fastest ones are not too big, not too small, just the right size."
+EP1,099-02,0,110,"Any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it."
+EP1,100-01,0,111,"Body shape matters too. A person and a cheetah can weigh the same, and there's still no comparison when they run. (pause)"
+EP1,101-01,0,112,How did scientists figure out how fast a T. rex was?
+EP1,101-02,0,113,"Back in the 1970s, a British zoologist named Alexander noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes."
+EP1,102-01,0,114,"Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings."
+EP1,102-02,0,115,"Now, this is a pretty rough method, and it could be way off."
+EP1,103-01,0,116,"Run the numbers this way, and big meat-eating dinosaurs probably come out a little faster than people."
+EP1,104-01,0,117,"In 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. Some of them, they found, had long legs so they could walk long distances without getting tired."
+EP1,105-01,0,118,"Also in 2017, other scientists used a computer to build a full simulation of a T. rex's bones and muscles. The result: it could only power walk. If it actually tried to run, its leg bones would give out."
+EP1,106-01,0,119,"That said, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike."
+EP1,107-01,0,120,"Whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning mid-run and leaving it behind."
+EP1,108-01,0,121,That T. rex back there... it's not that it didn't want to chase you. It just couldn't.
+EP1,109-01,0,122,"Fresh off your narrow escape, you head downstream along the river, whistling. You've got the photo. Now all you need is a tooth. With this many T. rexes around, one of them's bound to lose a tooth sooner or later."
+EP1,110-01,0,123,"Hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree."
+EP1,111-01,0,124,"You crouch by the river and finally get a drink. (pause) When you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause) You head into the woods. Well, at least the woods look a little less like a restaurant."
+EP1,112-01,0,125,"Feeling pretty great, you snap a selfie. (pause)"
+EP1,113-01,0,126,"This one could totally go on your resume, right?"
+EP1,114-01,0,127,"All of a sudden, your smile just freezes."
+EP1,115-01,0,128,"You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size."
+EP1,116-01,0,129,The ferns behind you suddenly rustle. (pause)
+EP1,116-02,0,130,But there's no wind at all today.
+EP1,117-01,0,131,"First up: a raptor. It's taller than you, it's covered in feathers, and it's got a claw on its foot shaped like a curved blade."
+EP1,118-01,0,132,It can run about 15 to 20 miles an hour. That's about as fast as you.
+EP1,119-01,0,133,You remember you've still got the stun gun! You whip it out and hit the switch.
+EP1,120-01,0,134,(pause) Click. Battery: zero.
+EP1,121-01,0,135,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) That phone? Still no signal."
+EP1,122-01,0,136,"You throw the stun gun at it instead, and nail it right in the head. (pause)"
+EP1,123-01,0,137,"It tilts its head and looks at you, like it's asking, ""That's it?"""
+EP1,124-01,0,138,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't."
+EP1,125-01,0,139,"Second up: a Pachycephalosaurus. On top of its head, there's a round, thick dome of bone, (pause) like it left the house wearing a helmet."
+EP1,126-01,0,140,It lowers its head and charges straight at you. You dodge to the side. (pause)
+EP1,127-01,0,141,What it slams into instead is the big tree trunk behind you.
+EP1,128-01,0,142,"Third up: a Struthiomimus. It looks like a big ostrich with no wings, and long, skinny legs."
+EP1,129-01,0,143,"It dashes up beside you and snatches your hat right off your head. (pause) Apparently, the hat is all it wanted."
+EP1,130-01,0,144,"Before long, they catch up again and surround you."
+EP1,131-01,0,145,"Suddenly, they all take off, running in three different directions. (pause)"
+EP1,132-01,0,146,"Not because of you, though. The bugs go quiet. The birds go quiet. Those three didn't even look back. (pause) It finally hits you: they weren't chasing you. They were running for their lives."
+EP1,133-01,0,147,"In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything about your size."
+EP1,134-01,0,148,"You and it lock eyes. This time, you don't need the Doc to tell you. You just run."
+EP1,135-01,0,149,Freeze frame.
+EP1,136-01,0,150,This is where you'd open the survival guide. (pause) If it weren't still sitting on a table back in the lab.
+EP1,136-02,0,151,Oh well. Guess we'll have to do this ourselves.
+EP1,137-01,0,152,"There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn."
+EP1,138-01,0,153,"What they found: cheetahs are way faster than impalas, and lions are a little faster than zebras."
+EP1,138-02,0,154,Impalas and zebras still got away two out of every three times they were chased.
+EP1,139-01,0,155,"What saves them isn't speed. Impalas could run faster, but when they're being chased, they actually don't go full speed."
+EP1,140-01,0,156,"They wait until the very last second, then cut hard to the side. The one chasing them is going too fast to turn with them, and all it can do is watch them slip away."
+EP1,141-01,0,157,"Sure, all this comes from studying lions and cheetahs out on the savanna, but the same idea works for dinosaurs too."
+EP1,141-02,0,158,"When something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next."
+EP1,142-01,0,159,"Move one: while it's still far away, keep zigzagging left and right. Don't stop, and don't slow down. Open up some distance first."
+EP1,143-01,0,160,"Move two: when it's almost on you, just two or three steps behind, slam on the brakes, cut hard, and take off again."
+EP1,143-02,0,161,"It's going too fast to stop, so it has to swing around in a big loop. Just like that, you're a step or two ahead."
+EP1,144-01,0,162,Okay. Unfreeze.
+EP1,145-01,0,163,"You're running, and the ground under your feet is nothing but mud. The trees on either side are three stories tall."
+EP1,146-01,0,164,You've never run this fast in your life.
+EP1,147-01,0,165,But the thing behind you is even faster.
+EP1,148-01,0,166,Its mouth alone is bigger than your whole body.
+EP1,149-01,0,167,"Oh, and it's gaining on you. Now you finally know how you ended up here, right?"
+EP1,150-01,0,168,"You land, and you keep right on running."
+EP1,150-02,0,169,"You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages."
+EP1,151-01,0,170,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn."
+EP1,152-01,0,171,"All of a sudden you cut hard to the side, and it overshoots."
+EP1,153-01,0,172,"You cut again, and it overshoots again. At about 33 miles an hour? No way it can make that turn."
+EP1,154-01,0,173,"This time, it wipes out. Hard. (pause)"
+EP1,155-01,0,174,But it gets right back up.
+EP1,156-01,0,175,"See, humans are born distance runners. You just have to hold out a little longer. (pause) Problem is, you haven't even finished your PE credits."
+EP1,157-01,0,176,You're completely out of gas. All you want is somewhere to hide.
+EP1,158-01,0,177,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself."
+EP1,159-01,0,178,It can't stop in time and slams headfirst right into the rock.
+EP1,160-01,0,179,Then the rock blinks. The Ankylosaurus is awake.
+EP1,161-01,0,180,It swings its tail club and sends the teenage T. rex flying.
+EP1,162-01,0,181,"You'd forgotten all about that rock, (pause) but the rock sure remembers you."
+EP1,163-01,0,182,"Something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours."
+EP1,164-01,0,183,"Tooth: check. Photo: check. Mission: finally complete! In all the excitement, your camera goes crashing to the ground."
+EP1,165-01,0,184,"You remember there's one more thing in your backpack, something you've been saving the whole trip. You hold out your bag of chips to the Ankylosaurus. ""Thanks, rock."""
+EP1,166-01,0,185,It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.
+EP1,167-01,0,186,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing."
+EP1,168-01,0,187,"You remember the Doc's go-to repair move, and give the duct tape a good, hard smack."
+EP1,169-01,0,188,"The button lights up, and the tunnel opens. Sure enough, everything the Doc builds needs a smack before it works."
+EP1,170-01,0,189,Then the tunnel closes. (pause)
+EP1,171-01,0,190,"But your backpack is still sitting on the ground, with your wallet and your student ID inside."
+EP1,172-01,0,191,"You're finally back, covered in mud, lying on the lab floor."
+EP1,172-02,0,192,"You hand the tooth and the photo to the Doc, and he's absolutely thrilled."
+EP1,173-01,0,193,The Doc turns the camera over and takes a look.
+EP1,174-01,0,194,"The photo's still there, (pause) but the camera isn't really much of a camera anymore."
+EP1,175-01,0,195,He slides the cash out of the envelope and swaps in a receipt.
+EP1,176-01,0,196,"The receipt has drawings on it: a broken camera, and a stun gun. (pause)"
+EP1,177-01,0,197,"Add it all up, and you're the one who owes the Doc money."
+EP1,178-01,0,198,He pulls out your next assignment.
+EP1,179-01,0,199,On it is a drawing of a bright star with a long tail.
+EP1,180-01,0,200,"The Doc says he'll definitely pay next time. (pause) That's what he said last time, too."
+EP1,181-01,0,201,"On your desk, there's yet another bill."
+EP1,182-01,0,202,"Hey, at least your phone's fully charged."
+EP1,183-01,0,203,"Next time: 66 million years ago, an asteroid is heading straight for Earth."
+EP1,184-01,0,204,"What happens if, this time, you run into the one that wiped out the dinosaurs?"
