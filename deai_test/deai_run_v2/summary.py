@@ -45,4 +45,8 @@ for ep,S0,S1,e0,e1,a0,a1,cnt,cross,n in rows:
     if cross:
         for x in cross: L.append(f"- {ep}（比對 {rec}）：「{x[0]}」行 {', '.join(map(str,x[1]))}，{', '.join(x[2])} 用過 → 改掉")
     else: L.append(f"- {ep}（比對 {rec}）：0 句")
-pathlib.Path(sys.argv[1]).write_text('\n'.join(L)+'\n',encoding='utf-8'); print('\n'.join(L))
+out=pathlib.Path(sys.argv[1]); tail=''
+if out.exists():
+    t=out.read_text(encoding='utf-8'); k=t.find('\n## 4.')
+    if k>=0: tail=t[k:]
+out.write_text('\n'.join(L)+'\n'+tail,encoding='utf-8'); print('\n'.join(L))
