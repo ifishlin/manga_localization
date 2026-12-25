@@ -30,8 +30,8 @@ EP1R-04-N06,(pause) You? Still scrolling on your phone.,no,6,9,去AI腔
 EP1R-04-N07,"Lesson two: The fastest runner isn't the biggest or smallest. It's the one that's just right, about 200 pounds. Past 6,000 pounds, or 2,700 kilograms, its own weight slows it down.",yes,31,40,"over 1.29 -> shortened from 44 words; time-based target 34.1; round2: needed 1.265x at round1, shortened 33->31 words (revised after reviewer)"
 EP1R-04-N08,(pause) You let out a huge yawn.,no,7,8,
 EP1R-04-N09,The Doc pulls out a stopwatch and tells you to run for him. The average person runs about 15 miles an hour. An Olympian can hit about 27. (pause),no,29,30,
-EP1R-04-N10,"Instead, you stroll, scrolling on your phone, and the Doc never even clicks his stopwatch.",yes,15,18,over 1.07 -> shortened from 20 words; time-based target 18.7 | native pass
-EP1R-04-N11,"Lesson three: The faster you run, the harder it is to turn. When cheetahs chase antelope, two out of three antelope escape.",yes,22,24,over 1.14 -> shortened from 26 words; time-based target 22.8; revised after reviewer
+EP1R-04-N10,"You walk slowly, scrolling on your phone. The Doc never even starts his stopwatch.",yes,14,18,over 1.07 -> shortened from 20 words; time-based target 18.7 | native pass | codex UNNATURAL
+EP1R-04-N11,"Lesson three. The faster you run, the harder it is to turn. Antelope escape cheetahs in two out of three chases.",yes,21,24,over 1.14 -> shortened from 26 words; time-based target 22.8; revised after reviewer | codex WRONG
 EP1R-04-N12,"Demonstrating a sharp turn, the Doc nearly throws out his back.",yes,11,12,over 1.08 -> shortened from 13 words; time-based target 12.0; revised after reviewer
 EP1R-04-N13,"You glance up for a second, then go right back to scrolling.",no,12,11,
 EP1R-04-N14,"Before you head out, the Doc pushes three things over to you: a camera, a sample bag, and a button wrapped in a mess of duct tape.",no,27,25,
@@ -39,32 +39,30 @@ EP1R-04-N15,"""Got your stun gun?"" You pat your pocket. ""Yeah, yeah.""",yes,10
 EP1R-04-N16,"This thing has just one button on it. Press it, and you go home.",no,14,13,
 EP1R-04-N17,"The Doc also tells you, ""No T. rex photo, no tooth, no pay!"" He hands you a survival guide, too. It's thick and heavy.",no,24,30,去AI腔
 EP1R-04-N18,"You look at the guide. Then at the bag of chips next to it. In the end, you go with the chips. You stuff them into your backpack, along with the button.",no,32,30,去AI腔
-EP1R-04-17f,The Doc says he'll pull the lever once you're ready. (pause) He pulls it anyway.,no,14,20,去AI腔
-EP1R-04-18f,"Nothing happens, so the Doc gives it a hard smack.",yes,10,13,去AI腔中文改寫 shortened for cap90 (14→11); 'smack' kept for EP1R-17-12 callback | 去AI腔
-EP1R-05-01d,"Time rolls back to North America, 66 million years ago. Back then, a huge sea ran down its middle. You land in the western half.",yes,25,28,over 1.06 -> shortened from 29 words; time-based target 27.4 | 去AI腔
+EP1R-04-17f,The Doc says he'll wait till you're ready. (pause) He immediately pulls the lever.,no,13,20,去AI腔 | codex LOSS
+EP1R-04-18f,Nothing. The Doc gives the machine a hard smack.,yes,9,13,去AI腔中文改寫 shortened for cap90 (14→11); 'smack' kept for EP1R-17-12 callback | 去AI腔 | codex LOSS
+EP1R-05-01d,Rewind 66 million years. You're in North America. A huge sea once split the continent in two. You land in the western half.,yes,23,28,over 1.06 -> shortened from 29 words; time-based target 27.4 | 去AI腔 | codex WRONG
 EP1R-05-02d,Look: a blue flash in the forest.,yes,7,8,over 1.03 -> shortened from 10 words; time-based target 9.7
 EP1R-06-01,You land face-first. The tunnel behind you closes right after.,yes,10,14,去AI腔中文改寫 dropped 'And' (而 removed)
 EP1R-06-02,"It's hot and humid here, because Earth in this era is way hotter than today. Even the poles have no big ice sheets. Your welcoming committee? Mosquitoes. (pause) 66 million years, and mosquitoes haven't changed one bit.",yes,36,45,去AI腔中文改寫 dropped 'And' before welcoming committee (而 removed)
 EP1R-06-03,"You open Google and search, ""How do I survive the Cretaceous?"" It just keeps spinning, and spinning.",no,17,20,去AI腔
 EP1R-06-04d,Turns out there's no signal. (pause) Right. Like there'd be a cell tower 66 million years ago.,no,17,21,
-EP1R-06-05d,"You look for some grass to sit and rest on. In this era, grass hasn't spread into meadows yet. All you see are ferns, waist-high.",yes,25,27,over 1.07 -> shortened from 31 words; time-based target 29.0 | 去AI腔
+EP1R-06-05d,You look for a grassy spot to sit and rest. Grasslands haven't formed yet. Just waist-high ferns as far as you can see.,yes,23,27,over 1.07 -> shortened from 31 words; time-based target 29.0 | 去AI腔 | codex UNNATURAL
 EP1R-06-06r,"Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.",yes,27,29,over 1.05 -> shortened from 31 words; time-based target 29.5
 EP1R-06-07d,Then the rock blinks.,no,4,10,
 EP1R-06-08dr,"That's an Ankylosaurus, armored all over, with a bony club on its tail. One swing of that club could knock you into next month. Luckily, all it wants is more sleep.",yes,31,33,over 1.01 -> shortened from 36 words; time-based target 35.6
 EP1R-06-09Wr,"You tiptoe away, nice and quiet.",no,6,8,
 EP1R-06-10,"After a while, you get thirsty. You open your backpack, and the water bottle pocket is empty. (pause) The bottle got left in the lab, along with the survival guide.",yes,30,32,over 1.04 -> shortened from 35 words; time-based target 33.7
 EP1R-06-11d,"You hear running water. (pause) Finally, one good thing today.",yes,9,17,去AI腔中文改寫 'Just then' → 'Then' (這時候，你 → 然後你) | 去AI腔
-EP1R-07-01,"Across the river, duck-billed Edmontosaurus are drinking. Each one's elephant-sized, and they look pretty easygoing.",yes,15,21,"over 1.23 -> shortened from 29 words; time-based target 23.6; round2: needed 1.259x at round1, shortened 18->15 words"
+EP1R-07-01,"Across the river, a herd of duck-billed Edmontosaurus is drinking. Elephant-sized. They look pretty easygoing.",yes,15,21,"over 1.23 -> shortened from 29 words; time-based target 23.6; round2: needed 1.259x at round1, shortened 18->15 words | codex LOSS"
 EP1R-07-02d,You snap a picture. (pause) Too bad it's not a T. rex. Doesn't count.,no,14,15,
-EP1R-08-01,"Do you know where you're standing right now?
-This place is called Hell Creek, in what's now eastern Montana.
-Except you're 66 million years early.",yes,25,34,去AI腔中文改寫 removed 'Let's stop here for a second' (先停一下 removed); first question rewritten
+EP1R-08-01,"Know where you're standing? Hell Creek, in what's now eastern Montana, USA. You're just 66 million years early.",yes,18,34,去AI腔中文改寫 removed 'Let's stop here for a second' (先停一下 removed); first question rewritten | codex LOSS
 EP1R-08-03d,"Okay, let's pull the camera up a little.",no,8,8,
 EP1R-08-04,"Those mountains to the west are the Rockies. They're still young, and they've only just started slowly rising. Now look east. There used to be a huge sea that split North America into an eastern half and a western half. By now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.",no,59,56,去AI腔
-EP1R-08-05d,"The weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit year-round, a bit warmer than Montana today. Most trees are short flowering ones: palms, magnolias, and other broadleaf trees. Ferns cover the ground, dawn redwoods line the river, plus cycads and ginkgoes.",yes,43,59,"over 1.16 -> shortened from 66 words; time-based target 56.9; revised after reviewer; round2: needed 1.297x at round1, shortened 50->44 words | 去AI腔"
+EP1R-08-05d,"The weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit annually. Slightly warmer than Montana today. Mostly short flowering trees, including palms, magnolias and other broadleaf trees. Ferns carpet the ground. Dawn redwoods line the river. You'll see cycads and ginkgoes too.",yes,43,59,"over 1.16 -> shortened from 66 words; time-based target 56.9; revised after reviewer; round2: needed 1.297x at round1, shortened 50->44 words | 去AI腔 | codex WRONG"
 EP1R-08-08,"It's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)",no,33,39,去AI腔
 EP1R-08-09,"Sixty-six million years from now, this place will be a bone-dry wasteland.",no,12,14,
-EP1R-08-11d,"The first T. rex bones ever found? Dug up right here, in 1902.",yes,13,15,over 1.13 -> shortened from 16 words; time-based target 14.2
+EP1R-08-11d,The first T. rex skeleton? Dug up right here in 1902.,yes,11,15,over 1.13 -> shortened from 16 words; time-based target 14.2 | codex WRONG
 EP1R-08-12,"The very spot you're standing on, right here... (pause) is T. rex's hometown.",no,12,17,去AI腔
 EP1R-09-01,"You look down. Right by your shoe: a footprint. Three toes, about as long as your leg. The mud around its edges is still slowly oozing water.",yes,27,29,over 1.08 -> shortened from 32 words; time-based target 29.6 | 去AI腔
 EP1R-09-02d,"You look for the next footprint. There isn't one. (pause) It walked this far, and no farther.",yes,16,21,去AI腔中文改寫 post-pause line rewritten (牠走到這裡，就沒再往前走了); dropped 'Which means' | 去AI腔
@@ -86,13 +84,13 @@ EP1R-09-16,You land and take off running.,yes,6,8,over 1.03 -> shortened from 10
 EP1R-10-01,Time out. Why didn't either of those two tricks work at all?,no,12,15,去AI腔
 EP1R-10-02,"""If you don't move, the T. rex can't see you."" That line comes from the movie Jurassic Park. There's no science behind it at all.",yes,25,31,去AI腔中文改寫 dropped 'Let's start with' (先說 removed); 'idea' → 'line' (這句話) | 去AI腔
 EP1R-10-03,"A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.",no,23,24,
-EP1R-10-04,That tells it exactly how far away you are.,yes,9,13,去AI腔中文改寫 'Which means' → 'So'; cap90 forced 'really good at judging' → 'can tell' | 去AI腔 | native pass
+EP1R-10-04,That helps it judge how far away you are.,yes,9,13,去AI腔中文改寫 'Which means' → 'So'; cap90 forced 'really good at judging' → 'can tell' | 去AI腔 | native pass | codex WRONG
 EP1R-10-05,"Its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed. One of the keenest noses of any dinosaur.",yes,28,36,over 1.15 -> shortened from 40 words; time-based target 34.8 | 去AI腔 | native pass
 EP1R-10-07,How do scientists know all this?,no,6,9,去AI腔
 EP1R-10-08d,They CT-scan T. rex skulls and look at the shape the brain left inside. That tells them just how good its eyes and nose really were.,yes,26,29,over 1.04 -> shortened from 34 words; time-based target 32.7
 EP1R-10-09,"That move of yours... (pause) It saw the whole thing. It had already smelled you, too.",yes,15,19,去AI腔中文改寫 second post-pause sentence rewritten (鼻子也早就聞到了) | native pass
 EP1R-11-01d,"It's closing in on you, and every time the ground shakes, you're sure you're done for.",no,16,14,
-EP1R-11-02,"Mid-chase, it starts to slow down. A body that heavy just can't run. The moment its legs try, the bones give out.",yes,22,24,over 1.14 -> shortened from 30 words; time-based target 26.3 | 去AI腔
+EP1R-11-02,"It starts slowing down. It's too heavy to run. If it tried, its leg bones would give out.",yes,18,24,over 1.14 -> shortened from 30 words; time-based target 26.3 | 去AI腔 | codex UNNATURAL
 EP1R-11-03,"Top speed? Only about 12 miles, or 19 kilometers, an hour. (pause) You'd keep up at a power walk.",yes,18,21,去AI腔中文改寫 post-pause line rewritten (人用快走就跟得上); dropped 'Its' for cap90; 'power walk' kept for 12-11d/12-24 callback | native pass
 EP1R-11-04d,"Still running, you turn and raise the camera. Hands shaking, you press the shutter anyway.",yes,15,19,over 1.03 -> shortened from 19 words; time-based target 18.4
 EP1R-11-05d,"The photo's blurry, but it's clearly a T. rex. (pause) Mission: half done.",yes,12,21,去AI腔中文改寫 dropped 'finally' (總算 removed)
@@ -108,14 +106,14 @@ EP1R-12-16,"The result: the smallest aren't fast, the biggest aren't either. The
 EP1R-12-17d,"Of course, body shape matters too. At the same weight, a person and a cheetah? Not even close. (pause)",yes,19,22,over 1.12 -> shortened from 24 words; time-based target 21.4
 EP1R-12-18d,"How did scientists figure out how fast a T. rex was?
 Back in the 1970s, a British zoologist named Alexander,",yes,20,24,去AI腔中文改寫 dropped 'So' (那 removed)
-ce76e78,"noticed something: from a ferret to a rhino, every animal follows the same basic rule, and it comes down to leg length and stride length.",yes,25,28,over 1.14 -> shortened from 35 words; time-based target 30.7 | native pass
+ce76e78,"He noticed something. From ferrets to rhinos, animals follow the same rule when they run. It comes down to leg length and stride length.",yes,24,28,over 1.14 -> shortened from 35 words; time-based target 30.7 | native pass | codex LOSS
 EP1R-12-19,"Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings. Now, this is a pretty rough method, and it could be way off.",no,49,44,去AI腔
 EP1R-12-20,"By this method, big meat-eating dinosaurs were probably a bit faster than people.",yes,13,16,over 1.05 -> shortened from 18 words; time-based target 17.1
 EP1R-12-21,"In 2020, another team combined several of these methods with newly dug-up fossils and estimated speeds for over 70 kinds of dinosaurs at once. One finding: some dinosaurs had long legs for walking long distances without tiring.",yes,37,46,over 1.11 -> shortened from 48 words; time-based target 43.2 | 去AI腔
 EP1R-12-24,"Also in 2017, other scientists built a computer model of T. rex bones and muscles. The result: it could only power walk. If it really ran, its leg bones would give out.",yes,32,35,over 1.13 -> shortened from 39 words; time-based target 34.5
 EP1R-12-25d,"People are still arguing about this, though. Some have calculated that a T. rex might hit over 20 miles per hour, about as fast as a bike.",no,27,30,去AI腔
 EP1R-12-26d,"Either way, a T. rex is slow to accelerate, even slower to turn. A decent runner has a real shot at turning mid-run and leaving it behind.",yes,27,33,over 1.07 -> shortened from 41 words; time-based target 38.3; revised after reviewer | 去AI腔 | native pass
-EP1R-12-28,That T. rex wanted to catch you. It just couldn't.,yes,10,13,去AI腔中文改寫 所以啊→所以 kept as 'So'; cap90 forced dropping 'back there' (剛剛) | 去AI腔 | native pass
+EP1R-12-28,It wanted to keep chasing you. It just couldn't.,yes,9,13,去AI腔中文改寫 所以啊→所以 kept as 'So'; cap90 forced dropping 'back there' (剛剛) | 去AI腔 | native pass | codex LOSS
 EP1R-13-01d,"Fresh off your escape, you head downstream, whistling. You've got the photo. Now you just need a tooth. With this many T. rexes around, one's bound to lose a tooth.",yes,30,33,over 1.11 -> shortened from 40 words; time-based target 36.0
 EP1R-13-02d,"Hey, you outran a T. rex! First college student in history to do that. (pause) Also the first ever in year six of a four-year degree.",yes,26,27,over 1.11 -> shortened from 33 words; time-based target 29.7
 EP1R-13-02b,"You crouch by the river and finally get a drink. (pause) When you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)",no,37,35,去AI腔
@@ -129,7 +127,7 @@ EP1R-14-01,"First up: a raptor. Taller than you, covered in feathers, with a cur
 EP1R-14-02d,It can run about 15 to 20 miles per hour. That's about as fast as you.,no,16,14,去AI腔
 EP1R-14-03,"Oh right, your stun gun! You whip it out and hit the switch.",yes,13,16,去AI腔中文改寫 dropped 'That's when' (這時 removed); first sentence shortened for cap90 (19→13) | 去AI腔
 EP1R-14-04,(pause) Click. Battery: zero.,no,4,9,
-EP1R-14-05,"Because last night, the charging cable went to your phone. Phone battery: 100 percent. (pause) That phone still has no signal.",yes,20,28,去AI腔中文改寫 post-pause line rewritten (而那支手機，到現在還是沒有訊號) | 去AI腔
+EP1R-14-05,You charged your phone with that cable last night. Phone battery? 100 percent. (pause) Still no signal.,yes,16,28,去AI腔中文改寫 post-pause line rewritten (而那支手機，到現在還是沒有訊號) | 去AI腔 | codex UNNATURAL
 EP1R-14-06,"You throw the dead stun gun at it, and nail it right in the head. (pause)",no,15,17,去AI腔
 EP1R-14-07,"It tilts its head, like it's asking, ""That's it?""",yes,9,10,over 1.14 -> shortened from 13 words; time-based target 11.4
 EP1R-14-08d,"You turn and run, and jump over a fallen tree trunk. You make it over. It doesn't.",no,17,18,
@@ -142,7 +140,7 @@ EP1R-14-14,"Before long, they catch up again and surround you.",no,9,13,
 EP1R-14-15,"Suddenly, they all take off, running in three different directions. (pause)",no,10,18,去AI腔
 EP1R-14-16,"Not because of you. The bugs go quiet. The birds, too. Those three never looked back. (pause) It hits you: they weren't chasing you. They were running for their lives.",yes,29,34,over 1.07 -> shortened from 35 words; time-based target 32.7; revised after reviewer | 去AI腔 | native pass
 EP1R-14-17d,"In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit around 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything your size.",yes,45,56,"over 1.07 -> shortened from 57 words; time-based target 53.3; round2: needed 1.277x at round1, shortened 50->46 words | 去AI腔"
-EP1R-14-18,"Your eyes meet. This time, you don't need the Doc's lesson. You just run.",yes,14,16,over 1.02 -> shortened from 18 words; time-based target 17.6 | native pass
+EP1R-14-18,"Your eyes meet. This time, the Doc doesn't have to tell you. You run.",yes,14,16,over 1.02 -> shortened from 18 words; time-based target 17.6 | native pass | codex LOSS
 EP1R-15-01,Freeze frame.,no,2,8,
 EP1R-15-02,"Normally, you'd open the survival guide now. (pause) But it's still on that table in the lab.
 Oh well. Guess we'll have to do this ourselves.",yes,25,29,去AI腔中文改寫 first line rewritten (照理說／但它還躺在實驗室的桌上); dropped 'Again' (又 removed); shortened for cap90
@@ -163,10 +161,10 @@ EP1R-16-04,"You land, and you keep right on running.
 You can hear it panting right behind you, (pause) and the smell? Like it hasn't brushed its teeth in ages.",no,28,27,
 EP1R-16-05,"This time, a little of what the Doc said seems to have sunk in: The faster you run, the harder it is to turn.",no,24,19,
 EP1R-16-06,Suddenly you cut hard to the side. It overshoots.,yes,9,10,over 1.16 -> shortened from 14 words; time-based target 12.1
-EP1R-16-07d,"You cut again. Overshoots again. At 33 miles an hour, it just can't turn.",yes,14,17,over 1.1 -> shortened from 20 words; time-based target 18.2 | 去AI腔 | native pass
+EP1R-16-07d,"You turn again. It overshoots again. At 33 miles an hour, it can't turn.",yes,14,17,over 1.1 -> shortened from 20 words; time-based target 18.2 | 去AI腔 | native pass | codex UNNATURAL
 EP1R-16-08,"And this time, it wipes out. Hard. (pause)",no,8,24,
 EP1R-16-09,But it gets right back up.,no,6,8,
-EP1R-16-10d,"See, humans are born distance runners. You just have to hold out longer. (pause) Problem is, you haven't even passed PE.",yes,21,27,over 1.06 -> shortened from 25 words; time-based target 23.6
+EP1R-16-10d,"Humans are born distance runners. Just hang on a little longer. (pause) Problem is, you're still short on P.E. credits.",yes,19,27,over 1.06 -> shortened from 25 words; time-based target 23.6 | codex LOSS
 EP1R-17-01d,You're totally spent. You just want to hide somewhere.,yes,9,11,over 1.1 -> shortened from 13 words; time-based target 11.8 | 去AI腔
 EP1R-17-02,"You roll behind a big rock and curl up into a ball, as small as you can possibly make yourself.",no,20,19,
 EP1R-17-03d,"Too late to brake, it slams headfirst into the rock.",yes,10,11,over 1.06 -> shortened from 12 words; time-based target 11.3
@@ -174,9 +172,9 @@ EP1R-17-04,The rock blinks again. The Ankylosaurus is awake.,no,8,14,去AI腔
 EP1R-17-05,It swings its tail club and sends the teenage T. rex flying.,no,12,14,
 EP1R-17-06,"You'd forgotten all about that rock, (pause) but the rock sure remembers you.",no,13,17,
 EP1R-17-07,"Something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.",yes,19,26,去AI腔中文改寫 dropped 'Just then' (這時 removed)
-EP1R-17-08,"Tooth: check. Photo: check. Mission: finally complete! Too excited, you drop the camera.",yes,13,22,"over 1.29 -> shortened from 20 words; time-based target 15.5; revised after reviewer; round2: needed 1.275x at round1, shortened 14->13 words (revised after reviewer)"
-EP1R-17-09,"You remember one more thing in your backpack, something you've saved the whole trip. You hold out your chips to the Ankylosaurus. ""Thanks, rock.""",yes,24,28,over 1.01 -> shortened from 30 words; time-based target 29.7 | 去AI腔
-EP1R-17-10,It takes a bite. (pause) That's the first bag of chips on Earth in 66 million years.,no,16,22,去AI腔
+EP1R-17-08,Tooth? Check. Photo? Check. Mission accomplished! You're so excited you drop the camera.,yes,13,22,"over 1.29 -> shortened from 20 words; time-based target 15.5; revised after reviewer; round2: needed 1.275x at round1, shortened 14->13 words (revised after reviewer) | codex UNNATURAL"
+EP1R-17-09,"You remember what's in your backpack. You've resisted eating it this whole trip. You offer the Ankylosaurus your chips. “Thanks, rock.”",yes,21,28,over 1.01 -> shortened from 30 words; time-based target 29.7 | 去AI腔 | codex LOSS
+EP1R-17-10,"It takes a bite. (pause) The first bag of chips on Earth, 66 million years early.",no,15,22,去AI腔 | codex WRONG
 EP1R-17-11,"Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.",no,25,29,
 EP1R-17-12,"You remember the Doc's go-to repair move, and give the duct tape a good, hard smack.",yes,16,18,去AI腔中文改寫 dropped 'That's when' (這時候 removed); 'smack' kept
 EP1R-17-13,"The button lights up, and the tunnel opens. Sure enough, the Doc's gadgets all need a smack to work.",yes,19,20,over 1.02 -> shortened from 20 words; time-based target 19.6

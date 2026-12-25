@@ -1,0 +1,103 @@
+{
+ "ep": "EP1",
+ "lang": "de",
+ "summary": {
+  "callbacks": 4,
+  "tic_hits": 2,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 186,
+  "sentences": 435,
+  "pause_lines": 46,
+  "pause_short": 27,
+  "pause_short_ratio": 0.59,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 3.0,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {
+  "151": 1,
+  "152": 2,
+  "153": 3,
+  "154": 4
+ },
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    11,
+    22
+   ]
+  }
+ ],
+ "repeats": {
+  "schneller desto schwerer die": [
+   32,
+   157
+  ],
+  "je schneller desto schwerer": [
+   32,
+   157
+  ],
+  "desto schwerer die kurve": [
+   32,
+   157
+  ],
+  "sondern das mittelgroße": [
+   28,
+   121
+  ],
+  "es kommt immer näher": [
+   5,
+   155
+  ],
+  "etwas schneller als": [
+   108,
+   144
+  ],
+  "blinzelt der stein": [
+   50,
+   166
+  ],
+  "scrollst am handy": [
+   20,
+   27
+  ],
+  "er rauscht vorbei": [
+   135,
+   158
+  ],
+  "viermal so viel": [
+   26,
+   99
+  ],
+  "zwei von drei": [
+   32,
+   144
+  ]
+ }
+}

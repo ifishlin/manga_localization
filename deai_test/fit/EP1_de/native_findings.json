@@ -1,0 +1,172 @@
+[
+ {
+  "cid": "EP1R-01-04",
+  "severity": "should",
+  "problem": "Wiederholungszeile 16-P04 sagt nur „größer als du“; die Rückblende soll wortgleich sein, Budget von P04 (50) erlaubt die lange Form nicht, also die Eröffnung angleichen",
+  "current": "größer als dein ganzer Körper",
+  "suggested": "größer als du",
+  "full_line": "Allein sein Maul ist größer als du.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-01-06d",
+  "severity": "should",
+  "problem": "„Ruhig.“ allein klingt wie ein Kommando an einen Hund; 別急 heißt hier „Moment, langsam“",
+  "current": "Ruhig. Das fing heute Morgen an.",
+  "suggested": "Moment. Das fing heute früh an.",
+  "full_line": "Jetzt fragst du dich sicher: Wie bin ich hier gelandet? Moment. Das fing heute früh an.",
+  "status": "done"
+ },
+ {
+  "cid": "c47d2a5",
+  "severity": "should",
+  "problem": "„Doch … aber“ doppelt den Gegensatz im selben Satz; „Die Beine halten nicht“ ist beim Hören unvollständig (halten was?)",
+  "current": "Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht.",
+  "suggested": "Doch seine Beine tragen nur viermal so viel, er wiegt achtmal so viel. Die Beine halten das nicht.",
+  "full_line": "Doch seine Beine tragen nur viermal so viel, er wiegt achtmal so viel. Die Beine halten das nicht. Kein Tempo.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-06-08dr",
+  "severity": "must",
+  "problem": "„du landest im nächsten Monat“ ist die englische Redewendung (knock you into next month) wörtlich; auf Deutsch gibt es das Bild nicht, der Hörer stutzt. Gleiche Übertreibung, aber deutsch gedacht",
+  "current": "und du landest im nächsten Monat",
+  "suggested": "und du wachst nächsten Monat auf",
+  "full_line": "Ein Ankylosaurus. Rundum gepanzert, Knochenkeule am Schwanz. Ein Schlag damit, und du wachst nächsten Monat auf. Zum Glück will er nur schlafen.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-08-08",
+  "severity": "must",
+  "problem": "Widerspruch im Hörfluss: 06-05d sagt gerade, Gras habe es noch nicht zur Wiese gebracht, drei Szenen später „im hohen Gras“. zh 草叢 ist neutral (Bodenbewuchs, en_ref: undergrowth); „Unterholz“ sagt dasselbe ohne Gras-Behauptung",
+  "current": "Im hohen Gras Eidechsen und Schlangen",
+  "suggested": "Im Unterholz Eidechsen und Schlangen",
+  "full_line": "Hier leben nicht nur Dinos. Im Fluss Krokodile, Schildkröten, Fische. Im Unterholz Eidechsen und Schlangen, in den Bäumen Vögel. Am Boden wuseln kleine Säugetiere. (pause)",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-09-02d",
+  "severity": "should",
+  "problem": "„Es ist bis hier gekommen“ direkt nach „Es gibt keinen“: zweimal „Es“ mit anderem Bezug, und „bis hier“ statt „bis hierher“ klingt abgehackt; das Tier ist noch nicht benannt",
+  "current": "Es ist bis hier gekommen und keinen Schritt weiter.",
+  "suggested": "Wer es war, kam bis hierher. Keinen Schritt weiter.",
+  "full_line": "Du suchst den nächsten. Es gibt keinen. (pause) Wer es war, kam bis hierher. Keinen Schritt weiter.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-09-06d",
+  "severity": "should",
+  "problem": "TTS: Bindestrich-Kompositum „Triceratops-Knochen“ (§4d: vermeiden, vgl. T.-rex-Skelett → Knochen eines T. rex); Phrase ist auch gesprochen natürlicher. Zum Ausgleich „Und“ vor „du reichst“ gestrichen",
+  "current": "Ein Biss knackt sogar Triceratops-Knochen. Und du reichst ihm bis zum Knie.",
+  "suggested": "Ein Biss knackt sogar Knochen vom Triceratops. Du reichst ihm bis zum Knie.",
+  "full_line": "Groß wie eine Giraffe, schwer wie ein Elefant, etwa acht Tonnen. Ein Biss knackt sogar Knochen vom Triceratops. Du reichst ihm bis zum Knie.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-09-09",
+  "severity": "should",
+  "problem": "„Die Farne täuschen seine Augen“ ist keine deutsche Kollokation (Farne täuschen niemanden); zh 擋得住 = schützen/abschirmen",
+  "current": "Die Farne täuschen seine Augen, aber nicht seine Nase.",
+  "suggested": "Vor den Augen schützen die Farne, vor der Nase nicht.",
+  "full_line": "Vor den Augen schützen die Farne, vor der Nase nicht. Ein T. rex kann sehr gut riechen.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-10-03",
+  "severity": "should",
+  "problem": "„Ihr Blickfeld überlappt sich“: ein einzelnes Blickfeld kann sich nicht mit sich selbst überlappen; es sind die beiden Sichtfelder der Augen",
+  "current": "Ihr Blickfeld überlappt sich um rund fünfundfünfzig Grad",
+  "suggested": "Die Sichtfelder überlappen um rund fünfundfünfzig Grad",
+  "full_line": "Die Augen zeigen nach vorn. Die Sichtfelder überlappen um rund fünfundfünfzig Grad, mehr als beim Adler.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-10-04",
+  "severity": "should",
+  "problem": "„schätzt sehr gut, wie weit“ ist schiefe Kollokation; das Verb ist „abschätzen“",
+  "current": "Er schätzt sehr gut, wie weit du weg bist.",
+  "suggested": "Er schätzt genau ab, wie weit du weg bist.",
+  "full_line": "Er schätzt genau ab, wie weit du weg bist.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-11d",
+  "severity": "should",
+  "problem": "„anteilig“ ist Verwaltungs-/Finanzdeutsch (anteilige Kosten), nicht Erzählsprache; „Alles über Powerwalking“ klingt wie eine Preisliste; „nix“ nur zum Längenausgleich, passt zum Du-Ton",
+  "current": "Kaum ein Tier hatte je anteilig so viel Beinmuskeln wie der T. rex. Nützt nichts. Alles über Powerwalking, und die Knochen brechen.",
+  "suggested": "Im Verhältnis hatte kaum ein Tier je so viel Beinmuskeln wie der T. rex. Nützt nix. Mehr als Powerwalking, und die Knochen brechen.",
+  "full_line": "Im Verhältnis hatte kaum ein Tier je so viel Beinmuskeln wie der T. rex. Nützt nix. Mehr als Powerwalking, und die Knochen brechen. (pause)",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-21",
+  "severity": "should",
+  "problem": "„Manche langen Beine waren … gemacht“: Subjekt sind die Beine statt der Dinos, klingt übersetzt; zh: manche Dinos hatten lange Beine, um weit zu gehen ohne zu ermüden",
+  "current": "Manche langen Beine waren fürs ausdauernde Gehen gemacht.",
+  "suggested": "Manche hatten lange Beine fürs ausdauernde Gehen.",
+  "full_line": "Zweitausendzwanzig kombinierte ein Team mehrere Methoden plus neue Fossilien und schätzte das Tempo von über siebzig Dinoarten. Manche hatten lange Beine fürs ausdauernde Gehen.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-12-24",
+  "severity": "should",
+  "problem": "„Ergebnis:“ ist genau das KI-Etikett, das an anderen Stellen entfernt wurde, hier steht es noch; „am Rechner“ nur zum Längenausgleich",
+  "current": "am Computer. Ergebnis: Nur Powerwalking.",
+  "suggested": "am Rechner. Heraus kam nur Powerwalking.",
+  "full_line": "Zweitausendsiebzehn simulierte man auch Knochen und Muskeln vom T. rex am Rechner. Heraus kam nur Powerwalking. Beim Rennen halten die Knochen nicht.",
+  "status": "done"
+ },
+ {
+  "cid": "c0a31e6",
+  "severity": "should",
+  "problem": "„wenigstens weniger“ stolpert beim Vorlesen (Stabreim, zweimal „wen-“)",
+  "current": "wenigstens weniger",
+  "suggested": "zumindest weniger",
+  "full_line": "Ab in den Wald. Der sieht zumindest weniger nach Restaurant aus.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-14-06",
+  "severity": "should",
+  "problem": "„Du wirfst den Elektroschocker einfach.“ ohne Ziel klingt wie wegwerfen; zh 丟了出去 = nach ihm werfen. „das Teil“ ist umgangssprachlich und spart die Länge",
+  "current": "Du wirfst den Elektroschocker einfach.",
+  "suggested": "Du wirfst das Teil einfach nach ihm.",
+  "full_line": "Du wirfst das Teil einfach nach ihm. Volltreffer am Kopf. (pause)",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-15-03",
+  "severity": "should",
+  "problem": "„und ihrer Beute Sensoren verpasst und Tempo und Kurven gemessen“: drei „und“ hintereinander, holpert beim Vorlesen",
+  "current": "verpasst und Tempo und Kurven gemessen",
+  "suggested": "verpasst, Tempo und Kurven gemessen",
+  "full_line": "Ein Forscher namens Wilson untersucht, wie Tiere rennen. Er hat Geparden, Löwen und ihrer Beute Sensoren verpasst, Tempo und Kurven gemessen.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-15-06d",
+  "severity": "should",
+  "problem": "„sieht sie nur entwischen“ ist verkürztes Übersetzungsdeutsch (watch them slip away); deutsch: hinterherschauen / nur noch zusehen",
+  "current": "und sieht sie nur entwischen",
+  "suggested": "und schaut nur hinterher",
+  "full_line": "Sie warten bis zuletzt, dann ein Haken. Der Jäger ist zu schnell für die Kurve und schaut nur hinterher.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-17-10",
+  "severity": "should",
+  "problem": "„Er beißt ab.“ braucht ein Objekt (ein Stück abbeißen); für „nimmt einen Bissen“ sagt man „beißt rein“ oder knapp „beißt zu“ (gleiche Länge)",
+  "current": "Er beißt ab.",
+  "suggested": "Er beißt zu.",
+  "full_line": "Er beißt zu. (pause) Die erste Tüte Chips in sechsundsechzig Millionen Jahren Erdgeschichte.",
+  "status": "done"
+ },
+ {
+  "cid": "EP1R-20-01f",
+  "severity": "should",
+  "problem": "„rast zur Erde“ klingt nach Heimweg; die Kollokation ist „rast auf die Erde zu“ (zh 正朝著地球飛過來). Achtung: sieben Zeichen länger als jetzt (unter budget 88), nicht kürzer machbar ohne Faktverlust; wenn das zu lang ist, lieber so lassen",
+  "current": "rast ein Asteroid zur Erde",
+  "suggested": "rast ein Asteroid auf die Erde zu",
+  "full_line": "Nächste Folge. Vor sechsundsechzig Millionen Jahren rast ein Asteroid auf die Erde zu."
+ }
+]
