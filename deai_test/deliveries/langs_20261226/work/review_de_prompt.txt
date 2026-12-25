@@ -1,0 +1,101 @@
+你是德文（字幕）母語、懂中文的審稿人。下面每一段是一句剛從中文重新翻譯的句子，附前後句當上下文。請逐句檢查：
+1. 意思和中文是否一致（不能漏掉中文點名的對象或動作，不能多加中文沒有的東西，數字、人名、譯名不能變）。
+2. 念起來／看起來像不像母語者寫的，有沒有翻譯腔或 AI 腔（例如空洞的過渡句、三件式排比、「不是 A 而是 B」套路）。
+3. 和前後句接不接得上。
+這是字幕文字（幾條字幕用空格接成一行，分段照舊）。對觀眾用 du，der Doc、Überlebenshandbuch、Rocky（EP2 的甲龍）、T. rex。
+
+只回報有問題的句子，格式每行一條：
+`id | 改後全文 | 哪裡有問題`
+沒問題的句子寫 `id | OK`。改句長度要和目前的句子差不多（±15%）。不要用破折號。
+
+### EP1R-06-11d#1（EP1）
+前一句中文：走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。
+前一句德文（字幕）：Nach einer Weile bekommst du Durst. Du öffnest den Rucksack: Das Flaschenfach ist leer. Die Trinkflasche ist im Labor geblieben, zusammen mit dem Überlebenshandbuch.
+**這句中文：你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。**
+**這句德文（字幕）：Du ärgerst dich noch, da hörst du Wasser rauschen. Endlich mal was Gutes heute.**
+下一句中文：河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。
+下一句德文（字幕）：Am anderen Ufer trinkt eine Herde Entenschnabelsaurier: Edmontosaurus. Jeder ist etwa so groß wie ein Elefant und wirkt ziemlich gutmütig.
+### EP1R-09-02d#1（EP1）
+前一句中文：而且邊緣的泥巴，還在慢慢滲水。
+前一句德文（字幕）：Am Rand sickert noch langsam Wasser aus dem Schlamm.
+**這句中文：你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。**
+**這句德文（字幕）：Du suchst den nächsten Fußabdruck. Aber es gibt keinen. Wer ihn hinterlassen hat, ist hier stehen geblieben.**
+下一句中文：這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+下一句德文（字幕）：Da heben die Edmontosaurus am anderen Ufer alle gleichzeitig den Kopf. Keiner trinkt mehr. Alle starren auf etwas hinter dir.
+### EP1R-09-10#1（EP1）
+前一句中文：蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。
+前一句德文（字幕）：Die Farne verbergen dich vor seinen Augen, aber nicht vor seiner Nase. Denn ein T. rex hat eine unglaublich feine Nase.
+**這句中文：秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。**
+**這句德文（字幕）：Tipp zwei: Wenn du dich nicht bewegst, sieht dich der T. rex nicht. Auch das ist eine Lüge aus dem Kino. Ein T. rex sieht vielleicht sogar besser als ein Adler.**
+下一句中文：而牠現在，正盯著你的眼睛看。
+下一句德文（字幕）：Jetzt starrt er dir direkt in die Augen.
+### EP1R-11-05d#1（EP1）
+前一句中文：你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。
+前一句德文（字幕）：Im Laufen drehst du dich um und hebst die Kamera. Deine Hände zittern ununterbrochen, aber du drückst trotzdem ab.
+**這句中文：照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。**
+**這句德文（字幕）：Das Foto ist etwas verwackelt, aber man erkennt den T. rex. Auftrag zur Hälfte erledigt. Fehlt noch ein Zahn.**
+下一句中文：你站上倒下來的樹幹，跟牠揮手說再見。
+下一句德文（字幕）：Du steigst auf einen umgestürzten Stamm und winkst ihm zum Abschied.
+### ce76e78#1（EP1）
+前一句中文：那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+前一句德文（字幕）：Wie haben Forscher sonst noch berechnet, wie schnell der T. rex war? In den 1970er-Jahren hat der britische Zoologe Alexander
+**這句中文：發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。**
+**這句德文（字幕）：etwas entdeckt: Ob Frettchen oder Nashorn, wie schnell ein Tier läuft, folgt derselben Regel. Es hängt von der Beinlänge ab und davon, wie weit ein Schritt reicht.**
+下一句中文：所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+下一句德文（字幕）：Misst man also, wie hoch der Hintern eines Dinos ist und wie lang seine Schritte sind, kann man sein Tempo schätzen. Wie bei einem Pendel: Aus seiner Länge ergibt sich, wie schnell es schwingt.
+### EP1R-13-06f#1（EP1）
+前一句中文：你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。
+前一句德文（字幕）：Dir fällt ein, was der Doc noch sagte, als du gerade gegähnt hast: Am schnellsten ist nicht das größte Tier, sondern eins mit genau der richtigen Größe.
+**這句中文：想到一半，你背後的蕨類，動了一下。（停）**
+**這句德文（字幕）：Mitten im Gedanken bewegt sich der Farn hinter dir.**
+下一句中文：可是，今天根本沒有風啊。
+下一句德文（字幕）：Dabei geht heute gar kein Wind.
+### EP1R-14-03#1（EP1）
+前一句中文：牠時速大概二十四到三十二公里，跟你跑得差不多快。
+前一句德文（字幕）：Er schafft etwa 24 bis 32 km/h. Ungefähr so schnell wie du.
+**這句中文：你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。**
+**這句德文（字幕）：Du greifst in die Tasche: Der Elektroschocker ist ja noch da! Du zückst ihn und drückst den Schalter.**
+下一句中文：（停）喀。電量，零。
+下一句德文（字幕）：Klick. Akku: null.
+### S00-4#1（EP2）
+前一句中文：至於天上掉下來的，是一顆顆小玻璃珠。
+前一句德文（字幕）：Und was da vom Himmel fällt? Lauter kleine Glasperlen.
+**這句中文：你心裡大概只有一個問題：**
+**這句德文（字幕）：Du hast jetzt wohl nur eine Frage:**
+下一句中文：我只是回來拿個背包，
+下一句德文（字幕）：„Ich wollte nur meinen Rucksack holen.
+### S02-6#1（EP2）
+前一句中文：說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+前一句德文（字幕）：Danach schiebt dir der Doc wieder das Überlebenshandbuch hin. Diesmal steckst du es tatsächlich in deine Tüte.
+**這句中文：你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。**
+**這句德文（字幕）：Chips, Essen und Wasser packst du auch ein. Das ist aber alles für einen alten Freund.**
+下一句中文：（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。
+下一句德文（字幕）：Um diesen Einschlag zu überleben, brauchst du laut dem Buch warme Kleidung und Essen für mindestens sechs Jahre.
+### S11-1#1（EP2）
+前一句中文：（停）可是你連一隻甲龍都追不上。
+前一句德文（字幕）：Trotzdem kommst du nicht mal einem Ankylosaurus hinterher.
+**這句中文：撞擊過了十五分鐘左右，**
+**這句德文（字幕）：Etwa 15 Minuten nach dem Einschlag**
+下一句中文：天上，開始下起小玻璃珠。
+下一句德文（字幕）：fängt es an, kleine Glasperlen zu regnen.
+### S12-1#1（EP2）
+前一句中文：牠愣了一下，（停）終於跟著你走了。早知道用講的就好。
+前一句德文（字幕）：Er stutzt kurz, dann läuft er dir endlich hinterher. Hättest du's ihm bloß gleich gesagt.
+**這句中文：你們一路爬到了那個大山洞。**
+**這句德文（字幕）：Ihr klettert bis hinauf zur großen Höhle.**
+下一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+下一句德文（字幕）：Kaum seid ihr da, dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. Dir klingeln die Ohren, und sogar die Luft vibriert.
+### S12-2#1（EP2）
+前一句中文：你們一路爬到了那個大山洞。
+前一句德文（字幕）：Ihr klettert bis hinauf zur großen Höhle.
+**這句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。**
+**這句德文（字幕）：Kaum seid ihr da, dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. Dir klingeln die Ohren, und sogar die Luft vibriert.**
+下一句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+下一句德文（字幕）：Das ist die Druckwelle des Einschlags, ein Überschallknall. Sie hat etwa zweieinhalb Stunden bis Hell Creek gebraucht.
+### S12-2#2（EP2）
+前一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+前一句德文（字幕）：Kaum seid ihr da, dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. Dir klingeln die Ohren, und sogar die Luft vibriert.
+**這句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。**
+**這句德文（字幕）：Das ist die Druckwelle des Einschlags, ein Überschallknall. Sie hat etwa zweieinhalb Stunden bis Hell Creek gebraucht.**
+下一句中文：（停）聲音在空氣裡，走得最慢。
+下一句德文（字幕）：Schall ist in der Luft am langsamsten unterwegs.

@@ -1,0 +1,208 @@
+ep,cid,idx,lid,text
+EP2,S00-1,1,1,"Right now, you're running."
+EP2,S00-2,1,2,The Ankylosaurus in front of you? It's got your backpack.
+EP2,S00-3,1,3,As for what's falling from the sky? Tiny glass beads.
+EP2,S00-4,1,4,There's probably just one question on your mind:
+EP2,S00-4,2,5,I just came back for my backpack.
+EP2,S00-4,3,6,How did it come to this?
+EP2,S01-1a,1,7,Let's rewind a little. A few more bills have piled up on your desk.
+EP2,S01-1b,1,8,"Next to the bills, there's also a receipt from the Doc, with a broken camera drawn on it."
+EP2,S01-2a,1,9,"At noon, you get in line at the school cafeteria."
+EP2,S01-2b,1,10,"When your turn comes, you realize your student ID is gone."
+EP2,S01-3a,1,11,(pause) That's when you remember: it's in your backpack.
+EP2,S01-3b,1,12,"The backpack that's still lying in the Cretaceous, right where you left it three days ago."
+EP2,S01-4,1,13,"Without that one little card, you can't even get lunch at the school cafeteria."
+EP2,S01-5,1,14,That leaves you one option: go see the Doc and ask to borrow the time machine.
+EP2,S01-6,1,15,"The minute the Doc hears this, his eyes light up. ""Sure!"" he says. ""But you'll have to take a photo for me while you're at it."""
+EP2,S01-7,1,16,"(pause) No photo, no time machine."
+EP2,S02-1,1,17,"What the Doc wants a picture of is that so-called ""new star"" up in the sky."
+EP2,S02-2,1,18,"Actually, it's an asteroid called Chicxulub. In Mayan, some say the name means ""the devil's tail."""
+EP2,S02-2,2,19,It's about 6 miles wide. That's bigger than Mount Everest is tall.
+EP2,S02-3,1,20,"It'll come in at an angle from the northeast and slam into a shallow sea. Today, that spot is the Yucatan Peninsula in Mexico."
+EP2,S02-4,1,21,"Out of all that, you hear two words: shooting star."
+EP2,S02-4,2,22,(pause) A shooting star? How hard can that be?
+EP2,S02-5,1,23,"The Doc slides the survival guide across to you again. This time, you actually stuff it in your bag."
+EP2,S02-6,1,24,"You also pack chips, food, and water. That's all for an old friend, though."
+EP2,S02-8,1,25,"(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food."
+EP2,S02-8,2,26,And you? You brought a bag of chips.
+EP2,S03-1,1,27,"Back to the Cretaceous, three days later. Same clearing as before."
+EP2,S03-1,2,28,These are the last few days of the Cretaceous. The last few days those famous big dinosaurs will ever live.
+EP2,S03-2,1,29,Earth is warm in this era. So warm that even the North Pole has palm trees.
+EP2,S03-2,2,30,"As for the season, it's most likely spring."
+EP2,S03-3,1,31,"(pause) It's been three days, and Rocky is still... a rock."
+EP2,S03-4,1,32,"You pour the chips out for it, and it happily digs in. After all, this is the second bag of chips it's ever eaten."
+EP2,S03-5,1,33,"When Rocky's happy, that tail swings back and forth."
+EP2,S03-5,2,34,"The big club on the end of an Ankylosaurus's tail is like a wrecking ball. In a fight, it can smash an opponent to a pulp."
+EP2,S03-6,1,35,(pause) You take two steps to the side.
+EP2,S03-7b,1,36,You set your backpack down beside it and head off with nothing but your camera.
+EP2,S03-7b,2,37,"Eh, you'll just come back for it after you get the shot."
+EP2,S04-1,1,38,You climb up onto some higher ground nearby and set up your camera.
+EP2,S04-2,1,39,"From up here, the whole Cretaceous is spread out in front of you."
+EP2,S04-3,1,40,There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.
+EP2,S04-3,2,41,Those leaves are about four stories off the ground.
+EP2,S04-4,1,42,You want to get a shot. You take a step back. Then another.
+EP2,S04-5,1,43,(pause) You still can't fit the whole thing in the frame.
+EP2,S04-6,1,44,"Over on the other side, a dinosaur is fighting a Triceratops."
+EP2,S04-7,1,45,"It looks like a T. rex, only several sizes smaller, with long, skinny legs."
+EP2,S04-7,2,46,"It's not a young T. rex, though. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster."
+EP2,S04-8,1,47,You raise your camera again.
+EP2,S04-8,2,48,"(pause) No, wait. The Doc wants the one in the sky."
+EP2,S05-1,1,49,"You wait and wait. The sun sinks toward the west, and a faint daytime moon hangs in the sky."
+EP2,S05-1,2,50,"With nothing better to do, you zoom in on the moon with your camera."
+EP2,S05-2,1,51,"The moon is covered in round craters, and some of them have a little peak in the middle."
+EP2,S05-3,1,52,"Over 400 years ago, Galileo looked through a telescope and saw these craters too."
+EP2,S05-4,1,53,"For the next 300 years, most scientists said these craters were volcanoes on the moon."
+EP2,S05-5,1,54,"One German astronomer even said he saw cows in a crater, grazing on moon grass."
+EP2,S05-5,2,55,"(pause) That one, nobody bought."
+EP2,S05-6,1,56,"Later on, there was a Russian named Morozov. He spent 25 years in prison and taught himself 11 languages while he was in there."
+EP2,S05-6,2,57,"After he got out, he started studying astronomy."
+EP2,S05-7,1,58,"He went to look at bomb craters and found that no matter which direction a bomb came in from, the crater was always round."
+EP2,S05-7,2,59,He figured the moon's round craters were probably made by rocks from space slamming into it.
+EP2,S05-8,1,60,"Around the same time, a dean at Harvard wrote that all it would take to wipe out life on Earth was one rock 10 miles across."
+EP2,S05-9,1,61,Most astronomers at the time thought there was no way Earth could get hit by a rock that big.
+EP2,S05-9,2,62,It wasn't until around World War I that people slowly started to believe it could really happen.
+EP2,S05-10,1,63,(pause) You look up from your camera.
+EP2,S05-10,2,64,That star up there is even brighter now.
+EP2,S06-1,1,65,"Three days ago, this star looked just like all the others. You were too busy running for your life to even notice it."
+EP2,S06-2,1,66,"Now it just keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon."
+EP2,S06-3,1,67,You start to get a weird feeling: why is this shooting star so bright?
+EP2,S06-4,1,68,"In the end, it's brighter than the sun."
+EP2,S06-5,1,69,"A normal shooting star is only about the size of a pebble. High up in the sky, the air stops it and it burns up."
+EP2,S06-5,2,70,"This one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all."
+EP2,S06-6,1,71,"Then, in just a few seconds, it streaks across the whole sky."
+EP2,S06-6,2,72,You hit the shutter.
+EP2,S06-7,1,73,Huh?
+EP2,S06-8,1,74,(pause) It doesn't fly past.
+EP2,S06-8,2,75,It hits.
+EP2,S07-1,1,76,"Over the horizon, where you can't see, here's what happens."
+EP2,S07-1,2,77,"Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees. That alone turns a huge amount of the ocean below into steam."
+EP2,S07-2,1,78,Then it slams into the rock under the seafloor at 10 miles a second.
+EP2,S07-2,2,79,"It hits so hard that the rock doesn't just shatter. It flows outward, like water."
+EP2,S07-3,1,80,It's like dropping a cannonball into a swimming pool.
+EP2,S07-4,1,81,"First, a wall of dirt splashes up all the way around, higher than airplanes fly."
+EP2,S07-5,1,82,"Next, a column shoots back up in the middle, taller than Mount Everest."
+EP2,S07-5,2,83,"In a pool, this takes a few seconds. Here, it takes a full 10 minutes."
+EP2,S07-5,3,84,"A few minutes later, the column collapses, and all that's left is a ring of mountains."
+EP2,S07-7,1,85,(pause) That's the little peak in the middle of those craters you just saw on the moon.
+EP2,S07-8,1,86,It's also blazing hot down there.
+EP2,S07-8,2,87,"When you hammer a nail and then touch the hammer, it's hot."
+EP2,S07-9,1,88,"In an instant, this impact turns all the motion of a mountain's worth of rock into heat."
+EP2,S07-9,2,89,"It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward."
+EP2,S07-10,1,90,"A shock wave pushes out in every direction at 1,000 miles an hour."
+EP2,S07-10,2,91,"The only thing on Earth that even comes close, scientists say, is a hydrogen bomb. This impact is tens of millions of times bigger than a hydrogen bomb."
+EP2,S07-11,1,92,Some of the rocks even get blasted right off the planet.
+EP2,S07-11,2,93,Scientists have worked out that maybe thousands of them ended up landing on Mars. One or two went even farther and hit a moon of Jupiter.
+EP2,S08-1,1,94,You've never wanted to read the survival guide as badly as you do right now.
+EP2,S08-1,2,95,You run back and dig it out of your backpack.
+EP2,S08-2,1,96,"You flip it open, and that's when you find out: this is the one. The one that wipes out the dinosaurs."
+EP2,S08-3,1,97,"The guide has a drawing: if it hit the same spot today, people in Texas would be killed by the blast, people in New York would go deaf, and even the windows in Argentina would shatter."
+EP2,S08-4,1,98,"If you want to survive, the best place to be is on the other side of the planet."
+EP2,S08-5,1,99,Where you're standing? The drawing just shows a big fire.
+EP2,S08-6,1,100,The guide lists what happens next.
+EP2,S08-6,2,101,Number one: an earthquake.
+EP2,S08-7,1,102,Number two: little beads of glass will fall from the sky.
+EP2,S08-8,1,103,"Number three: they'll heat the sky like an oven cranked all the way up, and the forests will catch fire."
+EP2,S08-9,1,104,Number four: a huge sonic boom. You'll hear it no matter where on Earth you are.
+EP2,S08-10,1,105,Number five: stay away from the water. There'll be giant waves.
+EP2,S08-10,2,106,"Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. But then there are the waves. So it's a tough call."
+EP2,S08-11,1,107,"If you want to survive, get to high ground fast and find a cave. The deeper, the better."
+EP2,S08-12,1,108,"The scientist who wrote this guide says: to survive, you have to be on the right continent, in the right place, at the right elevation, and at the right time."
+EP2,S09-1,1,109,You think it over for a second.
+EP2,S09-1,2,110,(pause) Like I care. Got the photo. Time to go home.
+EP2,S09-2a,1,111,"You stuff the guide back in your backpack, and you're just about to dig out the button."
+EP2,S09-2b,1,112,"Rocky has other ideas. It still wants chips, and it shoves its head right into your backpack."
+EP2,S10-1a,1,113,"You're in Hell Creek. Do the math, and about 10 minutes after the impact,"
+EP2,S10-1b,1,114,the ground starts shaking.
+EP2,S10-2,1,115,"Rocky nearly jumps out of its skin, turns, and runs."
+EP2,S10-2,2,116,(pause) With your backpack. And your home button.
+EP2,S10-3,1,117,"Your backpack is snagged on that club, swinging back and forth. You want to grab it back, but you don't really dare get close."
+EP2,S10-4,1,118,"You take off after it anyway. The ground's still shaking, and you're stumbling all over the place."
+EP2,S10-5,1,119,"The Doc told you in class: The bigger the animal, the slower it runs."
+EP2,S10-6,1,120,(pause) But you can't even keep up with an Ankylosaurus.
+EP2,S11-1,1,121,"About 15 minutes after the impact,"
+EP2,S11-1,2,122,glass beads start raining down from the sky.
+EP2,S11-2,1,123,"These little beads are rock that got blasted into the sky, melted, and then hardened again way up high."
+EP2,c4fa9da,1,124,"On the way back down, still high up, friction with the air makes every single one glow hot."
+EP2,c4fa9da,2,125,"By the time they hit the ground, they're not hot anymore. But with hundreds of millions of them glowing in the sky at once, they heat the whole sky like an oven cranked all the way up."
+EP2,c4fa9da,3,126,"That's enough to set the forests on fire, one patch after another."
+EP2,c4fa9da,4,127,Did every forest in the world burn at once? Scientists are still arguing about that one.
+EP2,S11-3,1,128,All the dinosaurs are on the run.
+EP2,S11-4,1,129,Even the Triceratops is on the run. Those horns of its are no use at all against fire.
+EP2,S11-5,1,130,A Pachycephalosaurus charges with its head down and forgets to watch where it's going. Bonk.
+EP2,S11-6,1,131,"A Struthiomimus runs past you with a hat in its mouth. Oh hey, that's your hat. See last episode."
+EP2,S11-7,1,132,"There's a bird running along with you, too. It can't fly very high. It spends most of its time on the ground."
+EP2,S11-7,2,133,"With the trees all burned down, the birds that make it will be ones like this: birds that live on the ground."
+EP2,S11-8b,1,134,The big guys run for their lives.
+EP2,S11-8b,2,135,"The little guys? They just burrow in, and they're fine."
+EP2,S11-9,1,136,"This one eats bugs and ducks into burrows to hide from the heat. It's got a coat of fur, too, so however cold it gets later, it can handle it."
+EP2,S11-10,1,137,(pause) And this little guy? That's your ancestor.
+EP2,ca5fadb,1,138,"You stop and take a look around. On the left, a narrow path leads to the big cave. On the right, there's a wide road."
+EP2,c8c24dd,1,139,"The guide says to stay away from the water. Out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave."
+EP2,c48bb30,1,140,You grab Rocky's tail and try to haul it onto the narrow path. (pause) Rocky weighs five tons. It doesn't budge an inch.
+EP2,cbf5500,1,141,"Just then, a T. rex bursts out of the smoke. It's panicking too, darting every which way. (pause) It glances at you, like it's asking, ""Which way do I run?"""
+EP2,c2e8c86,1,142,"The ground starts shaking again. It's that herd of Alamosaurus, stampeding right this way."
+EP2,c4f8673,1,143,"Their legs are like pillars, stomping right past you two. They just happen to end up between you and the T. rex, and the T. rex turns tail and runs."
+EP2,c112af3,1,144,"Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you can't stop for a photo this time."
+EP2,c734114,1,145,"You crouch down, look Rocky in the eye, and tell it, ""This way."""
+EP2,c3dd0ea,1,146,"It freezes for a second, (pause) then finally follows you. Should've just asked in the first place."
+EP2,S12-1,1,147,You two climb all the way up to the big cave.
+EP2,S12-2,1,148,"You've barely arrived when a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking."
+EP2,S12-2,2,149,It's the shock wave from the impact: a sonic boom. It took about two and a half hours to reach Hell Creek.
+EP2,S12-2,3,150,(pause) Sound moving through the air is the slowest of them all.
+EP2,S12-4,1,151,You finally get your backpack back. The home button is right inside.
+EP2,c87222e,1,152,"Just press it, and you're home in a flash, kicking back with the AC on, eating chips."
+EP2,c2370cf,1,153,"But Rocky is still standing at the mouth of the cave, shaking. Behind it, the whole forest is on fire."
+EP2,c773c12,1,154,You look at the button. Then at Rocky. (pause) And you stuff the button back in your backpack.
+EP2,S12-5,1,155,Then you lead it inside with you. And it's not just you two in there. Triceratops and duck-billed Edmontosaurus have squeezed in too.
+EP2,c18b633,1,156,"The wind blowing in from outside is as hot as a hair dryer. Rocky curls up into a ball, and you sit down and lean against it."
+EP2,c85f1de,1,157,You tear open your last bag of chips and split it fifty-fifty.
+EP2,c003539,1,158,"You pull out your phone and play some music for Rocky. (pause) Outside, it's the end of the world. In here, it's a concert."
+EP2,c629344,1,159,"You two spend the whole night in the cave. Outside, the glass-bead rain slowly stops. The red glow fades from the sky, and only the faraway forests still flicker with a little firelight. Finally, there's no sound at all. (pause) Except for the Triceratops snoring."
+EP2,S12-6,1,160,This cave is really deep.
+EP2,S12-6,2,161,(pause) Deep enough to reach the center of the Earth?
+EP2,cd89b40,1,162,Rocky nudges your hand with its head.
+EP2,S12-7,1,163,You say goodbye to Rocky and press the button.
+EP2,S12-8b,1,164,Nothing. (pause) So you give it a smack.
+EP2,S12-9,1,165,"This time, you finally make it home with your backpack."
+EP2,S13-1,1,166,Here's what Earth is like after you leave.
+EP2,S13-1,2,167,First comes the heat.
+EP2,S13-2,1,168,"In less than an hour, waves taller than high-rises crash onto the Gulf of Mexico coast and surge into what's now Mexico and the southern United States."
+EP2,S13-3,1,169,"Far inland, the earthquake shoves river water back upstream, like a wall of water taller than a two-story building, charging the wrong way."
+EP2,S13-4,1,170,"Even worse, the spot where it hits just happens to be sitting on a lot of sulfur. And a lot of oil."
+EP2,S13-5,1,171,"The sulfur gets blasted into the sky and turns into sulfuric acid. For years after that, it keeps coming down as acid rain."
+EP2,S13-6,1,172,"The oil burns into thick black smoke that drifts up higher than the clouds, where not even rain can wash it out. It's like giving the whole Earth a coat of black paint."
+EP2,S13-6,2,173,"Add the smoke from the burning forests, and most of the sunlight gets blocked out. For years."
+EP2,S13-7,1,174,Then comes the cold.
+EP2,S13-7,2,175,"Earth turns dark and cold. On average, temperatures drop by about 50 degrees Fahrenheit."
+EP2,S13-8,1,176,"Even tropical islands get only a tenth of the usual sunlight. When it's this cold, water barely evaporates. There's 80 percent less rain, and most places dry out into desert. Plants can't grow. The plant-eating dinosaurs starve first, and then the meat-eaters run out of food too."
+EP2,S13-9,1,177,"In a world like this, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water."
+EP2,S13-10,1,178,"Even better, stay near a river. Rivers have turtles, crocodiles, and fish, plus clams and snails. That'll keep you going longer."
+EP2,S13-11,1,179,"In the end, about three-quarters of all living things disappear."
+EP2,S13-11,2,180,"On land, every mammal bigger than a raccoon dies out."
+EP2,S13-11,3,181,"All the dinosaurs go extinct, except the birds that nest on the ground. Birds are the dinosaurs' descendants."
+EP2,S13-12,1,182,"This is the biggest turning point in the whole history of life: the age of dinosaurs ends, and the age of mammals begins."
+EP2,S13-13,1,183,"The layer of dirt this day left behind? It's still there today, in the rocks where you were standing, right at the top."
+EP2,S13-14,1,184,"Oh, and remember that Nanotyrannus and the Triceratops?"
+EP2,S13-15a,1,185,"A long, long time later, people digging around Hell Creek find a fossil: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock."
+EP2,S13-15a,2,186,"There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the ""Dueling Dinosaurs."""
+EP2,S13-16,1,187,"(pause) One more thing from the book: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals."
+EP2,S13-16,2,188,"Eat the wrong one, and there might not be a you."
+EP2,S14-1,1,189,Fast-forward 66 million years. How did scientists figure this out?
+EP2,S14-1,2,190,"In 1980, a father-and-son team of scientists looked at a thin layer of dirt you can find all over the world, and found it packed with iridium, which is rare on Earth. They said, ""An asteroid brought this."""
+EP2,S14-2,1,191,But where was the crater?
+EP2,S14-3,1,192,"Turns out, back in 1978, a group of people searching for oil in Mexico had already found it."
+EP2,S14-4,1,193,"It's about 110 miles wide, half under land and half under the sea,"
+EP2,S14-4,2,194,"and it's buried under more than half a mile of rock, so if you stood right on top of it, you'd never know."
+EP2,S14-4,3,195,The only sign is a ring of natural wells along the crater's edge.
+EP2,S14-5,1,196,It wasn't until 1991 that everyone was sure: this was the one.
+EP2,S14-5,2,197,"In 2016, scientists drilled out at sea, all the way down into that ring of mountains, and brought the rock up for a look."
+EP2,S14-6,1,198,"Tests on the rock the impact left behind showed the asteroid was a dark kind called a ""carbonaceous asteroid."" It originally came from somewhere farther out than Jupiter."
+EP2,S14-7,1,199,(pause) But the story's not over yet.
+EP2,S14-7,2,200,"Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too."
+EP2,S15-1,1,201,"Once you're back, you hand the photo to the Doc, and he's absolutely thrilled."
+EP2,S15-2,1,202,"You dig your ID back out of the backpack, too."
+EP2,S15-3,1,203,"As for the money, the Doc says this time it wasn't a job. It was your end of the deal for borrowing the time machine. So, no money."
+EP2,S15-4,1,204,"He does give you a book, though. It's called Journey to the Center of the Earth."
+EP2,S16-1,1,205,Next time: Earth gets cold. So cold that whole continents are covered in ice.
+EP2,S16-1,2,206,How do you survive even one winter in the Ice Age?
+EP2,c1bb824,1,207,"Oh, hey. A viewer asked us: why bring a camera when you can just use your phone? (pause) Hmm... let me go ask the writer."

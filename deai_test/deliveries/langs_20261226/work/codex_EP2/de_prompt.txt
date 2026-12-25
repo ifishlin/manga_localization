@@ -1,0 +1,203 @@
+You are reviewing edited lines of a German localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [德文字幕] S00-2#1
+  zh: 而你前面那隻甲龍，正帶著你的背包。
+  OLD: Und der Ankylosaurus vor dir schleppt deinen Rucksack mit.
+  NEW: Der Ankylosaurus vor dir schleppt deinen Rucksack mit.
+- [德文字幕] S00-4#1
+  zh: 你心裡大概只有一個問題：
+  OLD: Jetzt fragst du dich bestimmt: / „Ich wollte nur meinen Rucksack holen. Wie ist es bloß so weit gekommen?“
+  NEW: Du hast jetzt wohl nur eine Frage:
+- [德文字幕] S01-2b#1
+  zh: 結果輪到你的時候，才發現學生證不見了。
+  OLD: Doch als du dran bist, merkst du: Dein Studentenausweis ist weg.
+  NEW: Als du dran bist, merkst du: Dein Studentenausweis ist weg.
+- [德文字幕] S01-3b#1
+  zh: 而你的背包，還躺在三天前的白堊紀。
+  OLD: Und dein Rucksack liegt seit drei Tagen in der Kreidezeit herum.
+  NEW: Dein Rucksack liegt seit drei Tagen in der Kreidezeit herum.
+- [德文字幕] S01-4#1
+  zh: 就這樣，沒了學生證，你連學校餐廳的飯都吃不到。
+  OLD: Und so bekommst du ohne Studentenausweis nicht mal ein Essen in der Mensa.
+  NEW: Ohne Studentenausweis bekommst du nicht mal ein Essen in der Mensa.
+- [德文字幕] S02-3#1
+  zh: 而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。
+  OLD: Und er wird schräg aus Nordosten in ein flaches Meer einschlagen, genau dort, wo heute in Mexiko die Halbinsel Yucatán liegt.
+  NEW: Er wird schräg aus Nordosten in ein flaches Meer einschlagen, genau dort, wo heute in Mexiko die Halbinsel Yucatán liegt.
+- [德文字幕] S02-5#1
+  zh: 說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+  OLD: Danach schiebt dir der Doc wieder das Überlebenshandbuch hin. Und diesmal steckst du es tatsächlich in deine Tüte.
+  NEW: Danach schiebt dir der Doc wieder das Überlebenshandbuch hin. Diesmal steckst du es tatsächlich in deine Tüte.
+- [德文字幕] S02-6#1
+  zh: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+  OLD: Außerdem packst du Chips, Essen und Wasser ein. / Aber das ist nicht für dich, sondern für einen alten Freund.
+  NEW: Chips, Essen und Wasser packst du auch ein. Das ist aber alles für einen alten Freund.
+- [德文字幕] S03-2#2
+  zh: 而且這裡，很可能剛好是春天。
+  OLD: Und hier ist wahrscheinlich gerade Frühling.
+  NEW: Hier ist wahrscheinlich gerade Frühling.
+- [德文字幕] S03-5#1
+  zh: 牠一開心，尾巴就甩來甩去。
+  OLD: Und wenn er sich freut, schwingt sein Schwanz hin und her.
+  NEW: Wenn er sich freut, schwingt sein Schwanz hin und her.
+- [德文字幕] S04-5#1
+  zh: （停）還是拍不進一整隻。
+  OLD: Und immer noch passt keiner komplett aufs Bild.
+  NEW: Immer noch passt keiner komplett aufs Bild.
+- [德文字幕] S04-7#2
+  zh: 但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。
+  OLD: Aber er ist kein junger T. rex. Er heißt Nanotyrannus und ist eine eigene Dinosaurierart. Er wiegt nur ein Zehntel eines T. rex und rennt viel schneller.
+  NEW: Ein junger T. rex ist er aber nicht. Er heißt Nanotyrannus und ist eine eigene Dinosaurierart. Er wiegt nur ein Zehntel eines T. rex und rennt viel schneller.
+- [德文字幕] S04-8#2
+  zh: （停）不對，博士要的是天上那一顆。
+  OLD: Nein, falsch. Der Doc will doch den Stern da oben am Himmel.
+  NEW: Nein, falsch. Der Doc will doch den neuen Stern am Himmel.
+- [德文字幕] S05-9#1
+  zh: 可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。
+  OLD: Doch damals waren die meisten Astronomen fest überzeugt: Ein so großer Stein kann die Erde unmöglich treffen.
+  NEW: Die meisten Astronomen waren damals fest überzeugt: Ein so großer Stein kann die Erde unmöglich treffen.
+- [德文字幕] S05-10#2
+  zh: 天上那顆星，又更亮了。
+  OLD: Der Stern da oben leuchtet noch heller.
+  NEW: Der neue Stern leuchtet noch heller.
+- [德文字幕] S06-2#1
+  zh: 可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。
+  OLD: Aber jetzt wird er immer heller. Heller als alle Sterne, heller als die Planeten, sogar heller als der Mond.
+  NEW: Jetzt wird er immer heller. Heller als alle Sterne, heller als die Planeten, sogar heller als der Mond.
+- [德文字幕] S06-5#2
+  zh: 可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。
+  OLD: Aber diese hier schafft 20 Kilometer pro Sekunde. Für sie ist Luft wie Wasser: Die hält sie kein bisschen auf.
+  NEW: Diese hier schafft 20 Kilometer pro Sekunde. Für sie ist Luft wie Wasser: Die hält sie kein bisschen auf.
+- [德文字幕] S06-6#1
+  zh: 然後，它用幾秒鐘的時間，劃過了整片天空。
+  OLD: Dann zieht sie in wenigen Sekunden über den ganzen Himmel.
+  NEW: In wenigen Sekunden zieht sie quer über den Himmel.
+- [德文字幕] S07-8#1
+  zh: 而且，那裡燙得不得了。
+  OLD: Und dort ist es unglaublich heiß.
+  NEW: Im Krater ist es unglaublich heiß.
+- [德文字幕] S07-10#2
+  zh: 科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。
+  OLD: Forscher sagen: Auf der Erde kommt da höchstens eine Wasserstoffbombe heran. Doch der Einschlag ist zig Millionen Mal stärker als eine Wasserstoffbombe.
+  NEW: Forscher sagen: Auf der Erde kommt da höchstens eine Wasserstoffbombe heran. Der Einschlag ist aber zig Millionen Mal stärker als eine Wasserstoffbombe.
+- [德文字幕] S08-1#2
+  zh: 於是你跑回去，從背包裡把它翻出來。
+  OLD: Also rennst du zurück und kramst es aus deinem Rucksack.
+  NEW: Du rennst zurück und kramst es aus deinem Rucksack.
+- [德文字幕] S08-5#1
+  zh: 而你在的地方，正畫著一團火。
+  OLD: Und genau da, wo du gerade bist, ist ein Feuer eingezeichnet.
+  NEW: Ausgerechnet da, wo du gerade bist, ist ein Feuer eingezeichnet.
+- [德文字幕] S08-10#2
+  zh: 本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。
+  OLD: Eigentlich ist das Meer ideal gegen Hitze, am Strand ist es am kühlsten. Aber da sind ja die Wellen. Eine echte Zwickmühle.
+  NEW: Das Meer wäre ideal gegen Hitze, am Strand ist es am kühlsten. Wären da nicht die Wellen. Eine echte Zwickmühle.
+- [國際版德文音軌] S08-11#1
+  zh: 想活下來，就快去高的地方，找一個山洞，越深越好。
+  OLD: Also schnell nach oben, in eine Höhle. Je tiefer, desto besser.
+  NEW: Bleibt nur: hoch, in eine Höhle. Je tiefer, desto besser.
+- [德文字幕] S09-2a#1
+  zh: 於是你把指南塞回背包，正要翻出那顆按鈕。
+  OLD: Also stopfst du das Handbuch zurück in den Rucksack und willst gerade den Knopf herauskramen.
+  NEW: Du stopfst das Handbuch zurück in den Rucksack und willst gerade den Knopf herauskramen.
+- [德文字幕] S09-2b#1
+  zh: 可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。
+  OLD: Aber Rocky will noch mehr Chips und steckt den Kopf in deinen Rucksack.
+  NEW: Rocky will aber noch mehr Chips und steckt den Kopf in deinen Rucksack.
+- [國際版德文音軌] S10-4#1
+  zh: 你只好追上去。地還在搖，你跑得東倒西歪。
+  OLD: Also hinterher. Der Boden bebt, du torkelst beim Rennen.
+  NEW: Du rennst hinterher. Der Boden bebt, du torkelst dabei.
+- [德文字幕] S10-6#1
+  zh: （停）可是你連一隻甲龍都追不上。
+  OLD: Aber du kommst nicht mal einem Ankylosaurus hinterher.
+  NEW: Trotzdem kommst du nicht mal einem Ankylosaurus hinterher.
+- [德文字幕] S11-1#1
+  zh: 撞擊過了十五分鐘左右，
+  OLD: Etwa 15 Minuten nach dem Einschlag fängt es an, kleine Glasperlen zu regnen.
+  NEW: Etwa 15 Minuten nach dem Einschlag
+- [德文字幕] c4fa9da#2
+  zh: 等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。
+  OLD: Wenn sie unten ankommen, sind sie schon nicht mehr heiß. Aber Hunderte Millionen davon glühen gleichzeitig am Himmel und heizen den ganzen Himmel auf wie einen Backofen auf höchster Stufe.
+  NEW: Wenn sie unten ankommen, sind sie schon nicht mehr heiß. Aber Hunderte Millionen davon glühen gleichzeitig am Himmel und heizen ihn auf wie einen Backofen auf höchster Stufe.
+- [德文字幕] S11-9#1
+  zh: 牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。
+  OLD: Der Kleine hier frisst Insekten und versteckt sich vor der Hitze im Bau. Und dank seinem Fell hält er später jede noch so große Kälte aus.
+  NEW: Der Kleine hier frisst Insekten und versteckt sich vor der Hitze im Bau. Dank seinem Fell hält er später jede noch so große Kälte aus.
+- [國際版德文音軌] c8c24dd#1
+  zh: 指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。
+  OLD: Das Handbuch sagt: weg vom Wasser. Auf der Ebene entkommst du der Hitze auch nicht. Also nach oben, in die Höhle.
+  NEW: Das Handbuch sagt: weg vom Wasser. Auf der Ebene entkommst du der Hitze auch nicht. Dann eben rauf, in die Höhle.
+- [德文字幕] c8c24dd#1
+  zh: 指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。
+  OLD: Das Handbuch sagt: Halte dich vom Wasser fern. Und auf der Ebene entkommst du der Hitze vom Himmel auch nicht. Wer überleben will, muss nach oben, ab in eine Höhle.
+  NEW: Das Handbuch sagt: Halte dich vom Wasser fern. Auf der Ebene entkommst du der Hitze vom Himmel auch nicht. Wer überleben will, muss nach oben, ab in eine Höhle.
+- [德文字幕] c4f8673#1
+  zh: 牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。
+  OLD: Ihre Beine sind wie Säulen. Sie stampfen dicht an euch vorbei und stehen genau zwischen euch und dem T. rex. Also macht der T. rex kehrt und läuft davon.
+  NEW: Ihre Beine sind wie Säulen. Sie stampfen dicht an euch vorbei und schieben sich genau zwischen euch und den T. rex. Der T. rex macht kehrt und läuft davon.
+- [德文字幕] S12-1#1
+  zh: 你們一路爬到了那個大山洞。
+  OLD: Endlich seid ihr oben an der großen Höhle.
+  NEW: Ihr klettert bis hinauf zur großen Höhle.
+- [德文字幕] S12-2#1
+  zh: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+  OLD: Plötzlich dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. / Dir klingeln die Ohren, und sogar die Luft vibriert. / Das ist die Druckwelle des Einschlags, ein Überschallknall. / Etwa zweieinhalb Stunden danach erreicht sie endlich Hell Creek. / Schall ist in der Luft am langsamsten unterwegs.
+  NEW: Kaum seid ihr da, dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. Dir klingeln die Ohren, und sogar die Luft vibriert.
+- [德文字幕] S12-2#2
+  zh: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+  OLD: Plötzlich dröhnt vom Horizont im Süden ein gewaltiger Knall herüber. / Dir klingeln die Ohren, und sogar die Luft vibriert. / Das ist die Druckwelle des Einschlags, ein Überschallknall. / Etwa zweieinhalb Stunden danach erreicht sie endlich Hell Creek. / Schall ist in der Luft am langsamsten unterwegs.
+  NEW: Das ist die Druckwelle des Einschlags, ein Überschallknall. Sie hat etwa zweieinhalb Stunden bis Hell Creek gebraucht.
+- [德文字幕] S12-5#1
+  zh: 然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。
+  OLD: Dann ziehst du Rocky mit in die Höhle. Ihr seid nicht allein da drin. Auch Triceratops und Edmontosaurus haben sich hineingezwängt.
+  NEW: Du ziehst Rocky mit in die Höhle. Ihr seid nicht allein da drin. Auch Triceratops und Edmontosaurus haben sich hineingezwängt.
+- [德文字幕] S12-8b#1
+  zh: 沒反應。（停）你只好拍了它一下。
+  OLD: Nichts passiert. Also bleibt dir nur eins: draufhauen.
+  NEW: Nichts passiert. Dir bleibt nur eins: draufhauen.
+- [德文字幕] S13-13#1
+  zh: 而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。
+  OLD: Die Schicht, die dieser Tag hinterlässt, kannst du heute noch sehen: in Hell Creek, ganz oben im Gestein.
+  NEW: Die Schicht, die dieser Tag hinterlässt, kannst du heute noch sehen: ganz oben im Gestein von Hell Creek.
+- [德文字幕] S13-15a#1
+  zh: 很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。
+  OLD: Sehr, sehr viel später graben Leute in Hell Creek ein Fossil aus: einen Nanotyrannus und einen Triceratops, ineinander verkeilt und im selben Gesteinsblock begraben.
+  NEW: Sehr, sehr viel später graben Leute dort ein Fossil aus: einen Nanotyrannus und einen Triceratops, ineinander verkeilt und im selben Gesteinsblock begraben.
+- [德文字幕] S13-16#1
+  zh: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+  OLD: Ach ja, im Buch steht auch: Wenn du damals Hunger hast, iss bloß keins von diesen kleinen Tieren, die aussehen wie Spitzmäuse.
+  NEW: Im Buch steht noch etwas: Wenn du dort Hunger kriegst, iss bloß keins von diesen kleinen Tieren, die aussehen wie Spitzmäuse.
+- [德文字幕] S14-2#1
+  zh: 可是，撞出來的坑在哪裡？
+  OLD: Aber wo war der Krater?
+  NEW: Nur, wo war der Krater?
+- [德文字幕] S14-3#1
+  zh: 其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。
+  OLD: Tatsächlich hatten ihn schon 1978 ein paar Leute gefunden, die in Mexiko nach Erdöl suchten.
+  NEW: Gefunden hatten ihn schon 1978 ein paar Leute, die in Mexiko nach Erdöl suchten.
+- [德文字幕] S14-6#1
+  zh: 再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。
+  OLD: Dann untersuchten sie das Gestein, das der Einschlag hinterlassen hatte, und fanden heraus: Er war ein dunkler „kohlenstoffhaltiger Asteroid“. Ursprünglich kam er von noch weiter draußen als Jupiter.
+  NEW: Das Gestein, das der Einschlag hinterlassen hatte, verriet ihnen: Der Brocken war ein dunkler „kohlenstoffhaltiger Asteroid“. Ursprünglich kam er von noch weiter draußen als Jupiter.
+- [德文字幕] S14-7#1
+  zh: （停）不過，故事還沒完。
+  OLD: Doch die Geschichte geht weiter.
+  NEW: Das ist nicht die ganze Geschichte.
+- [德文字幕] S15-2#1
+  zh: 當然，你也翻出了你的學生證。
+  OLD: Und natürlich kramst du auch deinen Studentenausweis hervor.
+  NEW: Deinen Studentenausweis kramst du natürlich auch hervor.
+- [國際版德文音軌] S15-3#1
+  zh: 至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。
+  OLD: Und Geld? Laut Doc kein Job, nur die Gegenleistung für die Zeitmaschine. Also nichts.
+  NEW: Und Geld? Laut Doc kein Job, nur die Gegenleistung für die Zeitmaschine. Macht null.
+- [德文字幕] S15-3#1
+  zh: 至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。
+  OLD: Und das Geld? Der Doc sagt, diesmal war es kein Nebenjob, sondern die Gegenleistung dafür, dass du die Zeitmaschine leihen durftest. Also: kein Geld.
+  NEW: Und das Geld? Der Doc sagt, diesmal war es kein Nebenjob, sondern die Gegenleistung dafür, dass du die Zeitmaschine leihen durftest. Sprich: kein Geld.

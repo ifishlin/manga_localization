@@ -1,0 +1,211 @@
+You are reviewing edited lines of a Latin American Spanish (es-419) localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [西文字幕] S00-2#1
+  zh: 而你前面那隻甲龍，正帶著你的背包。
+  OLD: Y el anquilosaurio que va delante de ti lleva tu mochila.
+  NEW: El anquilosaurio que va delante de ti lleva tu mochila.
+- [西文字幕] S00-4#1
+  zh: 你心裡大概只有一個問題：
+  OLD: A estas alturas, seguro te estás preguntando: / Solo volví por mi mochila, / ¿cómo acabé en esto?
+  NEW: Seguro solo tienes una pregunta en la cabeza:
+- [西文字幕] S01-1a#1
+  zh: 先把時間倒回去一點。你的書桌上，帳單又多了幾張。
+  OLD: Retrocedamos un poco. En tu escritorio se acumularon más cuentas por pagar.
+  NEW: Un poco antes. En tu escritorio se acumulan más cuentas por pagar.
+- [西文字幕] S01-2b#1
+  zh: 結果輪到你的時候，才發現學生證不見了。
+  OLD: Pero cuando te toca, descubres que no está tu credencial de estudiante.
+  NEW: Cuando te toca, tu credencial de estudiante no aparece por ningún lado.
+- [西文字幕] S01-3b#1
+  zh: 而你的背包，還躺在三天前的白堊紀。
+  OLD: Y tu mochila sigue tirada en el Cretácico de hace tres días.
+  NEW: Esa mochila sigue tirada en el Cretácico desde hace tres días.
+- [西文字幕] S01-4#1
+  zh: 就這樣，沒了學生證，你連學校餐廳的飯都吃不到。
+  OLD: Y así, sin credencial, ni siquiera puedes comer en la cafetería de la universidad.
+  NEW: Sin credencial, ni siquiera puedes comer en la cafetería de la universidad.
+- [西文字幕] S01-6#1
+  zh: 博士一聽，眼睛都亮了，說：可以啊，不過你要順便幫我拍一張照片。
+  OLD: En cuanto el Doc lo oye, se le iluminan los ojos. Y dice: "Claro, pero de paso tienes que tomar una foto para mí".
+  NEW: En cuanto el Doc lo oye, se le iluminan los ojos. Te dice: "Claro, pero de paso tienes que tomar una foto para mí".
+- [西文字幕] S02-3#1
+  zh: 而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。
+  OLD: Y va a caer en diagonal desde el noreste y estrellarse en un mar poco profundo, lo que hoy es la península de Yucatán, en México.
+  NEW: Va a caer en diagonal desde el noreste y estrellarse en un mar poco profundo, lo que hoy es la península de Yucatán, en México.
+- [西文字幕] S02-6#1
+  zh: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+  OLD: También llevas papitas, comida y agua. / Pero no son para ti. Se las llevas a un viejo amigo.
+  NEW: Metes también papitas, comida y agua. Pero todo eso es para un viejo amigo.
+- [西文字幕] S03-2#2
+  zh: 而且這裡，很可能剛好是春天。
+  OLD: Y aquí, lo más probable es que sea primavera.
+  NEW: Aquí, lo más probable es que sea primavera.
+- [西文字幕] S03-4#1
+  zh: 你把洋芋片倒給牠，牠吃得很開心。畢竟這是牠這輩子吃到的第二包洋芋片。
+  OLD: Le sirves las papitas y se las come feliz. Después de todo, es la segunda bolsa de papitas que come en su vida.
+  NEW: Le sirves las papitas y se las come feliz. Después de todo, es la segunda bolsa que come en su vida.
+- [西文字幕] S03-5#1
+  zh: 牠一開心，尾巴就甩來甩去。
+  OLD: Y cuando está contento, mueve la cola de un lado a otro.
+  NEW: Cuando está contento, mueve la cola de un lado a otro.
+- [西文字幕] S03-7b#1
+  zh: 接著你把背包放在牠旁邊，只帶著相機出發。
+  OLD: Luego dejas la mochila junto a él y te vas nada más con la cámara.
+  NEW: Dejas la mochila junto a él y te vas nada más con la cámara.
+- [西文字幕] S04-5#1
+  zh: （停）還是拍不進一整隻。
+  OLD: Y sigue sin caber uno entero en el encuadre.
+  NEW: Sigue sin caber uno entero en el encuadre.
+- [西文字幕] S04-7#2
+  zh: 但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。
+  OLD: Pero no es un T. rex joven. Se llama nanotirano y es otro tipo de dinosaurio. Pesa apenas la décima parte que un T. rex y corre mucho más rápido.
+  NEW: No, no es un T. rex joven. Se llama nanotirano y es otro tipo de dinosaurio. Pesa diez veces menos que un T. rex y corre mucho más rápido.
+- [西文字幕] S05-1#1
+  zh: 等著等著，太陽偏西了，天上掛著一個淡淡的、白天的月亮。
+  OLD: Esperas y esperas, y el sol empieza a caer hacia el oeste. Y en el cielo asoma una tenue luna de día.
+  NEW: Esperas y esperas, y el sol empieza a caer hacia el oeste. En el cielo asoma una tenue luna de día.
+- [西文字幕] S05-2#1
+  zh: 月亮上，全是一個一個圓圓的坑，有的坑中間，還有一座小山。
+  OLD: La luna está cubierta de cráteres redondos. Y algunos tienen una montañita en el centro.
+  NEW: La luna está cubierta de cráteres redondos. Algunos tienen una montañita en el centro.
+- [西文字幕] S05-9#1
+  zh: 可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。
+  OLD: Pero antes, casi todos los astrónomos creían imposible que a la Tierra le cayera una roca tan grande.
+  NEW: Hasta entonces, casi todos los astrónomos creían imposible que a la Tierra le cayera una roca tan grande.
+- [西文字幕] S06-2#1
+  zh: 可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。
+  OLD: Pero ahora brilla cada vez más. Más que todas las estrellas, más que los planetas, más que la luna.
+  NEW: Ahora brilla cada vez más. Más que todas las estrellas, más que los planetas, más que la luna.
+- [西文字幕] S06-5#2
+  zh: 可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。
+  OLD: Pero esta recorre 20 km por segundo. Para ella, el aire es como agua: no la frena para nada.
+  NEW: Esta recorre 20 km por segundo. Para ella, el aire es como agua: no la frena para nada.
+- [西文字幕] S07-11#2
+  zh: 科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。
+  OLD: Los científicos calcularon que quizá miles terminaron cayendo en Marte. Y una o dos fueron aún más lejos y chocaron contra una luna de Júpiter.
+  NEW: Los científicos calcularon que quizá miles terminaron cayendo en Marte. Una o dos fueron aún más lejos y chocaron contra una luna de Júpiter.
+- [西文字幕] S08-5#1
+  zh: 而你在的地方，正畫著一團火。
+  OLD: Y justo donde estás tú, hay dibujadas unas llamas.
+  NEW: Justo donde estás tú, hay dibujadas unas llamas.
+- [西文字幕] S08-10#2
+  zh: 本來，海是最好的隔熱墊，待在海邊最涼快。可是有大浪，所以很兩難。
+  OLD: Normalmente, el mar es el mejor aislante contra el calor, y la playa es el lugar más fresco. Pero están las olas. Así que es todo un dilema.
+  NEW: El mar suele ser el mejor aislante contra el calor, y la playa, el lugar más fresco. Pero están las olas. Todo un dilema.
+- [西文字幕] S08-11#1
+  zh: 想活下來，就快去高的地方，找一個山洞，越深越好。
+  OLD: Si quieres sobrevivir, sube rápido a un lugar alto y busca una cueva. Cuanto más profunda, mejor.
+  NEW: Para sobrevivir, sube rápido a un lugar alto y busca una cueva. Cuanto más profunda, mejor.
+- [西文字幕] S09-2a#1
+  zh: 於是你把指南塞回背包，正要翻出那顆按鈕。
+  OLD: Así que guardas la guía en la mochila y estás a punto de sacar el botón.
+  NEW: Guardas la guía en la mochila y estás a punto de sacar el botón.
+- [西文字幕] S09-2b#1
+  zh: 可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。
+  OLD: Pero Rocky todavía quiere papitas y mete la cabeza en tu mochila.
+  NEW: Rocky, que todavía quiere papitas, mete la cabeza en tu mochila.
+- [西文字幕] S10-3#1
+  zh: 背包勾在那顆大錘子上，甩來甩去。你想搶回來，又不太敢靠近。
+  OLD: Tu mochila está enganchada en esa maza y se balancea de un lado a otro. Quieres recuperarla, pero no te atreves a acercarte demasiado.
+  NEW: Tu mochila está enganchada en esa maza y va dando bandazos. Quieres recuperarla, pero no te atreves a acercarte demasiado.
+- [西文字幕] S10-6#1
+  zh: （停）可是你連一隻甲龍都追不上。
+  OLD: Pero tú ni siquiera puedes alcanzar a un anquilosaurio.
+  NEW: Y tú ni siquiera puedes alcanzar a un anquilosaurio.
+- [西文字幕] S11-1#1
+  zh: 撞擊過了十五分鐘左右，
+  OLD: Unos 15 minutos después del impacto, / del cielo empiezan a llover pequeñas cuentas de vidrio.
+  NEW: Unos 15 minutos después del impacto,
+- [西文字幕] c4fa9da#2
+  zh: 等掉到地上，已經不燙了；可是幾億顆一起在天上發熱，就把整片天空，烤得像一台開到最強火的烤箱。
+  OLD: Cuando llegan al suelo, ya no queman. Pero hay cientos de millones brillando a la vez allá arriba, y calientan el cielo entero como un horno al máximo.
+  NEW: Cuando llegan al suelo, ya no queman. El problema son los cientos de millones que brillan a la vez allá arriba: calientan el cielo entero como un horno al máximo.
+- [西文字幕] c4fa9da#3
+  zh: 樹林，就這樣一片一片燒了起來。
+  OLD: Y así, los bosques se van incendiando, uno tras otro.
+  NEW: Los bosques se van incendiando, uno tras otro.
+- [西文字幕] S11-9#1
+  zh: 牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。
+  OLD: Come insectos y se mete en madrigueras para esconderse del calor. Y tiene pelaje, así que no le importa cuánto frío haga después.
+  NEW: Este come insectos y se esconde bajo tierra del calor. Tiene pelaje, así que no le importa cuánto frío haga después.
+- [西文字幕] c8c24dd#1
+  zh: 指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。
+  OLD: La guía dice: no te quedes cerca del agua. Y en la llanura tampoco hay forma de escapar del calor del cielo. Si quieres sobrevivir, sube a un lugar alto y busca una cueva.
+  NEW: La guía dice: no te quedes cerca del agua. En la llanura tampoco hay forma de escapar del calor del cielo. Si quieres sobrevivir, sube a un lugar alto y busca una cueva.
+- [西文字幕] c4f8673#1
+  zh: 牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。
+  OLD: Sus patas son como columnas y pasan pisando junto a ustedes. Y justo quedan entre ustedes y el T. rex. Al T. rex no le queda más que dar media vuelta e irse.
+  NEW: Con patas como columnas, pasan pisando fuerte junto a ustedes. Quedan justo en medio, entre ustedes y el T. rex. Al T. rex no le queda más que dar media vuelta e irse.
+- [西文字幕] S12-1#1
+  zh: 你們一路爬到了那個大山洞。
+  OLD: Por fin los dos llegan a esa cueva grande.
+  NEW: Los dos suben hasta esa cueva grande.
+- [西文字幕] S12-2#1
+  zh: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+  OLD: En ese momento, un estruendo enorme llega desde el horizonte, al sur. / Te zumban los oídos y hasta el aire vibra. / Es la onda de choque del impacto: el estampido sónico. / Por fin llega a Hell Creek, unas dos horas y media tras el impacto. / En el aire, el sonido es lo más lento de todo.
+  NEW: Apenas llegan, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra.
+- [西文字幕] S12-2#2
+  zh: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+  OLD: En ese momento, un estruendo enorme llega desde el horizonte, al sur. / Te zumban los oídos y hasta el aire vibra. / Es la onda de choque del impacto: el estampido sónico. / Por fin llega a Hell Creek, unas dos horas y media tras el impacto. / En el aire, el sonido es lo más lento de todo.
+  NEW: Es la onda de choque del impacto: el estampido sónico. Tardó unas dos horas y media en llegar a Hell Creek.
+- [西文字幕] S12-4#1
+  zh: 你終於拿回了背包。回家按鈕，就在裡面。
+  OLD: Por fin recuperas tu mochila. Adentro está el botón para volver a casa.
+  NEW: Por fin recuperas tu mochila. Adentro está el botón para regresar.
+- [西文字幕] c773c12#1
+  zh: 你看了看按鈕，又看了看石頭。（停）你把按鈕，塞回背包。
+  OLD: Miras el botón. Luego, a Rocky. Y vuelves a meter el botón en la mochila.
+  NEW: Miras el botón. Luego, a Rocky. Vuelves a meter el botón en la mochila.
+- [西文字幕] S12-5#1
+  zh: 然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。
+  OLD: Luego lo llevas contigo hacia adentro. Y no son los únicos en la cueva: triceratops y edmontosaurios también entraron apretujados.
+  NEW: Lo llevas contigo hacia adentro. No son los únicos en la cueva: triceratops y edmontosaurios también entraron apretujados.
+- [西文字幕] c85f1de#1
+  zh: 你拆開最後一包洋芋片，一人一半。
+  OLD: Abres tu última bolsa de papitas y la comparten mitad y mitad.
+  NEW: Abres las últimas papitas y las comparten mitad y mitad.
+- [西文字幕] c629344#1
+  zh: 你們在洞裡待了一整夜。外面的玻璃珠雨，慢慢停了；天上的紅光退了，只剩遠處的森林，還透著一點火光。最後，什麼聲音都沒有了。（停）除了三角龍在打呼。
+  OLD: Pasan toda la noche en la cueva. Afuera, la lluvia de cuentas de vidrio poco a poco se detiene. El cielo pierde su brillo rojo. Solo en los bosques lejanos se ve todavía un poco de fuego. Al final, ya no se oye nada. Excepto los ronquidos del triceratops.
+  NEW: Pasan toda la noche en la cueva. Afuera, la lluvia de vidrio poco a poco se detiene. El cielo pierde su brillo rojo. Solo en los bosques lejanos se ve todavía un poco de fuego. Al final, ya no se oye nada. Excepto los ronquidos del triceratops.
+- [西文字幕] S13-10#1
+  zh: 最好還待在河邊。河裡有烏龜、鱷魚、魚，還有蛤蜊和蝸牛，可以撐比較久。
+  OLD: Y mejor aún si te quedas junto a un río. Hay tortugas, cocodrilos, peces, almejas y caracoles: así aguantas más.
+  NEW: Mejor aún si te quedas junto a un río. Hay tortugas, cocodrilos, peces, almejas y caracoles: así aguantas más.
+- [西文字幕] S13-13#1
+  zh: 而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。
+  OLD: Y la capa de tierra que dejó este día todavía se ve hoy en Hell Creek, en lo más alto de las rocas.
+  NEW: La capa de tierra que dejó este día todavía se ve hoy en lo más alto de las rocas de Hell Creek.
+- [西文字幕] S13-15a#1
+  zh: 很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。
+  OLD: Mucho, mucho tiempo después, en Hell Creek desentierran un fósil: un nanotirano y un triceratops enredados el uno con el otro, enterrados en el mismo bloque de roca.
+  NEW: Mucho, mucho tiempo después, ahí mismo desentierran un fósil: un nanotirano y un triceratops enredados el uno con el otro, enterrados en el mismo bloque de roca.
+- [西文字幕] S14-1#2
+  zh: 一九八零年，有一對科學家父子，在全世界都找得到的一層薄薄的土裡，發現很多地球上很少見的「銥」。他們說：這是一顆小行星帶來的。
+  OLD: En 1980, dos científicos, padre e hijo, hallaron mucho iridio, raro en la Tierra, en una capa delgada de tierra que hay en todo el mundo. Y dijeron: "Esto lo trajo un asteroide".
+  NEW: En 1980, dos científicos, padre e hijo, hallaron mucho iridio, algo raro en la Tierra, en una capa delgada de suelo que hay en todo el mundo. Su conclusión: "Esto lo trajo un asteroide".
+- [西文字幕] S14-3#1
+  zh: 其實早在一九七八年，就有一群在墨西哥找石油的人，先找到它了。
+  OLD: En realidad, ya en 1978 lo había hallado un grupo que buscaba petróleo en México.
+  NEW: Ya lo habían hallado: en 1978, un grupo que buscaba petróleo en México dio con él.
+- [西文字幕] S14-4#2
+  zh: 還被埋在一公里厚的石頭下面，站在上面根本看不出來。
+  OLD: y además está enterrado bajo un kilómetro de roca. Aunque te pararas justo encima, no te darías cuenta.
+  NEW: enterrado además bajo un kilómetro de roca. Aunque te pararas justo encima, no te darías cuenta.
+- [西文字幕] S14-6#1
+  zh: 再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。
+  OLD: Luego analizaron la roca del impacto y descubrieron que el asteroide era de un tipo oscuro llamado "asteroide carbonáceo", y que venía de más allá de Júpiter.
+  NEW: Al analizar la roca del impacto, descubrieron que el asteroide era de un tipo oscuro llamado "asteroide carbonáceo", y que venía de más allá de Júpiter.
+- [西文字幕] S14-7#1
+  zh: （停）不過，故事還沒完。
+  OLD: Pero la historia todavía no termina.
+  NEW: La historia todavía no termina.
+- [西文字幕] S15-3#1
+  zh: 至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。
+  OLD: En cuanto a la paga, el Doc dice que esta vez no fue un trabajo: era el trato a cambio de prestarte la máquina del tiempo. Así que no hay dinero.
+  NEW: Sobre la paga, el Doc dice que esta vez no fue un trabajo: era el trato a cambio de prestarte la máquina. Así que no hay dinero.

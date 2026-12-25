@@ -1,0 +1,92 @@
+# deai_check EP1 es  (2026-12-26 00:35)
+
+## 總覽
+- PASS  tic_hits ≤ 999
+- FAIL  tic_over_quota = 0
+- FAIL  repeat_over = 0
+- PASS  cross = 0
+- PASS  pause_short_ratio ≤ 60%
+- FAIL  opener_ratio ≤ 10%
+- 行數 205（回放行 0 不計）、句數 415、tics 命中 16、超標行 8、集內重複片段 11、跨集 0＋片段 0（比對 無）、草稿撞到 0（無）、（停）短收尾 0/0、句首連接詞 22%、句長 sd 4.9
+
+## tics 命中（全部，含未超標）
+- es-A-001 [A/tier2] 「\bBueno\b」×4（quota 1）行 7, 129, 156, 187
+- es-B-001 [B/tier2] 「\bClaro\b」×3（quota 1）行 52, 115, 189
+- es-A-002 [A/tier2] 「\bResulta que\b」×2（quota 1）行 52, 56
+- es-A-003 [A/tier2] 「\bEn realidad\b」×2（quota 1）行 160, 176
+- es-E-001 [E/tier1] 「(?i)\bno (?:solo|sólo|solamente|simplemente)? ?[^.;!?]{1,30}, sino\b」×2（quota 2）行 89, 133
+- es-E-008 [E/tier1] 「(?i)\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\b」×2（quota 1）行 28, 82
+- es-B-002 [B/tier2] 「\bAsí es\b」×1（quota 1）行 9
+
+## 節奏（C 類）
+- 句首連接詞 92/415 = 22% > 10%（行 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 14, 21, 24, 26, 27, 28, 29, 40, 42, 43, 44, 45, 47, 49, 51, 53, 55, 64, 66, 67, 68, 69, 72, 74, 75, 76, 77, 79, 80, 81, 84, 85, 86, 87, 95, 96, 97, 98, 100, 105, 108, 111, 112, 116, 121, 123, 124, 125, 127, 129, 132, 135, 146, 150, 151, 152, 156, 159, 164, 166, 168, 172, 174, 175, 177, 180, 184, 185, 187, 188, 190, 191, 196, 199, 202）
+
+## 要改的行（32）
+- 14 (EP1R-02-N07) La verdad, no es la primera vez que trabajas para el Doc. Y la última vez también dijo que te iba a pagar.
+    - [B/集內重複] 「la última vez」本集第 2 次，共 3 次
+- 38 (EP1R-04-N15) El Doc te pregunta: "¿Traes la pistola eléctrica?". Te tocas el bolsillo: "Sí, sí".
+    - [B/集內重複] 「la pistola eléctrica」本集第 2 次，共 4 次
+- 44 (EP1R-04-17f) El Doc dice que bajará la palanca cuando tengas todo listo. Y la baja de inmediato.
+    - [B/集內重複] 「doc dice que」本集第 2 次，共 3 次
+- 54 (EP1R-06-06r) Por suerte, justo al lado hay una gran roca cubierta de musgo. Plana, fresca y del tamaño justo. Por primera vez en el día, piensas que este trabajo no está tan mal.
+    - [B/集內重複] 「del tamaño justo」本集第 2 次，共 4 次
+- 56 (EP1R-06-08dr) Resulta que es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te manda hasta el mes que viene. Por suerte, solo quiere seguir durmiendo.
+    - [A/tier2] 「\bResulta que\b」本集第 2 行（quota 1）
+- 58 (EP1R-06-10) Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía de supervivencia.
+    - [B/集內重複] 「guía de supervivencia」本集第 2 次，共 4 次
+- 73 (EP1R-09-01) Miras hacia abajo. Justo al lado de tu zapato hay una huella. Tres dedos, y casi tan larga como tu pierna.
+    - [B/集內重複] 「justo al lado」本集第 2 次，共 3 次
+- 76 (EP1R-09-03) En la otra orilla, los edmontosaurios levantan la cabeza al mismo tiempo. Todos dejan de beber. Y todos miran detrás de ti.
+    - [B/集內重複] 「detrás de ti」本集第 2 次，共 4 次
+- 82 (EP1R-09-09) Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato increíble.
+    - [E/tier1] 「(?i)\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\b」本集第 2 行（quota 1）
+- 87 (EP1R-09-13d) ¿Y la guía de supervivencia? La primera página solo dice dos palabras: "¡Sal corriendo!". Lástima que está sobre la mesa del laboratorio, y justo al lado, tu botella de agua.
+    - [B/集內重複] 「guía de supervivencia」本集第 3 次，共 4 次
+    - [B/集內重複] 「justo al lado」本集第 3 次，共 3 次
+- 113 (EP1R-12-16) El resultado: ni los más pequeños ni los más grandes son rápidos. Los más veloces son los del tamaño justo.
+    - [B/集內重複] 「del tamaño justo」本集第 3 次，共 4 次
+- 115 (EP1R-12-17d) Claro, la forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan.
+    - [B/tier2] 「\bClaro\b」本集第 2 行（quota 1）
+- 116 (EP1R-12-18d) ¿Y cómo calcularon los científicos qué tan rápido era el T. rex? En los años 70, el zoólogo británico Alexander
+    - [B/集內重複] 「qué tan rápido」本集第 2 次，共 4 次
+- 118 (EP1R-12-19) Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes qué tan rápido oscila.
+    - [B/集內重複] 「qué tan rápido」本集第 3 次，共 4 次
+- 129 (c0a31e6) Así que te metes en el bosque. Bueno, al menos el bosque se parece menos a un restaurante.
+    - [A/tier2] 「\bBueno\b」本集第 2 行（quota 1）
+- 133 (EP1R-13-05f) Recuerdas otra cosa que dijo el Doc mientras tú bostezabas: los más rápidos no son los más grandes, sino los del tamaño justo.
+    - [B/集內重複] 「del tamaño justo」本集第 4 次，共 4 次
+- 134 (EP1R-13-06f) A mitad de ese pensamiento, los helechos detrás de ti se mueven.
+    - [B/集內重複] 「detrás de ti」本集第 3 次，共 4 次
+- 138 (EP1R-14-03) Te tocas el bolsillo: ¡la pistola eléctrica sigue ahí! La sacas y aprietas el gatillo.
+    - [B/集內重複] 「la pistola eléctrica」本集第 3 次，共 4 次
+- 141 (EP1R-14-06) Sin más, le lanzas la pistola eléctrica y le das justo en la cabeza.
+    - [B/集內重複] 「la pistola eléctrica」本集第 4 次，共 4 次
+- 152 (EP1R-14-17d) Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Aún no ha engordado, pesa unos 900 kg, pero puede correr a 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa de tu tamaño.
+    - [B/集內重複] 「a km h」本集第 2 次，共 3 次
+- 155 (EP1R-15-02) Ahora deberías abrir la guía de supervivencia. Lástima que otra vez se quedó en el laboratorio.
+    - [B/集內重複] 「guía de supervivencia」本集第 4 次，共 4 次
+- 156 (EP1R-15-02) Bueno, no queda otra: lo haremos nosotros mismos.
+    - [A/tier2] 「\bBueno\b」本集第 3 行（quota 1）
+- 157 (EP1R-15-03) Wilson, un científico que estudia cómo corren los animales, les puso sensores a guepardos, leones y también a sus presas para medir qué tan rápido corren y cómo giran.
+    - [B/集內重複] 「qué tan rápido」本集第 4 次，共 4 次
+- 161 (EP1R-15-06d) Esperan hasta el último momento y, de golpe, dan un giro brusco. El que va demasiado rápido no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan.
+    - [B/集內重複] 「un giro brusco」本集第 2 次，共 4 次
+- 165 (EP1R-15-10n) Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, da un giro brusco y vuelve a arrancar a toda velocidad.
+    - [B/集內重複] 「un giro brusco」本集第 3 次，共 4 次
+    - [B/集內重複] 「giro brusco y」本集第 2 次，共 3 次
+- 170 (EP1R-16-04) Lo oyes jadear detrás de ti, y por el olor, hace mucho que no se cepilla los dientes.
+    - [B/集內重複] 「detrás de ti」本集第 4 次，共 4 次
+- 172 (EP1R-16-06) Así que de repente das un giro brusco y el T. rex se pasa de largo.
+    - [B/集內重複] 「un giro brusco」本集第 4 次，共 4 次
+    - [B/集內重複] 「giro brusco y」本集第 3 次，共 3 次
+- 173 (EP1R-16-07d) Giras otra vez y se vuelve a pasar de largo. A 53 km/h, ¡no hay forma de que gire!
+    - [B/集內重複] 「a km h」本集第 3 次，共 3 次
+- 176 (EP1R-16-10d) En realidad, los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema: te faltan hasta los créditos de Educación Física.
+    - [A/tier2] 「\bEn realidad\b」本集第 2 行（quota 1）
+- 187 (EP1R-17-11) Bueno, hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada.
+    - [A/tier2] 「\bBueno\b」本集第 4 行（quota 1）
+- 189 (EP1R-17-13) El botón se enciende y el túnel se abre. Claro: todo lo que hace el Doc funciona solo si le das un golpe.
+    - [B/tier2] 「\bClaro\b」本集第 3 行（quota 1）
+- 201 (EP1R-18-N09) El Doc dice que la próxima vez sí te va a pagar. Eso mismo dijo la última vez.
+    - [B/集內重複] 「la última vez」本集第 3 次，共 3 次
+    - [B/集內重複] 「doc dice que」本集第 3 次，共 3 次

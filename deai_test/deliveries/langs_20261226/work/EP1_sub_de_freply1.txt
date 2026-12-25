@@ -1,0 +1,51 @@
+1 | OK
+8 | OK
+11 | OK
+13 | OK
+14 | OK
+21 | OK
+24 | OK
+26 | OK
+28 | Seine Beine halten aber nur viermal so viel aus. Dabei wiegt er ganze achtmal so viel. Wenn die Beine ihn kaum tragen, kann er natürlich nicht schnell laufen. | 「nicht tragen」＝站不住，邏輯過頭
+43 | Die stopfst du samt dem Knopf in deinen Rucksack. | 「mit dem Knopf」像用按鈕塞
+45 | OK
+47 | OK
+49 | Du landest mit dem Gesicht voran. Hinter dir schließt sich der Tunnel. | 「zuerst」是英語直譯
+50 | Hier ist es heiß und schwül, denn die Erde ist viel wärmer als heute. Selbst an Nord- und Südpol gibt es keine großen Eisschilde. Wer dich als Erstes begrüßt? Die Mücken. Seit 66 Millionen Jahren haben sich Mücken kein bisschen verändert. | heiß／heißer 連用
+67 | OK
+68 | Das Wetter? Es ist warm und feucht, im Jahresmittel etwa 11 bis 12 °C. Etwas wärmer als im heutigen Montana. Die meisten Bäume im Wald sind Blütenpflanzen: Palmen, Magnolien, Laubbäume. Keiner davon ist besonders hoch. Am Boden wachsen überall Farne, am Fluss Urweltmammutbäume. Du siehst auch Palmfarne und Ginkgos. | 「blühen」＝正在開花
+69 | OK
+71 | OK
+74 | OK
+76 | Da heben die Edmontosaurus am anderen Ufer alle gleichzeitig den Kopf. Keiner trinkt mehr. Alle starren auf etwas hinter dir. | 「schauen hinter dich」不通
+81 | OK
+84 | OK
+85 | OK
+87 | OK
+96 | OK
+98 | OK
+105 | OK
+108 | OK
+111 | OK
+116 | Wie haben Forscher sonst noch berechnet, wie schnell der T. rex war? In den 1970er-Jahren hat der britische Zoologe Alexander | Hirt 已答過，問題重複
+124 | OK
+125 | OK
+127 | OK
+129 | OK
+132 | Plötzlich erstarrt dein Lächeln. | 「gefriert dir」少了 im Gesicht
+137 | OK
+151 | OK
+158 | OK
+159 | OK
+166 | OK
+170 | Du hörst ihn hinter dir keuchen. Der Geruch? Als hätte er ewig nicht die Zähne geputzt. | es／er 主詞換掉
+172 | OK
+173 | OK
+174 | OK
+177 | OK
+184 | OK
+196 | OK
+202 | OK
+203 | OK
+
+不順 9 行

@@ -1,0 +1,126 @@
+發現的痕跡
+14 | la última vez（第 2 次）＋「La verdad,」假坦白鉤子 | B
+38 | la pistola eléctrica（第 2 次） | B
+44 | El Doc dice que（第 2 次） | B
+54 | del tamaño justo（第 2 次） | B
+56 | Resulta que（第 2 行，quota 1） | A
+58 | guía de supervivencia（第 2 次） | B
+73 | justo al lado（第 2 次） | B
+76 | detrás de ti（第 2 次） | B
+82 | increíble（E tier1 第 2 行） | A
+87 | guía de supervivencia（第 3 次）＋ justo al lado（第 3 次） | B
+113 | del tamaño justo（第 3 次；非回放句，是科學段的重述） | B
+115 | Claro（第 2 行） | B
+116 | qué tan rápido（第 2 次） | B
+118 | qué tan rápido（第 3 次） | B
+129 | Bueno（第 2 行） | A
+133 | del tamaño justo（第 4 次）——博士教學回放句，留原句 | B
+134 | detrás de ti（第 3 次） | B
+138 | la pistola eléctrica（第 3 次） | B
+141 | la pistola eléctrica（第 4 次） | B
+152 | a 53 km/h（第 2 次） | B
+155 | guía de supervivencia（第 4 次） | B
+156 | Bueno（第 3 行） | A
+157 | qué tan rápido（第 4 次） | B
+161 | un giro brusco（第 2 次） | B
+165 | un giro brusco（第 3 次） | B
+170 | detrás de ti（第 4 次） | B
+172 | un giro brusco（第 4 次）＋句首 Así que | B
+173 | A 53 km/h（第 3 次） | B
+176 | En realidad（第 2 行） | A
+187 | Bueno（第 4 行） | A
+189 | Claro（第 3 行） | B
+201 | la última vez／El Doc dice que（第 3 次）——結尾回放笑點，留原句 | B
+9 | 「Así es:」＝「你沒看錯」式假坦白鉤子 | A
+28 | nada menos que（E tier1 第 1 行，裝腔驚嘆） | A
+108 | 「O sea,」解說導引 | A
+123 | 「Pero, en realidad,」（小寫未被計到，同一口頭禪） | A
+1, 2, 7, 8, 10, 11, 12, 24, 26, 27, 40, 42, 43, 45, 47, 49, 51, 53 | 句首 Y／Pero／Luego／Así que／Bueno | D
+66, 67, 69, 72, 74, 75, 80, 81, 84, 85, 86, 95, 98, 105, 111, 112 | 句首 Y／Pero／Así que／Entonces | D
+124, 132, 146, 150, 151, 164, 166, 174, 177, 184, 185, 188, 196, 202 | 句首 Y／Pero／Entonces | D
+3, 5, 21, 29, 55, 64, 77, 100, 135, 159, 168, 175, 180, 191 | 句首連接詞但在做對比或鋪梗（含回放句 5／168、55／180），留原句 | D
+
+改稿
+1 | Estás corriendo, y bajo tus pies no hay más que lodo. Los árboles a ambos lados tienen tres pisos de altura. | 節奏
+2 | Nunca en tu vida has corrido tan rápido. | 節奏
+7 | En tu escritorio te esperan tres cosas. | 節奏
+8 | La primera: cuentas. Luz, renta, préstamo estudiantil. Cada una tiene un sello bien rojo de pago vencido. | 節奏
+9 | La segunda: un aviso de que no tienes créditos suficientes para graduarte. Deberías haberte graduado hace dos años. | 用字
+10 | Hoy en día, quien más se preocupa por ti es alguien de la oficina de la facultad. | 節奏
+11 | La tercera: un celular y una pistola eléctrica. Te la dio el Doc la última vez que trabajaste para él. | 節奏
+12 | El problema es que solo tienes un cable del cargador. Cargaste el celular, claro. | 節奏
+14 | No es la primera vez que trabajas para el Doc. La vez pasada también dijo que te iba a pagar. | 頻率
+24 | El Doc dibuja en el pizarrón una larga línea del tiempo. | 節奏
+26 | Después viene el Cretácico, hasta hace 66 millones de años. El T. rex aparece al final de todo. | 節奏
+27 | El Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño. | 節奏
+28 | Sus patas solo aguantan cuatro veces más fuerza, mientras que pesa ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido. | 用字
+38 | El Doc te pregunta: "¿Traes la pistola?". Te tocas el bolsillo: "Sí, sí". | 頻率
+40 | El Doc te advierte: "Sin foto de T. rex y sin diente, no hay pago". | 節奏
+42 | Miras la guía. Luego, la bolsa de papitas de al lado. Al final te quedas con las papitas. | 節奏
+43 | Las metes en la mochila, junto con el botón. | 節奏
+44 | El Doc avisa que bajará la palanca cuando tengas todo listo. La baja de inmediato. | 頻率
+45 | La máquina no responde, así que el Doc le da un buen golpe. | 節奏
+47 | En aquel entonces, había un gran mar en medio de Norteamérica. Tú caes en la mitad oeste. | 節奏
+49 | Aterrizas de cara. Detrás de ti, el túnel se cierra. | 節奏
+51 | Abres Google y buscas: "¿Cómo sobrevivo en el Cretácico?". Solo sale el círculo de carga, girando y girando. | 節奏
+53 | Buscas un poco de pasto para sentarte a descansar. En esta época, el pasto todavía no forma praderas. Mires donde mires, hay helechos que te llegan a la cintura. | 節奏
+54 | Por suerte, justo al lado hay una gran roca cubierta de musgo. Plana, fresca y del tamaño perfecto. Por primera vez en el día, piensas que este trabajo no está tan mal. | 頻率
+56 | Nada de roca: es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te manda hasta el mes que viene. Por suerte, solo quiere seguir durmiendo. | 頻率
+58 | Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía del Doc. | 頻率
+66 | Lo que ves al oeste son las Montañas Rocosas. Aún son jóvenes y apenas empiezan a crecer, poco a poco. | 節奏
+67 | Ahora mira hacia el este: antes había ahí un gran mar que dividía Norteamérica en una mitad este y otra oeste. Ya casi se ha retirado del todo. Solo queda una bahía poco profunda que sube desde el sur. | 節奏
+69 | Aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces, entre la maleza, lagartijas y serpientes, en los árboles, aves, y en el suelo, pequeños mamíferos que corren de aquí para allá. | 節奏
+72 | Este lugar que pisas ahora… es la tierra natal del T. rex. | 節奏
+73 | Miras hacia abajo. Junto a tu zapato hay una huella. Tres dedos, y casi tan larga como tu pierna. | 頻率
+74 | El lodo de los bordes todavía suelta agua poco a poco. | 節奏
+75 | Buscas la siguiente huella. No hay ninguna. El que la dejó se detuvo justo aquí. | 節奏
+76 | En la otra orilla, los edmontosaurios levantan la cabeza al mismo tiempo. Todos dejan de beber. Y todos miran a tu espalda. | 頻率
+80 | De pronto recuerdas un artículo que guardaste en el celular: "Tres trucos para sobrevivir a un T. rex". Lo guardaste para leer sin conexión. Te sientes un genio. | 節奏
+81 | Truco uno: escóndete. Te metes entre los helechos, pero el trasero te queda afuera. | 節奏
+82 | Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato finísimo. | 用字
+84 | Ahora mismo te está mirando fijo a los ojos. | 節奏
+85 | Truco tres: súbete a un árbol. Trepas al más cercano. | 節奏
+86 | Este árbol es mucho más endeble de lo que pensabas. | 節奏
+87 | ¿Y la guía del Doc? La primera página solo dice dos palabras: "¡Sal corriendo!". Lástima que está sobre la mesa del laboratorio, junto a tu botella de agua. | 頻率
+95 | Su nariz es todavía mejor. En su cerebro hay una zona del olfato llamada bulbo olfatorio. El del T. rex está especialmente desarrollado. Por eso es uno de los dinosaurios con el mejor olfato de todos. | 節奏
+98 | Tu truco de hace un rato… Te vio con toda claridad. Y te olió igual de bien. | 節奏
+105 | Se queda a lo lejos, jadeando y mirándote. Esa mirada parece hasta un poco dolida. | 節奏
+108 | Pero lo que aguanta un hueso depende solo de su grosor. Tus huesos solo serían cuatro veces más fuertes. Cada hueso acabaría cargando el doble de peso. | 用字
+111 | Por más fuerte que sea, no le sirve de nada. Si pasa de una caminata rápida, se le rompen los huesos de las patas. | 節奏
+112 | ¿Qué tan rápido podía correr un T. rex? En 2017, la científica alemana Hirt calculó la velocidad de los animales usando solo su peso corporal. | 節奏
+113 | El resultado: ni los más pequeños ni los más grandes son rápidos. Los más veloces son los de tamaño medio. | 頻率
+115 | La forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan. | 頻率
+116 | ¿Y cómo calcularon los científicos la velocidad del T. rex? En los años 70, el zoólogo británico Alexander | 頻率
+118 | Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes a qué ritmo oscila. | 頻率
+123 | Pero esto todavía se sigue discutiendo. Algunos calculan que el T. rex podría superar los 30 km/h, más o menos como una bicicleta. | 用字
+124 | Sea cual sea la respuesta, algo es seguro: el T. rex acelera despacio y para girar es aún más lento. Un buen corredor tiene muchas chances de girar en plena carrera y dejarlo atrás. | 節奏
+129 | Así que te metes en el bosque. Al menos el bosque se parece menos a un restaurante. | 頻率
+132 | De repente, tu sonrisa se congela. | 節奏
+134 | A mitad de ese pensamiento, los helechos que tienes atrás se mueven. | 頻率
+138 | Te tocas el bolsillo: ¡la pistola sigue ahí! La sacas y aprietas el gatillo. | 頻率
+141 | Sin más, le arrojas la pistola y le das justo en la cabeza. | 頻率
+146 | Termina estrellándose contra el tronco grueso que tenías detrás. | 節奏
+150 | De repente, salen todos corriendo, cada uno en una dirección distinta. | 節奏
+151 | No es por ti. Los insectos se callan. Los pájaros también. Esos tres ni siquiera miraron atrás. De pronto lo entiendes: no te estaban persiguiendo. Estaban huyendo para salvar su vida. | 節奏
+152 | Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Aún no ha engordado, pesa unos 900 kg, pero alcanza los 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa de tu tamaño. | 頻率
+155 | Ahora deberías abrir esa guía gruesa y pesada. Lástima que otra vez se quedó en el laboratorio. | 頻率
+156 | No queda más remedio: lo haremos nosotros mismos. | 頻率
+157 | Wilson, un científico que estudia cómo corren los animales, les puso sensores a guepardos, leones y también a sus presas para medir a qué velocidad corren y cómo giran. | 頻率
+161 | Esperan hasta el último momento y, de golpe, giran en seco. El que va demasiado rápido no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan. | 頻率
+164 | Táctica uno: mientras siga lejos, corre en zigzag todo el tiempo. Nunca te detengas ni bajes la velocidad. Primero, gana distancia. | 節奏
+165 | Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, cambia de dirección y vuelve a arrancar a toda velocidad. | 頻率
+166 | Va tan rápido que no puede frenar y tiene que dar una gran vuelta. Así, sin más, le sacas uno o dos pasos de ventaja. | 節奏
+170 | Lo oyes jadear casi en tu nuca, y por el olor, hace mucho que no se cepilla los dientes. | 頻率
+172 | De repente giras de golpe hacia un lado y el T. rex se pasa de largo. | 頻率
+173 | Giras otra vez y se vuelve a pasar de largo. Con 53 km/h encima, ¡no hay forma de que gire! | 頻率
+174 | Esta vez se da una caída tremenda. | 節奏
+176 | Los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema: te faltan hasta los créditos de Educación Física. | 頻率
+177 | Ya no te quedan fuerzas y solo quieres esconderte en algún lado. | 節奏
+184 | Ya tienes el diente y la foto. ¡Por fin, misión cumplida! De tanta emoción, se te cae la cámara al suelo. | 節奏
+185 | Te acuerdas de que en la mochila te queda algo más, algo que venías guardando todo el viaje. Le das las papitas al anquilosaurio: "Gracias, roca". | 節奏
+187 | Hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada. | 頻率
+188 | Recuerdas el método del Doc para arreglar cosas y le das un buen golpe a la cinta adhesiva. | 節奏
+189 | El botón se enciende y el túnel se abre. Lógico: todo lo que hace el Doc funciona solo si le das un golpe. | 頻率
+196 | Saca los billetes del sobre y en su lugar mete un recibo. | 節奏
+202 | En tu escritorio hay otra cuenta por pagar. | 節奏
+改了 82 行

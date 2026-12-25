@@ -1,0 +1,109 @@
+{
+ "ep": "EP1",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 3,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 187,
+  "sentences": 390,
+  "pause_lines": 39,
+  "pause_short": 18,
+  "pause_short_ratio": 0.46,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 3.1,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 2,
+   "lids": [
+    12
+   ]
+  },
+  {
+   "id": "de-E-001",
+   "pattern": "(?i)\\bnicht (?:nur |einfach |bloß )?[^.;!?]{1,30}, sondern\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    30,
+    133
+   ]
+  }
+ ],
+ "repeats": {
+  "schneller desto schwerer die": [
+   34,
+   171
+  ],
+  "je schneller desto schwerer": [
+   34,
+   171
+  ],
+  "desto schwerer die kurve": [
+   34,
+   171
+  ],
+  "sondern das mittelgroße": [
+   30,
+   133
+  ],
+  "es kommt immer näher": [
+   5,
+   168
+  ],
+  "etwas schneller als": [
+   120,
+   158
+  ],
+  "blinzelt der stein": [
+   55,
+   180
+  ],
+  "scrollst am handy": [
+   21,
+   29
+  ],
+  "er rauscht vorbei": [
+   148,
+   172
+  ],
+  "viermal so viel": [
+   28,
+   108
+  ],
+  "zwei von drei": [
+   34,
+   159
+  ]
+ }
+}

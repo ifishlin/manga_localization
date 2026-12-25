@@ -1,0 +1,351 @@
+You are reviewing edited lines of a American English localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [正式英文配音稿] S00-2#1
+  zh: 而你前面那隻甲龍，正帶著你的背包。
+  OLD: And the Ankylosaurus in front of you has your backpack.
+  NEW: The Ankylosaurus in front of you? It's got your backpack.
+- [國際版英文音軌] S00-2#1
+  zh: 而你前面那隻甲龍，正帶著你的背包。
+  OLD: And the Ankylosaurus in front of you has your backpack.
+  NEW: The Ankylosaurus in front of you has your backpack.
+- [正式英文配音稿] S00-4#1
+  zh: 你心裡大概只有一個問題：
+  OLD: Right about now, you've got to be wondering: / I just came back for my backpack. / How did it come to this?
+  NEW: There's probably just one question on your mind:
+- [正式英文配音稿] S01-2b#1
+  zh: 結果輪到你的時候，才發現學生證不見了。
+  OLD: But when it's your turn, you realize your student ID is gone.
+  NEW: When your turn comes, you realize your student ID is gone.
+- [國際版英文音軌] S01-2b#1
+  zh: 結果輪到你的時候，才發現學生證不見了。
+  OLD: But when it's your turn, you realize your student ID is gone.
+  NEW: When it's your turn, you realize your student ID is gone.
+- [正式英文配音稿] S01-3b#1
+  zh: 而你的背包，還躺在三天前的白堊紀。
+  OLD: And your backpack is still lying in the Cretaceous, where you left it three days ago.
+  NEW: The backpack that's still lying in the Cretaceous, right where you left it three days ago.
+- [國際版英文音軌] S01-3b#1
+  zh: 而你的背包，還躺在三天前的白堊紀。
+  OLD: And your backpack? Left in the Cretaceous three days ago.
+  NEW: Your backpack? Left in the Cretaceous three days ago.
+- [正式英文配音稿] S01-4#1
+  zh: 就這樣，沒了學生證，你連學校餐廳的飯都吃不到。
+  OLD: Just like that, without your student ID, you can't even get lunch at the school cafeteria.
+  NEW: Without that one little card, you can't even get lunch at the school cafeteria.
+- [國際版英文音軌] S01-4#1
+  zh: 就這樣，沒了學生證，你連學校餐廳的飯都吃不到。
+  OLD: Just like that, no student ID means no cafeteria food.
+  NEW: Without a student ID, there's no cafeteria food.
+- [正式英文配音稿] S01-5#1
+  zh: 所以你只好去找博士，想借時光機。
+  OLD: So you've got no choice but to go see the Doc and ask to borrow the time machine.
+  NEW: That leaves you one option: go see the Doc and ask to borrow the time machine.
+- [國際版英文音軌] S01-5#1
+  zh: 所以你只好去找博士，想借時光機。
+  OLD: So you have to go borrow the Doc's time machine.
+  NEW: Off you go to borrow the Doc's time machine.
+- [國際版英文音軌] S02-1#1
+  zh: 博士要你拍的，是天上那一顆所謂的「新星」。
+  OLD: What the Doc wants a picture of is that so-called "new star" up in the sky.
+  NEW: The Doc wants a picture of that so-called "new star" up in the sky.
+- [正式英文配音稿] S02-3#1
+  zh: 而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。
+  OLD: And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.
+  NEW: It'll come in at an angle from the northeast and slam into a shallow sea. Today, that spot is the Yucatan Peninsula in Mexico.
+- [國際版英文音軌] S02-3#1
+  zh: 而它會斜斜地，從東北邊衝下來，撞進一片淺海，就是今天墨西哥的猶加敦半島。
+  OLD: And it's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.
+  NEW: It's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico.
+- [正式英文配音稿] S02-4#1
+  zh: 而你，只聽到兩個字：流星。
+  OLD: And all you hear is two words: shooting star.
+  NEW: Out of all that, you hear two words: shooting star.
+- [國際版英文音軌] S02-4#1
+  zh: 而你，只聽到兩個字：流星。
+  OLD: And all you hear is two words: shooting star.
+  NEW: All you hear is two words: shooting star.
+- [正式英文配音稿] S02-5#1
+  zh: 說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+  OLD: Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.
+  NEW: The Doc slides the survival guide across to you again. This time, you actually stuff it in your bag.
+- [國際版英文音軌] S02-5#1
+  zh: 說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+  OLD: Then the Doc slides the survival guide over to you again. And this time, you actually stuff it in your bag.
+  NEW: The Doc slides the survival guide over to you again. This time, you actually stuff it in your bag.
+- [正式英文配音稿] S02-6#1
+  zh: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+  OLD: You also pack chips, food, and water. But they're not for you. They're for an old friend.
+  NEW: You also pack chips, food, and water. All of that's for an old friend, though.
+- [國際版英文音軌] S02-8#2
+  zh: 而你，帶了一袋洋芋片。
+  OLD: And you? You brought a bag of chips.
+  NEW: You? You brought a bag of chips.
+- [正式英文配音稿] S03-2#2
+  zh: 而且這裡，很可能剛好是春天。
+  OLD: And around here, it's most likely spring.
+  NEW: As for the season, it's most likely spring.
+- [國際版英文音軌] S03-2#2
+  zh: 而且這裡，很可能剛好是春天。
+  OLD: And here, it's most likely spring.
+  NEW: Here, it's most likely spring.
+- [正式英文配音稿] S03-5#1
+  zh: 牠一開心，尾巴就甩來甩去。
+  OLD: And when it's happy, its tail swings back and forth.
+  NEW: When Rocky's happy, that tail swings back and forth.
+- [正式英文配音稿] S03-7b#1
+  zh: 接著你把背包放在牠旁邊，只帶著相機出發。
+  OLD: Then you set your backpack down next to it and head off with just your camera.
+  NEW: You set your backpack down beside it and head off with nothing but your camera.
+- [國際版英文音軌] S03-7b#1
+  zh: 接著你把背包放在牠旁邊，只帶著相機出發。
+  OLD: Then you set your backpack down next to it and head off with just your camera.
+  NEW: You set your backpack down next to it and head off with just your camera.
+- [正式英文配音稿] S04-7#2
+  zh: 但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。
+  OLD: But it's not a young T. rex. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.
+  NEW: It's not a young T. rex, though. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster.
+- [國際版英文音軌] S04-7#2
+  zh: 但牠不是小暴龍，牠叫矮暴龍，是另外一種恐龍。牠只有暴龍的十分之一重，跑得比暴龍快多了。
+  OLD: But it's not a young T. rex. It's Nanotyrannus, a different dinosaur: a tenth the weight, and way faster.
+  NEW: Not a young T. rex, though. It's Nanotyrannus, a different dinosaur: a tenth the weight, and way faster.
+- [正式英文配音稿] S05-7#2
+  zh: 所以月亮上那些圓圓的坑，很可能是天上的石頭撞出來的。
+  OLD: So those round craters on the moon were probably made by rocks from space slamming into it.
+  NEW: He figured the moon's round craters were probably made by rocks from space slamming into it.
+- [正式英文配音稿] S05-9#1
+  zh: 可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。
+  OLD: But back then, most astronomers thought there was no way Earth could get hit by a rock that big.
+  NEW: Most astronomers at the time thought there was no way Earth could get hit by a rock that big.
+- [國際版英文音軌] S05-9#1
+  zh: 可是當時，大部分的天文學家都覺得，地球不可能被那麼大的石頭撞到。
+  OLD: But back then, most astronomers thought there was no way Earth could get hit by a rock that big.
+  NEW: Back then, most astronomers thought there was no way Earth could get hit by a rock that big.
+- [正式英文配音稿] S06-2#1
+  zh: 可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。
+  OLD: But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.
+  NEW: Now it just keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.
+- [國際版英文音軌] S06-2#1
+  zh: 可是現在，它越來越亮。比所有的星星亮，比行星亮，比月亮還亮。
+  OLD: But now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.
+  NEW: Now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon.
+- [正式英文配音稿] S06-5#2
+  zh: 可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。
+  OLD: But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.
+  NEW: This one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.
+- [國際版英文音軌] S06-5#2
+  zh: 可是這一顆，一秒鐘飛二十公里。對它來說，空氣就像水一樣，根本擋不住。
+  OLD: But this one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all.
+  NEW: This one is moving at 12 miles a second. To something that fast, air is like water. It just plows right through.
+- [國際版英文音軌] S06-6#1
+  zh: 然後，它用幾秒鐘的時間，劃過了整片天空。
+  OLD: Then, in just a few seconds, it streaks across the whole sky.
+  NEW: In just a few seconds, it streaks across the whole sky.
+- [正式英文配音稿] S07-1#2
+  zh: 小行星還沒碰到地面，它前面的空氣就被壓得燙到幾千度，把底下大量的海水，瞬間變成了水蒸氣。
+  OLD: Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees, and it instantly turns a huge amount of the ocean below into steam.
+  NEW: Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees. That alone turns a huge amount of the ocean below into steam.
+- [國際版英文音軌] S07-2#2
+  zh: 撞得太用力了，石頭不只碎掉，還像水一樣，流了開來。
+  OLD: It hits so hard that the rock doesn't just shatter. It flows outward, like water.
+  NEW: It hits so hard that the rock shatters, and then flows outward, like water.
+- [國際版英文音軌] S07-5#1
+  zh: 接著，中間又彈起一根柱子，比聖母峰還高。
+  OLD: Next, in the middle, taller than Mount Everest, a column shoots up.
+  NEW: Next, a column shoots up in the middle, taller than Mount Everest.
+- [正式英文配音稿] S07-8#1
+  zh: 而且，那裡燙得不得了。
+  OLD: And it's incredibly hot there.
+  NEW: It's also blazing hot down there.
+- [國際版英文音軌] S07-8#1
+  zh: 而且，那裡燙得不得了。
+  OLD: And it's incredibly hot there.
+  NEW: It's also crazy hot there.
+- [正式英文配音稿] S07-10#2
+  zh: 科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。
+  OLD: Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.
+  NEW: The only thing on Earth that even comes close, scientists say, is a hydrogen bomb. This impact is tens of millions of times bigger than a hydrogen bomb.
+- [國際版英文音軌] S07-10#2
+  zh: 科學家說，地球上勉強能拿來比的，只有氫彈。可是這一撞，比一顆氫彈還要大上好幾千萬倍。
+  OLD: Scientists say the only thing on Earth that even comes close is a hydrogen bomb. But this impact is tens of millions of times bigger than a hydrogen bomb.
+  NEW: Scientists say the only thing on Earth that even comes close is a hydrogen bomb. This impact is tens of millions of times bigger than a hydrogen bomb.
+- [正式英文配音稿] S07-11#2
+  zh: 科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。
+  OLD: Scientists have worked out that maybe thousands of them ended up landing on Mars. And one or two went even farther and hit a moon of Jupiter.
+  NEW: Scientists have worked out that maybe thousands of them ended up landing on Mars. One or two went even farther and hit a moon of Jupiter.
+- [國際版英文音軌] S07-11#2
+  zh: 科學家算過，可能有幾千塊，最後掉到了火星上；還有一兩塊，飛得更遠，撞上了木星的月亮。
+  OLD: Scientists calculate maybe thousands of them will land on Mars. And one or two will go even farther and hit a moon of Jupiter.
+  NEW: Scientists figure maybe thousands of them will land on Mars. One or two will go even farther and hit a moon of Jupiter.
+- [正式英文配音稿] S08-1#2
+  zh: 於是你跑回去，從背包裡把它翻出來。
+  OLD: So you run back and dig it out of your backpack.
+  NEW: You run back and dig it out of your backpack.
+- [正式英文配音稿] S08-5#1
+  zh: 而你在的地方，正畫著一團火。
+  OLD: And right where you are, the drawing just shows a big fire.
+  NEW: Where you're standing? The drawing just shows a big fire.
+- [國際版英文音軌] S08-5#1
+  zh: 而你在的地方，正畫著一團火。
+  OLD: And your spot? Just a drawing of fire.
+  NEW: Your spot? Just a drawing of fire.
+- [正式英文配音稿] S08-7#1
+  zh: 第二，天上會掉下小玻璃珠。
+  OLD: Number two: tiny glass beads will fall from the sky.
+  NEW: Number two: little beads of glass will fall from the sky.
+- [正式英文配音稿] S09-2a#1
+  zh: 於是你把指南塞回背包，正要翻出那顆按鈕。
+  OLD: So you stuff the guide back in your backpack, and you're just about to dig out the button.
+  NEW: You stuff the guide back in your backpack, and you're just about to dig out the button.
+- [正式英文配音稿] S09-2b#1
+  zh: 可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。
+  OLD: But Rocky still wants more chips, and it shoves its head right into your backpack.
+  NEW: Rocky has other ideas. It still wants chips, and it shoves its head right into your backpack.
+- [國際版英文音軌] S09-2b#1
+  zh: 可是石頭還想吃洋芋片，牠把頭鑽進了你的背包。
+  OLD: But Rocky wants more chips, and shoves its head into your backpack.
+  NEW: Rocky wants more chips and shoves its head into your backpack.
+- [正式英文配音稿] S10-4#1
+  zh: 你只好追上去。地還在搖，你跑得東倒西歪。
+  OLD: So you've got no choice but to chase it. The ground's still shaking, and you're stumbling all over the place.
+  NEW: You take off after it anyway. The ground's still shaking, and you're stumbling all over the place.
+- [正式英文配音稿] S11-1#1
+  zh: 撞擊過了十五分鐘左右，
+  OLD: About 15 minutes after the impact, / the sky starts raining tiny glass beads.
+  NEW: About 15 minutes after the impact,
+- [正式英文配音稿] S11-1#2
+  zh: 天上，開始下起小玻璃珠。
+  OLD: the sky starts raining tiny glass beads.
+  NEW: glass beads start raining down from the sky.
+- [正式英文配音稿] c4fa9da#1
+  zh: 它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。
+  OLD: On the way back down, way, way up high, friction with the air makes every single one glow hot.
+  NEW: On the way back down, still high up, friction with the air makes every single one glow hot.
+- [國際版英文音軌] c4fa9da#1
+  zh: 它們掉回來的時候，在很高很高的地方跟空氣摩擦，一顆一顆發光發熱。
+  OLD: Falling back, way up high, friction with the air makes each one glow hot.
+  NEW: On the way back down, friction with the air makes each one glow hot.
+- [正式英文配音稿] c4fa9da#3
+  zh: 樹林，就這樣一片一片燒了起來。
+  OLD: And just like that, the forests catch fire, one patch after another.
+  NEW: That's enough to set the forests on fire, one patch after another.
+- [國際版英文音軌] c4fa9da#3
+  zh: 樹林，就這樣一片一片燒了起來。
+  OLD: And the forests catch fire, one patch after another.
+  NEW: The forests catch fire, one patch after another.
+- [正式英文配音稿] c4fa9da#4
+  zh: 不過，是不是全世界的森林都一起燒，科學家到現在還在吵。
+  OLD: But did every forest in the world burn at once? Scientists are still arguing about that.
+  NEW: Did every forest in the world burn at once? Scientists are still arguing about that one.
+- [正式英文配音稿] S11-9#1
+  zh: 牠吃蟲子，會鑽進洞裡躲熱，身上還有一層毛，之後再冷都不怕。
+  OLD: It eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it.
+  NEW: This one eats bugs and ducks into burrows to hide from the heat. It's got a coat of fur, too, so however cold it gets later, it can handle it.
+- [正式英文配音稿] c8c24dd#1
+  zh: 指南說，不要待在水邊；平原上，也躲不過天上的熱。要活，就要往高處、往山洞去。
+  OLD: The guide says to stay away from the water. And out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.
+  NEW: The guide says to stay away from the water. Out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave.
+- [國際版英文音軌] cbf5500#1
+  zh: 就在這時候，煙裡衝出一隻暴龍。牠也慌了，到處亂竄。（停）牠看了你一眼，好像在問：往哪邊跑？
+  OLD: Then a T. rex bursts out of the smoke, panicking too, darting every which way. (pause) It glances at you, like, "Which way do I run?"
+  NEW: A T. rex bursts out of the smoke, panicking too, darting every which way. (pause) It glances at you, like, "Which way do I run?"
+- [正式英文配音稿] c4f8673#1
+  zh: 牠們的腿像一根根柱子，從你們身邊踩過去，剛好擋在你們和暴龍中間。暴龍只好掉頭跑了。
+  OLD: Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.
+  NEW: Their legs are like pillars, stomping right past you two. They just happen to end up between you and the T. rex, and the T. rex turns tail and runs.
+- [正式英文配音稿] c112af3#1
+  zh: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+  OLD: Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you don't have time for a photo this time.
+  NEW: Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you can't stop for a photo this time.
+- [正式英文配音稿] S12-1#1
+  zh: 你們一路爬到了那個大山洞。
+  OLD: You two finally make it up to the big cave.
+  NEW: You two climb all the way up to the big cave.
+- [正式英文配音稿] S12-2#1
+  zh: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+  OLD: Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking. / It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek. / (pause) Sound moving through the air is the slowest of them all.
+  NEW: You've barely arrived when a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.
+- [正式英文配音稿] S12-2#2
+  zh: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+  OLD: Just then, a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking. / It's the shock wave from the impact: a sonic boom. About two and a half hours after the impact, it finally reaches Hell Creek. / (pause) Sound moving through the air is the slowest of them all.
+  NEW: It's the shock wave from the impact: a sonic boom. It took about two and a half hours to reach Hell Creek.
+- [國際版英文音軌] c2370cf#1
+  zh: 可是石頭還站在洞口發抖，牠身後的森林，整片都在燒。
+  OLD: But Rocky's still shaking at the cave mouth. Behind it, the whole forest burns.
+  NEW: But Rocky's still shaking at the cave mouth. Behind it, the forest burns.
+- [國際版英文音軌] S12-5#1
+  zh: 然後拉著牠，一起走了進去。洞裡不只你們，三角龍、鴨嘴龍，也都擠了進來。
+  OLD: Then you lead it in. And you're not alone: Triceratops and duck-billed Edmontosaurus have squeezed in too.
+  NEW: You lead it in. You're not alone in there: Triceratops and duck-billed Edmontosaurus have squeezed in too.
+- [正式英文配音稿] S13-9#1
+  zh: 所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。
+  OLD: So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.
+  NEW: In a world like this, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.
+- [國際版英文音軌] S13-9#1
+  zh: 所以這時候，最好的去處，是靠近赤道、有山的熱帶島嶼，那裡還有一點雨，也還有乾淨的水。
+  OLD: So right now, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.
+  NEW: Your best bet now is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water.
+- [正式英文配音稿] S13-11#1
+  zh: 最後，地球上大概四分之三的生物消失了。
+  OLD: In the end, about three-quarters of all life on Earth disappears.
+  NEW: In the end, about three-quarters of all living things disappear.
+- [國際版英文音軌] S13-11#1
+  zh: 最後，地球上大概四分之三的生物消失了。
+  OLD: In the end, about three-quarters of all life on Earth disappears.
+  NEW: In the end, about three-quarters of all living things disappear.
+- [正式英文配音稿] S13-12#1
+  zh: 這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。
+  OLD: This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.
+  NEW: This is the biggest turning point in the whole history of life: the age of dinosaurs ends, and the age of mammals begins.
+- [國際版英文音軌] S13-12#1
+  zh: 這是地球的生命史上，最重要的一刻：恐龍的時代結束了，哺乳動物的時代，開始了。
+  OLD: This is the biggest turning point in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.
+  NEW: This is the biggest turning point in the history of life: the age of dinosaurs ends, and the age of mammals begins.
+- [正式英文配音稿] S13-13#1
+  zh: 而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。
+  OLD: And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.
+  NEW: The layer of dirt this day left behind? It's still there today, in the rocks where you were standing, right at the top.
+- [國際版英文音軌] S13-13#1
+  zh: 而這一天留下來的那一層土，今天在地獄溪的石頭最上面，還看得到。
+  OLD: And the layer of dirt this day left behind? You can still see it today in Hell Creek, right at the top of the rocks.
+  NEW: The layer of dirt this day left behind? You can still see it at Hell Creek today, right at the top of the rocks.
+- [正式英文配音稿] S13-15a#1
+  zh: 很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。
+  OLD: A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+  NEW: A long, long time later, people digging around Hell Creek find a fossil: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+- [國際版英文音軌] S13-15a#1
+  zh: 很久很久以後，人們在地獄溪挖到一具化石：一隻矮暴龍和一隻三角龍，纏在一起，埋在同一塊石頭裡。
+  OLD: A long, long time later, people dig up a fossil in Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+  NEW: A long, long time later, people dig up a fossil at Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock.
+- [正式英文配音稿] S13-16#1
+  zh: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+  OLD: (pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.
+  NEW: (pause) One more thing from the book: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals.
+- [正式英文配音稿] S14-1#1
+  zh: 六千六百萬年後，科學家是怎麼知道這件事的？
+  OLD: So 66 million years later, how did scientists figure this out?
+  NEW: Fast-forward 66 million years. How did scientists figure this out?
+- [正式英文配音稿] S14-6#1
+  zh: 再化驗撞擊留下來的岩石，才知道：這顆小行星，是一種黑黑的「碳質小行星」，原本來自比木星還要遠的地方。
+  OLD: Then they tested the rock the impact left behind, and found out the asteroid was a dark kind called a "carbonaceous asteroid." It originally came from somewhere farther out than Jupiter.
+  NEW: Tests on the rock the impact left behind showed the asteroid was a dark kind called a "carbonaceous asteroid." It originally came from somewhere farther out than Jupiter.
+- [國際版英文音軌] S14-7#1
+  zh: （停）不過，故事還沒完。
+  OLD: (pause) But the story's not over yet.
+  NEW: (pause) That's not the end of it.
+- [正式英文配音稿] S15-2#1
+  zh: 當然，你也翻出了你的學生證。
+  OLD: And of course, you dig out your student ID.
+  NEW: You dig your ID back out of the backpack, too.
+- [國際版英文音軌] S15-2#1
+  zh: 當然，你也翻出了你的學生證。
+  OLD: And of course, you dig out your student ID.
+  NEW: Back home, you dig out your student ID.
+- [正式英文配音稿] S16-1#2
+  zh: 你要怎麼在冰河時期，活過一個冬天呢？
+  OLD: So how do you survive one winter in the Ice Age?
+  NEW: How do you survive even one winter in the Ice Age?

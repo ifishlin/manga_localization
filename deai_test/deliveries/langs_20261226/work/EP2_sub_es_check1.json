@@ -1,0 +1,306 @@
+{
+ "ep": "EP2",
+ "lang": "es",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 4,
+  "tic_over": 1,
+  "repeat_over": 8,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 305,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.2,
+  "sent_len_sd": 5.9,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": false
+ },
+ "flagged": {
+  "192": [
+   "[A/tier2] 「\\bEn realidad\\b」本集第 2 行（quota 1）"
+  ],
+  "102": [
+   "[B/集內重複] 「pequeñas cuentas de vidrio」本集第 2 次，共 3 次",
+   "[B/集內重複] 「cuentas de vidrio」本集第 2 次，共 4 次"
+  ],
+  "122": [
+   "[B/集內重複] 「pequeñas cuentas de vidrio」本集第 3 次，共 3 次",
+   "[B/集內重複] 「cuentas de vidrio」本集第 3 次，共 4 次"
+  ],
+  "107": [
+   "[B/集內重複] 「si quieres sobrevivir」本集第 2 次，共 3 次"
+  ],
+  "139": [
+   "[B/集內重複] 「si quieres sobrevivir」本集第 3 次，共 3 次"
+  ],
+  "16": [
+   "[B/集內重複] 「máquina del tiempo」本集第 2 次，共 3 次"
+  ],
+  "203": [
+   "[B/集內重複] 「máquina del tiempo」本集第 3 次，共 3 次"
+  ],
+  "159": [
+   "[B/集內重複] 「cuentas de vidrio」本集第 4 次，共 4 次"
+  ],
+  "32": [
+   "[B/集內重複] 「bolsa de papitas」本集第 2 次，共 3 次"
+  ],
+  "157": [
+   "[B/集內重複] 「bolsa de papitas」本集第 3 次，共 3 次"
+  ],
+  "116": [
+   "[B/集內重複] 「volver a casa」本集第 2 次，共 3 次"
+  ],
+  "151": [
+   "[B/集內重複] 「volver a casa」本集第 3 次，共 3 次"
+  ],
+  "183": [
+   "[B/集內重複] 「en hell creek」本集第 2 次，共 3 次"
+  ],
+  "185": [
+   "[B/集內重複] 「en hell creek」本集第 3 次，共 3 次"
+  ],
+  "117": [
+   "[B/集內重複] 「lado a otro」本集第 2 次，共 3 次"
+  ],
+  "141": [
+   "[B/集內重複] 「lado a otro」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [
+  "句首連接詞 60/305 = 20% > 10%（行 2, 3, 10, 11, 12, 13, 15, 20, 21, 23, 24, 26, 30, 33, 36, 42, 43, 46, 49, 51, 59, 61, 66, 70, 71, 78, 91, 93, 95, 99, 106, 110, 111, 112, 116, 120, 125, 126, 135, 136, 137, 139, 143, 153, 154, 155, 164, 174, 178, 183, 190, 191, 194, 198, 199, 202, 203）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "es-A-003",
+   "pattern": "\\bEn realidad\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    18,
+    192
+   ]
+  },
+  {
+   "id": "es-A-004",
+   "pattern": "\\bPor cierto\\b|\\bDe hecho\\b|\\bEs decir\\b|\\bEn otras palabras\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    184
+   ]
+  },
+  {
+   "id": "es-B-001",
+   "pattern": "\\bClaro\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    15
+   ]
+  }
+ ],
+ "repeats": {
+  "minutos después del impacto": [
+   113,
+   121
+  ],
+  "pequeñas cuentas de vidrio": [
+   3,
+   102,
+   122
+  ],
+  "si quieres sobrevivir sube": [
+   107,
+   139
+  ],
+  "credencial de estudiante": [
+   10,
+   202
+  ],
+  "manada de alamosaurios": [
+   40,
+   142
+  ],
+  "guía de supervivencia": [
+   23,
+   94
+  ],
+  "si quieres sobrevivir": [
+   98,
+   107,
+   139
+  ],
+  "quedes cerca del agua": [
+   105,
+   139
+  ],
+  "todos los dinosaurios": [
+   128,
+   181
+  ],
+  "ni siquiera puedes": [
+   13,
+   120
+  ],
+  "máquina del tiempo": [
+   14,
+   16,
+   203
+  ],
+  "una estrella fugaz": [
+   22,
+   69
+  ],
+  "anillo de montañas": [
+   84,
+   197
+  ],
+  "un horno al máximo": [
+   103,
+   125
+  ],
+  "lugar alto y busca": [
+   107,
+   139
+  ],
+  "cuentas de vidrio": [
+   3,
+   102,
+   122,
+   159
+  ],
+  "hacia todos lados": [
+   81,
+   90
+  ],
+  "botón para volver": [
+   116,
+   151
+  ],
+  "el monte everest": [
+   19,
+   82
+  ],
+  "bolsa de papitas": [
+   26,
+   32,
+   157
+  ],
+  "esa cueva grande": [
+   138,
+   147
+  ],
+  "te quedes cerca": [
+   105,
+   139
+  ],
+  "busca una cueva": [
+   107,
+   139
+  ],
+  "hace tres días": [
+   12,
+   65
+  ],
+  "queda otra que": [
+   14,
+   118
+  ],
+  "casi todos los": [
+   53,
+   61
+  ],
+  "la misma época": [
+   60,
+   200
+  ],
+  "km por segundo": [
+   70,
+   78
+  ],
+  "onda de choque": [
+   90,
+   149
+  ],
+  "te queda otra": [
+   14,
+   118
+  ],
+  "del otro lado": [
+   44,
+   76
+  ],
+  "hasta el aire": [
+   89,
+   148
+  ],
+  "un lugar alto": [
+   107,
+   139
+  ],
+  "volver a casa": [
+   110,
+   116,
+   151
+  ],
+  "en hell creek": [
+   113,
+   183,
+   185
+  ],
+  "la guía dice": [
+   100,
+   139
+  ],
+  "que esta vez": [
+   144,
+   203
+  ],
+  "al centro de": [
+   161,
+   204
+  ],
+  "lado a otro": [
+   33,
+   117,
+   141
+  ],
+  "km de ancho": [
+   60,
+   193
+  ],
+  "poco a poco": [
+   62,
+   159
+  ],
+  "esta vez no": [
+   144,
+   203
+  ]
+ }
+}

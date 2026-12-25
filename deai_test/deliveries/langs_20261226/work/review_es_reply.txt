@@ -1,0 +1,13 @@
+EP1R-06-11d#1 | OK
+EP1R-09-02d#1 | OK
+EP1R-09-10#1 | OK
+EP1R-11-05d#1 | OK
+ce76e78#1 | OK
+EP1R-13-06f#1 | No terminas de pensarlo y los helechos a tu espalda se mueven. | 「A mitad de ese pensamiento」是翻譯腔，母語者不會這樣說；「no terminas de pensarlo」才是自然講法，意思仍是「想到一半」
+EP1R-14-03#1 | Te tocas el bolsillo: ¡la pistola eléctrica sigue ahí! La sacas y aprietas el botón. | 中文點名「電擊槍」，只譯 pistola 漏掉電擊；「按下開關」譯成 aprietas el gatillo（扣扳機）動作變了，改成 aprietas el botón 才對得上下一句的「喀。電量，零」
+S12-2#1 | Apenas llegan, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra. | 中文是「才剛到」，entran 多加了「走進去」；改 llegan 與中文一致
+S12-2#2 | OK
+S00-4#1 | OK
+S02-6#1 | OK
+S11-1#1 | OK
+S12-1#1 | OK

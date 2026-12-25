@@ -1,0 +1,20 @@
+發現的痕跡
+14 | Also（句首，本集第 1 次，在 quota 內，留） | A
+59 | Also（句首，本集第 2 次，在 quota 內，留） | A
+107 | Also（本集第 3 次，超 quota） | A
+118 | Also（本集第 4 次，超 quota） | A
+139 | Also（本集第 5 次，超 quota） | A
+203 | Also（本集第 6 次，超 quota） | A
+68 | Am Ende（本集 68、159、179 共 3 次，改第 1 次） | B
+133 | genau（1 次，在 quota 內，留） | B
+79 | nicht nur … bricht, er fließt（變體，只 1 行，在 quota 內，留） | A
+
+改稿
+68 | Zuletzt heller als die Sonne. | 頻率
+107 | Bleibt nur: hoch, in eine Höhle. Je tiefer, desto besser. | 頻率
+118 | Du rennst hinterher. Der Boden bebt, du torkelst dabei. | 頻率
+139 | Das Handbuch sagt: weg vom Wasser. Auf der Ebene entkommst du der Hitze auch nicht. Dann eben rauf, in die Höhle. | 頻率
+203 | Und Geld? Laut Doc kein Job, nur die Gegenleistung für die Zeitmaschine. Macht null. | 頻率
+
+備註：每行改後字元數皆 ≤ 原句（68：29→29、107：63→57、118：56→55、139：113→113、203：85→84），(pause) 數量與位置未動，未用破折號。107 的「Also」原本承接 106 的 Zwickmühle（海邊安全但有浪），改成「Bleibt nur:」讓「只剩這條路」由句子本身帶出；118 由上一行「不敢靠近尾槌」接到「只好追」，改成動作句「Du rennst hinterher」；139 的「Also」是排除法的結論，改成口語「Dann eben」；203 的收尾改成「Macht null」保留冷面結算的語氣。
+改了 5 行

@@ -1,0 +1,206 @@
+ep,cid,idx,lid,text
+EP1,EP1R-01-01d,1,1,"Estás corriendo, y bajo tus pies no hay más que lodo. Los árboles a ambos lados tienen tres pisos de altura."
+EP1,EP1R-01-02,1,2,Nunca en tu vida has corrido tan rápido.
+EP1,EP1R-01-03,1,3,Pero eso que viene detrás corre todavía más rápido.
+EP1,EP1R-01-04,1,4,Tan solo su boca ya es más grande que todo tu cuerpo.
+EP1,EP1R-01-05,1,5,"Y encima, cada vez está más cerca."
+EP1,EP1R-01-06d,1,6,Seguro ahora te estás preguntando: ¿cómo fue que terminé aquí? Calma. Todo empieza esta mañana.
+EP1,EP1R-02-N01,1,7,En tu escritorio te esperan tres cosas.
+EP1,EP1R-02-N02,1,8,"La primera: cuentas. Luz, renta, préstamo estudiantil. Cada una tiene un sello bien rojo de pago vencido."
+EP1,EP1R-02-N03,1,9,La segunda: un aviso de que no tienes créditos suficientes para graduarte. Deberías haberte graduado hace dos años.
+EP1,EP1R-02-N03,2,10,"A estas alturas, quien más se preocupa por ti es alguien de la oficina de la facultad."
+EP1,EP1R-02-N04,1,11,La tercera: un celular y una pistola eléctrica. Te la dio el Doc la última vez que trabajaste para él.
+EP1,EP1R-02-N05,1,12,"El problema es que solo tienes un cable de cargador. Cargaste el celular, claro."
+EP1,EP1R-02-N06,1,13,"Justo entonces, se ilumina tu celular. Es un mensaje del Doc: ""¡Tengo otro trabajo para ti! Buena paga por hora"". ""No olvides la pistola eléctrica""."
+EP1,EP1R-02-N07,1,14,No es la primera vez que trabajas para el Doc. La vez pasada también dijo que te iba a pagar.
+EP1,EP1R-02-N08,1,15,Miras la pila de cuentas que hay en tu escritorio.
+EP1,EP1R-02-N09,1,16,"Ay, bueno. Habrá que ir."
+EP1,EP1R-03-N01,1,17,El laboratorio del Doc está en la universidad.
+EP1,EP1R-03-N02f,1,18,Junto al edificio de administración: una casita de madera vieja y destartalada.
+EP1,EP1R-03-N03f,1,19,¿Los letreros de peligro de la puerta? No quieres saber qué significan.
+EP1,EP1R-04-N01,1,20,"El Doc dice que esta vez vas al Cretácico: Norteamérica, hace 66 millones de años. Está superemocionado."
+EP1,EP1R-04-N02,1,21,Pero tú no despegas la vista del celular. Ni siquiera levantas la cabeza.
+EP1,EP1R-04-N02,2,22,"Solo le haces una pregunta: ""¿Por qué no al Jurásico?"". Después de todo, ya viste esa película cinco veces."
+EP1,EP1R-04-N03,1,23,"Eso no le gusta nada al Doc. ""¡En el Jurásico no había ningún T. rex!"". ""Tu película de dinosaurios favorita te miente desde el título""."
+EP1,EP1R-04-04f,1,24,El Doc dibuja en el pizarrón una larga línea del tiempo.
+EP1,cffdb77,1,25,El Jurásico va de hace 200 millones a hace 145 millones de años. En esa época vivió el estegosaurio.
+EP1,c884cfa,1,26,"Después viene el Cretácico, hasta hace 66 millones de años. El T. rex aparece al final de todo."
+EP1,EP1R-04-N05,1,27,"El Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño."
+EP1,c47d2a5,1,28,"Sus patas solo aguantan cuatro veces más fuerza, mientras que pesa ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido."
+EP1,EP1R-04-N06,1,29,Y tú… sigues en el celular.
+EP1,EP1R-04-N07,1,30,"Lección dos: el que corre más rápido no es el más grande ni el más pequeño, sino el del tamaño justo: unos 90 kg. En cuanto pasa de 2700 kg, su propio peso lo frena."
+EP1,EP1R-04-N08,1,31,Tú sueltas un bostezo enorme.
+EP1,EP1R-04-N09,1,32,"El Doc saca un cronómetro y te pide que le muestres cómo corres. Una persona común corre a unos 24 km/h, un atleta olímpico llega a 44 km/h."
+EP1,EP1R-04-N10,1,33,"En cambio, haces todo el recorrido caminando despacio y viendo el celular. El Doc ni siquiera llega a presionar el cronómetro."
+EP1,EP1R-04-N11,1,34,"Lección tres: cuanto más rápido corres, más difícil es girar. Mira al guepardo cuando caza antílopes: el antílope escapa dos de cada tres veces."
+EP1,EP1R-04-N12,1,35,El Doc te muestra un giro brusco y casi se lastima la espalda.
+EP1,EP1R-04-N13,1,36,Levantas la vista un segundo y sigues con el celular.
+EP1,EP1R-04-N14,1,37,"Antes de salir, el Doc te pasa tres cosas: una cámara, una bolsa para muestras y un botón envuelto en cinta adhesiva de cualquier manera."
+EP1,EP1R-04-N15,1,38,"El Doc te pregunta: ""¿Traes la pistola?"". Te tocas el bolsillo: ""Sí, sí""."
+EP1,EP1R-04-N16,1,39,Esta cosa tiene un solo botón. Lo presionas y vuelves a casa.
+EP1,EP1R-04-N17,1,40,"El Doc te advierte: ""Sin foto de T. rex y sin diente, no hay pago""."
+EP1,EP1R-04-N17,2,41,"También te da una guía de supervivencia, gruesa y pesada."
+EP1,EP1R-04-N18,1,42,"Miras la guía. Luego, la bolsa de papitas de al lado. Al final te quedas con las papitas."
+EP1,EP1R-04-N18,2,43,"Las metes en la mochila, junto con el botón."
+EP1,EP1R-04-17f,1,44,El Doc avisa que bajará la palanca cuando tengas todo listo. La baja de inmediato.
+EP1,EP1R-04-18f,1,45,"La máquina no responde, así que el Doc le da un buen golpe."
+EP1,EP1R-05-01d,1,46,"El tiempo retrocede: Norteamérica, hace 66 millones de años."
+EP1,EP1R-05-01d,2,47,"En aquel entonces, había un gran mar en medio de Norteamérica. Tú caes en la mitad oeste."
+EP1,EP1R-05-02d,1,48,Mira: un destello de luz azul en el bosque.
+EP1,EP1R-06-01,1,49,"Aterrizas de cara. Detrás de ti, el túnel se cierra."
+EP1,EP1R-06-02,1,50,"Hace calor y humedad, porque en esta época la Tierra es mucho más caliente que hoy. Ni el polo norte ni el polo sur tienen grandes capas de hielo. ¿Los primeros en darte la bienvenida? Los mosquitos. Pasaron 66 millones de años y los mosquitos siguen idénticos."
+EP1,EP1R-06-03,1,51,"Abres Google y buscas: ""¿Cómo sobrevivo en el Cretácico?"". Solo sale el círculo de carga, girando y girando."
+EP1,EP1R-06-04d,1,52,"Resulta que no hay señal. Claro, ¿qué antena de celular va a haber hace 66 millones de años?"
+EP1,EP1R-06-05d,1,53,"Buscas un poco de pasto para sentarte a descansar. En esta época, el pasto todavía no forma praderas. Mires donde mires, hay helechos que te llegan a la cintura."
+EP1,EP1R-06-06r,1,54,"Por suerte, justo al lado hay una gran roca cubierta de musgo. Plana, fresca y del tamaño perfecto. Por primera vez en el día, piensas que este trabajo no está tan mal."
+EP1,EP1R-06-07d,1,55,Y la roca parpadea.
+EP1,EP1R-06-08dr,1,56,"Nada de roca: es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te manda hasta el mes que viene. Por suerte, solo quiere seguir durmiendo."
+EP1,EP1R-06-09Wr,1,57,Te escabulles de puntillas.
+EP1,EP1R-06-10,1,58,"Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía del Doc."
+EP1,EP1R-06-11d,1,59,"Todavía te lamentas cuando oyes agua correr. Por fin, algo bueno hoy."
+EP1,EP1R-07-01,1,60,"Al otro lado del río bebe una manada de edmontosaurios, con pico de pato. Son casi del tamaño de un elefante y se ven muy mansos."
+EP1,EP1R-07-02d,1,61,"Tomas una foto. Lástima, no es un T. rex. No cuenta."
+EP1,EP1R-08-01,1,62,Paremos un momento. ¿Sabes dónde estás ahora?
+EP1,EP1R-08-01,2,63,"Este lugar se llama Hell Creek, en el este de lo que hoy es Montana."
+EP1,EP1R-08-01,3,64,Pero llegaste 66 millones de años antes.
+EP1,EP1R-08-03d,1,65,"A ver, subamos un poco la cámara."
+EP1,EP1R-08-04,1,66,"Lo que ves al oeste son las Montañas Rocosas. Aún son jóvenes y apenas empiezan a crecer, poco a poco."
+EP1,EP1R-08-04,2,67,Ahora mira hacia el este: antes había ahí un gran mar que dividía Norteamérica en una mitad este y otra oeste. Ya casi se ha retirado del todo. Solo queda una bahía poco profunda que sube desde el sur.
+EP1,EP1R-08-05d,1,68,"¿Y el clima? Cálido y húmedo: unos 11 a 12 °C en promedio al año. Algo más templado que la Montana de hoy. En el bosque predominan los árboles con flores: palmeras, magnolias y otros de hoja ancha, ninguno muy alto. El suelo está cubierto de helechos, y junto al río hay metasecuoyas. También se ven cícadas y ginkgos."
+EP1,EP1R-08-08,1,69,"Aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces; entre la maleza, lagartijas y serpientes; en los árboles, aves; y en el suelo, pequeños mamíferos que corren de aquí para allá."
+EP1,EP1R-08-09,1,70,"Dentro de 66 millones de años, esto será una tierra seca y desolada."
+EP1,EP1R-08-11d,1,71,"En 1902, justo aquí, se desenterró el primer esqueleto de T. rex del mundo."
+EP1,EP1R-08-12,1,72,Este lugar que pisas ahora… es la tierra natal del T. rex.
+EP1,EP1R-09-01,1,73,"Miras hacia abajo. Junto a tu zapato hay una huella. Tres dedos, y casi tan larga como tu pierna."
+EP1,EP1R-09-01,2,74,El lodo de los bordes todavía suelta agua poco a poco.
+EP1,EP1R-09-02d,1,75,Buscas la siguiente huella. No hay ninguna. El que la dejó se detuvo justo aquí.
+EP1,EP1R-09-03,1,76,"En la otra orilla, los edmontosaurios levantan la cabeza al mismo tiempo. Todos dejan de beber. Y todos miran detrás de ti."
+EP1,EP1R-09-04,1,77,No quieres darte la vuelta. Pero igual te das la vuelta.
+EP1,EP1R-09-05d,1,78,"Detrás de un árbol, asoma despacio una cabeza. No ruge. Está olfateando."
+EP1,EP1R-09-06d,1,79,Es tan alto como una jirafa y tan pesado como un elefante: unas ocho toneladas. De una mordida atraviesa hasta los huesos de un triceratops. ¿Y tú? Apenas le llegas a la rodilla.
+EP1,EP1R-09-07d,1,80,"De pronto recuerdas un artículo que guardaste en el celular: ""Tres trucos para sobrevivir a un T. rex"". Lo guardaste para leer sin conexión. Te sientes un genio."
+EP1,EP1R-09-08,1,81,"Truco uno: escóndete. Te metes entre los helechos, pero el trasero te queda afuera."
+EP1,EP1R-09-09,1,82,"Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato finísimo."
+EP1,EP1R-09-10,1,83,"Truco dos: si no te mueves, no te puede ver. Otra mentira de las películas. El T. rex quizá vea incluso mejor que un águila."
+EP1,c74f09a,1,84,Ahora mismo te está mirando fijo a los ojos.
+EP1,EP1R-09-11,1,85,Truco tres: súbete a un árbol. Trepas al más cercano.
+EP1,EP1R-09-12,1,86,Este árbol es mucho más endeble de lo que pensabas.
+EP1,EP1R-09-13d,1,87,"¿Y la guía del Doc? La primera página solo dice dos palabras: ""¡Sal corriendo!"". Lástima que está sobre la mesa del laboratorio, junto a tu botella de agua."
+EP1,EP1R-09-14,1,88,Abre sus enormes fauces y le ves cada diente con toda claridad.
+EP1,EP1R-09-15,1,89,"Su mordida se cierra en el aire. No por tus reflejos, sino porque tuviste suerte. Tus manos, que solo teclean todo el día, ya no podían más."
+EP1,EP1R-09-16,1,90,"En cuanto tocas el suelo, sales corriendo."
+EP1,EP1R-10-01,1,91,"Espera, pausa. ¿Por qué esos dos trucos no sirvieron para nada?"
+EP1,EP1R-10-02,1,92,"Primero: ""Si no te mueves, el T. rex no te puede ver"". Esa idea viene de la película ""Parque Jurásico"". No tiene ninguna base científica."
+EP1,EP1R-10-03,1,93,"Los dos ojos del T. rex miran hacia adelante. Sus campos de visión se superponen unos 55 grados, más que los del águila."
+EP1,EP1R-10-04,1,94,Por eso calcula muy bien a qué distancia estás de él.
+EP1,EP1R-10-05,1,95,Su nariz es todavía mejor. En su cerebro hay una zona del olfato llamada bulbo olfatorio. El del T. rex está especialmente desarrollado. Por eso es uno de los dinosaurios con el mejor olfato de todos.
+EP1,EP1R-10-07,1,96,¿Y cómo saben todo esto los científicos?
+EP1,EP1R-10-08d,1,97,Les hacen tomografías a cráneos de T. rex y estudian la forma que dejó el cerebro adentro. Así deducen qué tan buenos eran sus ojos y su nariz.
+EP1,EP1R-10-09,1,98,Tu truco de hace un rato… Te vio con toda claridad. Y te olió igual de bien.
+EP1,EP1R-11-01d,1,99,"Ya casi te alcanza. Cada vez que tiembla el suelo, sientes que hasta aquí llegaste."
+EP1,EP1R-11-02,1,100,"Pero, mientras te persigue, va cada vez más lento. Con un cuerpo tan pesado, no puede correr. En cuanto sus patas lo intentan, los huesos no aguantan."
+EP1,EP1R-11-03,1,101,"Como máximo, llega a unos 19 km/h. Esa velocidad tiene nombre: caminata rápida."
+EP1,EP1R-11-04d,1,102,"Sin dejar de correr, volteas y levantas la cámara. Te tiemblan las manos, pero aun así tomas la foto."
+EP1,EP1R-11-05d,1,103,"La foto salió algo borrosa, pero se nota que es un T. rex. Media misión cumplida. Falta un diente."
+EP1,EP1R-11-06,1,104,Te subes a un tronco caído y le dices adiós con la mano.
+EP1,EP1R-11-07,1,105,"Se queda a lo lejos, jadeando y mirándote. Esa mirada parece hasta un poco dolida."
+EP1,EP1R-12-01,1,106,La pregunta más importante del episodio: ¿por qué no pudo alcanzarte? La respuesta tiene que ver con su tamaño.
+EP1,EP1R-12-06d,1,107,"Imagina que duplicamos tu estatura. No solo crecerías a lo alto: también a lo ancho y a lo grueso. En total, pesarías ocho veces más."
+EP1,c7ef3d7,1,108,Pero lo que aguanta un hueso depende solo de su grosor. Tus huesos solo serían cuatro veces más fuertes. Cada hueso acabaría cargando el doble de peso.
+EP1,EP1R-12-09d,1,109,"Por eso, cuanto más grande es un animal, más músculo y hueso necesita en las patas para pararse, caminar y correr. Pasado cierto tamaño, correr es físicamente imposible."
+EP1,EP1R-12-11d,1,110,"En proporción, casi ningún animal tuvo tanto músculo en las patas como el T. rex."
+EP1,EP1R-12-11d,2,111,"Por más fuerte que sea, no le sirve de nada. Si pasa de una caminata rápida, se le rompen los huesos de las patas."
+EP1,EP1R-12-15d,1,112,"¿Qué tan rápido podía correr un T. rex? En 2017, la científica alemana Hirt calculó la velocidad de los animales usando solo su peso corporal."
+EP1,EP1R-12-16,1,113,El resultado: ni los más pequeños ni los más grandes son rápidos. Los más veloces son los de tamaño medio.
+EP1,EP1R-12-16,2,114,"Si un dinosaurio pesa más de unos 2700 kg, alguien joven y en forma probablemente lo deja atrás."
+EP1,EP1R-12-17d,1,115,"La forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan."
+EP1,EP1R-12-18d,1,116,"¿Y cómo calcularon los científicos la velocidad del T. rex? En los años 70, el zoólogo británico Alexander"
+EP1,ce76e78,1,117,"notó algo: del hurón al rinoceronte, la velocidad de un animal sigue la misma regla. Depende del largo de las patas y de lo que avanza cada zancada."
+EP1,EP1R-12-19,1,118,"Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes a qué ritmo oscila."
+EP1,EP1R-12-19,2,119,"Eso sí, es un cálculo muy aproximado y puede fallar por mucho."
+EP1,EP1R-12-20,1,120,"Según este método, los grandes carnívoros quizá corrían un poco más que una persona."
+EP1,EP1R-12-21,1,121,"En 2020, otro equipo de científicos combinó varios de estos métodos y les sumó fósiles recién descubiertos. Así estimó de una sola vez la velocidad de más de 70 especies de dinosaurios. Resultó que algunos tenían patas largas para caminar lejos sin cansarse."
+EP1,EP1R-12-24,1,122,"También en 2017, otros científicos recrearon por computadora todos los huesos y músculos del T. rex. El resultado: no pasaba de una caminata rápida. Si de verdad intentaba correr, los huesos de las patas cedían."
+EP1,EP1R-12-25d,1,123,"Pero, en realidad, esto todavía se sigue discutiendo. Algunos calculan que el T. rex podría superar los 30 km/h, más o menos como una bicicleta."
+EP1,EP1R-12-26d,1,124,"Sea cual sea la respuesta, algo es seguro: el T. rex acelera despacio y para girar es aún más lento. Un buen corredor tiene muchas chances de girar en plena carrera y dejarlo atrás."
+EP1,EP1R-12-28,1,125,Así que ese T. rex de hace un rato… No es que no quisiera perseguirte. Es que no podía.
+EP1,EP1R-13-01d,1,126,"Tras salvarte por un pelo, sigues el río corriente abajo, silbando. Ya tienes la foto. Ahora solo te falta un diente. Con tantos T. rex por aquí, a alguno se le caerá uno."
+EP1,EP1R-13-02d,1,127,¡Y encima le ganaste a un T. rex! Eres la primera persona de la historia que lo logra estando en la universidad. Y también la primera que debería haberse graduado hace dos años.
+EP1,EP1R-13-02b,1,128,"Te agachas junto al río y por fin tomas agua. Al levantar la vista, notas que aquí no hay dónde esconderte. Eres como la última pieza de pollo frito del bufé."
+EP1,c0a31e6,1,129,Así que te metes en el bosque. Al menos el bosque se parece menos a un restaurante.
+EP1,EP1R-13-03f,1,130,"Muy feliz, te tomas una selfie."
+EP1,c9a21c5,1,131,"Esta foto va directo a tu currículum, ¿no?"
+EP1,EP1R-13-04f,1,132,"De repente, tu sonrisa se congela."
+EP1,EP1R-13-05f,1,133,"Recuerdas otra cosa que dijo el Doc mientras tú bostezabas: los más rápidos no son los más grandes, sino los del tamaño justo."
+EP1,EP1R-13-06f,1,134,"A mitad de ese pensamiento, los helechos que tienes atrás se mueven."
+EP1,EP1R-13-06f,2,135,Pero hoy no hay nada de viento.
+EP1,EP1R-14-01,1,136,El primero: un raptor. Es más alto que tú y está cubierto de plumas. En la pata tiene una garra curva como una cimitarra.
+EP1,EP1R-14-02d,1,137,"Corre entre 24 y 32 km/h, más o menos lo mismo que tú."
+EP1,EP1R-14-03,1,138,Te tocas el bolsillo: ¡la pistola sigue ahí! La sacas y aprietas el gatillo.
+EP1,EP1R-14-04,1,139,Clic. Batería: cero.
+EP1,EP1R-14-05,1,140,Porque anoche el cable del cargador lo usaste para el celular. Batería del celular: 100 %. Lástima que no hay señal.
+EP1,EP1R-14-06,1,141,"Sin más, le arrojas la pistola y le das justo en la cabeza."
+EP1,EP1R-14-07,1,142,"Ladea la cabeza y te mira, como preguntando: ""¿Eso es todo?""."
+EP1,EP1R-14-08d,1,143,"Das media vuelta, corres y saltas sobre un tronco caído. Tú pasas. Él no."
+EP1,EP1R-14-09,1,144,"El segundo: un paquicefalosaurio. Sobre la cabeza tiene un hueso redondo y grueso, como si hubiera salido de casa con un casco puesto."
+EP1,EP1R-14-10,1,145,Baja la cabeza y embiste contra ti. Tú te haces a un lado.
+EP1,EP1R-14-11,1,146,Termina estrellándose contra el tronco grueso que tenías detrás.
+EP1,EP1R-14-12d,1,147,"El tercero: un Struthiomimus. Parece un avestruz grande sin alas, con patas largas y flacas."
+EP1,EP1R-14-13d,1,148,"Llega corriendo a tu lado y te arranca el sombrero con el pico. Al parecer, solo quería el sombrero."
+EP1,EP1R-14-14,1,149,"Al poco rato, te vuelven a alcanzar y te rodean."
+EP1,EP1R-14-15,1,150,"De repente, salen todos corriendo, cada uno en una dirección distinta."
+EP1,EP1R-14-16,1,151,No es por ti. Los insectos se callan. Los pájaros también. Esos tres ni siquiera miraron atrás. De pronto lo entiendes: no te estaban persiguiendo. Estaban huyendo para salvar su vida.
+EP1,EP1R-14-17d,1,152,"Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Aún no ha engordado, pesa unos 900 kg, pero alcanza los 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa de tu tamaño."
+EP1,EP1R-14-18,1,153,"Tú y él cruzan miradas. Esta vez, sin que el Doc te lo enseñe, sales corriendo."
+EP1,EP1R-15-01,1,154,Imagen congelada.
+EP1,EP1R-15-02,1,155,Ahora deberías abrir esa guía gruesa y pesada. Lástima que otra vez se quedó en el laboratorio.
+EP1,EP1R-15-02,2,156,No queda más remedio: lo haremos nosotros mismos.
+EP1,EP1R-15-03,1,157,"Wilson, un científico que estudia cómo corren los animales, les puso sensores a guepardos, leones y también a sus presas para medir a qué velocidad corren y cómo giran."
+EP1,EP1R-15-04d,1,158,"Los guepardos resultaron mucho más rápidos que los impalas, y los leones, algo más rápidos que las cebras."
+EP1,EP1R-15-04d,2,159,Pero los impalas y las cebras escapan dos de cada tres veces.
+EP1,EP1R-15-05d,1,160,"En realidad, lo que los salva no es la velocidad. Los impalas pueden correr rapidísimo, pero cuando los persiguen, no van a fondo."
+EP1,EP1R-15-06d,1,161,"Esperan hasta el último momento y, de golpe, giran en seco. El que va demasiado rápido no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan."
+EP1,EP1R-15-07nr3,1,162,"Aunque esto se descubrió estudiando leones y guepardos en la sabana, con los dinosaurios funciona igual."
+EP1,EP1R-15-07nr3,2,163,"Si tu rival es más rápido que tú, no intentes ganarle en línea recta. Usa la cabeza, haz fintas, para que no adivine hacia dónde vas a correr."
+EP1,EP1R-15-09nW,1,164,"Táctica uno: mientras siga lejos, corre en zigzag todo el tiempo. Nunca te detengas ni bajes la velocidad. Primero, gana distancia."
+EP1,EP1R-15-10n,1,165,"Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, cambia de dirección y vuelve a arrancar a toda velocidad."
+EP1,EP1R-15-10n,2,166,"Va tan rápido que no puede frenar y tiene que dar una gran vuelta. Así, sin más, le sacas uno o dos pasos de ventaja."
+EP1,EP1R-15-13,1,167,Bien. Imagen descongelada.
+EP1,EP1R-16-P05,1,168,"Y encima, cada vez está más cerca. Ahora por fin sabes cómo terminaste aquí, ¿verdad?"
+EP1,EP1R-16-04,1,169,"En cuanto aterrizas, sigues corriendo."
+EP1,EP1R-16-04,2,170,"Lo oyes jadear casi en tu nuca, y por el olor, hace mucho que no se cepilla los dientes."
+EP1,EP1R-16-05,1,171,"Esta vez, parece que un poquito de lo que dijo el Doc sí se te quedó: cuanto más rápido corres, más difícil es girar."
+EP1,EP1R-16-06,1,172,De repente giras en seco hacia un lado y el T. rex se pasa de largo.
+EP1,EP1R-16-07d,1,173,"Giras otra vez y se vuelve a pasar de largo. Con 53 km/h encima, ¡no hay forma de que gire!"
+EP1,EP1R-16-08,1,174,Esta vez se da una caída tremenda.
+EP1,EP1R-16-09,1,175,Pero se vuelve a levantar.
+EP1,EP1R-16-10d,1,176,Los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema: te faltan hasta los créditos de Educación Física.
+EP1,EP1R-17-01d,1,177,Ya no te quedan fuerzas y solo quieres esconderte en algún lado.
+EP1,EP1R-17-02,1,178,"Ruedas detrás de una roca enorme y te haces un ovillo, lo más pequeño que puedes."
+EP1,EP1R-17-03d,1,179,El T. rex no alcanza a frenar y se estrella de cabeza contra la roca.
+EP1,EP1R-17-04,1,180,Y la roca parpadea. El anquilosaurio despertó.
+EP1,EP1R-17-05,1,181,"Con un golpe de la maza de su cola, manda a volar al T. rex adolescente."
+EP1,EP1R-17-06,1,182,"Ya te habías olvidado de esa roca, pero la roca sí se acuerda de ti."
+EP1,EP1R-17-07,1,183,"En eso, algo rebota hasta tus pies: un diente del tamaño de un plátano. Calma, no es tuyo."
+EP1,EP1R-17-08,1,184,"Ya tienes el diente y la foto. ¡Por fin, misión cumplida! De tanta emoción, se te cae la cámara al suelo."
+EP1,EP1R-17-09,1,185,"Te acuerdas de que en la mochila te queda algo más, algo que venías guardando todo el viaje. Le das las papitas al anquilosaurio: ""Gracias, roca""."
+EP1,EP1R-17-10,1,186,Le da una mordida. ¡Las primeras papitas del planeta en 66 millones de años!
+EP1,EP1R-17-11,1,187,Hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada.
+EP1,EP1R-17-12,1,188,Recuerdas el método del Doc para arreglar cosas y le das un buen golpe a la cinta adhesiva.
+EP1,EP1R-17-13,1,189,El botón se enciende y el túnel se abre. Lógico: todo lo que hace el Doc funciona solo si le das un golpe.
+EP1,EP1R-17-14d,1,190,"Luego, el túnel se cierra."
+EP1,EP1R-17-15d,1,191,Pero tu mochila sigue en el suelo. Adentro están tu billetera y tu credencial de estudiante.
+EP1,EP1R-18-N01,1,192,"Por fin vuelves. Con lodo hasta el pelo, te desplomas en el piso del laboratorio."
+EP1,EP1R-18-N01,2,193,"Le das el diente y la foto al Doc, que se pone feliz de la vida."
+EP1,EP1R-18-N02,1,194,"Después, el Doc le da la vuelta a la cámara y la mira."
+EP1,EP1R-18-N03,1,195,"La foto sigue ahí, pero la cámara ya no es lo que se dice una cámara."
+EP1,EP1R-18-N04,1,196,El Doc saca los billetes del sobre y en su lugar mete un recibo.
+EP1,EP1R-18-N05,1,197,En el recibo hay dibujos: una cámara rota y una pistola eléctrica.
+EP1,EP1R-18-N06,1,198,"Haciendo cuentas, al final eres tú quien le debe dinero al Doc."
+EP1,EP1R-18-N07,1,199,Luego saca la siguiente hoja de misión.
+EP1,EP1R-18-N08,1,200,Tiene dibujada una estrella brillante con una larga cola.
+EP1,EP1R-18-N09,1,201,El Doc dice que la próxima vez sí te va a pagar. Eso mismo dijo la última vez.
+EP1,EP1R-19-01d,1,202,En tu escritorio hay otra cuenta por pagar.
+EP1,EP1R-19-02d,1,203,Al menos tu celular está completamente cargado.
+EP1,EP1R-20-01f,1,204,"Próximamente: hace 66 millones de años, un asteroide va directo hacia la Tierra."
+EP1,EP1R-20-02f,1,205,¿Qué pasaría si esta vez te toca el que acabó con los dinosaurios?

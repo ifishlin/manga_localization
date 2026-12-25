@@ -1,0 +1,90 @@
+發現的痕跡：
+48 | „Stern da oben" 本集第 2 次 | B
+64 | „Stern da oben" 本集第 3 次 | B
+71 | „den ganzen Himmel" 第 1 次（三次中換掉一次，103 的教學句與 125 的回放只留一句） | B
+95 | 句首 Also 第 3 次 | A
+111 | 句首 Also 第 4 次 | A
+125 | „den ganzen Himmel" 本集第 3 次 | B
+143 | Also 第 5 次 | A
+164 | Also 第 6 次 | A
+183 | „in Hell Creek" 第 2 次 | B
+185 | „in Hell Creek" 第 3 次 | B
+187 | „Ach ja," 句首口頭禪第 2 次（184 已用） | B
+192 | Tatsächlich 第 2 次（23 已用） | A
+199 | „Doch die Geschichte geht weiter" 路標預告 | A
+203 | Also 第 7 次 | A
+2 | 句首 Und | C
+10 | 句首 Doch | C
+12 | 句首 Und | C
+13 | 句首 Und so | C
+20 | 句首 Und | C
+23 | 第 2 條字幕句首 Und | C
+24 | 句首 Außerdem／Aber 連兩條 | C
+30 | 句首 Und | C
+33 | 句首 Und | C
+43 | 句首 Und | C
+46 | 句首 Aber | C
+61 | 句首 Doch | C
+66 | 句首 Aber | C
+70 | 句首 Aber | C
+86 | 句首 Und | C
+91 | 第 2 條字幕句首 Doch | C
+99 | 句首 Und | C
+106 | 句首 Eigentlich／Aber | C
+112 | 句首 Aber | C
+120 | 句首 Aber | C
+136 | 第 2 條字幕句首 Und | C
+139 | 第 2 條字幕句首 Und | C
+155 | 句首 Dann | C
+191 | 句首 Aber | C
+198 | 句首 Dann（前一行已講「拿上來看」，再接 Dann untersuchten 重複） | D
+202 | 句首 Und natürlich | C
+
+改稿：
+2 | Der Ankylosaurus vor dir schleppt deinen Rucksack mit. | 節奏
+10 | Als du dran bist, merkst du: Dein Studentenausweis ist weg. | 節奏
+12 | Dein Rucksack liegt seit drei Tagen in der Kreidezeit herum. | 節奏
+13 | Ohne Studentenausweis bekommst du nicht mal ein Essen in der Mensa. | 節奏
+20 | Er wird schräg aus Nordosten in ein flaches Meer einschlagen, genau dort, wo heute in Mexiko die Halbinsel Yucatán liegt. | 節奏
+23 | Danach schiebt dir der Doc wieder das Überlebenshandbuch hin. Diesmal steckst du es tatsächlich in deine Tüte. | 節奏
+24 | Chips, Essen und Wasser packst du auch ein. Das ist aber alles für einen alten Freund. | 節奏
+30 | Hier ist wahrscheinlich gerade Frühling. | 節奏
+33 | Wenn er sich freut, schwingt sein Schwanz hin und her. | 節奏
+43 | Immer noch passt keiner komplett aufs Bild. | 節奏
+46 | Ein junger T. rex ist er aber nicht. Er heißt Nanotyrannus und ist eine eigene Dinosaurierart. Er wiegt nur ein Zehntel eines T. rex und rennt viel schneller. | 節奏
+48 | Nein, falsch. Der Doc will doch den neuen Stern am Himmel. | 頻率
+61 | Die meisten Astronomen waren damals fest überzeugt: Ein so großer Stein kann die Erde unmöglich treffen. | 節奏
+64 | Der neue Stern leuchtet noch heller. | 頻率
+66 | Jetzt wird er immer heller. Heller als alle Sterne, heller als die Planeten, sogar heller als der Mond. | 節奏
+70 | Diese hier schafft 20 Kilometer pro Sekunde. Für sie ist Luft wie Wasser: Die hält sie kein bisschen auf. | 節奏
+71 | In wenigen Sekunden zieht sie quer über den Himmel. | 頻率
+86 | Im Krater ist es unglaublich heiß. | 節奏
+91 | Forscher sagen: Auf der Erde kommt da höchstens eine Wasserstoffbombe heran. Der Einschlag ist aber zig Millionen Mal stärker als eine Wasserstoffbombe. | 節奏
+95 | Du rennst zurück und kramst es aus deinem Rucksack. | 頻率
+99 | Ausgerechnet da, wo du gerade bist, ist ein Feuer eingezeichnet. | 節奏
+106 | Das Meer wäre ideal gegen Hitze, am Strand ist es am kühlsten. Wären da nicht die Wellen. Eine echte Zwickmühle. | 節奏
+111 | Du stopfst das Handbuch zurück in den Rucksack und willst gerade den Knopf herauskramen. | 頻率
+112 | Rocky will aber noch mehr Chips und steckt den Kopf in deinen Rucksack. | 節奏
+120 | Trotzdem kommst du nicht mal einem Ankylosaurus hinterher. | 節奏
+125 | Wenn sie unten ankommen, sind sie schon nicht mehr heiß. Aber Hunderte Millionen davon glühen gleichzeitig am Himmel und heizen ihn auf wie einen Backofen auf höchster Stufe. | 頻率
+136 | Der Kleine hier frisst Insekten und versteckt sich vor der Hitze im Bau. Dank seinem Fell hält er später jede noch so große Kälte aus. | 節奏
+139 | Das Handbuch sagt: Halte dich vom Wasser fern. Auf der Ebene entkommst du der Hitze vom Himmel auch nicht. Wer überleben will, muss nach oben, ab in eine Höhle. | 節奏
+143 | Ihre Beine sind wie Säulen. Sie stampfen dicht an euch vorbei und stehen genau zwischen euch und dem T. rex. Der T. rex macht kehrt und läuft davon. | 頻率
+155 | Du ziehst Rocky mit in die Höhle. Ihr seid nicht allein da drin. Auch Triceratops und Edmontosaurus haben sich hineingezwängt. | 節奏
+164 | Nichts passiert. Dir bleibt nur eins: draufhauen. | 頻率
+183 | Die Schicht, die dieser Tag hinterlässt, kannst du heute noch sehen: ganz oben im Gestein von Hell Creek. | 頻率
+185 | Sehr, sehr viel später graben Leute dort ein Fossil aus: einen Nanotyrannus und einen Triceratops, ineinander verkeilt und im selben Gesteinsblock begraben. | 頻率
+187 | Im Buch steht noch etwas: Wenn du damals Hunger hast, iss bloß keins von diesen kleinen Tieren, die aussehen wie Spitzmäuse. | 頻率
+191 | Nur, wo war der Krater? | 節奏
+192 | Gefunden hatten ihn schon 1978 ein paar Leute, die in Mexiko nach Erdöl suchten. | 頻率
+198 | Das Gestein, das der Einschlag hinterlassen hatte, verriet ihnen: Er war ein dunkler „kohlenstoffhaltiger Asteroid". Ursprünglich kam er von noch weiter draußen als Jupiter. | 通順
+199 | Das ist nicht die ganze Geschichte. | 用字
+202 | Deinen Studentenausweis kramst du natürlich auch hervor. | 節奏
+203 | Und das Geld? Der Doc sagt, diesmal war es kein Nebenjob, sondern die Gegenleistung dafür, dass du die Zeitmaschine leihen durftest. Sprich: kein Geld. | 頻率
+
+備註：
+- 103 與 125 原本是同一句（手冊預告→實際發生）的回放，只改 125 的後半（den ganzen Himmel → ihn），103 的教學句留原文；71 另改掉一次，全集 „den ganzen Himmel" 剩 1 次。
+- 14、59 的 Also 留著（在配額 2 行內）。
+- 26、116、135、137、170、174 等句首 Und／Dann 是笑點節拍或 Zuerst／Dann 對仗，刻意留下。
+- 句首連接詞由 54 條減到約 20 條，約 6%。
+改了 40 行

@@ -1,0 +1,37 @@
+2 | OK
+10 | OK
+12 | OK
+13 | OK
+14 | OK
+17 | OK
+20 | OK
+21 | OK
+23 | OK
+26 | OK
+30 | OK
+36 | OK
+46 | OK
+61 | OK
+66 | OK
+70 | This one is moving at 12 miles a second. To something that fast, air is like water. It just plows right through. | 兩個 it 指涉不清
+71 | OK
+79 | OK
+82 | OK
+86 | OK
+91 | OK
+93 | Scientists figure maybe thousands of them will land on Mars. One or two will go even farther and hit a moon of Jupiter. | calculate maybe 口語不說
+99 | OK
+112 | OK
+124 | OK
+126 | OK
+141 | OK
+153 | But Rocky's still shaking at the cave mouth. Behind it, the forest burns. | 少轉折
+155 | OK
+177 | OK
+179 | OK
+182 | OK
+183 | OK
+185 | OK
+199 | OK
+202 | Back home, you dig out your student ID. | 接不上火山
+不順 4 行

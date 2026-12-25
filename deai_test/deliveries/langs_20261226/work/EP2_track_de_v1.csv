@@ -1,0 +1,188 @@
+ep,cid,idx,lid,text
+EP2,S00-1,1,1,In diesem Moment rennst du.
+EP2,S00-2,1,2,Der Ankylosaurus vor dir trägt deinen Rucksack.
+EP2,S00-3,1,3,Und vom Himmel fallen lauter kleine Glasperlen.
+EP2,S01-1a,1,7,Kurz zurückgespult. Auf deinem Tisch liegen wieder mehr Rechnungen.
+EP2,S01-1b,1,8,Daneben eine Quittung vom Doc. Darauf die Zeichnung einer kaputten Kamera.
+EP2,S01-2a,1,9,Mittags stehst du in der Mensa an.
+EP2,S01-2b,1,10,"Als du dran bist, fehlt dein Studentenausweis."
+EP2,S01-3a,1,11,(pause) Da fällt dir ein: Er ist im Rucksack.
+EP2,S01-3b,1,12,Der liegt seit drei Tagen in der Kreidezeit.
+EP2,S01-4,1,13,Ohne Ausweis gibt es nicht mal Mensa-Essen.
+EP2,S01-5,1,14,"Also zum Doc, die Zeitmaschine leihen."
+EP2,S01-6,1,15,"Dem Doc leuchten die Augen. Er sagt: Klar, aber nebenbei machst du ein Foto für mich."
+EP2,S01-7,1,16,"(pause) Kein Foto, kein Deal."
+EP2,S02-1,1,17,Er will ein Foto vom sogenannten neuen Stern am Himmel.
+EP2,S02-2,1,18,"Es ist ein Asteroid, Tschikschulub. Auf Maya heißt das, sagen manche, Schwanz des Teufels."
+EP2,S02-2,2,19,"Etwa zehn Kilometer breit, höher als der Everest."
+EP2,S02-3,1,20,"Er schlägt schräg aus Nordosten in ein flaches Meer ein, die heutige Halbinsel Yucatán in Mexiko."
+EP2,S02-4,1,21,Bei dir kommt nur an: Sternschnuppe.
+EP2,S02-4,2,22,"(pause) Eine Sternschnuppe knipsen, wie schwer kann das sein?"
+EP2,S02-5,1,23,Der Doc schiebt dir wieder das Überlebenshandbuch hin. Diesmal packst du es wirklich ein.
+EP2,S02-8,1,25,(pause) Laut Buch brauchst du zum Überleben warme Kleidung und Vorräte für mindestens sechs Jahre.
+EP2,S02-8,2,26,Du hast eine Tüte Chips.
+EP2,S03-1,1,27,"Zurück in die Kreidezeit, drei Tage später, dieselbe Lichtung."
+EP2,S03-1,2,28,Die letzten Tage der Kreidezeit. Die letzten Tage der berühmten Dinos.
+EP2,S03-2,1,29,"Die Erde ist so warm, dass sogar in der Arktis Palmen wachsen."
+EP2,S03-2,2,30,Und hier ist wahrscheinlich gerade Frühling.
+EP2,S03-3,1,31,(pause) Drei Tage weg. Rocky bleibt ein Stein.
+EP2,S03-4,1,32,"Du gibst ihm die Chips, er frisst glücklich. Erst seine zweite Tüte Chips im Leben."
+EP2,S03-5,1,33,Vor Freude schwingt er den Schwanz hin und her.
+EP2,S03-5,2,34,Die Keule daran ist wie eine Abrissbirne. Im Kampf kann er damit Gegner zerschmettern.
+EP2,S03-6,1,35,(pause) Zwei Schritte zur Seite.
+EP2,S03-7b,1,36,"Du lässt den Rucksack bei ihm, nimmst nur die Kamera."
+EP2,S03-7b,2,37,Nach dem Foto holst du ihn ja.
+EP2,S04-1,1,38,Du steigst auf eine Anhöhe und baust die Kamera auf.
+EP2,S04-2,1,39,Von hier liegt dir die ganze Kreidezeit zu Füßen.
+EP2,S04-4,1,42,Du willst ein Foto. Ein Schritt zurück. Noch einer.
+EP2,S04-5,1,43,(pause) Keiner passt ganz drauf.
+EP2,S04-6,1,44,Drüben kämpft ein Dino mit einem Triceratops.
+EP2,S04-7,1,45,"Er sieht aus wie ein T. rex, nur kleiner, mit langen dünnen Beinen."
+EP2,S04-7,2,46,"Aber kein junger T. rex. Ein Nanotyrannus, eine eigene Art. Ein Zehntel so schwer, viel schneller."
+EP2,S04-8,1,47,Du hebst die Kamera.
+EP2,S04-8,2,48,(pause) Nein. Der Doc will den da oben.
+EP2,S05-1,1,49,"Du wartest. Die Sonne sinkt, am Tageshimmel ein blasser Mond."
+EP2,S05-1,2,50,Aus Langeweile zoomst du mit der Kamera drauf.
+EP2,S05-2,1,51,Der Mond ist voller runder Krater. In manchen steht mittendrin ein kleiner Berg.
+EP2,S05-3,1,52,Vor über vierhundert Jahren sah Galilei sie durchs Fernrohr.
+EP2,S05-4,1,53,Dreihundert Jahre lang sagten die meisten Forscher: Das sind Vulkankrater.
+EP2,S05-5,1,54,"Ein deutscher Astronom sagte sogar, er habe im Krater Kühe Mondgras fressen sehen."
+EP2,S05-5,2,55,(pause) Das glaubte ihm keiner.
+EP2,S05-6,1,56,"Dann ein Russe, Morosow. Fünfundzwanzig Jahre Gefängnis, dort brachte er sich elf Sprachen bei."
+EP2,S05-6,2,57,Nach der Haft begann er mit Astronomie.
+EP2,S05-7,1,58,"Er sah sich Bombenkrater an. Egal woher die Bombe kam, der Krater war rund."
+EP2,S05-7,2,59,Also stammen die runden Mondkrater wohl von Steinen aus dem All.
+EP2,S05-8,1,60,Um dieselbe Zeit schrieb ein Dekan in Harvard: Ein Stein von sechzehn Kilometern würde alles Leben auf der Erde vernichten.
+EP2,S05-9,1,61,Doch die meisten Astronomen hielten so einen Treffer für unmöglich.
+EP2,S05-9,2,62,"Erst um den Ersten Weltkrieg herum glaubte man langsam, dass so etwas wirklich passieren kann."
+EP2,S05-10,1,63,(pause) Du schaust von der Kamera auf.
+EP2,S05-10,2,64,Der Stern? Noch heller.
+EP2,S06-1,1,65,Vor drei Tagen war er ein Stern wie jeder andere. Auf der Flucht fiel er dir nicht auf.
+EP2,S06-2,1,66,"Jetzt wird er heller. Heller als alle Sterne, als die Planeten, sogar als der Mond."
+EP2,S06-3,1,67,Komisch. Wieso ist die Sternschnuppe so hell?
+EP2,S06-4,1,68,Am Ende heller als die Sonne.
+EP2,S06-5,1,69,"Eine normale Sternschnuppe ist kieselgroß. Hoch oben bremst die Luft sie, sie verglüht."
+EP2,S06-5,2,70,"Diese hier fliegt zwanzig Kilometer pro Sekunde. Für sie ist Luft wie Wasser, kein Hindernis."
+EP2,S06-6,1,71,In wenigen Sekunden zieht sie über den ganzen Himmel.
+EP2,S06-6,2,72,Du drückst ab.
+EP2,S06-7,1,73,Was?
+EP2,S06-8,1,74,(pause) Sie fliegt nicht vorbei.
+EP2,S06-8,2,75,Einschlag.
+EP2,S07-1,1,76,"Hinter dem Horizont, unsichtbar für dich: Noch vor dem Aufprall presst der Asteroid die Luft vor sich zusammen, auf Tausende Grad."
+EP2,S07-1,2,77,Riesige Mengen Meerwasser werden schlagartig zu Dampf.
+EP2,S07-2,1,78,Mit sechzehn Kilometern pro Sekunde kracht er in den Meeresboden.
+EP2,S07-2,2,79,"So hart, dass der Fels nicht nur bricht, er fließt wie Wasser."
+EP2,S07-3,1,80,Wie eine Kanonenkugel im Swimmingpool.
+EP2,S07-4,1,81,"Erst spritzt ringsum ein Erdwall hoch, höher als Flugzeuge fliegen."
+EP2,S07-5,1,82,"Dann schießt in der Mitte eine Säule hoch, höher als der Everest."
+EP2,S07-5,2,83,"Im Pool dauert das Sekunden, hier ganze zehn Minuten."
+EP2,S07-5,3,84,"Minuten später stürzt sie ein, übrig bleibt ein Ring aus Bergen."
+EP2,S07-7,1,85,(pause) Wie der kleine Berg mitten im Mondkrater von vorhin.
+EP2,S07-8,1,86,Und es ist glühend heiß.
+EP2,S07-8,2,87,"Hau einen Nagel ein, dann fass den Hammer an. Heiß."
+EP2,S07-10,1,90,Eine Druckwelle rast mit sechzehnhundert Stundenkilometern in alle Richtungen.
+EP2,S07-10,2,91,"Forscher sagen, auf der Erde taugt nur eine Wasserstoffbombe zum Vergleich. Doch der Einschlag ist zig Millionen Mal stärker."
+EP2,S07-11,1,92,Manche Brocken fliegen sogar ins All.
+EP2,S07-11,2,93,"Laut Forschern landeten wohl Tausende auf dem Mars. Ein, zwei flogen weiter, bis auf einen Jupitermond."
+EP2,S08-2,1,96,"Du schlägst es auf. Das ist der Asteroid, der die Dinos auslöscht."
+EP2,S08-3,1,97,"Eine Zeichnung: Würde er heute dort einschlagen, wäre Texas tot, New York taub, und selbst in Argentinien zersprängen die Fenster."
+EP2,S08-4,1,98,Am sichersten: die andere Seite der Erde.
+EP2,S08-5,1,99,Und wo du stehst: Feuer eingezeichnet.
+EP2,S08-6,1,100,"Das Handbuch sagt, was jetzt kommt."
+EP2,S08-6,2,101,"Erstens, ein Erdbeben."
+EP2,S08-7,1,102,"Zweitens, kleine Glasperlen vom Himmel."
+EP2,S08-8,1,103,"Drittens, sie machen den Himmel zum Backofen auf höchster Stufe. Die Wälder brennen."
+EP2,S08-9,1,104,"Viertens, ein Überschallknall, überall auf der Erde zu hören."
+EP2,S08-10,1,105,"Fünftens, weg vom Wasser, große Wellen."
+EP2,S08-10,2,106,Dabei schützt das Meer am besten vor Hitze. Aber die Wellen. Eine Zwickmühle.
+EP2,S08-11,1,107,"Bleibt nur: hoch, in eine Höhle. Je tiefer, desto besser."
+EP2,S08-12,1,108,"Der Forscher hinter dem Handbuch sagt: Richtiger Kontinent, richtiger Ort, richtige Höhe, richtige Zeit."
+EP2,S09-1,1,109,Du überlegst.
+EP2,S09-1,2,110,"(pause) Was juckt mich das. Foto im Kasten, ab nach Hause."
+EP2,S09-2a,1,111,"Das Handbuch in den Rucksack, dann suchst du den Knopf."
+EP2,S09-2b,1,112,Aber Rocky will mehr Chips und steckt den Kopf rein.
+EP2,S10-1a,1,113,"Hell Creek, etwa zehn Minuten nach dem Einschlag."
+EP2,S10-1b,1,114,Der Boden fängt an zu beben.
+EP2,S10-2,1,115,Rocky erschrickt und rennt los.
+EP2,S10-2,2,116,(pause) Mit deinem Rucksack. Und deinem Nach-Hause-Knopf.
+EP2,S10-3,1,117,"Der Rucksack baumelt an der Keule. Du willst ihn, traust dich aber nicht ran."
+EP2,S10-4,1,118,"Du rennst hinterher. Der Boden bebt, du torkelst dabei."
+EP2,S10-5,1,119,"Der Doc sagte in der Vorlesung: Je größer, desto langsamer."
+EP2,S10-6,1,120,(pause) Doch selbst Rocky hängt dich ab.
+EP2,S11-2,1,123,"Das war Gestein, hochgeschleudert, geschmolzen und oben wieder erstarrt."
+EP2,c4fa9da,1,124,"Beim Fallen reiben sie sich weit oben an der Luft, jede einzelne glüht."
+EP2,c4fa9da,2,125,Unten sind sie nicht mehr heiß. Aber Hunderte Millionen glühen zugleich am Himmel und machen ihn zum Backofen auf höchster Stufe.
+EP2,c4fa9da,3,126,So brennt ein Wald nach dem anderen.
+EP2,c4fa9da,4,127,"Ob alle Wälder der Welt gleichzeitig brannten, darüber streiten Forscher bis heute."
+EP2,S11-3,1,128,Alle Dinos fliehen.
+EP2,S11-4,1,129,Sogar der Triceratops. Hörner nützen gegen Feuer nichts.
+EP2,S11-5,1,130,"Pachycephalosaurus: Kopf runter, blind los. Rums."
+EP2,S11-6,1,131,"Ein Struthiomimus rennt vorbei, einen Hut im Schnabel. Oh, dein Hut. Siehe letzte Folge."
+EP2,S11-7,1,132,"Ein Vogel rennt mit. Er kann nicht hoch fliegen, er lebt am Boden."
+EP2,S11-7,2,133,"Sind die Bäume weg, überleben genau solche Bodenvögel."
+EP2,S11-8b,1,134,Die Großen rennen.
+EP2,S11-8b,2,135,"Die Kleinen? Ab ins Loch, sicher."
+EP2,S11-9,1,136,"Der hier frisst Insekten, sitzt die Hitze im Bau aus, und sein Fell hält ihn später warm."
+EP2,S11-10,1,137,(pause) Und dieser Kleine ist dein Vorfahre.
+EP2,ca5fadb,1,138,"Du stoppst, schaust dich um. Links ein schmaler Pfad zur großen Höhle. Rechts ein breiter Weg."
+EP2,c8c24dd,1,139,"Das Handbuch sagt: weg vom Wasser. Auf der Ebene entkommst du der Hitze auch nicht. Dann eben rauf, in die Höhle."
+EP2,c48bb30,1,140,"Du packst Rocky am Schwanz, willst ihn zum Pfad zerren. (pause) Fünf Tonnen. Er rührt sich keinen Zentimeter."
+EP2,cbf5500,1,141,"Da stürmt ein T. rex aus dem Rauch. Auch er in Panik, rennt kreuz und quer. (pause) Er sieht dich an, als wollte er fragen: Wohin?"
+EP2,c2e8c86,1,142,Der Boden bebt wieder. Die Herde Alamosaurier rast auf euch zu.
+EP2,c4f8673,1,143,"Beine wie Säulen stampfen an euch vorbei, mitten zwischen euch und den T. rex. Der muss umkehren und haut ab."
+EP2,c734114,1,145,"Du hockst dich hin, Blick in Rockys Augen: Hier lang."
+EP2,c3dd0ea,1,146,"Er stutzt, (pause) dann folgt er dir. Hättest du gleich reden sollen."
+EP2,S12-4,1,151,Endlich hast du den Rucksack. Der Knopf ist drin.
+EP2,c87222e,1,152,"Einmal drücken, und du bist daheim. Klimaanlage, Chips."
+EP2,c2370cf,1,153,Aber Rocky zittert am Höhleneingang. Hinter ihm brennt der Wald.
+EP2,c773c12,1,154,"Blick auf den Knopf, dann auf Rocky. (pause) Du steckst ihn zurück in den Rucksack."
+EP2,S12-5,1,155,Du ziehst ihn mit rein. Ihr seid nicht allein: Triceratops und Edmontosaurus drängen nach.
+EP2,c18b633,1,156,"Heißer Föhnwind am Eingang. Rocky kauert sich hin. Du setzt dich, lehnst dich an ihn."
+EP2,c85f1de,1,157,Die letzte Tüte Chips. Halbe halbe.
+EP2,c003539,1,158,"Du spielst Rocky Musik vom Handy vor. (pause) Draußen Weltuntergang, drinnen Konzert."
+EP2,c629344,1,159,"Ihr bleibt die ganze Nacht. Der Perlenregen hört langsam auf. Das rote Leuchten verblasst, nur in der Ferne glimmt noch der Wald. Am Ende ist es still. (pause) Bis auf den schnarchenden Triceratops."
+EP2,S12-6,1,160,Die Höhle ist tief.
+EP2,S12-6,2,161,(pause) Bis zum Mittelpunkt der Erde?
+EP2,cd89b40,1,162,Rocky stupst deine Hand an.
+EP2,S12-7,1,163,Du sagst Rocky tschüss und drückst.
+EP2,S12-8b,1,164,Keine Reaktion. (pause) Du haust einmal drauf.
+EP2,S12-9,1,165,Diesmal endlich mit Rucksack heim.
+EP2,S13-1,1,166,Ohne dich geht es so weiter.
+EP2,S13-1,2,167,Erst die Hitze.
+EP2,S13-2,1,168,"Keine Stunde später rollen Wellen, höher als Hochhäuser, über die Golfküste nach Mexiko und in die Südstaaten."
+EP2,S13-3,1,169,"Weit im Inland drückt das Beben Flüsse stromaufwärts: eine Wasserwand, über zwei Stockwerke hoch."
+EP2,S13-4,1,170,Noch mehr Pech: Unter der Einschlagstelle liegt viel Schwefel. Und viel Erdöl.
+EP2,S13-5,1,171,"Der Schwefel fliegt hoch, wird zu Schwefelsäure, fällt jahrelang als saurer Regen."
+EP2,S13-6,1,172,"Das Öl verbrennt zu dickem Rauch, höher als die Wolken, kein Regen wäscht ihn aus. Wie schwarzer Lack auf der Erde."
+EP2,S13-6,2,173,"Dazu der Rauch der Waldbrände. Das meiste Sonnenlicht ist weg, jahrelang."
+EP2,S13-7,1,174,Dann die Kälte.
+EP2,S13-7,2,175,"Dunkel und kalt, im Schnitt fast dreißig Grad weniger."
+EP2,S13-8,1,176,"Selbst Tropeninseln haben nur ein Zehntel Licht. Kalt heißt kaum Verdunstung, achtzig Prozent weniger Regen, fast überall Wüste. Nichts wächst. Erst verhungern die Pflanzenfresser, dann fehlt den Fleischfressern Futter."
+EP2,S13-9,1,177,Der beste Ort jetzt: eine bergige Tropeninsel am Äquator. Dort gibt es noch etwas Regen und sauberes Wasser.
+EP2,S13-10,1,178,"Bleib am Fluss. Schildkröten, Krokodile, Fische, Muscheln, Schnecken. Du hältst länger durch."
+EP2,S13-11,1,179,Am Ende verschwinden etwa drei Viertel allen Lebens.
+EP2,S13-11,2,180,An Land stirbt jedes Säugetier über Waschbärgröße.
+EP2,S13-11,3,181,"Die Dinos sind weg. Nur Vögel bleiben, die am Boden nisten. Vögel stammen von Dinos ab."
+EP2,S13-12,1,182,"Der wichtigste Moment in der Geschichte des Lebens: Die Zeit der Dinos endet, die der Säugetiere beginnt."
+EP2,S13-13,1,183,"Die Schicht dieses Tages siehst du heute noch, ganz oben im Fels von Hell Creek."
+EP2,S13-14,1,184,"Weißt du noch, Nanotyrannus und Triceratops?"
+EP2,S13-15a,1,185,"Viel, viel später gräbt man in Hell Creek ein Fossil aus: Nanotyrannus und Triceratops, verkeilt im selben Stein."
+EP2,S13-15a,2,186,Im Triceratops steckt noch ein Zahn vom Nanotyrannus. Darum nennen Forscher sie die Duell-Dinosaurier.
+EP2,S14-1,1,189,Woher weiß man das nach sechsundsechzig Millionen Jahren?
+EP2,S14-1,2,190,"Neunzehnhundertachtzig fanden zwei Forscher, Vater und Sohn, weltweit in einer dünnen Schicht seltenes Iridium. Ihr Schluss: Von einem Asteroiden."
+EP2,S14-2,1,191,Aber wo ist der Krater?
+EP2,S14-3,1,192,Schon neunzehnhundertachtundsiebzig fanden ihn Ölsucher in Mexiko.
+EP2,S14-4,1,193,"Hundertachtzig Kilometer breit, halb unter Land, halb unter dem Meer, unter einem Kilometer Fels."
+EP2,S14-4,2,194,Von oben siehst du nichts.
+EP2,S14-4,3,195,Nur am Rand liegt ein Ring natürlicher Brunnen.
+EP2,S14-5,1,196,Erst neunzehnhunderteinundneunzig war klar: Er ist es.
+EP2,S14-5,2,197,Zweitausendsechzehn bohrten Forscher auf See in den Ring aus Bergen und holten Gestein hoch.
+EP2,S14-6,1,198,Die Analyse des Gesteins vom Einschlag zeigte: Der Asteroid war dunkel und kohlenstoffreich. Er kam von jenseits der Jupiterbahn.
+EP2,S14-7,1,199,(pause) Aber da war noch was.
+EP2,S14-7,2,200,"Fast zeitgleich gab es in Indien einen gewaltigen Vulkanausbruch. Manche Forscher sagen, er trug zum Aussterben bei."
+EP2,S15-2,1,202,Und der Studentenausweis? Wieder da.
+EP2,S15-3,1,203,"Und Geld? Laut Doc kein Job, nur die Gegenleistung für die Zeitmaschine. Macht null."
+EP2,S15-4,1,204,Dafür ein Buch: Die Reise zum Mittelpunkt der Erde.
+EP2,S16-1,1,205,"Nächste Folge. Die Erde friert, Kontinente unter Eis."
+EP2,S16-1,2,206,Wie überlebst du einen Winter in der Eiszeit?
+EP2,c1bb824,1,207,"Ein Zuschauer fragt: Handyfotos reichen doch, wozu die Kamera? (pause) Hm. Ich frag mal den Drehbuchautor."

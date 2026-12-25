@@ -1,0 +1,109 @@
+{
+ "ep": "EP2",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 6,
+  "tic_over": 4,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 187,
+  "sentences": 280,
+  "pause_lines": 26,
+  "pause_short": 15,
+  "pause_short_ratio": 0.58,
+  "opener_ratio": 0.1,
+  "sent_len_sd": 3.7,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {
+  "107": [
+   "[A/tier2] 「\\bAlso\\b」本集第 3 行（quota 2）"
+  ],
+  "118": [
+   "[A/tier2] 「\\bAlso\\b」本集第 4 行（quota 2）"
+  ],
+  "139": [
+   "[A/tier2] 「\\bAlso\\b」本集第 5 行（quota 2）"
+  ],
+  "203": [
+   "[A/tier2] 「\\bAlso\\b」本集第 6 行（quota 2）"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 6,
+   "quota": 2,
+   "lids": [
+    14,
+    59,
+    107,
+    118,
+    139,
+    203
+   ]
+  }
+ ],
+ "repeats": {
+  "nanotyrannus und triceratops": [
+   184,
+   185
+  ],
+  "backofen auf höchster stufe": [
+   103,
+   125
+  ],
+  "zum backofen auf höchster": [
+   103,
+   125
+  ],
+  "zum mittelpunkt der erde": [
+   161,
+   204
+  ],
+  "das handbuch sagt": [
+   100,
+   139
+  ],
+  "ring aus bergen": [
+   84,
+   197
+  ],
+  "hoch höher als": [
+   81,
+   82
+  ],
+  "weg vom wasser": [
+   105,
+   139
+  ],
+  "der boden bebt": [
+   118,
+   142
+  ]
+ }
+}

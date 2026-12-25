@@ -1,0 +1,88 @@
+發現的痕跡
+54 | right next to（本集第 2 次，共 4 次；18 留第 1 次） | B
+73 | right next to（第 3 次） | B
+87 | right next to（第 4 次） | B
+84 | right now（本集第 3 行，quota 2；62、72 留） | B
+88 | every single（本集第 2 行，quota 1；8 留） | B
+115 | Of course（本集第 2 行，quota 1；28 留） | A
+121 | It turned out（turns out 變體，52 已用一次） | A
+76 | Just then（13／76／183 共 3 次，改第 2 次） | B
+94 | Which means（句首解說導引，兼句首連接詞） | A
+108 | That means（解說導引，本集只此 1 次，留） | A
+69 | it's not just A（否定對比句型，第 1 次） | C
+98 | plain as day 同行兩次（平行笑點，留） | B
+1, 2, 8, 10, 11, 14 | 句首 And／So（開場與書桌段連續五行以 And 起頭） | C
+24, 26, 27, 41, 43, 45, 47, 49, 53 | 句首 So／And／Then／But（教室到落地段） | C
+66, 72, 74, 75, 76, 81, 85 | 句首 But／So／And（地理解說到三招段） | C
+95, 96, 100, 109, 111, 112, 114, 116, 118 | 句首 And／So／But（科普解說段，幾乎每行 So 起頭） | C
+124, 125, 127, 129, 132, 141, 146, 150, 152 | 句首 But／So／And／Then | C
+159, 160, 163, 166, 172, 177, 185, 191, 194, 196, 199, 202, 205 | 句首 But／And／So／Then（194／196／199 連三行 Then he） | C
+3, 12, 21, 28, 29, 44, 55, 67, 77, 79, 86, 98, 123, 135, 174, 175, 180, 186, 190, 203 | 句首連接詞，但正在做轉折、笑點或回放（55／180「Then the rock blinks」是伏筆回收），留原句 | C
+42, 50, 68, 105, 128, 151, 164, 184 | 句首 And／But，念起來自然且有接前句的工作，留原句以免多重配 | C
+
+改稿
+1 | You're running, and the ground under your feet is nothing but mud. The trees on either side are three stories tall. | 節奏
+2 | You've never run this fast in your life. | 節奏
+8 | Item one: bills. Electric, rent, student loans. Every single one has a bright red past-due stamp on it. | 節奏
+10 | (pause) These days, the person who cares about you most is your department's admin assistant. | 節奏
+11 | Item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him. | 節奏
+14 | Actually, this isn't your first job for the Doc. Last time, he said he'd pay, too. (pause) | 節奏
+24 | The Doc draws a long timeline on the chalkboard. | 節奏
+26 | After that comes the Cretaceous, all the way up to 66 million years ago. T. rex comes at the very end. | 節奏
+27 | The Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one. | 節奏
+41 | He hands you a survival guide, too. It's thick and heavy. | 節奏
+43 | You stuff them into your backpack, along with the button. | 節奏
+45 | The machine does nothing, so the Doc gives it a good, hard smack. | 節奏
+47 | Back then, North America had a huge sea running down the middle. You land in the western half. | 節奏
+49 | You land face-first. The tunnel behind you closes right after. | 節奏
+53 | You look for a patch of grass to sit down and rest. In this era, though, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist. | 節奏
+54 | Luckily, there's a big moss-covered rock an arm's length away. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad. | 頻率
+66 | Those mountains to the west are the Rockies. They're still young, and they've only just started slowly rising. | 節奏
+69 | Dinosaurs aren't the only ones living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause) | 用字
+72 | The spot you're standing on right now... (pause) is T. rex's hometown. | 節奏
+73 | You look down. An inch from your shoe, there's a footprint. Three toes, and it's about as long as your leg. | 頻率
+74 | The mud around the edges is still slowly oozing water. | 節奏
+75 | You look for the next footprint. There isn't one. (pause) Whatever left it stopped right here. | 節奏
+76 | That's when the Edmontosaurus across the river all lift their heads at once and stop drinking. Every one of them is looking behind you. | 頻率
+81 | Tip one: hide. You dive into the ferns, but your butt's still sticking out. | 節奏
+84 | See for yourself: it's staring you dead in the eye. | 頻率
+85 | Tip three: climb a tree. You climb the nearest one. (pause) | 節奏
+87 | As for the survival guide, the first page says just two words: "Run away." Too bad it's sitting on a table back in the lab, next to your water bottle. | 頻率
+88 | It opens its huge jaws, and you can see every last tooth, clear as day. | 頻率
+94 | That makes it really good at judging exactly how far away you are. | 用字
+95 | Its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all. | 節奏
+96 | How do scientists know all this? | 節奏
+100 | The longer the chase goes on, the more it slows down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it. | 節奏
+108 | How much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load. | 節奏
+109 | The bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible. | 節奏
+111 | Even all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause) | 節奏
+112 | Just how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight. | 節奏
+114 | Any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it. | 節奏
+115 | Body shape matters too, though. Same weight, but put a person and a cheetah side by side and it's not even close. (pause) | 頻率
+116 | Now, how did scientists figure out how fast a T. rex was? Back in the 1970s, a British zoologist named Alexander, | 節奏
+118 | Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings. | 節奏
+121 | In 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. One finding: some dinosaurs had long legs so they could walk long distances without getting tired. | 頻率
+124 | Whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind. | 節奏
+125 | That T. rex back there... it's not that it didn't want to chase you. It just couldn't. | 節奏
+127 | Hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree. | 節奏
+129 | You head into the woods. Well, at least the woods look a little less like a restaurant. | 節奏
+132 | All of a sudden, your smile freezes. | 節奏
+141 | You just throw the stun gun at it, and nail it right in the head. (pause) | 節奏
+146 | What it slams into instead is the big tree trunk behind you. | 節奏
+150 | Suddenly, they all take off, running in three different directions. (pause) | 節奏
+152 | In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything about your size. | 節奏
+159 | Impalas and zebras still got away two out of every three times they were chased. | 節奏
+160 | Speed isn't what saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed. | 節奏
+163 | When something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next. | 節奏
+166 | It's going too fast to stop, so it has to swing around in a big loop. Just like that, you're a step or two ahead. | 節奏
+172 | All of a sudden, you cut hard to the side, and it overshoots. | 節奏
+177 | You're completely out of gas. All you want is somewhere to hide. | 節奏
+185 | You remember there's one more thing in your backpack, something you've been saving the whole trip. You hold out your bag of chips to the Ankylosaurus. "Thanks, rock." | 節奏
+191 | Your backpack? Still sitting on the ground, with your wallet and your student ID inside. | 節奏
+194 | The Doc turns the camera over and takes a look. | 節奏
+196 | He slides the cash out of the envelope and swaps in a receipt. | 節奏
+199 | He pulls out your next assignment. | 節奏
+202 | On your desk, there's yet another bill. | 節奏
+205 | What happens if, this time, you run into the one that wiped out the dinosaurs? | 節奏
+
+改了 63 行

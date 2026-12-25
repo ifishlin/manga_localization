@@ -1,0 +1,21 @@
+發現的痕跡
+24 | 句首 Also（本集第 2 次，連同 28、129 共四次，超過配額 2） | A
+27 | 句首 Dann（26 行也以 Dann 開頭，兩行連續） | D
+28 | 句首 Doch ＋ 句尾 Also kein Tempo（Also 第 3 次） | A
+43 | 句首 Und（接 42 行的動作，可併入主句） | D
+84 | 句首 Und jetzt | D
+96 | 句首 Und ＋ 問句 | D
+129 | 句首 Also（第 4 次） | A
+198 | Unterm Strich（總結升華句型，報告 E 類，每次都改） | A
+
+改稿
+24 | Der Doc malt eine lange Zeitleiste an die Tafel. | 節奏
+27 | Die Vorlesung beginnt. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch. | 節奏
+28 | Seine Beine tragen aber nur viermal so viel, er wiegt achtmal so viel. Die Beine halten nicht. Kein Tempo drin. | 頻率
+43 | Die stopfst du mit dem Knopf in den Rucksack. | 節奏
+84 | Jetzt starrt er dir in die Augen. | 節奏
+96 | Woher wissen Forscher das? | 節奏
+129 | Ab in den Wald. Der sieht wenigstens weniger nach Restaurant aus. | 頻率
+198 | Du schuldest dem Doc jetzt Geld. | 用字
+
+改了 8 行

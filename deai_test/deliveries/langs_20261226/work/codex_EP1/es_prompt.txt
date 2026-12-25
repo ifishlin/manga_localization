@@ -1,0 +1,343 @@
+You are reviewing edited lines of a Latin American Spanish (es-419) localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [西文字幕] EP1R-01-01d#1
+  zh: 你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。
+  OLD: Estás corriendo, y bajo tus pies no hay más que lodo. Y los árboles a ambos lados tienen tres pisos de altura.
+  NEW: Estás corriendo, y bajo tus pies no hay más que lodo. Los árboles a ambos lados tienen tres pisos de altura.
+- [西文字幕] EP1R-01-02#1
+  zh: 而你這輩子，從來沒跑得這麼快過。
+  OLD: Y nunca en tu vida has corrido tan rápido.
+  NEW: Nunca en tu vida has corrido tan rápido.
+- [西文字幕] EP1R-02-N01#1
+  zh: 話說，你的書桌上，擺著三樣東西。
+  OLD: Bueno, en tu escritorio hay tres cosas.
+  NEW: En tu escritorio te esperan tres cosas.
+- [西文字幕] EP1R-02-N02#1
+  zh: 第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。
+  OLD: La primera: cuentas. Luz, renta, préstamo estudiantil. Y cada una tiene un sello bien rojo de pago vencido.
+  NEW: La primera: cuentas. Luz, renta, préstamo estudiantil. Cada una tiene un sello bien rojo de pago vencido.
+- [西文字幕] EP1R-02-N03#1
+  zh: 第二樣，是畢業學分不足的通知。沒錯，你已經延畢兩年了。
+  OLD: La segunda: un aviso de que no tienes créditos suficientes para graduarte. Así es: deberías haberte graduado hace dos años.
+  NEW: La segunda: un aviso de que no tienes créditos suficientes para graduarte. Deberías haberte graduado hace dos años.
+- [西文字幕] EP1R-02-N03#2
+  zh: （停）而現在最關心你的人，是系辦的助理。
+  OLD: Y hoy en día, quien más se preocupa por ti es alguien de la oficina de la facultad.
+  NEW: A estas alturas, quien más se preocupa por ti es alguien de la oficina de la facultad.
+- [西文字幕] EP1R-02-N04#1
+  zh: 第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。
+  OLD: Y la tercera: un celular y una pistola eléctrica. Te la dio el Doc la última vez que trabajaste para él.
+  NEW: La tercera: un celular y una pistola eléctrica. Te la dio el Doc la última vez que trabajaste para él.
+- [西文字幕] EP1R-02-N05#1
+  zh: 偏偏你只有一條充電線。（停）所以你當然是拿來充手機啦。
+  OLD: El problema es que solo tienes un cable del cargador. Así que, claro, cargaste el celular.
+  NEW: El problema es que solo tienes un cable de cargador. Cargaste el celular, claro.
+- [西文字幕] EP1R-02-N07#1
+  zh: 其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）
+  OLD: La verdad, no es la primera vez que trabajas para el Doc. Y la última vez también dijo que te iba a pagar.
+  NEW: No es la primera vez que trabajas para el Doc. La vez pasada también dijo que te iba a pagar.
+- [西文字幕] EP1R-04-04f#1
+  zh: 於是博士在黑板上，畫了一條長長的時間線。
+  OLD: Así que el Doc dibuja en el pizarrón una larga línea del tiempo.
+  NEW: El Doc dibuja en el pizarrón una larga línea del tiempo.
+- [西文字幕] c884cfa#1
+  zh: 再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。
+  OLD: Después viene el Cretácico, hasta hace 66 millones de años. Y el T. rex aparece al final de todo.
+  NEW: Después viene el Cretácico, hasta hace 66 millones de años. El T. rex aparece al final de todo.
+- [西文字幕] EP1R-04-N05#1
+  zh: 接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。
+  OLD: Luego, el Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño.
+  NEW: El Doc empieza la clase. Lección uno: cuanto más grande es el animal, más lento corre. En una mano tiene un dinosaurio grande y en la otra, uno pequeño. El grande mide el doble que el pequeño.
+- [西文字幕] c47d2a5#1
+  zh: 可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。
+  OLD: Pero sus patas solo aguantan cuatro veces más fuerza, mientras que pesa nada menos que ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido.
+  NEW: Sus patas solo aguantan cuatro veces más fuerza, mientras que pesa ocho veces más. Si las patas no lo sostienen, claro que no puede correr rápido.
+- [西文字幕] EP1R-04-N15#1
+  zh: 他問你：電擊槍有帶嗎？你拍拍口袋：有啦。
+  OLD: El Doc te pregunta: "¿Traes la pistola eléctrica?". Te tocas el bolsillo: "Sí, sí".
+  NEW: El Doc te pregunta: "¿Traes la pistola?". Te tocas el bolsillo: "Sí, sí".
+- [西文字幕] EP1R-04-N17#1
+  zh: 博士還說：沒拍到暴龍、沒帶回牙齒，就不付錢喔。
+  OLD: Y el Doc te advierte: "Sin foto de T. rex y sin diente, no hay pago".
+  NEW: El Doc te advierte: "Sin foto de T. rex y sin diente, no hay pago".
+- [西文字幕] EP1R-04-N18#1
+  zh: 你看看指南，再看看旁邊那包洋芋片，最後你選了洋芋片。
+  OLD: Miras la guía. Luego, la bolsa de papitas de al lado. Y al final te quedas con las papitas.
+  NEW: Miras la guía. Luego, la bolsa de papitas de al lado. Al final te quedas con las papitas.
+- [西文字幕] EP1R-04-N18#2
+  zh: 然後把它跟按鈕一起，塞進背包裡。
+  OLD: Luego las metes en la mochila, junto con el botón.
+  NEW: Las metes en la mochila, junto con el botón.
+- [西文字幕] EP1R-04-17f#1
+  zh: 博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。
+  OLD: El Doc dice que bajará la palanca cuando tengas todo listo. Y la baja de inmediato.
+  NEW: El Doc avisa que bajará la palanca cuando tengas todo listo. La baja de inmediato.
+- [西文字幕] EP1R-04-18f#1
+  zh: 機器卻沒反應，博士就往機器上用力拍了一下。
+  OLD: Pero la máquina no responde, así que el Doc le da un buen golpe.
+  NEW: La máquina no responde, así que el Doc le da un buen golpe.
+- [西文字幕] EP1R-05-01d#2
+  zh: 那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。
+  OLD: En aquel entonces, había un gran mar en medio de Norteamérica. Y tú caes en la mitad oeste.
+  NEW: En aquel entonces, había un gran mar en medio de Norteamérica. Tú caes en la mitad oeste.
+- [西文字幕] EP1R-06-01#1
+  zh: 你是臉先著地的，而身後的隧道，也跟著關了起來。
+  OLD: Aterrizas de cara. Y detrás de ti, el túnel se cierra.
+  NEW: Aterrizas de cara. Detrás de ti, el túnel se cierra.
+- [西文字幕] EP1R-06-03#1
+  zh: 你打開 Google，搜尋：白堊紀要怎麼活下去？結果畫面一直轉圈、轉圈。
+  OLD: Abres Google y buscas: "¿Cómo sobrevivo en el Cretácico?". Pero solo sale el círculo de carga, girando y girando.
+  NEW: Abres Google y buscas: "¿Cómo sobrevivo en el Cretácico?". Solo sale el círculo de carga, girando y girando.
+- [西文字幕] EP1R-06-05d#1
+  zh: 你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。
+  OLD: Buscas un poco de pasto para sentarte a descansar. Pero en esta época, el pasto todavía no forma praderas. Mires donde mires, hay helechos que te llegan a la cintura.
+  NEW: Buscas un poco de pasto para sentarte a descansar. En esta época, el pasto todavía no forma praderas. Mires donde mires, hay helechos que te llegan a la cintura.
+- [西文字幕] EP1R-06-06r#1
+  zh: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+  OLD: Por suerte, justo al lado hay una gran roca cubierta de musgo. Plana, fresca y del tamaño justo. Por primera vez en el día, piensas que este trabajo no está tan mal.
+  NEW: Por suerte, justo al lado hay una gran roca cubierta de musgo. Plana, fresca y del tamaño perfecto. Por primera vez en el día, piensas que este trabajo no está tan mal.
+- [西文字幕] EP1R-06-08dr#1
+  zh: 原來那是一隻甲龍，全身都是盔甲，尾巴上還有一顆骨錘。那骨錘一揮，可以把你打到下個月去。還好，牠只想繼續睡覺。
+  OLD: Resulta que es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te manda hasta el mes que viene. Por suerte, solo quiere seguir durmiendo.
+  NEW: Nada de roca: es un anquilosaurio, acorazado de pies a cabeza, con una maza de hueso en la punta de la cola. Un golpe de esa maza te manda hasta el mes que viene. Por suerte, solo quiere seguir durmiendo.
+- [西文字幕] EP1R-06-10#1
+  zh: 走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。
+  OLD: Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía de supervivencia.
+  NEW: Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía del Doc.
+- [西文字幕] EP1R-06-11d#1
+  zh: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+  OLD: Justo entonces, oyes agua correr. / Por fin, algo bueno hoy.
+  NEW: Todavía te lamentas cuando oyes agua correr. Por fin, algo bueno hoy.
+- [西文字幕] EP1R-08-04#1
+  zh: 西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。
+  OLD: Lo que ves al oeste son las Montañas Rocosas. Pero aún son jóvenes y apenas empiezan a crecer, poco a poco.
+  NEW: Lo que ves al oeste son las Montañas Rocosas. Aún son jóvenes y apenas empiezan a crecer, poco a poco.
+- [西文字幕] EP1R-08-04#2
+  zh: 再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。
+  OLD: Ahora mira hacia el este: antes había ahí un gran mar que dividía Norteamérica en una mitad este y otra oeste. Pero ahora ya casi se ha retirado. Solo queda una bahía poco profunda que sube desde el sur.
+  NEW: Ahora mira hacia el este: antes había ahí un gran mar que dividía Norteamérica en una mitad este y otra oeste. Ya casi se ha retirado del todo. Solo queda una bahía poco profunda que sube desde el sur.
+- [西文字幕] EP1R-08-08#1
+  zh: 住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）
+  OLD: Y aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces, entre la maleza, lagartijas y serpientes, en los árboles, aves, y en el suelo, pequeños mamíferos que corren de aquí para allá.
+  NEW: Aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces; entre la maleza, lagartijas y serpientes; en los árboles, aves; y en el suelo, pequeños mamíferos que corren de aquí para allá.
+- [西文字幕] EP1R-08-12#1
+  zh: 所以啊，你現在站的這個地方……（停）就是暴龍的老家。
+  OLD: Así que este lugar que pisas ahora… es la tierra natal del T. rex.
+  NEW: Este lugar que pisas ahora… es la tierra natal del T. rex.
+- [西文字幕] EP1R-09-01#1
+  zh: 你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。
+  OLD: Miras hacia abajo. Justo al lado de tu zapato hay una huella. Tres dedos, y casi tan larga como tu pierna.
+  NEW: Miras hacia abajo. Junto a tu zapato hay una huella. Tres dedos, y casi tan larga como tu pierna.
+- [西文字幕] EP1R-09-01#2
+  zh: 而且邊緣的泥巴，還在慢慢滲水。
+  OLD: Y el lodo de los bordes todavía suelta agua poco a poco.
+  NEW: El lodo de los bordes todavía suelta agua poco a poco.
+- [西文字幕] EP1R-09-02d#1
+  zh: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+  OLD: Buscas la siguiente huella. Pero no hay ninguna. / O sea, que se detuvo justo aquí.
+  NEW: Buscas la siguiente huella. No hay ninguna. El que la dejó se detuvo justo aquí.
+- [西文字幕] EP1R-09-07d#1
+  zh: 你突然想起，手機裡存了一篇文章：〈遇到暴龍的三個求生秘訣〉。而且還是離線存的喔，你覺得自己好聰明。
+  OLD: De pronto recuerdas un artículo que guardaste en el celular: "Tres trucos para sobrevivir a un T. rex". Y lo guardaste para leer sin conexión. Te sientes un genio.
+  NEW: De pronto recuerdas un artículo que guardaste en el celular: "Tres trucos para sobrevivir a un T. rex". Lo guardaste para leer sin conexión. Te sientes un genio.
+- [西文字幕] EP1R-09-08#1
+  zh: 秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。
+  OLD: Truco uno: escóndete. Así que te metes entre los helechos, pero el trasero te queda afuera.
+  NEW: Truco uno: escóndete. Te metes entre los helechos, pero el trasero te queda afuera.
+- [西文字幕] EP1R-09-09#1
+  zh: 蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。
+  OLD: Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato increíble.
+  NEW: Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato finísimo.
+- [西文字幕] EP1R-09-10#1
+  zh: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+  OLD: Truco dos: si no te mueves, no te puede ver. / En realidad, ahí las películas te están mintiendo. / El T. rex quizá vea incluso mejor que un águila.
+  NEW: Truco dos: si no te mueves, no te puede ver. Otra mentira de las películas. El T. rex quizá vea incluso mejor que un águila.
+- [西文字幕] c74f09a#1
+  zh: 而牠現在，正盯著你的眼睛看。
+  OLD: Y ahora mismo te está mirando fijo a los ojos.
+  NEW: Ahora mismo te está mirando fijo a los ojos.
+- [西文字幕] EP1R-09-11#1
+  zh: 秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）
+  OLD: Truco tres: súbete a un árbol. Así que trepas al más cercano.
+  NEW: Truco tres: súbete a un árbol. Trepas al más cercano.
+- [西文字幕] EP1R-09-12#1
+  zh: 沒想到，這棵樹比你想的還要軟。
+  OLD: Pero este árbol es mucho más endeble de lo que pensabas.
+  NEW: Este árbol es mucho más endeble de lo que pensabas.
+- [西文字幕] EP1R-09-13d#1
+  zh: 至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。
+  OLD: ¿Y la guía de supervivencia? La primera página solo dice dos palabras: "¡Sal corriendo!". Lástima que está sobre la mesa del laboratorio, y justo al lado, tu botella de agua.
+  NEW: ¿Y la guía del Doc? La primera página solo dice dos palabras: "¡Sal corriendo!". Lástima que está sobre la mesa del laboratorio, junto a tu botella de agua.
+- [西文字幕] EP1R-10-05#1
+  zh: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+  OLD: Y su nariz es todavía mejor. En su cerebro hay una zona del olfato llamada bulbo olfatorio. Y el del T. rex está especialmente desarrollado. Por eso es uno de los dinosaurios con el mejor olfato de todos.
+  NEW: Su nariz es todavía mejor. En su cerebro hay una zona del olfato llamada bulbo olfatorio. El del T. rex está especialmente desarrollado. Por eso es uno de los dinosaurios con el mejor olfato de todos.
+- [西文字幕] EP1R-10-09#1
+  zh: 所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。
+  OLD: Así que tu truco de hace un rato… Te vio con toda claridad. Y te olió igual de bien.
+  NEW: Tu truco de hace un rato… Te vio con toda claridad. Y te olió igual de bien.
+- [西文字幕] EP1R-11-05d#1
+  zh: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+  OLD: La foto salió algo borrosa, pero se nota que es un T. rex. / Por fin llevas media misión cumplida.
+  NEW: La foto salió algo borrosa, pero se nota que es un T. rex. Media misión cumplida. Falta un diente.
+- [西文字幕] EP1R-11-07#1
+  zh: 牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。
+  OLD: Se queda a lo lejos, jadeando y mirándote. Y esa mirada parece hasta un poco dolida.
+  NEW: Se queda a lo lejos, jadeando y mirándote. Esa mirada parece hasta un poco dolida.
+- [西文字幕] c7ef3d7#1
+  zh: 可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。
+  OLD: Pero lo que aguanta un hueso depende solo de su grosor. Así que tus huesos solo serían cuatro veces más fuertes. O sea, cada hueso tendría que cargar el doble de peso.
+  NEW: Pero lo que aguanta un hueso depende solo de su grosor. Tus huesos solo serían cuatro veces más fuertes. Cada hueso acabaría cargando el doble de peso.
+- [西文字幕] EP1R-12-11d#2
+  zh: 可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）
+  OLD: Pero por más fuerte que sea, no le sirve de nada. Si pasa de una caminata rápida, se le rompen los huesos de las patas.
+  NEW: Por más fuerte que sea, no le sirve de nada. Si pasa de una caminata rápida, se le rompen los huesos de las patas.
+- [西文字幕] EP1R-12-15d#1
+  zh: 那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。
+  OLD: Entonces, ¿qué tan rápido podía correr un T. rex? En 2017, la científica alemana Hirt calculó la velocidad de los animales usando solo su peso corporal.
+  NEW: ¿Qué tan rápido podía correr un T. rex? En 2017, la científica alemana Hirt calculó la velocidad de los animales usando solo su peso corporal.
+- [西文字幕] EP1R-12-16#1
+  zh: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+  OLD: El resultado: ni los más pequeños ni los más grandes son rápidos. Los más veloces son los del tamaño justo.
+  NEW: El resultado: ni los más pequeños ni los más grandes son rápidos. Los más veloces son los de tamaño medio.
+- [西文字幕] EP1R-12-17d#1
+  zh: 當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）
+  OLD: Claro, la forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan.
+  NEW: La forma del cuerpo también importa. Con el mismo peso, una persona y un guepardo ni se comparan.
+- [西文字幕] EP1R-12-18d#1
+  zh: 那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+  OLD: ¿Y cómo calcularon los científicos qué tan rápido era el T. rex? En los años 70, el zoólogo británico Alexander
+  NEW: ¿Y cómo calcularon los científicos la velocidad del T. rex? En los años 70, el zoólogo británico Alexander
+- [西文字幕] ce76e78#1
+  zh: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+  OLD: En los años 70, el zoólogo británico Alexander / notó algo: del hurón al rinoceronte, / al correr, todos los animales siguen la misma regla. / Tiene que ver con el largo de las patas y con lo que avanza cada zancada.
+  NEW: notó algo: del hurón al rinoceronte, la velocidad de un animal sigue la misma regla. Depende del largo de las patas y de lo que avanza cada zancada.
+- [西文字幕] EP1R-12-19#1
+  zh: 所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+  OLD: Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes qué tan rápido oscila.
+  NEW: Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes a qué ritmo oscila.
+- [西文字幕] EP1R-12-26d#1
+  zh: 但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。
+  OLD: Pero sea cual sea la respuesta, algo es seguro: el T. rex acelera despacio y para girar es aún más lento. Un buen corredor tiene muchas chances de girar en plena carrera y dejarlo atrás.
+  NEW: Sea cual sea la respuesta, algo es seguro: el T. rex acelera despacio y para girar es aún más lento. Un buen corredor tiene muchas chances de girar en plena carrera y dejarlo atrás.
+- [西文字幕] c0a31e6#1
+  zh: 於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。
+  OLD: Así que te metes en el bosque. Bueno, al menos el bosque se parece menos a un restaurante.
+  NEW: Así que te metes en el bosque. Al menos el bosque se parece menos a un restaurante.
+- [西文字幕] EP1R-13-04f#1
+  zh: 結果突然間，你的笑容僵住了。
+  OLD: Pero de repente, tu sonrisa se congela.
+  NEW: De repente, tu sonrisa se congela.
+- [西文字幕] EP1R-13-06f#1
+  zh: 想到一半，你背後的蕨類，動了一下。（停）
+  OLD: En ese momento, los helechos detrás de ti se mueven. / Pero hoy no hay nada de viento.
+  NEW: No terminas de pensarlo y los helechos a tu espalda se mueven.
+- [西文字幕] EP1R-14-03#1
+  zh: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+  OLD: Entonces te acuerdas: ¡todavía tienes la pistola eléctrica! / La sacas y aprietas el gatillo.
+  NEW: Te tocas el bolsillo: ¡la pistola eléctrica sigue ahí! La sacas y aprietas el botón.
+- [西文字幕] EP1R-14-06#1
+  zh: 你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）
+  OLD: Sin más, le lanzas la pistola eléctrica y le das justo en la cabeza.
+  NEW: Sin más, le arrojas la pistola y le das justo en la cabeza.
+- [西文字幕] EP1R-14-11#1
+  zh: 結果牠撞上的，是你後面那根大樹幹。
+  OLD: Y termina estrellándose contra el tronco grueso que tenías detrás.
+  NEW: Termina estrellándose contra el tronco grueso que tenías detrás.
+- [西文字幕] EP1R-14-15#1
+  zh: 然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）
+  OLD: Y de repente, salen todos corriendo, cada uno en una dirección distinta.
+  NEW: De repente, salen todos corriendo, cada uno en una dirección distinta.
+- [西文字幕] EP1R-14-16#1
+  zh: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+  OLD: Y no es por ti. Los insectos se callan. Los pájaros también. Y esos tres ni siquiera miraron atrás. De pronto lo entiendes: no te estaban persiguiendo. Estaban huyendo para salvar su vida.
+  NEW: No es por ti. Los insectos se callan. Los pájaros también. Esos tres ni siquiera miraron atrás. De pronto lo entiendes: no te estaban persiguiendo. Estaban huyendo para salvar su vida.
+- [西文字幕] EP1R-14-17d#1
+  zh: 黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。
+  OLD: Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Aún no ha engordado, pesa unos 900 kg, pero puede correr a 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa de tu tamaño.
+  NEW: Entre las sombras brillan dos ojos amarillos. Es un T. rex adolescente de 14 años. Aún no ha engordado, pesa unos 900 kg, pero alcanza los 53 km/h. Los T. rex adultos comen triceratops. Pero ¿un T. rex adolescente? Su comida favorita es cualquier cosa de tu tamaño.
+- [西文字幕] EP1R-15-02#1
+  zh: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+  OLD: Ahora deberías abrir la guía de supervivencia. Lástima que otra vez se quedó en el laboratorio.
+  NEW: Ahora deberías abrir esa guía gruesa y pesada. Lástima que otra vez se quedó en el laboratorio.
+- [西文字幕] EP1R-15-02#2
+  zh: 那沒辦法，只好我們自己來。
+  OLD: Bueno, no queda otra: lo haremos nosotros mismos.
+  NEW: No queda más remedio: lo haremos nosotros mismos.
+- [西文字幕] EP1R-15-03#1
+  zh: 有一位研究動物怎麼跑的科學家，叫做威爾森。他在獵豹、獅子，還有牠們的獵物身上，裝上感應器，量出牠們到底跑多快、又怎麼轉彎。
+  OLD: Wilson, un científico que estudia cómo corren los animales, les puso sensores a guepardos, leones y también a sus presas para medir qué tan rápido corren y cómo giran.
+  NEW: Wilson, un científico que estudia cómo corren los animales, les puso sensores a guepardos, leones y también a sus presas para medir a qué velocidad corren y cómo giran.
+- [西文字幕] EP1R-15-06d#1
+  zh: 牠們會等到最後一刻，猛地一轉彎。追太快的那一個，來不及跟著轉，只能眼睜睜，看牠溜走。
+  OLD: Esperan hasta el último momento y, de golpe, dan un giro brusco. El que va demasiado rápido no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan.
+  NEW: Esperan hasta el último momento y, de golpe, giran en seco. El que va demasiado rápido no alcanza a girar con ellos y solo puede ver, impotente, cómo se le escapan.
+- [西文字幕] EP1R-15-09nW#1
+  zh: 第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。
+  OLD: Táctica uno: mientras siga lejos, corre en zigzag todo el tiempo. Pero no te detengas ni bajes la velocidad. Primero, gana distancia.
+  NEW: Táctica uno: mientras siga lejos, corre en zigzag todo el tiempo. Nunca te detengas ni bajes la velocidad. Primero, gana distancia.
+- [西文字幕] EP1R-15-10n#1
+  zh: 第二招：等牠快追到你，只剩兩、三步的時候，猛地煞車，來一個急轉彎，再衝出去。
+  OLD: Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, da un giro brusco y vuelve a arrancar a toda velocidad.
+  NEW: Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, cambia de dirección y vuelve a arrancar a toda velocidad.
+- [西文字幕] EP1R-15-10n#2
+  zh: 牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。
+  OLD: Va tan rápido que no puede frenar y tiene que dar una gran vuelta. Y así, sin más, le sacas uno o dos pasos de ventaja.
+  NEW: Va tan rápido que no puede frenar y tiene que dar una gran vuelta. Así, sin más, le sacas uno o dos pasos de ventaja.
+- [西文字幕] EP1R-16-04#2
+  zh: 你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。
+  OLD: Lo oyes jadear detrás de ti, y por el olor, hace mucho que no se cepilla los dientes.
+  NEW: Lo oyes jadear casi en tu nuca, y por el olor, hace mucho que no se cepilla los dientes.
+- [西文字幕] EP1R-16-06#1
+  zh: 於是你突然急轉彎，牠就衝過頭了。
+  OLD: Así que de repente das un giro brusco y el T. rex se pasa de largo.
+  NEW: De repente giras en seco hacia un lado y el T. rex se pasa de largo.
+- [西文字幕] EP1R-16-07d#1
+  zh: 你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。
+  OLD: Giras otra vez y se vuelve a pasar de largo. A 53 km/h, ¡no hay forma de que gire!
+  NEW: Giras otra vez y se vuelve a pasar de largo. Con 53 km/h encima, ¡no hay forma de que gire!
+- [西文字幕] EP1R-16-08#1
+  zh: 這下牠狠狠摔了一大跤。（停）
+  OLD: Y esta vez se da una caída tremenda.
+  NEW: Esta vez se da una caída tremenda.
+- [西文字幕] EP1R-16-10d#1
+  zh: 其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。
+  OLD: En realidad, los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema: te faltan hasta los créditos de Educación Física.
+  NEW: Los humanos nacimos para correr largas distancias. Solo tienes que aguantar un poco más. El problema: te faltan hasta los créditos de Educación Física.
+- [西文字幕] EP1R-17-01d#1
+  zh: 可是你真的沒力了，只想找個地方躲起來。
+  OLD: Pero ya no te quedan fuerzas y solo quieres esconderte en algún lado.
+  NEW: Ya no te quedan fuerzas y solo quieres esconderte en algún lado.
+- [西文字幕] EP1R-17-08#1
+  zh: 牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。
+  OLD: Ya tienes el diente y la foto. ¡Por fin, misión cumplida! Pero de tanta emoción, se te cae la cámara al suelo.
+  NEW: Ya tienes el diente y la foto. ¡Por fin, misión cumplida! De tanta emoción, se te cae la cámara al suelo.
+- [西文字幕] EP1R-17-09#1
+  zh: 你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。
+  OLD: Entonces recuerdas que en la mochila te queda algo más, algo que venías guardando todo el viaje. Le das las papitas al anquilosaurio: "Gracias, roca".
+  NEW: Te acuerdas de que en la mochila te queda algo más, algo que venías guardando todo el viaje. Le das las papitas al anquilosaurio: "Gracias, roca".
+- [西文字幕] EP1R-17-11#1
+  zh: 好了，該回家了。你從背包裡翻出那顆按鈕，按了下去。（停）沒反應。再按一次，還是沒反應。
+  OLD: Bueno, hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada.
+  NEW: Hora de volver a casa. Sacas el botón de la mochila y lo presionas. Nada. Lo presionas otra vez. Todavía nada.
+- [西文字幕] EP1R-17-12#1
+  zh: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+  OLD: Entonces recuerdas el método del Doc para arreglar cosas y le das un buen golpe a la cinta adhesiva.
+  NEW: Recuerdas el método del Doc para arreglar cosas y le das un buen golpe a la cinta adhesiva.
+- [西文字幕] EP1R-17-13#1
+  zh: 按鈕亮了，隧道也打開了。果然，博士做的東西，都要拍一下才會動。
+  OLD: El botón se enciende y el túnel se abre. Claro: todo lo que hace el Doc funciona solo si le das un golpe.
+  NEW: El botón se enciende y el túnel se abre. Lógico: todo lo que hace el Doc funciona solo si le das un golpe.
+- [西文字幕] EP1R-18-N04#1
+  zh: 然後，他從信封裡把鈔票抽走，換成一張收據。
+  OLD: Entonces saca los billetes del sobre y en su lugar mete un recibo.
+  NEW: El Doc saca los billetes del sobre y en su lugar mete un recibo.
+- [西文字幕] EP1R-19-01d#1
+  zh: 而你的桌上，又多了一張帳單。
+  OLD: Y en tu escritorio hay otra cuenta por pagar.
+  NEW: En tu escritorio hay otra cuenta por pagar.

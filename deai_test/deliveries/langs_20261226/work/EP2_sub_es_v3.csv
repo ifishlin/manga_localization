@@ -1,0 +1,208 @@
+ep,cid,idx,lid,text
+EP2,S00-1,1,1,"Ahora mismo, estás corriendo."
+EP2,S00-2,1,2,El anquilosaurio que va delante de ti lleva tu mochila.
+EP2,S00-3,1,3,Y lo que cae del cielo son pequeñas cuentas de vidrio.
+EP2,S00-4,1,4,Seguro solo tienes una pregunta en la cabeza:
+EP2,S00-4,2,5,"Solo volví por mi mochila,"
+EP2,S00-4,3,6,¿cómo acabé en esto?
+EP2,S01-1a,1,7,Un poco antes. En tu escritorio se acumulan más cuentas por pagar.
+EP2,S01-1b,1,8,"Junto a ellas también hay un recibo del Doc, con el dibujo de una cámara rota."
+EP2,S01-2a,1,9,"Al mediodía, haces fila en la cafetería de la universidad."
+EP2,S01-2b,1,10,"Cuando te toca, tu credencial de estudiante no aparece por ningún lado."
+EP2,S01-3a,1,11,Entonces recuerdas: está en tu mochila.
+EP2,S01-3b,1,12,Esa mochila sigue tirada en el Cretácico desde hace tres días.
+EP2,S01-4,1,13,"Sin credencial, ni siquiera puedes comer en la cafetería de la universidad."
+EP2,S01-5,1,14,No te queda otra que ir con el Doc a pedirle prestada la máquina del tiempo.
+EP2,S01-6,1,15,"En cuanto el Doc lo oye, se le iluminan los ojos. Te dice: ""Claro, pero de paso tienes que tomar una foto para mí""."
+EP2,S01-7,1,16,"Sin foto, no hay máquina del tiempo."
+EP2,S02-1,1,17,"El Doc quiere que le tomes una foto a esa supuesta ""estrella nueva"" del cielo."
+EP2,S02-2,1,18,"En realidad, es un asteroide llamado Chicxulub. En maya, algunos dicen que significa ""la cola del diablo""."
+EP2,S02-2,2,19,Mide unos diez kilómetros de ancho: es más alto que el monte Everest.
+EP2,S02-3,1,20,"Va a caer en diagonal desde el noreste y estrellarse en un mar poco profundo, lo que hoy es la península de Yucatán, en México."
+EP2,S02-4,1,21,Y tú solo escuchas dos palabras: estrella fugaz.
+EP2,S02-4,2,22,"Fotografiar una estrella fugaz, ¿qué tan difícil puede ser?"
+EP2,S02-5,1,23,"Dicho esto, el Doc te vuelve a pasar la guía de supervivencia. Y esta vez, sí la metes en la bolsa."
+EP2,S02-6,1,24,"Metes también papitas, comida y agua. Pero todo eso es para un viejo amigo."
+EP2,S02-8,1,25,"El libro dice que, para sobrevivir a este impacto, tendrías que llevar ropa de abrigo y comida para al menos seis años."
+EP2,S02-8,2,26,¿Y tú? Trajiste una bolsa de papitas.
+EP2,S03-1,1,27,"De vuelta al Cretácico, tres días después. El mismo claro de antes."
+EP2,S03-1,2,28,Son los últimos días del Cretácico. También son los últimos días de vida de los dinosaurios gigantes más famosos.
+EP2,S03-2,1,29,En esta época la Tierra es tan cálida que hasta en el Polo Norte hay palmeras.
+EP2,S03-2,2,30,"Aquí, lo más probable es que sea primavera."
+EP2,S03-3,1,31,"Tres días sin verlo, y Rocky sigue siendo… una roca."
+EP2,S03-4,1,32,"Le sirves las papitas y se las come feliz. Después de todo, es la segunda bolsa que come en su vida."
+EP2,S03-5,1,33,"Cuando está contento, mueve la cola de un lado a otro."
+EP2,S03-5,2,34,"La maza de la cola de un anquilosaurio es como una bola de demolición. En una pelea, puede hacer papilla a su rival."
+EP2,S03-6,1,35,Das dos pasos hacia un lado.
+EP2,S03-7b,1,36,Dejas la mochila junto a él y te vas nada más con la cámara.
+EP2,S03-7b,2,37,"Total, después de la foto vuelves por ella."
+EP2,S04-1,1,38,Subes a un lugar más alto ahí cerca y montas la cámara.
+EP2,S04-2,1,39,"Desde aquí, todo el Cretácico se extiende ante tus ojos."
+EP2,S04-3,1,40,Una manada de alamosaurios estira el cuello hasta las copas a comer hojas.
+EP2,S04-3,2,41,Esas hojas están a unos cuatro pisos del suelo.
+EP2,S04-4,1,42,Quieres tomarles una foto. Das un paso atrás. Y otro más.
+EP2,S04-5,1,43,Sigue sin caber uno entero en el encuadre.
+EP2,S04-6,1,44,"Del otro lado, un dinosaurio está peleando con un triceratops."
+EP2,S04-7,1,45,"Parece un T. rex varias tallas más chico, con patas largas y delgadas."
+EP2,S04-7,2,46,"No, no es un T. rex joven. Se llama nanotirano y es otro tipo de dinosaurio. Pesa diez veces menos que un T. rex y corre mucho más rápido."
+EP2,S04-8,1,47,Vuelves a levantar la cámara.
+EP2,S04-8,2,48,"No, espera. El Doc quiere la que está en el cielo."
+EP2,S05-1,1,49,"Esperas y esperas, y el sol empieza a caer hacia el oeste. En el cielo asoma una tenue luna de día."
+EP2,S05-1,2,50,"Como no tienes nada que hacer, usas la cámara para ver la luna de cerca."
+EP2,S05-2,1,51,La luna está cubierta de cráteres redondos. Algunos tienen una montañita en el centro.
+EP2,S05-3,1,52,"Hace más de 400 años, Galileo también vio estos cráteres con un telescopio."
+EP2,S05-4,1,53,"En los 300 años siguientes, casi todos los científicos decían que eran volcanes."
+EP2,S05-5,1,54,Un astrónomo alemán dijo que en un cráter vio vacas comiendo pasto de la luna.
+EP2,S05-5,2,55,"Eso sí, nadie se lo creyó."
+EP2,S05-6,1,56,"Tiempo después, hubo un ruso llamado Morózov. Pasó 25 años en prisión y, ahí dentro, aprendió por su cuenta 11 idiomas."
+EP2,S05-6,2,57,"Al salir, se puso a estudiar astronomía."
+EP2,S05-7,1,58,"Fue a ver cráteres hechos por bombas y descubrió que, llegara de donde llegara, el cráter de la bomba siempre era redondo."
+EP2,S05-7,2,59,Así que esos cráteres redondos de la luna seguramente los abrieron rocas del cielo.
+EP2,S05-8,1,60,"Más o menos en la misma época, un decano de Harvard escribió que bastaría una roca de 16 km de ancho para acabar con la vida en la Tierra."
+EP2,S05-9,1,61,"Hasta entonces, casi todos los astrónomos creían imposible que a la Tierra le cayera una roca tan grande."
+EP2,S05-9,2,62,Fue hacia la Primera Guerra Mundial cuando poco a poco se empezó a creer que de verdad podía pasar.
+EP2,S05-10,1,63,Levantas la vista de la cámara.
+EP2,S05-10,2,64,Esa estrella allá arriba brilla aún más.
+EP2,S06-1,1,65,"Hace tres días, esta estrella era igual a todas las demás. Mientras huías para salvarte, ni siquiera te fijaste en ella."
+EP2,S06-2,1,66,"Ahora brilla cada vez más. Más que todas las estrellas, más que los planetas, más que la luna."
+EP2,S06-3,1,67,Empiezas a sentir algo raro: ¿por qué brilla tanto esta estrella fugaz?
+EP2,S06-4,1,68,"Al final, brilla más que el sol."
+EP2,S06-5,1,69,Una estrella fugaz normal es del tamaño de una piedrita. El aire la frena muy alto en el cielo y se quema.
+EP2,S06-5,2,70,"Esta recorre 20 km por segundo. Para ella, el aire es como agua: no la frena para nada."
+EP2,S06-6,1,71,"Entonces, en unos pocos segundos, cruza el cielo de punta a punta."
+EP2,S06-6,2,72,Presionas el obturador.
+EP2,S06-7,1,73,¿Eh?
+EP2,S06-8,1,74,No pasa de largo.
+EP2,S06-8,2,75,Choca.
+EP2,S07-1,1,76,"Esto es lo que pasa del otro lado del horizonte, donde no alcanzas a ver."
+EP2,S07-1,2,77,"Antes de que el asteroide toque el suelo, el aire de enfrente queda tan comprimido que se calienta a miles de grados y en un instante convierte en vapor muchísima agua del mar de abajo."
+EP2,S07-2,1,78,"Luego, a 16 km por segundo, se estrella contra la roca del fondo marino."
+EP2,S07-2,2,79,Es un golpe tan fuerte que la roca no solo se rompe: fluye como agua.
+EP2,S07-3,1,80,Es como tirar una bala de cañón a una piscina.
+EP2,S07-4,1,81,Primero salpica tierra hacia todos lados y se forma un muro en círculo más alto de lo que vuelan los aviones.
+EP2,S07-5,1,82,"Después, en el centro, se alza una columna más alta que el monte Everest."
+EP2,S07-5,2,83,"En una piscina, esto tarda unos segundos. Aquí, son diez minutos enteros."
+EP2,S07-5,3,84,"Minutos después, la columna se derrumba y solo queda un anillo de montañas."
+EP2,S07-7,1,85,Es la montañita en el centro que viste hace un rato en los cráteres de la luna.
+EP2,S07-8,1,86,"Además, ahí el calor es tremendo."
+EP2,S07-8,2,87,"Si martillas un clavo y luego tocas el martillo, está caliente."
+EP2,S07-9,1,88,"Este choque convierte en calor, de golpe, toda la velocidad de una montaña de roca."
+EP2,S07-9,2,89,"Ahí hace más calor que en la superficie del sol, y hasta el aire se vuelve una gran bola de fuego que se dispara hacia afuera."
+EP2,S07-10,1,90,Una onda de choque sale hacia todos lados a 1600 km por hora.
+EP2,S07-10,2,91,"Los científicos dicen que, en la Tierra, solo la bomba de hidrógeno se le acerca. Pero este choque es decenas de millones de veces más grande."
+EP2,S07-11,1,92,Algunas rocas incluso salen disparadas fuera de la Tierra.
+EP2,S07-11,2,93,Los científicos calcularon que quizá miles terminaron cayendo en Marte. Una o dos fueron aún más lejos y chocaron contra una luna de Júpiter.
+EP2,S08-1,1,94,Nunca en tu vida habías querido tanto leer la guía de supervivencia.
+EP2,S08-1,2,95,Así que vuelves corriendo y la sacas de la mochila.
+EP2,S08-2,1,96,"La abres, y solo entonces te enteras: es esta. La que acaba con los dinosaurios."
+EP2,S08-3,1,97,"La guía tiene un dibujo: si hoy chocara en el mismo lugar, en Texas la explosión mataría a la gente, los neoyorquinos quedarían sordos y hasta en Argentina se romperían las ventanas."
+EP2,S08-4,1,98,"Si quieres sobrevivir, el mejor lugar es al otro lado de la Tierra."
+EP2,S08-5,1,99,"Justo donde estás tú, hay dibujadas unas llamas."
+EP2,S08-6,1,100,La guía dice lo que va a pasar.
+EP2,S08-6,2,101,Uno: terremoto.
+EP2,S08-7,1,102,Dos: caerán del cielo pequeñas cuentas de vidrio.
+EP2,S08-8,1,103,"Tres: calentarán el cielo como un horno al máximo, y los bosques se incendiarán."
+EP2,S08-9,1,104,Cuatro: un enorme estampido sónico que oirás estés donde estés en la Tierra.
+EP2,S08-10,1,105,Cinco: no te quedes cerca del agua. Habrá olas enormes.
+EP2,S08-10,2,106,"El mar suele ser el mejor aislante contra el calor, y la playa, el lugar más fresco. Pero están las olas. Todo un dilema."
+EP2,S08-11,1,107,"Para sobrevivir, sube rápido a un lugar alto y busca una cueva. Cuanto más profunda, mejor."
+EP2,S08-12,1,108,"El científico que escribió esta guía dice que, para sobrevivir, debes estar en el continente correcto, en el lugar indicado, a la altura adecuada y en el momento justo."
+EP2,S09-1,1,109,Lo piensas un momento.
+EP2,S09-1,2,110,¿Y a mí qué me importa? La foto ya está. Hora de volver a casa.
+EP2,S09-2a,1,111,Guardas la guía en la mochila y estás a punto de sacar el botón.
+EP2,S09-2b,1,112,"Rocky, que todavía quiere papitas, mete la cabeza en tu mochila."
+EP2,S10-1a,1,113,"Estás en Hell Creek. Según tus cálculos, unos diez minutos después del impacto,"
+EP2,S10-1b,1,114,la tierra empieza a temblar.
+EP2,S10-2,1,115,"Rocky se lleva un susto tremendo, se da la vuelta y sale corriendo."
+EP2,S10-2,2,116,Con tu mochila. Y con tu botón para volver a casa.
+EP2,S10-3,1,117,"Tu mochila está enganchada en esa maza y va dando bandazos. Quieres recuperarla, pero no te atreves a acercarte demasiado."
+EP2,S10-4,1,118,No te queda otra que perseguirlo. La tierra sigue temblando y corres tambaleándote.
+EP2,S10-5,1,119,"En clase, el Doc dijo: cuanto más grande es el animal, más lento corre."
+EP2,S10-6,1,120,Y tú ni siquiera puedes alcanzar a un anquilosaurio.
+EP2,S11-1,1,121,"Unos 15 minutos después del impacto,"
+EP2,S11-1,2,122,del cielo empiezan a llover pequeñas cuentas de vidrio.
+EP2,S11-2,1,123,Estas cuentas son roca que el choque lanzó al cielo. Se derritió y volvió a endurecerse muy arriba.
+EP2,c4fa9da,1,124,"Al caer, allá muy arriba, el roce del aire hace que cada una brille y se caliente."
+EP2,c4fa9da,2,125,"Cuando llegan al suelo, ya no queman. El problema son los cientos de millones que brillan a la vez allá arriba: calientan el cielo entero como un horno al máximo."
+EP2,c4fa9da,3,126,"Los bosques se van incendiando, uno tras otro."
+EP2,c4fa9da,4,127,"Eso sí, los científicos todavía discuten si todos los bosques ardieron a la vez."
+EP2,S11-3,1,128,Todos los dinosaurios están huyendo.
+EP2,S11-4,1,129,Hasta el triceratops huye. Sus cuernos no le sirven de nada contra el fuego.
+EP2,S11-5,1,130,Un paquicefalosaurio carga a cabeza gacha y se olvida de mirar por dónde va. ¡Pum!
+EP2,S11-6,1,131,"Un Struthiomimus pasa corriendo a tu lado con un sombrero en el pico. Ah, es tu sombrero. Ver el episodio anterior."
+EP2,S11-7,1,132,También hay un ave corriendo con ustedes. No vuela muy alto y casi siempre vive en el suelo.
+EP2,S11-7,2,133,"Con todos los árboles quemados, sobrevivirán las aves como esta: las que viven en el suelo."
+EP2,S11-8b,1,134,Los grandes corren para salvarse.
+EP2,S11-8b,2,135,¿Y los pequeños? Se meten en una madriguera y listo.
+EP2,S11-9,1,136,"Este come insectos y se esconde bajo tierra del calor. Tiene pelaje, así que no le importa cuánto frío haga después."
+EP2,S11-10,1,137,¿Y este pequeño? Es tu antepasado.
+EP2,ca5fadb,1,138,"Te detienes y miras a tu alrededor. A la izquierda, un sendero angosto lleva a esa cueva grande. A la derecha hay un camino ancho."
+EP2,c8c24dd,1,139,"La guía dice: no te quedes cerca del agua. En la llanura tampoco hay forma de escapar del calor del cielo. Si quieres sobrevivir, sube a un lugar alto y busca una cueva."
+EP2,c48bb30,1,140,Agarras a Rocky de la cola y tratas de arrastrarlo hacia el sendero. Rocky pesa cinco toneladas. No se mueve ni un centímetro.
+EP2,cbf5500,1,141,"Justo entonces, un T. rex sale del humo. También está en pánico y corre de un lado a otro. Te mira, como preguntando: ""¿Para dónde corro?""."
+EP2,c2e8c86,1,142,"La tierra vuelve a temblar. Es aquella manada de alamosaurios, que viene corriendo hacia acá."
+EP2,c4f8673,1,143,"Con patas como columnas, pasan pisando fuerte junto a ustedes. Quedan justo en medio, entre ustedes y el T. rex. Al T. rex no le queda más que dar media vuelta e irse."
+EP2,c112af3,1,144,"Es la primera vez que ves un alamosaurio de cerca. ¡Guau, es enorme! Lástima que esta vez no tienes tiempo para fotos."
+EP2,c734114,1,145,"Te agachas, miras a Rocky a los ojos y le dices: ""Por aquí""."
+EP2,c3dd0ea,1,146,"Se queda inmóvil un momento, y por fin te sigue. Hubiera bastado con pedírselo."
+EP2,S12-1,1,147,Los dos suben hasta esa cueva grande.
+EP2,S12-2,1,148,"Apenas llegan, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra."
+EP2,S12-2,2,149,Es la onda de choque del impacto: el estampido sónico. Tardó unas dos horas y media en llegar a Hell Creek.
+EP2,S12-2,3,150,"En el aire, el sonido es lo más lento de todo."
+EP2,S12-4,1,151,Por fin recuperas tu mochila. Adentro está el botón para regresar.
+EP2,c87222e,1,152,"Con solo presionarlo, estás en casa al instante: aire acondicionado y papitas."
+EP2,c2370cf,1,153,"Pero Rocky sigue temblando a la entrada de la cueva. Detrás de él, arde el bosque entero."
+EP2,c773c12,1,154,"Miras el botón. Luego, a Rocky. Vuelves a meter el botón en la mochila."
+EP2,S12-5,1,155,Lo llevas contigo hacia adentro. No son los únicos en la cueva: triceratops y edmontosaurios también entraron apretujados.
+EP2,c18b633,1,156,"El viento que entra a la cueva quema como un secador de pelo. Rocky se enrosca, y tú te sientas apoyándote en él."
+EP2,c85f1de,1,157,Abres las últimas papitas y las comparten mitad y mitad.
+EP2,c003539,1,158,"Sacas tu celular y le pones música a Rocky. Afuera es el fin del mundo. Adentro, un concierto."
+EP2,c629344,1,159,"Pasan toda la noche en la cueva. Afuera, la lluvia de vidrio poco a poco se detiene. El cielo pierde su brillo rojo. Solo en los bosques lejanos se ve todavía un poco de fuego. Al final, ya no se oye nada. Excepto los ronquidos del triceratops."
+EP2,S12-6,1,160,Esta cueva es muy profunda.
+EP2,S12-6,2,161,¿Tanto como para llegar al centro de la Tierra?
+EP2,cd89b40,1,162,Rocky te empuja la mano con la cabeza.
+EP2,S12-7,1,163,Te despides de Rocky y presionas el botón.
+EP2,S12-8b,1,164,No reacciona. Así que le das un golpe.
+EP2,S12-9,1,165,"Esta vez, por fin vuelves a casa con tu mochila."
+EP2,S13-1,1,166,"Al irte, esto es lo que le pasa a la Tierra."
+EP2,S13-1,2,167,"Primero, el calor."
+EP2,S13-2,1,168,"En menos de una hora, varias olas más altas que un rascacielos golpean la costa del golfo de México y entran en lo que hoy es México y el sur de Estados Unidos."
+EP2,S13-3,1,169,"Muy tierra adentro, el terremoto hace que los ríos corran hacia atrás: un muro de agua más alto que un edificio de dos pisos."
+EP2,S13-4,1,170,"Para colmo, justo bajo la zona del impacto hay mucho azufre y mucho petróleo."
+EP2,S13-5,1,171,"El azufre sale disparado al cielo y se convierte en ácido sulfúrico. Durante varios años, sigue cayendo como lluvia ácida."
+EP2,S13-6,1,172,"El petróleo arde y suelta un humo negro, espeso, que sube más alto que las nubes. Allí ni la lluvia puede lavarlo. Es como cubrir la Tierra con una capa de pintura negra."
+EP2,S13-6,2,173,"Súmale el humo de los bosques en llamas, y la mayor parte de la luz del sol queda bloqueada durante años."
+EP2,S13-7,1,174,"Luego, el frío."
+EP2,S13-7,2,175,La Tierra se vuelve oscura y fría. La temperatura promedio baja casi 30 °C.
+EP2,S13-8,1,176,"Hasta las islas tropicales reciben solo una décima parte de la luz solar normal. Con el frío, el agua casi no se evapora. Llueve un 80 % menos, y la mayoría de los lugares se vuelven desiertos. Las plantas no crecen. Los herbívoros mueren de hambre primero, y después los carnívoros también se quedan sin comida."
+EP2,S13-9,1,177,"Por eso, ahora lo mejor es ir a una isla tropical con montañas cerca del ecuador, donde todavía llueve un poco y hay agua limpia."
+EP2,S13-10,1,178,"Mejor aún si te quedas junto a un río. Hay tortugas, cocodrilos, peces, almejas y caracoles: así aguantas más."
+EP2,S13-11,1,179,"Al final, la Tierra pierde unas tres cuartas partes de sus seres vivos."
+EP2,S13-11,2,180,"En tierra firme, mueren todos los mamíferos más grandes que un mapache."
+EP2,S13-11,3,181,Todos los dinosaurios se extinguen. Solo quedan las aves que anidan en tierra. Las aves descienden de los dinosaurios.
+EP2,S13-12,1,182,Este es el momento más importante en la historia de la vida en la Tierra: termina la era de los dinosaurios y empieza la de los mamíferos.
+EP2,S13-13,1,183,La capa de tierra que dejó este día todavía se ve hoy en lo más alto de las rocas de Hell Creek.
+EP2,S13-14,1,184,"Por cierto, ¿te acuerdas del nanotirano y el triceratops?"
+EP2,S13-15a,1,185,"Mucho, mucho tiempo después, ahí mismo desentierran un fósil: un nanotirano y un triceratops enredados el uno con el otro, enterrados en el mismo bloque de roca."
+EP2,S13-15a,2,186,"El triceratops aún tiene clavado un diente de nanotirano, por eso los científicos les dicen ""Dinosaurios en duelo""."
+EP2,S13-16,1,187,"Ah, y el libro también dice: si en esa época te da hambre, ni se te ocurra comerte uno de esos animalitos parecidos a una musaraña."
+EP2,S13-16,2,188,"Si te comes al que no es, quizá tú no llegues a existir."
+EP2,S14-1,1,189,¿Cómo lo descubrieron los científicos 66 millones de años después?
+EP2,S14-1,2,190,"En 1980, dos científicos, padre e hijo, hallaron mucho iridio, algo raro en la Tierra, en una capa delgada de suelo que hay en todo el mundo. Su conclusión: ""Esto lo trajo un asteroide""."
+EP2,S14-2,1,191,Pero ¿dónde estaba el cráter?
+EP2,S14-3,1,192,"Ya lo habían hallado: en 1978, un grupo que buscaba petróleo en México dio con él."
+EP2,S14-4,1,193,"Mide 180 km de ancho: mitad bajo tierra y mitad bajo el mar,"
+EP2,S14-4,2,194,"enterrado además bajo un kilómetro de roca. Aunque te pararas justo encima, no te darías cuenta."
+EP2,S14-4,3,195,Solo el borde del cráter lo delata: un círculo de pozos naturales.
+EP2,S14-5,1,196,No fue sino hasta 1991 que todos estuvieron seguros: era ese.
+EP2,S14-5,2,197,"En 2016, unos científicos perforaron desde el mar hasta ese anillo de montañas y sacaron la roca para estudiarla."
+EP2,S14-6,1,198,"Al analizar la roca del impacto, descubrieron que el asteroide era de un tipo oscuro llamado ""asteroide carbonáceo"", y que venía de más allá de Júpiter."
+EP2,S14-7,1,199,La historia todavía no termina.
+EP2,S14-7,2,200,"Por la misma época, en la India también hubo una erupción volcánica gigantesca. Algunos científicos creen que también ayudó a acabar con los dinosaurios."
+EP2,S15-1,1,201,"Ya de vuelta, le das la foto al Doc, y él está feliz de la vida."
+EP2,S15-2,1,202,"Y claro, también sacas tu credencial de estudiante."
+EP2,S15-3,1,203,"Sobre la paga, el Doc dice que esta vez no fue un trabajo: era el trato a cambio de prestarte la máquina. Así que no hay dinero."
+EP2,S15-4,1,204,"Eso sí, te regala un libro: ""Viaje al centro de la Tierra""."
+EP2,S16-1,1,205,Próximo episodio: la Tierra se enfría tanto que continentes enteros se congelan.
+EP2,S16-1,2,206,¿Cómo vas a sobrevivir a un invierno en la Edad de Hielo?
+EP2,c1bb824,1,207,"Oye, un espectador nos preguntó: ¿para qué llevar cámara si basta con el celular? Mmm… mejor voy a preguntarle al guionista."

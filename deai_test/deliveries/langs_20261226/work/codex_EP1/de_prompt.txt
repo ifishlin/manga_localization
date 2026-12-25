@@ -1,0 +1,263 @@
+You are reviewing edited lines of a German localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [德文字幕] EP1R-01-01d#1
+  zh: 你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。
+  OLD: Du rennst, und unter deinen Füßen ist nichts als Schlamm. Und die Bäume links und rechts sind drei Stockwerke hoch.
+  NEW: Du rennst, und unter deinen Füßen ist nichts als Schlamm. Die Bäume links und rechts sind drei Stockwerke hoch.
+- [德文字幕] EP1R-02-N02#1
+  zh: 第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。
+  OLD: Erstens: Rechnungen. Strom, Miete, Studienkredit. Und auf jeder prangt ein knallroter Mahnstempel.
+  NEW: Erstens: Rechnungen. Strom, Miete, Studienkredit. Auf jeder prangt ein knallroter Mahnstempel.
+- [德文字幕] EP1R-02-N04#1
+  zh: 第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。
+  OLD: Und drittens: ein Handy und ein Elektroschocker. Den hat dir der Doc gegeben, als du zuletzt für ihn gejobbt hast.
+  NEW: Drittens: ein Handy und ein Elektroschocker. Den hat dir der Doc gegeben, als du zuletzt für ihn gejobbt hast.
+- [德文字幕] EP1R-02-N06#1
+  zh: 就在這時候，手機亮了。是博士傳來的訊息：又有工作囉，時薪很不錯，記得帶電擊槍。
+  OLD: Genau da leuchtet dein Handy auf. Eine Nachricht vom Doc: "Wieder Arbeit für dich! Super Stundenlohn." "Denk an den Elektroschocker!"
+  NEW: In dem Moment leuchtet dein Handy auf. Eine Nachricht vom Doc: "Wieder Arbeit für dich! Super Stundenlohn." "Denk an den Elektroschocker!"
+- [德文字幕] EP1R-02-N07#1
+  zh: 其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）
+  OLD: Es ist nicht das erste Mal, dass du für den Doc jobbst. Und letztes Mal hat er auch gesagt, dass er zahlt.
+  NEW: Es ist nicht das erste Mal, dass du für den Doc jobbst. Letztes Mal hat er auch gesagt, dass er zahlt.
+- [德文字幕] EP1R-04-N02#1
+  zh: 可是你一直低頭滑手機，連頭都沒抬一下。
+  OLD: Aber du scrollst nur auf dem Handy und schaust nicht mal auf.
+  NEW: Du scrollst nur auf dem Handy und schaust nicht mal auf.
+- [國際版德文音軌] EP1R-04-04f#1
+  zh: 於是博士在黑板上，畫了一條長長的時間線。
+  OLD: Also malt der Doc eine lange Zeitleiste an die Tafel.
+  NEW: Der Doc malt eine lange Zeitleiste an die Tafel.
+- [德文字幕] EP1R-04-04f#1
+  zh: 於是博士在黑板上，畫了一條長長的時間線。
+  OLD: Also zeichnet der Doc eine lange Zeitleiste an die Tafel.
+  NEW: Der Doc zeichnet dir eine lange Zeitleiste an die Tafel.
+- [德文字幕] c884cfa#1
+  zh: 再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。
+  OLD: Erst danach kommt die Kreidezeit, bis vor 66 Millionen Jahren. Und der T. rex steht ganz am Ende.
+  NEW: Erst danach kommt die Kreidezeit, bis vor 66 Millionen Jahren. Der T. rex steht ganz am Ende.
+- [國際版德文音軌] EP1R-04-N05#1
+  zh: 接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。
+  OLD: Dann beginnt die Vorlesung. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.
+  NEW: Die Vorlesung beginnt. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.
+- [國際版德文音軌] c47d2a5#1
+  zh: 可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。
+  OLD: Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Also kein Tempo.
+  NEW: Seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Kein Tempo drin.
+- [德文字幕] c47d2a5#1
+  zh: 可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。
+  OLD: Aber seine Beine halten nur viermal so viel aus. Dabei wiegt er ganze achtmal so viel. Wenn die Beine ihn nicht tragen, kann er natürlich nicht schnell laufen.
+  NEW: Seine Beine halten aber nur viermal so viel aus. Dabei wiegt er ganze achtmal so viel. Wenn die Beine ihn kaum tragen, kann er natürlich nicht schnell laufen.
+- [國際版德文音軌] EP1R-04-N18#2
+  zh: 然後把它跟按鈕一起，塞進背包裡。
+  OLD: Und stopfst sie mit dem Knopf in den Rucksack.
+  NEW: Per Knopfdruck stopfst du sie in den Rucksack.
+- [德文字幕] EP1R-04-N18#2
+  zh: 然後把它跟按鈕一起，塞進背包裡。
+  OLD: Und die stopfst du mit dem Knopf in deinen Rucksack.
+  NEW: Die stopfst du samt dem Knopf in deinen Rucksack.
+- [德文字幕] EP1R-04-18f#1
+  zh: 機器卻沒反應，博士就往機器上用力拍了一下。
+  OLD: Aber die Maschine reagiert nicht. Also haut der Doc kräftig drauf.
+  NEW: Die Maschine reagiert nicht. Da haut der Doc kräftig drauf.
+- [德文字幕] EP1R-05-01d#2
+  zh: 那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。
+  OLD: Damals lag mitten in Nordamerika ein riesiges Meer. Und du landest in der westlichen Hälfte.
+  NEW: Damals lag mitten in Nordamerika ein riesiges Meer. Du landest in der westlichen Hälfte.
+- [德文字幕] EP1R-06-01#1
+  zh: 你是臉先著地的，而身後的隧道，也跟著關了起來。
+  OLD: Du landest mit dem Gesicht zuerst. Und hinter dir schließt sich der Tunnel.
+  NEW: Du landest mit dem Gesicht voran. Hinter dir schließt sich der Tunnel.
+- [德文字幕] EP1R-06-02#1
+  zh: 這裡又熱又濕，因為那時候的地球比現在熱多了，連南北極都沒有大冰原呢。而第一個跑來歡迎你的，是蚊子。（停）都過了六千六百萬年，蚊子還是一模一樣。
+  OLD: Hier ist es heiß und schwül, denn die Erde ist viel heißer als heute. Selbst an Nord- und Südpol gibt es keine großen Eisschilde. Und wer dich als Erstes begrüßt? Die Mücken. Seit 66 Millionen Jahren haben sich Mücken kein bisschen verändert.
+  NEW: Hier ist es heiß und schwül, denn die Erde ist viel wärmer als heute. Selbst an Nord- und Südpol gibt es keine großen Eisschilde. Wer dich als Erstes begrüßt? Die Mücken. Seit 66 Millionen Jahren haben sich Mücken kein bisschen verändert.
+- [德文字幕] EP1R-06-11d#1
+  zh: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+  OLD: Da hörst du Wasser rauschen. / Endlich mal was Gutes heute.
+  NEW: Du ärgerst dich noch, da hörst du Wasser rauschen. Endlich mal was Gutes heute.
+- [德文字幕] EP1R-08-04#2
+  zh: 再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。
+  OLD: Schau weiter nach Osten: Dort lag früher ein riesiges Meer. Es teilte Nordamerika in eine Ost- und eine Westhälfte. Doch jetzt ist davon kaum noch was übrig: nur eine seichte Bucht, die von Süden heraufreicht.
+  NEW: Schau weiter nach Osten: Dort lag früher ein riesiges Meer. Es teilte Nordamerika in eine Ost- und eine Westhälfte. Jetzt ist davon kaum noch was übrig: nur eine seichte Bucht, die von Süden heraufreicht.
+- [德文字幕] EP1R-08-05d#1
+  zh: 那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。
+  OLD: Und das Wetter? Es ist warm und feucht, im Jahresmittel etwa 11 bis 12 °C. Etwas wärmer als im heutigen Montana. Die meisten Bäume im Wald blühen: Palmen, Magnolien, Laubbäume. Keiner davon ist besonders hoch. Am Boden wachsen überall Farne, am Fluss Urweltmammutbäume. Und du siehst auch Palmfarne und Ginkgos.
+  NEW: Das Wetter? Es ist warm und feucht, im Jahresmittel etwa 11 bis 12 °C. Etwas wärmer als im heutigen Montana. Die meisten Bäume im Wald sind Blütenpflanzen: Palmen, Magnolien, Laubbäume. Keiner davon ist besonders hoch. Am Boden wachsen überall Farne, am Fluss Urweltmammutbäume. Du siehst auch Palmfarne und Ginkgos.
+- [德文字幕] EP1R-08-08#1
+  zh: 住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）
+  OLD: Und hier leben nicht nur Dinosaurier. Im Fluss gibt es Krokodile, Schildkröten und Fische, im Unterholz Eidechsen und Schlangen, in den Bäumen Vögel, und am Boden wuseln kleine Säugetiere herum.
+  NEW: Hier leben nicht nur Dinosaurier. Im Fluss gibt es Krokodile, Schildkröten und Fische, im Unterholz Eidechsen und Schlangen, in den Bäumen Vögel, und am Boden wuseln kleine Säugetiere herum.
+- [德文字幕] EP1R-08-11d#1
+  zh: 一九〇二年，人類挖到的第一具暴龍骨頭，就是在這裡。
+  OLD: Genau hier wurde 1902 das erste T.-rex-Skelett ausgegraben.
+  NEW: An dieser Stelle wurde 1902 das erste T.-rex-Skelett ausgegraben.
+- [德文字幕] EP1R-09-01#2
+  zh: 而且邊緣的泥巴，還在慢慢滲水。
+  OLD: Und am Rand sickert noch langsam Wasser aus dem Schlamm.
+  NEW: Am Rand sickert noch langsam Wasser aus dem Schlamm.
+- [德文字幕] EP1R-09-02d#1
+  zh: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+  OLD: Du suchst den nächsten Fußabdruck. Aber es gibt keinen. / Das heißt, es ist hier stehen geblieben.
+  NEW: Du suchst den nächsten Fußabdruck. Aber es gibt keinen. Wer ihn hinterlassen hat, ist hier stehen geblieben.
+- [德文字幕] EP1R-09-03#1
+  zh: 這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+  OLD: Da heben die Edmontosaurus am anderen Ufer alle gleichzeitig den Kopf. Keiner trinkt mehr. Und alle schauen hinter dich.
+  NEW: Da heben die Edmontosaurus am anderen Ufer alle gleichzeitig den Kopf. Keiner trinkt mehr. Alle starren auf etwas hinter dir.
+- [德文字幕] EP1R-09-08#1
+  zh: 秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。
+  OLD: Tipp eins: Versteck dich. Also kriechst du in die Farne, aber dein Hintern guckt noch raus.
+  NEW: Tipp eins: Versteck dich. Du kriechst in die Farne, aber dein Hintern guckt noch raus.
+- [德文字幕] EP1R-09-10#1
+  zh: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+  OLD: Tipp zwei: Wenn du dich nicht bewegst, sieht dich der T. rex nicht. / In Wahrheit lügen dich da die Filme an. / Ein T. rex sieht vielleicht sogar besser als ein Adler.
+  NEW: Tipp zwei: Wenn du dich nicht bewegst, sieht dich der T. rex nicht. Auch das haben dir die Filme nur vorgemacht. Ein T. rex sieht vielleicht sogar besser als ein Adler.
+- [國際版德文音軌] c74f09a#1
+  zh: 而牠現在，正盯著你的眼睛看。
+  OLD: Und jetzt starrt er dir in die Augen.
+  NEW: Jetzt starrt er dir in die Augen.
+- [德文字幕] c74f09a#1
+  zh: 而牠現在，正盯著你的眼睛看。
+  OLD: Und jetzt starrt er dir direkt in die Augen.
+  NEW: Jetzt starrt er dir direkt in die Augen.
+- [德文字幕] EP1R-09-11#1
+  zh: 秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）
+  OLD: Tipp drei: Ab auf einen Baum! Also kletterst du auf den nächstbesten.
+  NEW: Tipp drei: Ab auf einen Baum! Du kletterst auf den nächstbesten.
+- [德文字幕] EP1R-09-13d#1
+  zh: 至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。
+  OLD: Und das Überlebenshandbuch? Auf Seite eins stehen nur zwei Wörter: "Renn weg!" Leider liegt es gerade im Labor auf dem Tisch. Gleich daneben: deine Trinkflasche.
+  NEW: Das Überlebenshandbuch? Auf Seite eins stehen nur zwei Wörter: "Renn weg!" Leider liegt es gerade im Labor auf dem Tisch. Gleich daneben: deine Trinkflasche.
+- [國際版德文音軌] EP1R-10-07#1
+  zh: 那科學家，又是怎麼知道這些的？
+  OLD: Und woher wissen Forscher das?
+  NEW: Woher wissen Forscher das?
+- [德文字幕] EP1R-10-07#1
+  zh: 那科學家，又是怎麼知道這些的？
+  OLD: Und woher wissen Forscher das alles?
+  NEW: Woher wissen Forscher das alles?
+- [德文字幕] EP1R-10-09#1
+  zh: 所以你剛剛那一招……（停）牠看得一清二楚，也聞得一清二楚。
+  OLD: Und dein Trick von eben? Der T. rex hat dich glasklar gesehen. Und glasklar gerochen.
+  NEW: Dein Trick von eben? Der T. rex hat dich glasklar gesehen. Und glasklar gerochen.
+- [德文字幕] EP1R-11-05d#1
+  zh: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+  OLD: Das Foto ist etwas verwackelt, aber man erkennt den T. rex. / Auftrag endlich zur Hälfte erledigt.
+  NEW: Das Foto ist etwas verwackelt, aber man erkennt den T. rex. Auftrag zur Hälfte erledigt. Fehlt noch ein Zahn.
+- [德文字幕] EP1R-11-07#1
+  zh: 牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。
+  OLD: Er steht weit weg, keucht und schaut dich an. Und dieser Blick? Er wirkt fast ein bisschen gekränkt.
+  NEW: Er steht weit weg, keucht und schaut dich an. Dieser Blick? Er wirkt fast ein bisschen gekränkt.
+- [德文字幕] c7ef3d7#1
+  zh: 可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。
+  OLD: Aber wie viel ein Knochen trägt, hängt nur von seiner Dicke ab. Er wird also nur viermal so stark. Das heißt: Jeder Knochen muss doppelt so viel tragen.
+  NEW: Wie viel ein Knochen trägt, hängt aber nur von seiner Dicke ab. Er wird also nur viermal so stark. Jeder Knochen muss dann doppelt so viel tragen.
+- [德文字幕] EP1R-12-11d#2
+  zh: 可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）
+  OLD: Doch so kräftig er auch ist, es nützt ihm nichts: Geht er übers Powerwalking hinaus, brechen seine Beinknochen.
+  NEW: So kräftig er auch ist, es nützt ihm nichts: Geht er übers Powerwalking hinaus, brechen seine Beinknochen.
+- [德文字幕] EP1R-12-18d#1
+  zh: 那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+  OLD: Und wie haben Forscher berechnet, wie schnell der T. rex war? In den 1970er-Jahren hat der britische Zoologe Alexander
+  NEW: Wie haben Forscher sonst noch berechnet, wie schnell der T. rex war? In den 1970er-Jahren hat der britische Zoologe Alexander
+- [德文字幕] ce76e78#1
+  zh: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+  OLD: In den 1970er-Jahren hat der britische Zoologe Alexander / etwas entdeckt: Ob Frettchen oder Nashorn, / alle Tiere laufen nach demselben Muster. / Es hängt von der Beinlänge ab und davon, wie weit ein Schritt reicht.
+  NEW: etwas entdeckt: Ob Frettchen oder Nashorn, wie schnell ein Tier läuft, folgt derselben Regel. Es hängt von der Beinlänge ab und davon, wie weit ein Schritt reicht.
+- [德文字幕] EP1R-12-26d#1
+  zh: 但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。
+  OLD: Aber egal, welche Antwort stimmt, eins ist sicher: Ein T. rex beschleunigt langsam und kommt noch langsamer um die Kurve. Wer flott zu Fuß ist, hat echte Chancen, ihn mit einem Haken abzuschütteln.
+  NEW: Egal, welche Antwort stimmt, eins ist sicher: Ein T. rex beschleunigt langsam und ist beim Abbiegen noch langsamer. Wer flott zu Fuß ist, hat echte Chancen, ihn mit einem Haken abzuschütteln.
+- [德文字幕] EP1R-12-28#1
+  zh: 所以啊，剛剛那隻……不是不想追你，是追不動。
+  OLD: Also, der T. rex von eben: Nicht, dass er dich nicht jagen wollte. Er konnte einfach nicht.
+  NEW: Zurück zum T. rex von eben: Nicht, dass er dich nicht jagen wollte. Er konnte einfach nicht.
+- [德文字幕] EP1R-13-02d#1
+  zh: 而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。
+  OLD: Und du hast einen T. rex abgehängt! Als erster Student der Geschichte! Und als Erster, der eigentlich schon vor zwei Jahren hätte fertig sein sollen.
+  NEW: Du hast einen T. rex abgehängt! Als erster Student der Geschichte! Und als Erster, der eigentlich schon vor zwei Jahren hätte fertig sein sollen.
+- [國際版德文音軌] c0a31e6#1
+  zh: 於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。
+  OLD: Also in den Wald. Der sieht wenigstens weniger nach Restaurant aus.
+  NEW: Ab in den Wald. Der sieht zumindest weniger nach Restaurant aus.
+- [德文字幕] c0a31e6#1
+  zh: 於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。
+  OLD: Also gehst du in den Wald. Na ja, da sieht's wenigstens nicht so nach Restaurant aus.
+  NEW: Du gehst lieber in den Wald. Na ja, da sieht's wenigstens nicht so nach Restaurant aus.
+- [德文字幕] EP1R-13-06f#1
+  zh: 想到一半，你背後的蕨類，動了一下。（停）
+  OLD: In dem Moment bewegt sich der Farn hinter dir. / Dabei geht heute gar kein Wind.
+  NEW: Mitten im Gedanken bewegt sich der Farn hinter dir.
+- [德文字幕] EP1R-14-02d#1
+  zh: 牠時速大概二十四到三十二公里，跟你跑得差不多快。
+  OLD: Er schafft etwa 24 bis 32 km/h. Also ungefähr so schnell wie du.
+  NEW: Er schafft etwa 24 bis 32 km/h. Ungefähr so schnell wie du.
+- [德文字幕] EP1R-14-03#1
+  zh: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+  OLD: Da fällt dir ein: Du hast ja noch den Elektroschocker! / Du zückst ihn und drückst den Schalter.
+  NEW: Du greifst in die Tasche: Der Elektroschocker ist ja noch da! Du zückst ihn und drückst den Schalter.
+- [德文字幕] EP1R-14-16#1
+  zh: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+  OLD: Und das liegt nicht an dir. Die Insekten verstummen. Die Vögel auch. Und die drei von eben haben sich nicht mal umgedreht. Plötzlich verstehst du: Sie haben dich gar nicht gejagt. Sie sind um ihr Leben gerannt.
+  NEW: Das liegt nicht an dir. Die Insekten verstummen. Die Vögel auch. Und die drei von eben haben sich nicht mal umgedreht. Plötzlich verstehst du: Sie haben dich gar nicht gejagt. Sie sind um ihr Leben gerannt.
+- [德文字幕] EP1R-15-04d#1
+  zh: 結果發現，獵豹跑起來，比黑斑羚快很多；獅子，也比斑馬快一些。
+  OLD: Das Ergebnis: Geparden sind viel schneller als Impalas. Und Löwen sind etwas schneller als Zebras.
+  NEW: Das Ergebnis: Geparden sind viel schneller als Impalas. Löwen sind etwas schneller als Zebras.
+- [德文字幕] EP1R-15-04d#2
+  zh: 可是呢，黑斑羚和斑馬，每三次被追，有兩次都逃掉了。
+  OLD: Aber Impalas und Zebras entkommen in zwei von drei Fällen.
+  NEW: Trotzdem entkommen Impalas und Zebras in zwei von drei Fällen.
+- [德文字幕] EP1R-15-10n#2
+  zh: 牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。
+  OLD: Er ist zu schnell, um zu bremsen, und muss einen großen Bogen laufen. Und schon hast du ein, zwei Schritte Vorsprung.
+  NEW: Er ist zu schnell, um zu bremsen, und muss einen großen Bogen laufen. Schon hast du ein, zwei Schritte Vorsprung.
+- [德文字幕] EP1R-16-04#2
+  zh: 你聽得到牠在後面喘氣，（停）那個味道，聞起來像很久沒刷牙。
+  OLD: Du hörst es hinter dir keuchen. Und der Geruch? Als hätte es ewig nicht die Zähne geputzt.
+  NEW: Du hörst ihn hinter dir keuchen. Der Geruch? Als hätte er ewig nicht die Zähne geputzt.
+- [德文字幕] EP1R-16-06#1
+  zh: 於是你突然急轉彎，牠就衝過頭了。
+  OLD: Also schlägst du plötzlich einen Haken, und der T. rex rauscht vorbei.
+  NEW: Du schlägst plötzlich einen Haken, und der T. rex rauscht vorbei.
+- [德文字幕] EP1R-16-07d#1
+  zh: 你再轉一次，牠又衝過頭了。時速五十三公里，根本轉不了彎嘛。
+  OLD: Noch ein Haken, und er rauscht schon wieder vorbei. Bei 53 km/h kommt er einfach nicht um die Kurve.
+  NEW: Noch ein Haken, und er rauscht schon wieder vorbei. Bei 53 km/h kriegt er die Kurve einfach nicht.
+- [德文字幕] EP1R-16-08#1
+  zh: 這下牠狠狠摔了一大跤。（停）
+  OLD: Und diesmal fliegt er richtig auf die Schnauze.
+  NEW: Diesmal fliegt er richtig auf die Schnauze.
+- [德文字幕] EP1R-17-01d#1
+  zh: 可是你真的沒力了，只想找個地方躲起來。
+  OLD: Aber du kannst wirklich nicht mehr und willst dich nur noch verstecken.
+  NEW: Du kannst wirklich nicht mehr und willst dich nur noch verstecken.
+- [德文字幕] EP1R-17-08#1
+  zh: 牙齒有了，照片也有了，任務總算完成啦。結果你一開心，相機就摔到地上了。
+  OLD: Zahn? Hast du. Foto? Hast du auch. Auftrag endlich erledigt! Doch vor lauter Freude knallt dir die Kamera auf den Boden.
+  NEW: Zahn? Hast du. Foto? Hast du auch. Auftrag endlich erledigt! Vor lauter Freude knallt dir die Kamera auf den Boden.
+- [德文字幕] EP1R-18-N04#1
+  zh: 然後，他從信封裡把鈔票抽走，換成一張收據。
+  OLD: Dann zieht er die Scheine aus dem Umschlag und steckt eine Quittung hinein.
+  NEW: Der Doc zieht die Scheine aus dem Umschlag und steckt eine Quittung hinein.
+- [國際版德文音軌] EP1R-18-N06#1
+  zh: 這樣算下來，你反而還倒欠博士錢。
+  OLD: Unterm Strich schuldest du dem Doc Geld.
+  NEW: Du schuldest dem Doc jetzt sogar Geld.
+- [德文字幕] EP1R-18-N06#1
+  zh: 這樣算下來，你反而還倒欠博士錢。
+  OLD: Unterm Strich schuldest du dem Doc sogar noch Geld.
+  NEW: Laut Quittung schuldest du dem Doc sogar noch Geld.
+- [德文字幕] EP1R-19-01d#1
+  zh: 而你的桌上，又多了一張帳單。
+  OLD: Und auf deinem Schreibtisch liegt eine Rechnung mehr.
+  NEW: Auf deinem Schreibtisch liegt eine Rechnung mehr.
+- [德文字幕] EP1R-19-02d#1
+  zh: 不過還好，手機的電是充飽的。
+  OLD: Aber immerhin: Dein Handy ist voll aufgeladen.
+  NEW: Immerhin: Dein Handy ist voll aufgeladen.

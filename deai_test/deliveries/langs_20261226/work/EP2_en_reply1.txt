@@ -1,0 +1,75 @@
+發現的痕跡（A＝口頭禪轉場／標籤，B＝重複或招牌說法，C＝節奏，D＝AI 句型／書面語）
+13 | Just like that（第 1 次）＋ your student ID（第 2 次） | B
+14 | no choice but（第 1 次，保留配額給本行，改句順便去掉句首 So） | A
+70 | 句首 But＋比喻後補一句解釋（air is like water. It can't hold it back） | C
+77 | 一句塞兩件事（壓縮空氣加熱＋海水變蒸氣） | D
+86 | incredibly hot（裝腔驚嘆） | D
+102 | tiny glass beads（第 2 次） | B
+118 | no choice but（第 2 次，超配額） | A
+122 | tiny glass beads（第 3 次） | B
+124 | way, way up high 緊接上一行的 way up high | C
+126 | just like that（第 2 次，超配額） | A
+136 | 主詞不清：上一行是複數 the little guys，本行突然用 It | D
+143 | 句尾 So the T. rex... 為補一句的斷裂轉折 | C
+144 | time for a photo this time（同字相撞） | C
+155 | it's not just you two（否定對比句型） | D
+177 | right now（第 3 次，超配額） | B
+179 | life on Earth（第 2 次） | B
+182 | life on Earth（第 3 次） | B
+183 | in Hell Creek（第 2 次） | B
+185 | in Hell Creek（第 3 次） | B
+187 | Oh, and 緊接 184 又來一次，207 還有 Oh, hey | B
+198 | Then they tested... and found out（書面流水帳） | D
+202 | your student ID（第 3 次） | B
+2, 10, 12, 20, 21, 23, 24, 30, 33, 36, 46, 59, 61, 66, 91, 93, 95, 99, 106, 111, 112, 127, 139, 189, 206 | 句首連接詞 And / But / So / Then（整集 19%） | C
+（保留未改：26、116、120、137、154、164、199 的句首 And/But/So 是（停）後的反應梗或笑點收尾；71、78、174 的 Then 是敘事順序；119 是博士教學回放；153 的 But 是情緒轉折的關鍵，改掉就少一拍）
+
+改稿
+2 | The Ankylosaurus in front of you? It's got your backpack. | 節奏
+10 | When your turn comes, you realize your student ID is gone. | 節奏
+12 | The backpack that's still lying in the Cretaceous, right where you left it three days ago. | 節奏
+13 | Without that one little card, you can't even get lunch at the school cafeteria. | 頻率
+14 | That leaves you one option: go see the Doc and ask to borrow the time machine. | 節奏
+20 | It'll come in at an angle from the northeast and slam into a shallow sea. Today, that spot is the Yucatan Peninsula in Mexico. | 節奏
+21 | Out of all that, you hear two words: shooting star. | 節奏
+23 | The Doc slides the survival guide across to you again. This time, you actually stuff it in your bag. | 節奏
+24 | You also pack chips, food, and water. That's all for an old friend, though. | 節奏
+30 | As for the season, it's most likely spring. | 節奏
+33 | When Rocky's happy, that tail swings back and forth. | 節奏
+36 | You set your backpack down beside it and head off with nothing but your camera. | 節奏
+46 | It's not a young T. rex, though. It's called Nanotyrannus, and it's a different kind of dinosaur. It weighs only a tenth as much as a T. rex, and it runs a lot faster. | 節奏
+59 | He figured the moon's round craters were probably made by rocks from space slamming into it. | 節奏
+61 | Most astronomers at the time thought there was no way Earth could get hit by a rock that big. | 節奏
+66 | Now it just keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon. | 節奏
+70 | This one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all. | 節奏
+77 | Before the asteroid even touches the ground, the air in front of it gets squeezed so hard it heats up to thousands of degrees. That alone turns a huge amount of the ocean below into steam. | 通順
+86 | It's also blazing hot down there. | 用字
+91 | The only thing on Earth that even comes close, scientists say, is a hydrogen bomb. This impact is tens of millions of times bigger than a hydrogen bomb. | 節奏
+93 | Scientists have worked out that maybe thousands of them ended up landing on Mars. One or two went even farther and hit a moon of Jupiter. | 節奏
+95 | You run back and dig it out of your backpack. | 節奏
+99 | Where you're standing? The drawing just shows a big fire. | 節奏
+102 | Number two: little beads of glass will fall from the sky. | 頻率
+106 | Normally, the ocean is the best heat shield there is, and the beach is the coolest place to be. Except for the waves. Tough call. | 節奏
+111 | You stuff the guide back in your backpack, and you're just about to dig out the button. | 節奏
+112 | Rocky has other ideas. It still wants chips, and it shoves its head right into your backpack. | 節奏
+118 | You take off after it anyway. The ground's still shaking, and you're stumbling all over the place. | 頻率
+122 | glass beads start raining down from the sky. | 頻率
+124 | On the way back down, still high up, friction with the air makes every single one glow hot. | 通順
+126 | That's enough to set the forests on fire, one patch after another. | 頻率
+127 | Did every forest in the world burn at once? Scientists are still arguing about that one. | 節奏
+136 | This one eats bugs, ducks into burrows to hide from the heat, and it's got a coat of fur, so however cold it gets later, it can handle it. | 通順
+139 | The guide says to stay away from the water. Out on the plains, there's no escaping the heat from the sky either. If you want to live, head for high ground and find a cave. | 節奏
+143 | Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex, which turns tail and runs. | 節奏
+144 | Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you can't stop for a photo this time. | 通順
+155 | You lead it inside with you. The cave's already got company: Triceratops and duck-billed Edmontosaurus have squeezed in too. | 用字
+177 | In a world like this, your best bet is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water. | 頻率
+179 | In the end, about three-quarters of all living things disappear. | 頻率
+182 | This is the biggest turning point in the whole history of life: the age of dinosaurs ends, and the age of mammals begins. | 頻率
+183 | The layer of dirt this day left behind? It's still there today, in the rocks where you were standing, right at the top. | 頻率
+185 | A long, long time later, people digging around Hell Creek find a fossil: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock. | 頻率
+187 | (pause) One more thing from the book: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals. | 頻率
+189 | Fast-forward 66 million years. How did scientists figure this out? | 節奏
+198 | Tests on the rock the impact left behind showed the asteroid was a dark kind called a "carbonaceous asteroid." It originally came from somewhere farther out than Jupiter. | 用字
+202 | You dig your ID back out of the backpack, too. | 頻率
+206 | How do you survive even one winter in the Ice Age? | 節奏
+改了 47 行

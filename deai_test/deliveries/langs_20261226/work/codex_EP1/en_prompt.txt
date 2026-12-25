@@ -1,0 +1,503 @@
+You are reviewing edited lines of a American English localization of a Traditional-Chinese comic narration (second person "you"; the Doc = 博士). Each item gives the Chinese source (zh), the previous text (OLD) and the new text (NEW). Items tagged 配音稿/音軌 are TTS dub scripts (ElevenLabs; "(pause)" marks a pause and must stay); items tagged 字幕 are subtitle text (several cues joined by spaces).
+
+Report PROBLEMS ONLY with NEW, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (same length or shorter)
+
+WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = not how a native speaker would say it; TTS = likely misread by TTS. Do not rewrite lines that are fine. Do not comment on OLD. Keep dinosaur names and the term "the Doc" as they are. End with a line "DONE n problems".
+
+- [正式英文配音稿] EP1R-01-01d#1
+  zh: 你正在跑，腳下全是爛泥巴。而兩旁的樹，有三層樓這麼高。
+  OLD: You're running, and the ground under your feet is nothing but mud. And the trees on either side are three stories tall.
+  NEW: You're running, and the ground under your feet is nothing but mud. The trees on either side are three stories tall.
+- [正式英文配音稿] EP1R-01-02#1
+  zh: 而你這輩子，從來沒跑得這麼快過。
+  OLD: And you've never run this fast in your life.
+  NEW: You've never run this fast in your life.
+- [國際版英文音軌] EP1R-01-02#1
+  zh: 而你這輩子，從來沒跑得這麼快過。
+  OLD: And you've never run this fast in your life.
+  NEW: Never in your life have you run this fast.
+- [國際版英文音軌] EP1R-01-03#1
+  zh: 可是後面那個東西，跑得比你還快。
+  OLD: But the thing behind you is even faster.
+  NEW: The thing behind you is faster still.
+- [正式英文配音稿] EP1R-02-N02#1
+  zh: 第一樣，是帳單。電費、房租、學貸，而且每一張都蓋著紅紅的逾期章。
+  OLD: Item one: bills. Electric, rent, student loans. And every single one has a bright red past-due stamp on it.
+  NEW: Item one: bills. Electric, rent, student loans. Every single one has a bright red past-due stamp on it.
+- [正式英文配音稿] EP1R-02-N03#2
+  zh: （停）而現在最關心你的人，是系辦的助理。
+  OLD: (pause) And these days, the person who cares about you most is your department's admin assistant.
+  NEW: (pause) These days, the person who cares about you most is your department's admin assistant.
+- [國際版英文音軌] EP1R-02-N03#2
+  zh: （停）而現在最關心你的人，是系辦的助理。
+  OLD: (pause) And the person who cares about you most now? The department admin.
+  NEW: (pause) The one person who still cares about you? The department admin.
+- [正式英文配音稿] EP1R-02-N04#1
+  zh: 第三樣呢，是一支手機，跟一把電擊槍。那把電擊槍，是上次打工的時候博士給你的。
+  OLD: And item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.
+  NEW: Item three: a phone, and a stun gun. The Doc gave you that stun gun the last time you did a job for him.
+- [正式英文配音稿] EP1R-02-N07#1
+  zh: 其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）
+  OLD: Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)
+  NEW: Then again, this isn't your first job for the Doc. He said he'd pay last time, too. (pause)
+- [國際版英文音軌] EP1R-02-N07#1
+  zh: 其實啊，這已經不是你第一次幫博士打工了。而上一次，他也說會付錢。（停）
+  OLD: Actually, this isn't your first job for the Doc. And last time, he said he'd pay, too. (pause)
+  NEW: This isn't your first job for the Doc. He said he'd pay last time, too. (pause)
+- [國際版英文音軌] EP1R-04-N02#1
+  zh: 可是你一直低頭滑手機，連頭都沒抬一下。
+  OLD: But you're glued to your phone. You don't even look up.
+  NEW: You stay glued to your phone. You don't even look up.
+- [正式英文配音稿] EP1R-04-04f#1
+  zh: 於是博士在黑板上，畫了一條長長的時間線。
+  OLD: So the Doc draws a long timeline on the chalkboard.
+  NEW: The Doc draws a long timeline on the chalkboard.
+- [國際版英文音軌] EP1R-04-04f#1
+  zh: 於是博士在黑板上，畫了一條長長的時間線。
+  OLD: So the Doc draws a long timeline on the chalkboard.
+  NEW: The Doc draws you a long timeline on the board.
+- [正式英文配音稿] c884cfa#1
+  zh: 再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。
+  OLD: After that comes the Cretaceous, all the way up to 66 million years ago. And T. rex comes at the very end.
+  NEW: After that comes the Cretaceous, all the way up to 66 million years ago. T. rex shows up right at the very end.
+- [國際版英文音軌] c884cfa#1
+  zh: 再來才是白堊紀，一直到六千六百萬年前，而暴龍，排在最後面。
+  OLD: After that, the Cretaceous, up to 66 million years ago. And T. rex comes last.
+  NEW: After that, the Cretaceous, up to 66 million years ago. T. rex shows up last.
+- [正式英文配音稿] EP1R-04-N05#1
+  zh: 接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。
+  OLD: Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.
+  NEW: The Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.
+- [國際版英文音軌] EP1R-04-N05#1
+  zh: 接著，博士開始上課。第一課：越大隻的，跑得越慢。他一手拿著大恐龍，一手拿著小恐龍，大的這隻，身高是小的兩倍。
+  OLD: Then the Doc starts class. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.
+  NEW: Class is in session. Lesson one: The bigger the animal, the slower it runs. He's holding a big dinosaur in one hand and a little one in the other. The big one is twice as tall as the little one.
+- [國際版英文音軌] c47d2a5#1
+  zh: 可是牠的腿能撐住的力氣只多四倍，體重卻足足重了八倍。腿撐不住，當然就跑不快啦。
+  OLD: But its legs only get four times stronger, while it's eight times heavier. Legs that can't hold it up can't run fast.
+  NEW: Its legs only get four times stronger, while it's eight times heavier. Legs that can't hold it up can't run fast.
+- [國際版英文音軌] EP1R-04-N06#1
+  zh: （停）而你，在滑手機。
+  OLD: (pause) And you? You're scrolling on your phone.
+  NEW: (pause) You? Still scrolling on your phone.
+- [正式英文配音稿] EP1R-04-N17#2
+  zh: 博士還給了你一本生存指南，又厚又重。
+  OLD: And he hands you a survival guide, too. It's thick and heavy.
+  NEW: He hands you a survival guide, too. It's thick and heavy.
+- [國際版英文音軌] EP1R-04-N17#2
+  zh: 博士還給了你一本生存指南，又厚又重。
+  OLD: And he hands you a survival guide, too. It's thick and heavy.
+  NEW: He hands you a survival guide, too. Thick and heavy.
+- [正式英文配音稿] EP1R-04-N18#2
+  zh: 然後把它跟按鈕一起，塞進背包裡。
+  OLD: Then you stuff them into your backpack, along with the button.
+  NEW: You stuff them into your backpack, along with the button.
+- [國際版英文音軌] EP1R-04-N18#2
+  zh: 然後把它跟按鈕一起，塞進背包裡。
+  OLD: Then you stuff them into your backpack, along with the button.
+  NEW: Into the backpack they go, along with the button.
+- [國際版英文音軌] EP1R-04-17f#1
+  zh: 博士說，等你準備好，他再拉下拉桿。（停）結果他直接就拉了。
+  OLD: The Doc says he'll pull the lever once you're ready. (pause) Then he pulls it anyway.
+  NEW: The Doc says he'll pull the lever once you're ready. (pause) He pulls it anyway.
+- [正式英文配音稿] EP1R-04-18f#1
+  zh: 機器卻沒反應，博士就往機器上用力拍了一下。
+  OLD: But the machine does nothing, so the Doc gives it a good, hard smack.
+  NEW: The machine does nothing, so the Doc gives it a good, hard smack.
+- [正式英文配音稿] EP1R-05-01d#2
+  zh: 那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。
+  OLD: Back then, North America had a huge sea running down the middle. And you land in the western half.
+  NEW: Back then, North America had a huge sea running down the middle. You land in the western half.
+- [國際版英文音軌] EP1R-05-01d#2
+  zh: 那時候的北美洲，中間原本有一大片海，而你，就掉在西邊這一半。
+  OLD: Back then, a huge sea ran down its middle. And you land in the western half.
+  NEW: Back then, a huge sea ran down its middle, and you land in the western half.
+- [正式英文配音稿] EP1R-06-01#1
+  zh: 你是臉先著地的，而身後的隧道，也跟著關了起來。
+  OLD: You land face-first. And the tunnel behind you closes right after.
+  NEW: You land face-first. The tunnel behind you closes right after.
+- [國際版英文音軌] EP1R-06-01#1
+  zh: 你是臉先著地的，而身後的隧道，也跟著關了起來。
+  OLD: You land face-first. And the tunnel behind you closes right after.
+  NEW: You land face-first. Behind you, the tunnel snaps shut.
+- [正式英文配音稿] EP1R-06-05d#1
+  zh: 你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。
+  OLD: You look for a patch of grass to sit down and rest. But in this era, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist.
+  NEW: You look for a patch of grass to sit down and rest. In this era, though, grass hasn't spread into meadows yet. Everywhere you look, it's ferns, up to your waist.
+- [國際版英文音軌] EP1R-06-05d#1
+  zh: 你想找片草地坐下來休息，可是這個時代，草還沒長成草原呢。放眼望去都是蕨類，高到你的腰。
+  OLD: You look for some grass to sit and rest on. But in this era, grass hasn't spread into meadows yet. All you see are ferns, waist-high.
+  NEW: You look for some grass to sit on. In this era, though, grass hasn't spread into meadows yet. All you see are ferns, waist-high.
+- [正式英文配音稿] EP1R-06-06r#1
+  zh: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+  OLD: Luckily, there's a big moss-covered rock right next to you. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.
+  NEW: Luckily, there's a big moss-covered rock an arm's length away. Flat, cool, and just the right size. For the first time today, you think maybe this job isn't so bad.
+- [正式英文配音稿] EP1R-06-11d#1
+  zh: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+  OLD: Just then, you hear running water. (pause) Finally, one good thing today.
+  NEW: You're still kicking yourself when you hear running water. (pause) Finally, one good thing today.
+- [正式英文配音稿] EP1R-08-04#1
+  zh: 西邊那排山，就是洛磯山。不過它現在還很年輕，才剛開始慢慢長高。
+  OLD: Those mountains to the west are the Rockies. But they're still young, and they've only just started slowly rising.
+  NEW: Those mountains to the west are the Rockies. They're still young, and they've only just started slowly rising.
+- [國際版英文音軌] EP1R-08-04#2
+  zh: 再往東看，原本有一片大海，把北美洲切成東西兩半。不過現在，它已經退得差不多了，只剩一道淺淺的海灣，從南邊伸上來。
+  OLD: Now look east. There used to be a huge sea that split North America into an eastern half and a western half. But by now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.
+  NEW: Now look east. There used to be a huge sea that split North America into an eastern half and a western half. By now it's mostly drained away, and all that's left is a shallow bay reaching up from the south.
+- [國際版英文音軌] EP1R-08-05d#1
+  zh: 那天氣呢？這裡溫暖又潮濕，一年平均大概十一、二度，比現在的蒙大拿還暖一些。森林裡多半是開花的樹，棕櫚、木蘭、闊葉樹，個子都不高；地上長滿蕨類，河邊有水杉，也看得到蘇鐵和銀杏。
+  OLD: And the weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit year-round, a bit warmer than Montana today. Most trees are short flowering ones: palms, magnolias, and other broadleaf trees. Ferns cover the ground, dawn redwoods line the river, plus cycads and ginkgoes.
+  NEW: The weather? Warm and humid, averaging 52 to 54 degrees Fahrenheit year-round, a bit warmer than Montana today. Most trees are short flowering ones: palms, magnolias, and other broadleaf trees. Ferns cover the ground, dawn redwoods line the river, plus cycads and ginkgoes.
+- [正式英文配音稿] EP1R-08-08#1
+  zh: 住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）
+  OLD: And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)
+  NEW: Dinosaurs aren't the only ones living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)
+- [國際版英文音軌] EP1R-08-08#1
+  zh: 住在這裡的，也不是只有恐龍。河裡有鱷魚、烏龜和魚，草叢裡有蜥蜴和蛇，樹上有鳥，地上還有小小的哺乳動物，鑽來鑽去。（停）
+  OLD: And it's not just dinosaurs living here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)
+  NEW: Dinosaurs aren't the only ones here. There are crocodiles, turtles, and fish in the river, lizards and snakes in the undergrowth, birds in the trees, and tiny mammals scurrying around on the ground. (pause)
+- [正式英文配音稿] EP1R-08-12#1
+  zh: 所以啊，你現在站的這個地方……（停）就是暴龍的老家。
+  OLD: So the spot you're standing on right now... (pause) is T. rex's hometown.
+  NEW: The spot you're standing on right now... (pause) is T. rex's hometown.
+- [國際版英文音軌] EP1R-08-12#1
+  zh: 所以啊，你現在站的這個地方……（停）就是暴龍的老家。
+  OLD: So the spot you're standing on right now... (pause) is T. rex's hometown.
+  NEW: This very spot you're standing on... (pause) is T. rex's hometown.
+- [正式英文配音稿] EP1R-09-01#1
+  zh: 你低下頭，就在鞋子旁邊，有一個腳印，三根腳趾，跟你的腿差不多長。
+  OLD: You look down. Right next to your shoe, there's a footprint. Three toes, and it's about as long as your leg.
+  NEW: You look down. An inch from your shoe, there's a footprint. Three toes, and it's about as long as your leg.
+- [正式英文配音稿] EP1R-09-01#2
+  zh: 而且邊緣的泥巴，還在慢慢滲水。
+  OLD: And the mud around the edges is still slowly oozing water.
+  NEW: The mud around the edges is still slowly oozing water.
+- [國際版英文音軌] EP1R-09-01#2
+  zh: 而且邊緣的泥巴，還在慢慢滲水。
+  OLD: And the mud around its edges is still slowly oozing water.
+  NEW: The mud around its edges is still oozing water.
+- [正式英文配音稿] EP1R-09-02d#1
+  zh: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+  OLD: You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.
+  NEW: You look for the next footprint. There isn't one. (pause) Whatever left it stopped right here.
+- [正式英文配音稿] EP1R-09-03#1
+  zh: 這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+  OLD: Just then, the Edmontosaurus across the river all lift their heads at once and stop drinking. And every one of them is looking behind you.
+  NEW: That's when the Edmontosaurus across the river all lift their heads at once and stop drinking. Every one of them is looking behind you.
+- [國際版英文音軌] EP1R-09-03#1
+  zh: 這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+  OLD: Then the Edmontosaurus across the river all lift their heads at once and stop drinking. And they're all looking behind you.
+  NEW: Across the river, the Edmontosaurus all lift their heads at once and stop drinking. They're all looking behind you.
+- [國際版英文音軌] EP1R-09-04#1
+  zh: 你不想回頭。（停）但你還是回頭了。
+  OLD: You don't want to turn around. (pause) But you do anyway.
+  NEW: You don't want to turn around. (pause) You do anyway.
+- [國際版英文音軌] EP1R-09-06d#1
+  zh: 牠跟長頸鹿一樣高，跟大象一樣重，大概八公噸。一口咬下去，連三角龍的骨頭都咬得穿。而你，只到牠的膝蓋而已。
+  OLD: It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. And you? You barely come up to its knee.
+  NEW: It's as tall as a giraffe and as heavy as an elephant: about nine tons. One bite can crunch right through a Triceratops bone. You? Barely up to its knee.
+- [正式英文配音稿] EP1R-09-08#1
+  zh: 秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。
+  OLD: Tip one: hide. So you dive into the ferns, but your butt's still sticking out.
+  NEW: Tip one: hide. You dive into the ferns, but your butt's still sticking out.
+- [國際版英文音軌] EP1R-09-08#1
+  zh: 秘訣一：躲起來。於是你鑽進蕨類裡，屁股卻還露在外面。
+  OLD: Tip one: hide. So you dive into the ferns, but your butt's still sticking out.
+  NEW: Tip one: hide. Into the ferns you dive, but your butt's still sticking out.
+- [正式英文配音稿] EP1R-09-10#1
+  zh: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+  OLD: Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.
+  NEW: Tip two: if you don't move, it can't see you. Once again, that's the movies lying to you. A T. rex might even see better than an eagle.
+- [正式英文配音稿] c74f09a#1
+  zh: 而牠現在，正盯著你的眼睛看。
+  OLD: And right now, it's staring you right in the eye.
+  NEW: See for yourself: it's staring you dead in the eye.
+- [國際版英文音軌] c74f09a#1
+  zh: 而牠現在，正盯著你的眼睛看。
+  OLD: And right now, it's staring you right in the eye.
+  NEW: And now it's staring you right in the eye.
+- [正式英文配音稿] EP1R-09-11#1
+  zh: 秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）
+  OLD: Tip three: climb a tree. So you climb the nearest one. (pause)
+  NEW: Tip three: climb a tree. You climb the nearest one. (pause)
+- [國際版英文音軌] EP1R-09-11#1
+  zh: 秘訣三：爬到樹上。於是你爬上最近的一棵樹。（停）
+  OLD: Tip three: climb a tree. So you climb the nearest one. (pause)
+  NEW: Tip three: climb a tree. Up the nearest one you go. (pause)
+- [國際版英文音軌] EP1R-09-12#1
+  zh: 沒想到，這棵樹比你想的還要軟。
+  OLD: But this tree is a lot bendier than you thought.
+  NEW: This tree's a lot bendier than you thought.
+- [正式英文配音稿] EP1R-09-13d#1
+  zh: 至於那本生存指南，第一頁只寫了兩個字：快跑。可惜它現在躺在實驗室的桌上，旁邊，就是你的水壺。
+  OLD: As for the survival guide, the first page says just two words: "Run away." Too bad it's sitting on a table back in the lab, right next to your water bottle.
+  NEW: As for the survival guide, the first page says just two words: "Run away." Too bad it's sitting on a table back in the lab, next to your water bottle.
+- [正式英文配音稿] EP1R-09-14#1
+  zh: 牠張開了大嘴，你連牠的每一顆牙，都看得清清楚楚。
+  OLD: It opens its huge jaws, and you can see every single tooth, clear as day.
+  NEW: It opens its huge jaws, and you can see every last tooth, clear as day.
+- [正式英文配音稿] EP1R-10-04#1
+  zh: 這樣一來，牠很會判斷，你離牠到底有多遠。
+  OLD: Which means it's really good at judging exactly how far away you are.
+  NEW: That makes it really good at judging exactly how far away you are.
+- [正式英文配音稿] EP1R-10-05#1
+  zh: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+  OLD: And its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.
+  NEW: Its nose is even better. Inside its brain, there's a part that handles smell, called the olfactory bulb. A T. rex's olfactory bulb is especially well developed, which puts it among the dinosaurs with the keenest noses of all.
+- [正式英文配音稿] EP1R-10-07#1
+  zh: 那科學家，又是怎麼知道這些的？
+  OLD: So how do scientists know all this?
+  NEW: How do scientists know all this?
+- [正式英文配音稿] EP1R-11-02#1
+  zh: 可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。
+  OLD: But as the chase goes on, it starts to slow down. A body carrying all that weight just can't run. The moment its legs try, the bones can't take it.
+  NEW: The longer the chase goes on, the more it slows down. A body carrying all that weight just can't run. The second it tries, its leg bones can't take it.
+- [國際版英文音軌] EP1R-11-02#1
+  zh: 可是追著追著，牠的速度慢了下來。那麼重的身體，根本跑不起來，腿只要一跑，骨頭就撐不住。
+  OLD: But mid-chase, it starts to slow down. A body that heavy just can't run. The moment its legs try, the bones give out.
+  NEW: Mid-chase, though, it starts to slow down. A body that heavy can't run. The moment its legs try, the bones give out.
+- [正式英文配音稿] EP1R-11-05d#1
+  zh: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+  OLD: The photo's a little blurry, but it's clearly a T. rex. (pause) Mission: finally half done.
+  NEW: The photo's a little blurry, but it's clearly a T. rex. (pause) Mission half done. Now you just need the tooth.
+- [國際版英文音軌] EP1R-11-07#1
+  zh: 牠站在遠遠的地方，喘著氣看你，那個眼神，好像還有點受傷呢。
+  OLD: It stands far off, panting, watching you. And that look? It almost seems a little hurt.
+  NEW: It stands far off, panting, watching you. That look on its face? Seems a little hurt.
+- [正式英文配音稿] c7ef3d7#1
+  zh: 可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。
+  OLD: But how much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.
+  NEW: How much a bone can hold up depends only on how thick it is, so your bones would only get four times stronger. That means every bone has to carry twice the load.
+- [國際版英文音軌] c7ef3d7#1
+  zh: 可是骨頭撐得住多少，只看它有多粗，只變強四倍。等於每一根骨頭，都要扛兩倍的重量。
+  OLD: But a bone's strength depends only on its thickness, so your bones would only get four times stronger. Every bone now carries twice the load.
+  NEW: A bone's strength, though, depends only on its thickness, so your bones would only get four times stronger. Each bone carries twice the load.
+- [正式英文配音稿] EP1R-12-09d#1
+  zh: 所以動物越大，要站、要走、要跑，就需要越多的腿肌和腿骨。大到某個程度，跑步在物理上，就不可能了。
+  OLD: So the bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.
+  NEW: The bigger an animal gets, the more leg muscle and leg bone it needs just to stand, walk, and run. Past a certain size, running becomes physically impossible.
+- [正式英文配音稿] EP1R-12-11d#2
+  zh: 可是再壯也沒用，只要力氣超過快走，牠的腿骨就會碎掉。（停）
+  OLD: But all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)
+  NEW: Even all that muscle doesn't help. If it pushes any harder than a power walk, its leg bones break. (pause)
+- [正式英文配音稿] EP1R-12-15d#1
+  zh: 那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。
+  OLD: So how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight.
+  NEW: Just how fast can a T. rex really run? In 2017, a German scientist named Hirt figured out how fast animals can run using nothing but their body weight.
+- [國際版英文音軌] EP1R-12-15d#1
+  zh: 那暴龍到底能跑多快？二〇一七年，德國的科學家希爾特，只用動物的體重，就算出了牠們能跑多快。
+  OLD: So how fast can a T. rex really run? In 2017, German scientist Hirt worked out animals' top speeds from body weight alone.
+  NEW: How fast can a T. rex really run, then? In 2017, German scientist Hirt worked out animals' top speeds from weight alone.
+- [正式英文配音稿] EP1R-12-16#2
+  zh: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+  OLD: So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+  NEW: Any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+- [正式英文配音稿] EP1R-12-17d#1
+  zh: 當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）
+  OLD: Of course, body shape matters too. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)
+  NEW: Body shape matters too, though. Same weight, but put a person and a cheetah side by side and it's not even close. (pause)
+- [國際版英文音軌] EP1R-12-17d#1
+  zh: 當然啦，身材也有關係。同樣的體重，人跟獵豹，跑起來就差得遠了。（停）
+  OLD: Of course, body shape matters too. At the same weight, a person and a cheetah? Not even close. (pause)
+  NEW: Body shape matters too, of course. At the same weight, a person and a cheetah? Not even close. (pause)
+- [正式英文配音稿] EP1R-12-18d#1
+  zh: 那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+  OLD: So how did scientists figure out how fast a T. rex was? Back in the 1970s, a British zoologist named Alexander,
+  NEW: Now, how did scientists figure out how fast a T. rex was? Back in the 1970s, a British zoologist named Alexander,
+- [國際版英文音軌] EP1R-12-18d#1
+  zh: 那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+  OLD: So how did scientists figure out how fast a T. rex was? Back in the 1970s, a British zoologist named Alexander,
+  NEW: How did scientists even figure out how fast a T. rex was? In the 1970s, British zoologist Alexander said:
+- [正式英文配音稿] ce76e78#1
+  zh: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+  OLD: noticed something: from a ferret to a rhino, every animal follows the same basic rule when it runs, and it all comes down to how long its legs are and how far each stride goes.
+  NEW: noticed something: from a ferret to a rhino, how fast an animal runs follows the same rule. It comes down to how long its legs are and how far each stride goes.
+- [正式英文配音稿] EP1R-12-19#1
+  zh: 所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+  OLD: So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+  NEW: Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+- [國際版英文音軌] EP1R-12-19#1
+  zh: 所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+  OLD: So if you measure how high a dinosaur's butt is and how long its stride is, you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+  NEW: Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+- [正式英文配音稿] EP1R-12-21#1
+  zh: 到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。
+  OLD: Then in 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. It turned out some dinosaurs had long legs so they could walk long distances without getting tired.
+  NEW: In 2020, another team of scientists combined several of these methods, threw in newly dug-up fossils, and estimated speeds for more than 70 kinds of dinosaurs all at once. One finding: some dinosaurs had long legs so they could walk long distances without getting tired.
+- [國際版英文音軌] EP1R-12-21#1
+  zh: 到了二〇二〇年，又有一組科學家，把好幾套算法湊在一起，加上新挖到的化石，一口氣估算了七十幾種恐龍。結果發現，有些恐龍的長腿，是為了走遠路也不會累。
+  OLD: Then in 2020, another team combined several of these methods with newly dug-up fossils and estimated speeds for over 70 kinds of dinosaurs at once. It turned out some dinosaurs had long legs for walking long distances without tiring.
+  NEW: Come 2020, another team combined several of these methods with newly dug-up fossils and estimated speeds for over 70 kinds of dinosaurs at once. It turned out some dinosaurs had long legs for walking long distances without tiring.
+- [國際版英文音軌] EP1R-12-25d#1
+  zh: 不過，這件事到現在，其實還在吵。也有人算出，暴龍說不定能跑到時速三十幾公里，跟腳踏車差不多。
+  OLD: Then again, people are still arguing about this. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.
+  NEW: Not everyone agrees, though. Some have calculated that a T. rex might hit over 20 miles an hour, about as fast as a bike.
+- [正式英文配音稿] EP1R-12-26d#1
+  zh: 但不管是哪一個答案，有一件事是確定的：暴龍加速慢，轉彎更慢。腳程不錯的人，很有機會邊跑邊轉彎，把牠甩在後面。
+  OLD: But whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at turning on the run and leaving it behind.
+  NEW: Whichever answer is right, one thing's for sure: a T. rex is slow to speed up, and even slower to turn. If you're a decent runner, you've got a real shot at cutting away hard and leaving it behind.
+- [正式英文配音稿] EP1R-12-28#1
+  zh: 所以啊，剛剛那隻……不是不想追你，是追不動。
+  OLD: So that T. rex back there... it's not that it didn't want to chase you. It just couldn't.
+  NEW: That T. rex back there... it's not that it didn't want to chase you. It just couldn't.
+- [正式英文配音稿] EP1R-13-02d#1
+  zh: 而且你還跑贏了暴龍耶，你是史上第一個跑贏暴龍的大學生。（停）也是史上第一個，延畢兩年的。
+  OLD: And hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.
+  NEW: Hey, you outran a T. rex! You're the first college student in history to outrun a T. rex. (pause) Also the first one ever in year six of a four-year degree.
+- [國際版英文音軌] EP1R-13-02b#1
+  zh: 你蹲在河邊，總算喝到水了。（停）喝完一抬頭，你發現這裡什麼遮蔽都沒有，你就像自助餐檯上的最後一塊雞排。（停）
+  OLD: You crouch by the river and finally get a drink. (pause) But when you're done and look up, you realize there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)
+  NEW: You crouch by the river and finally get a drink. (pause) You look up when you're done, and there's no cover out here at all. You're like the last piece of fried chicken on the buffet table. (pause)
+- [正式英文配音稿] c0a31e6#1
+  zh: 於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。
+  OLD: So you head into the woods. Well, at least the woods look a little less like a restaurant.
+  NEW: You head into the woods. Well, at least the woods look a little less like a restaurant.
+- [國際版英文音軌] c0a31e6#1
+  zh: 於是你走進樹林。嗯，至少樹林裡，看起來比較不像餐廳。
+  OLD: So you head into the woods. Well, at least the woods look a little less like a restaurant.
+  NEW: You duck into the woods instead. At least those look a little less like a restaurant.
+- [正式英文配音稿] EP1R-13-04f#1
+  zh: 結果突然間，你的笑容僵住了。
+  OLD: Then, all of a sudden, your smile freezes.
+  NEW: All of a sudden, your smile freezes.
+- [正式英文配音稿] EP1R-13-06f#1
+  zh: 想到一半，你背後的蕨類，動了一下。（停）
+  OLD: Just then, the ferns behind you rustle. (pause) / But there's no wind at all today.
+  NEW: Halfway through that thought, the ferns behind you rustle. (pause)
+- [正式英文配音稿] EP1R-14-03#1
+  zh: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+  OLD: That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.
+  NEW: You pat your pocket. Hey, the stun gun's still there. You whip it out and hit the switch.
+- [正式英文配音稿] EP1R-14-06#1
+  zh: 你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）
+  OLD: So you just throw the stun gun at it, and nail it right in the head. (pause)
+  NEW: You just throw the stun gun at it, and nail it right in the head. (pause)
+- [國際版英文音軌] EP1R-14-06#1
+  zh: 你乾脆把電擊槍丟了出去，剛好打中牠的頭。（停）
+  OLD: So you just throw the stun gun at it, and nail it right in the head. (pause)
+  NEW: You throw the stun gun at it instead, and nail it right in the head. (pause)
+- [正式英文配音稿] EP1R-14-11#1
+  zh: 結果牠撞上的，是你後面那根大樹幹。
+  OLD: And what it slams into instead is the big tree trunk behind you.
+  NEW: What it slams into instead is the big tree trunk behind you.
+- [正式英文配音稿] EP1R-14-15#1
+  zh: 然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）
+  OLD: Then, suddenly, they all take off, running in three different directions. (pause)
+  NEW: Suddenly, they all take off, running in three different directions. (pause)
+- [國際版英文音軌] EP1R-14-15#1
+  zh: 然後，牠們突然全部跑掉了，還往三個不同的方向跑。（停）
+  OLD: Then, suddenly, they all take off, running in three different directions. (pause)
+  NEW: Suddenly, all three take off, running in different directions. (pause)
+- [正式英文配音稿] EP1R-14-17d#1
+  zh: 黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。
+  OLD: In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything about your size.
+  NEW: In the shadows, there's a pair of glowing yellow eyes. It's a teenage T. rex, 14 years old. It hasn't bulked up yet, it's only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything about your size.
+- [國際版英文音軌] EP1R-14-17d#1
+  zh: 黑影裡面，有一雙發亮的黃眼睛，那是一隻十四歲的青少年暴龍。牠還沒長胖，大概九百公斤，時速卻可以跑到五十三公里。成年暴龍吃的是三角龍，可是青少年暴龍，最愛吃跟你差不多大的東西。
+  OLD: In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. But a teenage T. rex? Its favorite food is anything your size.
+  NEW: In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything your size.
+- [正式英文配音稿] EP1R-15-04d#2
+  zh: 可是呢，黑斑羚和斑馬，每三次被追，有兩次都逃掉了。
+  OLD: But impalas and zebras got away two out of every three times they were chased.
+  NEW: Impalas and zebras still got away two out of every three times they were chased.
+- [正式英文配音稿] EP1R-15-05d#1
+  zh: 牠們靠的，其實不是速度。黑斑羚明明可以跑得超級快，被追的時候，反而不跑到最快。
+  OLD: And it's not speed that saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.
+  NEW: Speed isn't what saves them. Impalas can run super fast, but when they're being chased, they actually don't go full speed.
+- [正式英文配音稿] EP1R-15-07nr3#2
+  zh: 所以面對跑得比你快的對手，別想用直線拚贏。要用頭腦，用假動作，讓牠猜不到你下一步，往哪裡跑。
+  OLD: So when something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.
+  NEW: When something's faster than you, don't try to beat it in a straight line. Use your head. Fake it out, so it can't guess which way you're going next.
+- [國際版英文音軌] EP1R-15-09nW#1
+  zh: 第一招：牠還遠遠的時候，你就一直左彎右拐，但不要停、也不要變慢，先把距離拉開。
+  OLD: Move one: while it's still far off, keep zigzagging left and right. But don't stop or slow down. Get some distance first.
+  NEW: Move one: while it's still far off, zigzag left and right. No stopping, no slowing down. Get some distance first.
+- [正式英文配音稿] EP1R-15-10n#2
+  zh: 牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。
+  OLD: It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.
+  NEW: It's going too fast to stop, so it has to swing around in a big loop. Just like that, you're a step or two ahead.
+- [國際版英文音軌] EP1R-15-10n#2
+  zh: 牠跑太快，煞不住，只能繞一個大圈，這一下子，就被你甩開一兩步。
+  OLD: It's going too fast to stop, so it has to swing around in a big loop. And just like that, you're a step or two ahead.
+  NEW: It's going too fast to stop, so it has to swing around in a big loop. That leaves you a step or two ahead.
+- [正式英文配音稿] EP1R-16-06#1
+  zh: 於是你突然急轉彎，牠就衝過頭了。
+  OLD: So all of a sudden you cut hard to the side, and it overshoots.
+  NEW: All of a sudden, you cut hard to the side, and it overshoots.
+- [國際版英文音軌] EP1R-16-08#1
+  zh: 這下牠狠狠摔了一大跤。（停）
+  OLD: And this time, it wipes out. Hard. (pause)
+  NEW: This time, it wipes out. Hard. (pause)
+- [國際版英文音軌] EP1R-16-09#1
+  zh: 可是牠又爬了起來。
+  OLD: But it gets right back up.
+  NEW: It bounces right back up.
+- [國際版英文音軌] EP1R-16-10d#1
+  zh: 其實人類本來就很會跑長跑，你只要撐久一點就好。（停）問題是，你連體育學分都還沒修完。
+  OLD: See, humans are born distance runners. You just have to hold out longer. (pause) Problem is, you haven't even passed PE.
+  NEW: Humans are born distance runners, after all. Just hold out longer. (pause) Problem is, you haven't even passed PE.
+- [正式英文配音稿] EP1R-17-01d#1
+  zh: 可是你真的沒力了，只想找個地方躲起來。
+  OLD: But you're completely out of gas. All you want is somewhere to hide.
+  NEW: You're completely out of gas. All you want is somewhere to hide.
+- [國際版英文音軌] EP1R-17-01d#1
+  zh: 可是你真的沒力了，只想找個地方躲起來。
+  OLD: But you're totally spent. You just want to hide somewhere.
+  NEW: You're spent, though. You just want to hide somewhere.
+- [正式英文配音稿] EP1R-17-09#1
+  zh: 你想起來，背包裡還有一樣東西，那是你一路上都捨不得吃的。於是你把洋芋片遞給甲龍：謝謝你啊，石頭。
+  OLD: Then you remember there's one more thing in your backpack, something you've been saving the whole trip. So you hold out your bag of chips to the Ankylosaurus. "Thanks, rock."
+  NEW: You remember there's one more thing in your backpack, something you've been saving the whole trip. You hold out your bag of chips to the Ankylosaurus. "Thanks, rock."
+- [國際版英文音軌] EP1R-17-10#1
+  zh: 牠吃了一口。（停）這可是六千六百萬年來，地球上的第一包洋芋片呢。
+  OLD: It takes a bite. (pause) And that's the first bag of chips on Earth in 66 million years.
+  NEW: It takes a bite. (pause) That's the first bag of chips on Earth in 66 million years.
+- [正式英文配音稿] EP1R-17-15d#1
+  zh: 可是你的背包，還留在地上，裡面有你的錢包，還有學生證。
+  OLD: But your backpack is still sitting on the ground, with your wallet and your student ID inside.
+  NEW: Your backpack? Still sitting on the ground, with your wallet and your student ID inside.
+- [國際版英文音軌] EP1R-17-15d#1
+  zh: 可是你的背包，還留在地上，裡面有你的錢包，還有學生證。
+  OLD: But your backpack is still sitting on the ground, with your wallet and your student ID inside.
+  NEW: Your backpack, though, is still sitting on the ground, with your wallet and student ID inside.
+- [正式英文配音稿] EP1R-18-N02#1
+  zh: 接著，博士把相機翻過來看。
+  OLD: Then the Doc turns the camera over and takes a look.
+  NEW: The Doc turns the camera over and takes a look.
+- [國際版英文音軌] EP1R-18-N02#1
+  zh: 接著，博士把相機翻過來看。
+  OLD: Then the Doc turns the camera over and takes a look.
+  NEW: Until he turns the camera over and takes a look.
+- [正式英文配音稿] EP1R-18-N04#1
+  zh: 然後，他從信封裡把鈔票抽走，換成一張收據。
+  OLD: Then he slides the cash out of the envelope and swaps in a receipt.
+  NEW: He slides the cash out of the envelope and swaps in a receipt.
+- [國際版英文音軌] EP1R-18-N04#1
+  zh: 然後，他從信封裡把鈔票抽走，換成一張收據。
+  OLD: Then he slides the cash out of the envelope and swaps in a receipt.
+  NEW: Out comes the cash from the envelope, and in goes a receipt.
+- [正式英文配音稿] EP1R-18-N07#1
+  zh: 接著，他又拿出下一張任務單。
+  OLD: Then he pulls out your next assignment.
+  NEW: He pulls out your next assignment.
+- [正式英文配音稿] EP1R-19-01d#1
+  zh: 而你的桌上，又多了一張帳單。
+  OLD: And on your desk, there's yet another bill.
+  NEW: On your desk, there's yet another bill.
+- [國際版英文音軌] EP1R-19-01d#1
+  zh: 而你的桌上，又多了一張帳單。
+  OLD: And on your desk, there's yet another bill.
+  NEW: On your desk: yet another bill.
+- [國際版英文音軌] EP1R-19-02d#1
+  zh: 不過還好，手機的電是充飽的。
+  OLD: But hey, at least your phone's fully charged.
+  NEW: At least your phone's fully charged.
+- [正式英文配音稿] EP1R-20-02f#1
+  zh: 萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？
+  OLD: So what happens if, this time, you run into the one that wiped out the dinosaurs?
+  NEW: What happens if, this time, you run into the one that wiped out the dinosaurs?
+- [國際版英文音軌] EP1R-20-02f#1
+  zh: 萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？
+  OLD: So what happens if, this time, you run into the one that wiped out the dinosaurs?
+  NEW: What if, this time, you run into the one that wiped out the dinosaurs?

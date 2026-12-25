@@ -1,0 +1,261 @@
+{
+ "ep": "EP1",
+ "lang": "en",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 11,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 205,
+  "sentences": 430,
+  "pause_lines": 46,
+  "pause_short": 11,
+  "pause_short_ratio": 0.24,
+  "opener_ratio": 0.07,
+  "sent_len_sd": 5.4,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-002",
+   "pattern": "\\b[Tt]hat means\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    108
+   ]
+  },
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    52
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    28
+   ]
+  },
+  {
+   "id": "en-A-006",
+   "pattern": "\\b[Ss]ure enough\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    189
+   ]
+  },
+  {
+   "id": "en-A-007",
+   "pattern": "\\b[Jj]ust like that\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    166
+   ]
+  },
+  {
+   "id": "en-B-001",
+   "pattern": "\\bplain as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    98
+   ]
+  },
+  {
+   "id": "en-B-002",
+   "pattern": "\\bclear as day\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    88
+   ]
+  },
+  {
+   "id": "en-B-003",
+   "pattern": "\\boff the charts\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    82
+   ]
+  },
+  {
+   "id": "en-B-004",
+   "pattern": "\\bnot even close\\b",
+   "tier": 3,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    115
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    62,
+    72
+   ]
+  }
+ ],
+ "repeats": {
+  "a four year degree": [
+   9,
+   127
+  ],
+  "little faster than": [
+   120,
+   158
+  ],
+  "a good hard smack": [
+   45,
+   188
+  ],
+  "there's no signal": [
+   52,
+   140
+  ],
+  "your water bottle": [
+   58,
+   87
+  ],
+  "take off running": [
+   90,
+   150
+  ],
+  "pat your pocket": [
+   38,
+   138
+  ],
+  "the rock blinks": [
+   55,
+   180
+  ],
+  "along the river": [
+   68,
+   126
+  ],
+  "more leg muscle": [
+   109,
+   110
+  ],
+  "a little faster": [
+   120,
+   158
+  ],
+  "you don't want": [
+   19,
+   77
+  ],
+  "faster you run": [
+   34,
+   171
+  ],
+  "run the harder": [
+   34,
+   171
+  ],
+  "about the size": [
+   60,
+   183
+  ],
+  "you don't move": [
+   83,
+   92
+  ],
+  "going too fast": [
+   161,
+   166
+  ],
+  "last time too": [
+   14,
+   201
+  ],
+  "don't want to": [
+   19,
+   77
+  ],
+  "twice as tall": [
+   27,
+   107
+  ],
+  "can hit about": [
+   32,
+   152
+  ],
+  "can't see you": [
+   83,
+   92
+  ],
+  "about as fast": [
+   123,
+   137
+  ],
+  "in year six": [
+   9,
+   127
+  ],
+  "year six of": [
+   9,
+   127
+  ],
+  "cut hard to": [
+   161,
+   172
+  ],
+  "a huge sea": [
+   47,
+   67
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+ep,cid,idx,lid,old,new,reason
+EP1,EP1R-04-04f,1,24,Also malt der Doc eine lange Zeitleiste an die Tafel.,Der Doc malt eine lange Zeitleiste an die Tafel.,潤稿（使通順）
+EP1,EP1R-04-N05,1,27,"Dann beginnt die Vorlesung. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.","Die Vorlesung beginnt. Lektion eins. Je größer, desto langsamer. Der Doc hält einen großen und einen kleinen Dino. Der große ist doppelt so hoch.",潤稿（使通順）
+EP1,c47d2a5,1,28,"Doch seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Also kein Tempo.","Seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Kein Tempo drin.",潤稿（使通順）
+EP1,EP1R-04-N18,2,43,Und stopfst sie mit dem Knopf in den Rucksack.,Per Knopfdruck stopfst du sie in den Rucksack.,潤稿（使通順）
+EP1,c74f09a,1,84,Und jetzt starrt er dir in die Augen.,Jetzt starrt er dir in die Augen.,潤稿（使通順）
+EP1,EP1R-10-07,1,96,Und woher wissen Forscher das?,Woher wissen Forscher das?,潤稿（使通順）
+EP1,c0a31e6,1,129,Also in den Wald. Der sieht wenigstens weniger nach Restaurant aus.,Ab in den Wald. Der sieht zumindest weniger nach Restaurant aus.,潤稿（使通順）
+EP1,EP1R-18-N06,1,198,Unterm Strich schuldest du dem Doc Geld.,Du schuldest dem Doc jetzt sogar Geld.,[E/tier1] 「(?i)\b(?:alles in allem|zusammenfassend|unterm Strich|die Moral von der Geschicht|das ist die Macht|und so endet)\b」本集第 1 行（quota 0）；用字

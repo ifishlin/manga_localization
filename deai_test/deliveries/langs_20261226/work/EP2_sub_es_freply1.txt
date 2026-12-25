@@ -1,0 +1,48 @@
+2 | OK
+7 | Un poco antes. En tu escritorio se acumulan más cuentas por pagar. | 時態跟下一行不合
+10 | OK
+12 | Esa mochila sigue tirada en el Cretácico desde hace tres días. | 「de hace tres días」拗口
+13 | OK
+15 | OK
+20 | OK
+24 | OK
+30 | OK
+32 | OK
+33 | OK
+36 | OK
+43 | OK
+46 | No, no es un T. rex joven. Se llama nanotirano y es otro tipo de dinosaurio. Pesa diez veces menos que un T. rex y corre mucho más rápido. | 「la décima parte que」不成句
+49 | OK
+51 | OK
+61 | OK
+66 | OK
+70 | OK
+93 | OK
+99 | OK
+106 | OK
+107 | OK
+111 | OK
+112 | OK
+117 | OK
+120 | Y tú ni siquiera puedes alcanzar a un anquilosaurio. | 少了轉折接不上
+125 | OK
+126 | OK
+136 | Este come insectos y se esconde bajo tierra del calor. Tiene pelaje, así que no le importa cuánto frío haga después. | 主詞突換、重複madriguera
+139 | OK
+141 | Un T. rex sale del humo. También está en pánico y corre sin rumbo. Te mira, como preguntando: "¿Para dónde corro?". | 「就在這時」套話
+143 | Con patas como columnas, pasan pisando fuerte junto a ustedes. Quedan justo en medio, entre ustedes y el T. rex. Al T. rex no le queda más que dar media vuelta e irse. | 主詞從腳跳到恐龍
+148 | OK
+151 | OK
+154 | OK
+155 | OK
+157 | OK
+159 | OK
+178 | OK
+183 | OK
+185 | OK
+190 | En 1980, dos científicos, padre e hijo, hallaron mucho iridio, algo raro en la Tierra, en una capa delgada de suelo que hay en todo el mundo. Su conclusión: "Esto lo trajo un asteroide". | 一口氣念不完、Tierra重複
+194 | OK
+198 | OK
+199 | OK
+203 | OK
+不順 8 行

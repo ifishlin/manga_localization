@@ -1,0 +1,203 @@
+{
+ "ep": "EP2",
+ "lang": "es",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 3,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 305,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 5.8,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "es-A-003",
+   "pattern": "\\bEn realidad\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    18
+   ]
+  },
+  {
+   "id": "es-A-004",
+   "pattern": "\\bPor cierto\\b|\\bDe hecho\\b|\\bEs decir\\b|\\bEn otras palabras\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    184
+   ]
+  },
+  {
+   "id": "es-B-001",
+   "pattern": "\\bClaro\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    15
+   ]
+  }
+ ],
+ "repeats": {
+  "credencial de estudiante": [
+   10,
+   202
+  ],
+  "manada de alamosaurios": [
+   40,
+   142
+  ],
+  "si quieres sobrevivir": [
+   98,
+   139
+  ],
+  "quedes cerca del agua": [
+   105,
+   139
+  ],
+  "todos los dinosaurios": [
+   128,
+   181
+  ],
+  "ni siquiera puedes": [
+   13,
+   120
+  ],
+  "una estrella fugaz": [
+   22,
+   69
+  ],
+  "anillo de montañas": [
+   84,
+   197
+  ],
+  "un horno al máximo": [
+   103,
+   125
+  ],
+  "lugar alto y busca": [
+   107,
+   139
+  ],
+  "hacia todos lados": [
+   81,
+   90
+  ],
+  "el monte everest": [
+   19,
+   82
+  ],
+  "esa cueva grande": [
+   138,
+   147
+  ],
+  "te quedes cerca": [
+   105,
+   139
+  ],
+  "busca una cueva": [
+   107,
+   139
+  ],
+  "hace tres días": [
+   12,
+   65
+  ],
+  "queda otra que": [
+   14,
+   118
+  ],
+  "casi todos los": [
+   53,
+   61
+  ],
+  "la misma época": [
+   60,
+   200
+  ],
+  "km por segundo": [
+   70,
+   78
+  ],
+  "te queda otra": [
+   14,
+   118
+  ],
+  "del otro lado": [
+   44,
+   76
+  ],
+  "hasta el aire": [
+   89,
+   148
+  ],
+  "un lugar alto": [
+   107,
+   139
+  ],
+  "volver a casa": [
+   110,
+   116
+  ],
+  "la guía dice": [
+   100,
+   139
+  ],
+  "que esta vez": [
+   144,
+   203
+  ],
+  "al centro de": [
+   161,
+   204
+  ],
+  "lado a otro": [
+   33,
+   141
+  ],
+  "km de ancho": [
+   60,
+   193
+  ],
+  "poco a poco": [
+   62,
+   159
+  ],
+  "esta vez no": [
+   144,
+   203
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "ep": "EP2",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 8,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 323,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.07,
+  "sent_len_sd": 4.8,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    14,
+    59
+   ]
+  },
+  {
+   "id": "de-A-003",
+   "pattern": "\\b[Tt]atsächlich\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    23
+   ]
+  },
+  {
+   "id": "de-A-004",
+   "pattern": "\\b[Dd]as heißt\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    18
+   ]
+  },
+  {
+   "id": "de-B-001",
+   "pattern": "\\bGenau\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    141
+   ]
+  },
+  {
+   "id": "de-B-002",
+   "pattern": "\\bund zwar\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    173
+   ]
+  },
+  {
+   "id": "de-E-002",
+   "pattern": "(?i)\\b(?:das bedeutet|anders gesagt|einfach gesagt|im Klartext|sprich)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 2,
+   "lids": [
+    203
+   ]
+  },
+  {
+   "id": "de-E-008",
+   "pattern": "(?i)\\b(?:wahrhaft|unglaublich|atemberaubend|beeindruckend|ultimativ|ein Zeugnis|schlichtweg)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    86
+   ]
+  }
+ ],
+ "repeats": {
+  "backofen auf höchster stufe": [
+   103,
+   125
+  ],
+  "zum mittelpunkt der erde": [
+   161,
+   204
+  ],
+  "halte dich vom wasser": [
+   105,
+   139
+  ],
+  "dich vom wasser fern": [
+   105,
+   139
+  ],
+  "überleben will muss": [
+   107,
+   139
+  ],
+  "der anderen seite": [
+   44,
+   98
+  ],
+  "sogar heller als": [
+   66,
+   68
+  ],
+  "nach hause knopf": [
+   116,
+   151
+  ],
+  "zur großen höhle": [
+   138,
+   147
+  ],
+  "zur selben zeit": [
+   60,
+   200
+  ],
+  "ring aus bergen": [
+   84,
+   197
+  ],
+  "hoch höher als": [
+   81,
+   82
+  ],
+  "sogar die luft": [
+   89,
+   148
+  ],
+  "der boden bebt": [
+   118,
+   142
+  ],
+  "nichts mehr zu": [
+   159,
+   176
+  ]
+ }
+}

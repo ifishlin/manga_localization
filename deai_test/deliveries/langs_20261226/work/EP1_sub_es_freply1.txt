@@ -1,0 +1,83 @@
+1 | OK
+2 | OK
+7 | OK
+8 | OK
+9 | OK
+10 | A estas alturas, quien más se preocupa por ti es alguien de la oficina de la facultad. | 「Hoy en día」是泛指時代，接不上
+11 | OK
+12 | El problema es que solo tienes un cable de cargador. Cargaste el celular, claro. | 「un…del」搭配怪
+14 | OK
+24 | OK
+26 | OK
+27 | OK
+28 | OK
+38 | OK
+40 | OK
+42 | OK
+43 | OK
+44 | OK
+45 | OK
+47 | OK
+49 | OK
+51 | OK
+53 | OK
+54 | OK
+56 | OK
+58 | OK
+66 | OK
+67 | OK
+69 | Aquí no solo viven dinosaurios. En el río hay cocodrilos, tortugas y peces; entre la maleza, lagartijas y serpientes; en los árboles, aves; y en el suelo, pequeños mamíferos que corren de aquí para allá. | 逗號連串，一口氣斷不開
+72 | OK
+73 | OK
+74 | OK
+75 | OK
+76 | En la otra orilla, los edmontosaurios levantan la cabeza al mismo tiempo. Todos dejan de beber. Y todos miran detrás de ti. | 「miran a tu espalda」像看你的背
+80 | OK
+81 | OK
+82 | OK
+84 | OK
+85 | OK
+86 | OK
+87 | OK
+95 | OK
+98 | OK
+105 | OK
+108 | OK
+111 | OK
+112 | OK
+113 | OK
+115 | OK
+116 | OK
+118 | OK
+123 | Pero esto se sigue discutiendo. Algunos calculan que el T. rex podría superar los 30 km/h, más o menos como una bicicleta. | 「todavía se sigue」重複
+124 | OK
+129 | OK
+132 | OK
+134 | OK
+138 | OK
+141 | OK
+146 | OK
+150 | OK
+151 | OK
+152 | OK
+155 | OK
+156 | OK
+157 | OK
+161 | OK
+164 | OK
+165 | OK
+166 | OK
+170 | OK
+172 | De repente giras en seco hacia un lado y el T. rex se pasa de largo. | 「De repente…de golpe」重複
+173 | OK
+174 | OK
+176 | OK
+177 | OK
+184 | OK
+185 | OK
+187 | OK
+188 | OK
+189 | OK
+196 | El Doc saca los billetes del sobre y en su lugar mete un recibo. | 主詞不明，像在叫你拿
+202 | OK
+不順 7 行

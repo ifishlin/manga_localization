@@ -1,0 +1,13 @@
+EP1R-06-11d#1 | OK
+EP1R-09-02d#1 | OK
+EP1R-09-10#1 | Tip two: if you don't move, it can't see you. Once again, that's the movies lying to you. A T. rex might even see better than an eagle. | "That one's the movies lying to you again" 念起來卡，母語者口語會說 "that's the movies lying to you"，意思不變
+EP1R-11-05d#1 | OK
+ce76e78#1 | OK
+EP1R-13-06f#1 | OK
+EP1R-14-03#1 | OK
+S00-4#1 | OK
+S02-6#1 | You also pack chips, food, and water. All of that's for an old friend, though. | "That's all for an old friend" 聽起來像「就這樣了／只有這些」，容易誤聽成「給老朋友的就只有這些」；中文是「這些全都是要帶給老朋友的」，改成 "All of that's for an old friend" 才對上
+S11-1#1 | OK
+S12-1#1 | OK
+S12-2#1 | OK
+S12-2#2 | OK

@@ -1,0 +1,101 @@
+你是美式英文（配音稿）母語、懂中文的審稿人。下面每一段是一句剛從中文重新翻譯的句子，附前後句當上下文。請逐句檢查：
+1. 意思和中文是否一致（不能漏掉中文點名的對象或動作，不能多加中文沒有的東西，數字、人名、譯名不能變）。
+2. 念起來／看起來像不像母語者寫的，有沒有翻譯腔或 AI 腔（例如空洞的過渡句、三件式排比、「不是 A 而是 B」套路）。
+3. 和前後句接不接得上。
+這是給 ElevenLabs 配音的美式口語旁白。第二人稱 you、現在式、博士叫 the Doc、(pause) 位置數量照中文（停）。
+
+只回報有問題的句子，格式每行一條：
+`id | 改後全文 | 哪裡有問題`
+沒問題的句子寫 `id | OK`。改句長度要和目前的句子差不多（±15%）。不要用破折號。
+
+### EP1R-06-11d#1（EP1）
+前一句中文：走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。
+前一句美式英文（配音稿）：After a while, you get thirsty. You open your backpack, and the spot where your water bottle goes is empty. (pause) The water bottle got left in the lab, right along with the survival guide.
+**這句中文：你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。**
+**這句美式英文（配音稿）：You're still kicking yourself when you hear running water. (pause) Finally, one good thing today.**
+下一句中文：河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。
+下一句美式英文（配音稿）：On the far side of the river, a herd of duck-billed Edmontosaurus is drinking. Each one is about the size of an elephant, and they look pretty easygoing.
+### EP1R-09-02d#1（EP1）
+前一句中文：而且邊緣的泥巴，還在慢慢滲水。
+前一句美式英文（配音稿）：The mud around the edges is still slowly oozing water.
+**這句中文：你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。**
+**這句美式英文（配音稿）：You look for the next footprint. There isn't one. (pause) Whatever left it stopped right here.**
+下一句中文：這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+下一句美式英文（配音稿）：That's when the Edmontosaurus across the river all lift their heads at once and stop drinking. Every one of them is looking behind you.
+### EP1R-09-10#1（EP1）
+前一句中文：蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。
+前一句美式英文（配音稿）：The ferns can hide you from its eyes, but not from its nose. Because a T. rex's sense of smell is off the charts.
+**這句中文：秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。**
+**這句美式英文（配音稿）：Tip two: if you don't move, it can't see you. That one's the movies lying to you again. A T. rex might even see better than an eagle.**
+下一句中文：而牠現在，正盯著你的眼睛看。
+下一句美式英文（配音稿）：See for yourself: it's staring you dead in the eye.
+### EP1R-11-05d#1（EP1）
+前一句中文：你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。
+前一句美式英文（配音稿）：Still running, you turn and raise the camera. Your hands won't stop shaking, but you press the shutter anyway.
+**這句中文：照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。**
+**這句美式英文（配音稿）：The photo's a little blurry, but it's clearly a T. rex. (pause) Mission half done. Now you just need the tooth.**
+下一句中文：你站上倒下來的樹幹，跟牠揮手說再見。
+下一句美式英文（配音稿）：You climb up on a fallen log and wave it goodbye.
+### ce76e78#1（EP1）
+前一句中文：那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+前一句美式英文（配音稿）：Now, how did scientists figure out how fast a T. rex was? Back in the 1970s, a British zoologist named Alexander,
+**這句中文：發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。**
+**這句美式英文（配音稿）：noticed something: from a ferret to a rhino, how fast an animal runs follows the same rule. It comes down to how long its legs are and how far each stride goes.**
+下一句中文：所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+下一句美式英文（配音稿）：Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+### EP1R-13-06f#1（EP1）
+前一句中文：你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。
+前一句美式英文（配音稿）：You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.
+**這句中文：想到一半，你背後的蕨類，動了一下。（停）**
+**這句美式英文（配音稿）：Halfway through that thought, the ferns behind you rustle. (pause)**
+下一句中文：可是，今天根本沒有風啊。
+下一句美式英文（配音稿）：But there's no wind at all today.
+### EP1R-14-03#1（EP1）
+前一句中文：牠時速大概二十四到三十二公里，跟你跑得差不多快。
+前一句美式英文（配音稿）：It can run about 15 to 20 miles an hour. That's about as fast as you.
+**這句中文：你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。**
+**這句美式英文（配音稿）：You pat your pocket. Hey, the stun gun's still there. You whip it out and hit the switch.**
+下一句中文：（停）喀。電量，零。
+下一句美式英文（配音稿）：(pause) Click. Battery: zero.
+### S00-4#1（EP2）
+前一句中文：至於天上掉下來的，是一顆顆小玻璃珠。
+前一句美式英文（配音稿）：As for what's falling from the sky? Tiny glass beads.
+**這句中文：你心裡大概只有一個問題：**
+**這句美式英文（配音稿）：There's probably just one question on your mind:**
+下一句中文：我只是回來拿個背包，
+下一句美式英文（配音稿）：I just came back for my backpack.
+### S02-6#1（EP2）
+前一句中文：說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+前一句美式英文（配音稿）：The Doc slides the survival guide across to you again. This time, you actually stuff it in your bag.
+**這句中文：你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。**
+**這句美式英文（配音稿）：You also pack chips, food, and water. That's all for an old friend, though.**
+下一句中文：（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。
+下一句美式英文（配音稿）：(pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.
+### S11-1#1（EP2）
+前一句中文：（停）可是你連一隻甲龍都追不上。
+前一句美式英文（配音稿）：(pause) But you can't even keep up with an Ankylosaurus.
+**這句中文：撞擊過了十五分鐘左右，**
+**這句美式英文（配音稿）：About 15 minutes after the impact,**
+下一句中文：天上，開始下起小玻璃珠。
+下一句美式英文（配音稿）：glass beads start raining down from the sky.
+### S12-1#1（EP2）
+前一句中文：牠愣了一下，（停）終於跟著你走了。早知道用講的就好。
+前一句美式英文（配音稿）：It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.
+**這句中文：你們一路爬到了那個大山洞。**
+**這句美式英文（配音稿）：You two climb all the way up to the big cave.**
+下一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+下一句美式英文（配音稿）：You've barely arrived when a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.
+### S12-2#1（EP2）
+前一句中文：你們一路爬到了那個大山洞。
+前一句美式英文（配音稿）：You two climb all the way up to the big cave.
+**這句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。**
+**這句美式英文（配音稿）：You've barely arrived when a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.**
+下一句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+下一句美式英文（配音稿）：It's the shock wave from the impact: a sonic boom. It took about two and a half hours to reach Hell Creek.
+### S12-2#2（EP2）
+前一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+前一句美式英文（配音稿）：You've barely arrived when a huge boom rolls in from the southern horizon. Your ears are ringing, and even the air is shaking.
+**這句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。**
+**這句美式英文（配音稿）：It's the shock wave from the impact: a sonic boom. It took about two and a half hours to reach Hell Creek.**
+下一句中文：（停）聲音在空氣裡，走得最慢。
+下一句美式英文（配音稿）：(pause) Sound moving through the air is the slowest of them all.

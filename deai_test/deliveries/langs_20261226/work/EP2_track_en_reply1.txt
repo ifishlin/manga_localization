@@ -1,0 +1,80 @@
+發現的痕跡
+2 | 句首 And（接上一行，動作本身已接得上） | A
+10 | 句首 But（轉折由「your turn… gone」自己帶） | A
+12 | 句首 And（「And X? 收尾」句型，本集第 1 次） | A
+13 | Just like that（A 類轉場，語意也不合：這裡不是「突然」） | A
+14 | 句首 So | A
+17 | What the Doc wants a picture of is…（書面語分裂句） | C
+20 | 句首 And | A
+21 | 句首 And | A
+23 | 句首 Then ＋ 句中 And this time | A
+26 | 句首 And（「And X? 收尾」第 2 次） | B
+30 | 句首 And | A
+36 | 句首 Then | A
+46 | 句首 But（not A, it's B：糾正誤解，留一次；只拿掉 But） | A
+61 | 句首 But | A
+66 | 句首 But | A
+70 | 句首 But | A
+71 | 句首 Then | A
+79 | doesn't just A. It B（否定對比句型，本集第 2 行） | D
+82 | 語序拗口：Next, in the middle, taller than…, a column | C
+86 | 句首 And ＋ incredibly（裝腔驚嘆） | D
+91 | 句首 But | A
+93 | 句首 And | A
+99 | 句首 And（「And X? 收尾」第 3 次） | B
+112 | 句首 But | A
+124 | 懸垂分詞：Falling back, way up high, friction…；way up high 與 123 連用兩次 | C
+126 | 句首 And | A
+141 | 句首 Then | A
+153 | 句首 But | A
+155 | 句首 Then ＋ And you're not alone | A
+177 | 句首 So ＋ right now（本集第 2 次） | A
+179 | life on Earth（本集第 2 次） | B
+182 | life on Earth（本集第 3 次） | B
+183 | 句首 And（「And X? 收尾」第 4 次）＋ in Hell Creek（第 2 次） | B
+185 | in Hell Creek（第 3 次） | B
+199 | 句首 But ＋ 預告式「the story's not over yet」 | A
+202 | 句首 And ＋ of course（A 類，留一次，移到句尾） | A
+192 | Turns out（A 類，本集僅 1 次，留） | A
+106 | 句首 But（口語自言自語的轉折，留） | A
+125 | 句首 But（對比是句意核心，留） | A
+170 | 句首 And（「And lots of oil」是拍點，留） | A
+
+改稿
+2 | The Ankylosaurus in front of you has your backpack. | 節奏
+10 | When it's your turn, you realize your student ID is gone. | 節奏
+12 | Your backpack? Left in the Cretaceous three days ago. | 節奏
+13 | Without a student ID, there's no cafeteria food. | 用字
+14 | Off you go to borrow the Doc's time machine. | 節奏
+17 | The Doc wants a picture of that so-called "new star" up in the sky. | 通順
+20 | It's going to come in at an angle from the northeast and slam into a shallow sea. Today, that's the Yucatan Peninsula in Mexico. | 節奏
+21 | All you hear is two words: shooting star. | 節奏
+23 | The Doc slides the survival guide over to you again. This time, you actually stuff it in your bag. | 節奏
+26 | You? You brought a bag of chips. | 頻率
+30 | Here, it's most likely spring. | 節奏
+36 | You set your backpack down next to it and head off with just your camera. | 節奏
+46 | Not a young T. rex, though. It's Nanotyrannus, a different dinosaur: a tenth the weight, and way faster. | 節奏
+61 | Back then, most astronomers thought there was no way Earth could get hit by a rock that big. | 節奏
+66 | Now it keeps getting brighter. Brighter than all the stars, brighter than the planets, brighter than the moon. | 節奏
+70 | This one is moving at 12 miles a second. To something that fast, air is like water. It can't hold it back at all. | 節奏
+71 | In just a few seconds, it streaks across the whole sky. | 節奏
+79 | It hits so hard that the rock shatters, and then flows outward, like water. | 用字
+82 | Next, a column shoots up in the middle, taller than Mount Everest. | 通順
+86 | It's also crazy hot there. | 用字
+91 | Scientists say the only thing on Earth that even comes close is a hydrogen bomb. This impact is tens of millions of times bigger than a hydrogen bomb. | 節奏
+93 | Scientists calculate maybe thousands of them will land on Mars. One or two will go even farther and hit a moon of Jupiter. | 節奏
+99 | Your spot? Just a drawing of fire. | 頻率
+112 | Rocky wants more chips and shoves its head into your backpack. | 節奏
+124 | On the way back down, friction with the air makes each one glow hot. | 通順
+126 | The forests catch fire, one patch after another. | 節奏
+141 | A T. rex bursts out of the smoke, panicking too, darting every which way. (pause) It glances at you, like, "Which way do I run?" | 節奏
+153 | Rocky's still shaking at the cave mouth. Behind it, the whole forest burns. | 節奏
+155 | You lead it in. You're not alone in there: Triceratops and duck-billed Edmontosaurus have squeezed in too. | 節奏
+177 | Your best bet now is a mountainous tropical island near the equator. There's still a little rain there, and still some clean water. | 節奏
+179 | In the end, about three-quarters of all living things disappear. | 頻率
+182 | This is the biggest turning point in the history of life: the age of dinosaurs ends, and the age of mammals begins. | 頻率
+183 | The layer of dirt this day left behind? You can still see it at Hell Creek today, right at the top of the rocks. | 頻率
+185 | A long, long time later, people dig up a fossil at Hell Creek: a Nanotyrannus and a Triceratops, tangled together, buried in the same block of rock. | 頻率
+199 | (pause) That's not the end of it. | 節奏
+202 | You dig out your student ID, of course. | 節奏
+改了 36 行

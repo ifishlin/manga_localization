@@ -1,0 +1,95 @@
+發現的痕跡：
+13 | Genau da（本集第 2 次，quota 1） | B
+24 | 句首 Also（第 3 次，quota 2） | A
+45 | 句首 Aber + Also（Also 第 4 次） | A
+71 | Genau hier（第 3 次） | B
+81 | 句首 Also（第 5 次） | A
+85 | 句首 Also（第 6 次） | A
+108 | Das heißt（第 2 次，quota 1）+ 句首 Aber | A
+113 | genau der richtigen Größe（第 2 次；133 是回放博士教學，留） | B
+124 | um die Kurve（第 2 次）+ 句首 Aber | B
+125 | 句首 Also,（第 7 次） | A
+129 | 句首 Also（第 8 次） | A
+137 | 句首 Also（第 9 次） | A
+172 | 句首 Also（第 10 次） | A
+173 | um die Kurve（第 4 次；171 是回放教學，留） | B
+198 | Unterm Strich（總結升華句型） | D
+1 | 句首 Und（第二句） | D
+8 | 句首 Und | D
+11 | 句首 Und drittens（與 Erstens/Zweitens 不對稱） | D
+14 | 句首 Und | D
+21 | 句首 Aber | D
+26 | 句首 Und | D
+28 | 句首 Aber | D
+43 | 句首 Und | D
+47 | 句首 Und | D
+49 | 句首 Und | D
+50 | 句首 Und | D
+67 | 句首 Doch | D
+68 | 句首 Und ×2 | D
+69 | 句首 Und | D
+74 | 句首 Und | D
+76 | 句首 Und | D
+84 | 句首 Und | D
+87 | 句首 Und | D
+96 | 句首 Und | D
+98 | 句首 Und（第一句；第二句 Und glasklar gerochen 是笑點，留） | D
+105 | 句首 Und | D
+111 | 句首 Doch | D
+116 | 句首 Und | D
+127 / 132 / 151 / 158 / 159 / 166 / 170 / 174 / 177 / 184 / 196 / 202 / 203 | 句首 Und／Aber／Doch／Dann（同類，合併一條） | D
+（未改，說明：5/168、55/180、133、171 為回放句，照原文留；3、16、29、44、79、100、152 的句首連接詞是轉折或笑點節拍，留。）
+
+改稿：
+1 | Du rennst, und unter deinen Füßen ist nichts als Schlamm. Die Bäume links und rechts sind drei Stockwerke hoch. | 節奏
+8 | Erstens: Rechnungen. Strom, Miete, Studienkredit. Auf jeder prangt ein knallroter Mahnstempel. | 節奏
+11 | Drittens: ein Handy und ein Elektroschocker. Den hat dir der Doc gegeben, als du zuletzt für ihn gejobbt hast. | 節奏
+13 | In dem Moment leuchtet dein Handy auf. Eine Nachricht vom Doc: "Wieder Arbeit für dich! Super Stundenlohn." "Denk an den Elektroschocker!" | 頻率
+14 | Es ist nicht das erste Mal, dass du für den Doc jobbst. Letztes Mal hat er auch gesagt, dass er zahlt. | 節奏
+21 | Du scrollst nur auf dem Handy und schaust nicht mal auf. | 節奏
+24 | Der Doc zeichnet dir eine lange Zeitleiste an die Tafel. | 頻率
+26 | Erst danach kommt die Kreidezeit, bis vor 66 Millionen Jahren. Der T. rex steht ganz am Ende. | 節奏
+28 | Seine Beine halten aber nur viermal so viel aus. Dabei wiegt er ganze achtmal so viel. Wenn die Beine ihn nicht tragen, kann er natürlich nicht schnell laufen. | 節奏
+43 | Die stopfst du mit dem Knopf in deinen Rucksack. | 節奏
+45 | Die Maschine reagiert nicht. Da haut der Doc kräftig drauf. | 頻率
+47 | Damals lag mitten in Nordamerika ein riesiges Meer. Du landest in der westlichen Hälfte. | 節奏
+49 | Du landest mit dem Gesicht zuerst. Hinter dir schließt sich der Tunnel. | 節奏
+50 | Hier ist es heiß und schwül, denn die Erde ist viel heißer als heute. Selbst an Nord- und Südpol gibt es keine großen Eisschilde. Wer dich als Erstes begrüßt? Die Mücken. Seit 66 Millionen Jahren haben sich Mücken kein bisschen verändert. | 節奏
+67 | Schau weiter nach Osten: Dort lag früher ein riesiges Meer. Es teilte Nordamerika in eine Ost- und eine Westhälfte. Jetzt ist davon kaum noch was übrig: nur eine seichte Bucht, die von Süden heraufreicht. | 節奏
+68 | Das Wetter? Es ist warm und feucht, im Jahresmittel etwa 11 bis 12 °C. Etwas wärmer als im heutigen Montana. Die meisten Bäume im Wald blühen: Palmen, Magnolien, Laubbäume. Keiner davon ist besonders hoch. Am Boden wachsen überall Farne, am Fluss Urweltmammutbäume. Du siehst auch Palmfarne und Ginkgos. | 節奏
+69 | Hier leben nicht nur Dinosaurier. Im Fluss gibt es Krokodile, Schildkröten und Fische, im Unterholz Eidechsen und Schlangen, in den Bäumen Vögel, und am Boden wuseln kleine Säugetiere herum. | 節奏
+71 | An dieser Stelle wurde 1902 das erste T.-rex-Skelett ausgegraben. | 頻率
+74 | Am Rand sickert noch langsam Wasser aus dem Schlamm. | 節奏
+76 | Da heben die Edmontosaurus am anderen Ufer alle gleichzeitig den Kopf. Keiner trinkt mehr. Alle schauen hinter dich. | 節奏
+81 | Tipp eins: Versteck dich. Du kriechst in die Farne, aber dein Hintern guckt noch raus. | 頻率
+84 | Jetzt starrt er dir direkt in die Augen. | 節奏
+85 | Tipp drei: Ab auf einen Baum! Du kletterst auf den nächstbesten. | 頻率
+87 | Das Überlebenshandbuch? Auf Seite eins stehen nur zwei Wörter: "Renn weg!" Leider liegt es gerade im Labor auf dem Tisch. Gleich daneben: deine Trinkflasche. | 節奏
+96 | Woher wissen Forscher das alles? | 節奏
+98 | Dein Trick von eben? Der T. rex hat dich glasklar gesehen. Und glasklar gerochen. | 節奏
+105 | Er steht weit weg, keucht und schaut dich an. Dieser Blick? Er wirkt fast ein bisschen gekränkt. | 節奏
+108 | Wie viel ein Knochen trägt, hängt aber nur von seiner Dicke ab. Er wird also nur viermal so stark. Jeder Knochen muss dann doppelt so viel tragen. | 頻率
+111 | So kräftig er auch ist, es nützt ihm nichts: Geht er übers Powerwalking hinaus, brechen seine Beinknochen. | 節奏
+113 | Das Ergebnis: Die Kleinsten sind langsam, die Größten auch. Am schnellsten sind die dazwischen. | 頻率
+116 | Wie haben Forscher berechnet, wie schnell der T. rex war? In den 1970er-Jahren hat der britische Zoologe Alexander | 節奏
+124 | Egal, welche Antwort stimmt, eins ist sicher: Ein T. rex beschleunigt langsam und ist beim Abbiegen noch langsamer. Wer flott zu Fuß ist, hat echte Chancen, ihn mit einem Haken abzuschütteln. | 頻率
+125 | Zurück zum T. rex von eben: Nicht, dass er dich nicht jagen wollte. Er konnte einfach nicht. | 頻率
+127 | Du hast einen T. rex abgehängt! Als erster Student der Geschichte! Und als Erster, der eigentlich schon vor zwei Jahren hätte fertig sein sollen. | 節奏
+129 | Du gehst lieber in den Wald. Na ja, da sieht's wenigstens nicht so nach Restaurant aus. | 頻率
+132 | Plötzlich gefriert dir das Lächeln. | 節奏
+137 | Er schafft etwa 24 bis 32 km/h. Ungefähr so schnell wie du. | 頻率
+151 | Das liegt nicht an dir. Die Insekten verstummen. Die Vögel auch. Und die drei von eben haben sich nicht mal umgedreht. Plötzlich verstehst du: Sie haben dich gar nicht gejagt. Sie sind um ihr Leben gerannt. | 節奏
+158 | Das Ergebnis: Geparden sind viel schneller als Impalas. Löwen sind etwas schneller als Zebras. | 節奏
+159 | Trotzdem entkommen Impalas und Zebras in zwei von drei Fällen. | 節奏
+166 | Er ist zu schnell, um zu bremsen, und muss einen großen Bogen laufen. Schon hast du ein, zwei Schritte Vorsprung. | 節奏
+170 | Du hörst es hinter dir keuchen. Der Geruch? Als hätte es ewig nicht die Zähne geputzt. | 節奏
+172 | Du schlägst plötzlich einen Haken, und der T. rex rauscht vorbei. | 頻率
+173 | Noch ein Haken, und er rauscht schon wieder vorbei. Bei 53 km/h kriegt er die Kurve einfach nicht. | 頻率
+174 | Diesmal fliegt er richtig auf die Schnauze. | 節奏
+177 | Du kannst wirklich nicht mehr und willst dich nur noch verstecken. | 節奏
+184 | Zahn? Hast du. Foto? Hast du auch. Auftrag endlich erledigt! Vor lauter Freude knallt dir die Kamera auf den Boden. | 節奏
+196 | Der Doc zieht die Scheine aus dem Umschlag und steckt eine Quittung hinein. | 節奏
+198 | Jetzt schuldest du dem Doc sogar noch Geld. | 用字
+202 | Auf deinem Schreibtisch liegt eine Rechnung mehr. | 節奏
+203 | Immerhin: Dein Handy ist voll aufgeladen. | 節奏
+改了 51 行

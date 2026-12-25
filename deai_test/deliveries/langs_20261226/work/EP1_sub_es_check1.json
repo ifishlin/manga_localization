@@ -1,0 +1,432 @@
+{
+ "ep": "EP1",
+ "lang": "es",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 16,
+  "tic_over": 8,
+  "repeat_over": 11,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 205,
+  "sentences": 415,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.22,
+  "sent_len_sd": 4.9,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": false
+ },
+ "flagged": {
+  "129": [
+   "[A/tier2] 「\\bBueno\\b」本集第 2 行（quota 1）"
+  ],
+  "156": [
+   "[A/tier2] 「\\bBueno\\b」本集第 3 行（quota 1）"
+  ],
+  "187": [
+   "[A/tier2] 「\\bBueno\\b」本集第 4 行（quota 1）"
+  ],
+  "56": [
+   "[A/tier2] 「\\bResulta que\\b」本集第 2 行（quota 1）"
+  ],
+  "176": [
+   "[A/tier2] 「\\bEn realidad\\b」本集第 2 行（quota 1）"
+  ],
+  "115": [
+   "[B/tier2] 「\\bClaro\\b」本集第 2 行（quota 1）"
+  ],
+  "189": [
+   "[B/tier2] 「\\bClaro\\b」本集第 3 行（quota 1）"
+  ],
+  "82": [
+   "[E/tier1] 「(?i)\\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\\b」本集第 2 行（quota 1）"
+  ],
+  "58": [
+   "[B/集內重複] 「guía de supervivencia」本集第 2 次，共 4 次"
+  ],
+  "87": [
+   "[B/集內重複] 「guía de supervivencia」本集第 3 次，共 4 次",
+   "[B/集內重複] 「justo al lado」本集第 3 次，共 3 次"
+  ],
+  "155": [
+   "[B/集內重複] 「guía de supervivencia」本集第 4 次，共 4 次"
+  ],
+  "38": [
+   "[B/集內重複] 「la pistola eléctrica」本集第 2 次，共 4 次"
+  ],
+  "138": [
+   "[B/集內重複] 「la pistola eléctrica」本集第 3 次，共 4 次"
+  ],
+  "141": [
+   "[B/集內重複] 「la pistola eléctrica」本集第 4 次，共 4 次"
+  ],
+  "54": [
+   "[B/集內重複] 「del tamaño justo」本集第 2 次，共 4 次"
+  ],
+  "113": [
+   "[B/集內重複] 「del tamaño justo」本集第 3 次，共 4 次"
+  ],
+  "133": [
+   "[B/集內重複] 「del tamaño justo」本集第 4 次，共 4 次"
+  ],
+  "161": [
+   "[B/集內重複] 「un giro brusco」本集第 2 次，共 4 次"
+  ],
+  "165": [
+   "[B/集內重複] 「un giro brusco」本集第 3 次，共 4 次",
+   "[B/集內重複] 「giro brusco y」本集第 2 次，共 3 次"
+  ],
+  "172": [
+   "[B/集內重複] 「un giro brusco」本集第 4 次，共 4 次",
+   "[B/集內重複] 「giro brusco y」本集第 3 次，共 3 次"
+  ],
+  "116": [
+   "[B/集內重複] 「qué tan rápido」本集第 2 次，共 4 次"
+  ],
+  "118": [
+   "[B/集內重複] 「qué tan rápido」本集第 3 次，共 4 次"
+  ],
+  "157": [
+   "[B/集內重複] 「qué tan rápido」本集第 4 次，共 4 次"
+  ],
+  "14": [
+   "[B/集內重複] 「la última vez」本集第 2 次，共 3 次"
+  ],
+  "201": [
+   "[B/集內重複] 「la última vez」本集第 3 次，共 3 次",
+   "[B/集內重複] 「doc dice que」本集第 3 次，共 3 次"
+  ],
+  "73": [
+   "[B/集內重複] 「justo al lado」本集第 2 次，共 3 次"
+  ],
+  "44": [
+   "[B/集內重複] 「doc dice que」本集第 2 次，共 3 次"
+  ],
+  "76": [
+   "[B/集內重複] 「detrás de ti」本集第 2 次，共 4 次"
+  ],
+  "134": [
+   "[B/集內重複] 「detrás de ti」本集第 3 次，共 4 次"
+  ],
+  "170": [
+   "[B/集內重複] 「detrás de ti」本集第 4 次，共 4 次"
+  ],
+  "152": [
+   "[B/集內重複] 「a km h」本集第 2 次，共 3 次"
+  ],
+  "173": [
+   "[B/集內重複] 「a km h」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [
+  "句首連接詞 92/415 = 22% > 10%（行 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 14, 21, 24, 26, 27, 28, 29, 40, 42, 43, 44, 45, 47, 49, 51, 53, 55, 64, 66, 67, 68, 69, 72, 74, 75, 76, 77, 79, 80, 81, 84, 85, 86, 87, 95, 96, 97, 98, 100, 105, 108, 111, 112, 116, 121, 123, 124, 125, 127, 129, 132, 135, 146, 150, 151, 152, 156, 159, 164, 166, 168, 172, 174, 175, 177, 180, 184, 185, 187, 188, 190, 191, 196, 199, 202）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "es-A-001",
+   "pattern": "\\bBueno\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 4,
+   "quota": 1,
+   "lids": [
+    7,
+    129,
+    156,
+    187
+   ]
+  },
+  {
+   "id": "es-A-002",
+   "pattern": "\\bResulta que\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    52,
+    56
+   ]
+  },
+  {
+   "id": "es-A-003",
+   "pattern": "\\bEn realidad\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    160,
+    176
+   ]
+  },
+  {
+   "id": "es-B-001",
+   "pattern": "\\bClaro\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 3,
+   "quota": 1,
+   "lids": [
+    52,
+    115,
+    189
+   ]
+  },
+  {
+   "id": "es-B-002",
+   "pattern": "\\bAsí es\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    9
+   ]
+  },
+  {
+   "id": "es-E-001",
+   "pattern": "(?i)\\bno (?:solo|sólo|solamente|simplemente)? ?[^.;!?]{1,30}, sino\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    89,
+    133
+   ]
+  },
+  {
+   "id": "es-E-008",
+   "pattern": "(?i)\\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 2,
+   "quota": 1,
+   "lids": [
+    28,
+    82
+   ]
+  }
+ ],
+ "repeats": {
+  "norteamérica hace millones de": [
+   20,
+   46
+  ],
+  "rápido corres más difícil": [
+   34,
+   171
+  ],
+  "cuanto más rápido corres": [
+   34,
+   171
+  ],
+  "graduado hace dos años": [
+   9,
+   127
+  ],
+  "una pistola eléctrica": [
+   11,
+   197
+  ],
+  "guía de supervivencia": [
+   41,
+   58,
+   87,
+   155
+  ],
+  "encima cada vez está": [
+   5,
+   168
+  ],
+  "pistola eléctrica te": [
+   11,
+   38
+  ],
+  "la pistola eléctrica": [
+   13,
+   38,
+   138,
+   141
+  ],
+  "una caminata rápida": [
+   111,
+   122
+  ],
+  "cable del cargador": [
+   12,
+   140
+  ],
+  "de cada tres veces": [
+   34,
+   159
+  ],
+  "y encima cada vez": [
+   5,
+   168
+  ],
+  "tu escritorio hay": [
+   7,
+   202
+  ],
+  "cuanto más grande": [
+   27,
+   109
+  ],
+  "tocas el bolsillo": [
+   38,
+   138
+  ],
+  "con toda claridad": [
+   88,
+   98
+  ],
+  "cuatro veces más": [
+   28,
+   108
+  ],
+  "del tamaño justo": [
+   30,
+   54,
+   113,
+   133
+  ],
+  "difícil es girar": [
+   34,
+   171
+  ],
+  "dos de cada tres": [
+   34,
+   159
+  ],
+  "la roca parpadea": [
+   55,
+   180
+  ],
+  "no puede correr": [
+   28,
+   100
+  ],
+  "túnel se cierra": [
+   49,
+   190
+  ],
+  "botella de agua": [
+   58,
+   87
+  ],
+  "falta un diente": [
+   103,
+   126
+  ],
+  "un tronco caído": [
+   104,
+   143
+  ],
+  "ocho veces más": [
+   28,
+   107
+  ],
+  "un giro brusco": [
+   35,
+   161,
+   165,
+   172
+  ],
+  "qué tan rápido": [
+   112,
+   116,
+   118,
+   157
+  ],
+  "la última vez": [
+   11,
+   14,
+   201
+  ],
+  "giro brusco y": [
+   35,
+   165,
+   172
+  ],
+  "un buen golpe": [
+   45,
+   188
+  ],
+  "en esta época": [
+   50,
+   53
+  ],
+  "justo al lado": [
+   54,
+   73,
+   87
+  ],
+  "doc dice que": [
+   20,
+   44,
+   201
+  ],
+  "detrás de ti": [
+   49,
+   76,
+   134,
+   170
+  ],
+  "no hay señal": [
+   52,
+   140
+  ],
+  "junto al río": [
+   68,
+   128
+  ],
+  "te puede ver": [
+   83,
+   92
+  ],
+  "hace un rato": [
+   98,
+   125
+  ],
+  "un gran mar": [
+   47,
+   67
+  ],
+  "poco a poco": [
+   66,
+   74
+  ],
+  "unos km h": [
+   32,
+   101
+  ],
+  "km h más": [
+   123,
+   137
+  ],
+  "a km h": [
+   32,
+   152,
+   173
+  ]
+ }
+}

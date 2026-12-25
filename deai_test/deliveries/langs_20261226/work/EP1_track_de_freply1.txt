@@ -1,0 +1,8 @@
+24 | OK
+27 | OK
+28 | Seine Beine tragen nur viermal so viel, er wiegt aber achtmal so viel. Die Beine halten nicht. Kein Tempo drin. | 轉折「aber」放錯句
+43 | Per Knopfdruck stopfst du sie in den Rucksack. | 「mit dem Knopf」不像人話
+84 | OK
+96 | OK
+129 | Ab in den Wald. Der sieht zumindest weniger nach Restaurant aus. | 「wenigstens weniger」拗口
+不順 3 行

@@ -1,0 +1,101 @@
+你是拉美西班牙文（字幕）母語、懂中文的審稿人。下面每一段是一句剛從中文重新翻譯的句子，附前後句當上下文。請逐句檢查：
+1. 意思和中文是否一致（不能漏掉中文點名的對象或動作，不能多加中文沒有的東西，數字、人名、譯名不能變）。
+2. 念起來／看起來像不像母語者寫的，有沒有翻譯腔或 AI 腔（例如空洞的過渡句、三件式排比、「不是 A 而是 B」套路）。
+3. 和前後句接不接得上。
+這是字幕文字（幾條字幕用空格接成一行，分段照舊）。對觀眾用 tú、不標性別，el Doc、la guía de supervivencia、Rocky（EP2 的甲龍）、T. rex，恐龍名小寫西班牙化（alamosaurio）。
+
+只回報有問題的句子，格式每行一條：
+`id | 改後全文 | 哪裡有問題`
+沒問題的句子寫 `id | OK`。改句長度要和目前的句子差不多（±15%）。不要用破折號。
+
+### EP1R-06-11d#1（EP1）
+前一句中文：走著走著，你口渴了。打開背包一看，放水壺的地方空空的。（停）原來水壺跟生存指南，一起留在實驗室了。
+前一句拉美西班牙文（字幕）：Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía del Doc.
+**這句中文：你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。**
+**這句拉美西班牙文（字幕）：Todavía te lamentas cuando oyes agua correr. Por fin, algo bueno hoy.**
+下一句中文：河的對岸，有一群鴨嘴龍在喝水，每一隻都跟大象差不多大，看起來脾氣很好。
+下一句拉美西班牙文（字幕）：Al otro lado del río bebe una manada de edmontosaurios, con pico de pato. Son casi del tamaño de un elefante y se ven muy mansos.
+### EP1R-09-02d#1（EP1）
+前一句中文：而且邊緣的泥巴，還在慢慢滲水。
+前一句拉美西班牙文（字幕）：El lodo de los bordes todavía suelta agua poco a poco.
+**這句中文：你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。**
+**這句拉美西班牙文（字幕）：Buscas la siguiente huella. No hay ninguna. El que la dejó se detuvo justo aquí.**
+下一句中文：這時對岸的鴨嘴龍，同時抬起頭，全都不喝水了。而牠們，全都在看你的後面。
+下一句拉美西班牙文（字幕）：En la otra orilla, los edmontosaurios levantan la cabeza al mismo tiempo. Todos dejan de beber. Y todos miran detrás de ti.
+### EP1R-09-10#1（EP1）
+前一句中文：蕨類擋得住牠的眼睛，卻擋不住牠的鼻子。因為暴龍的鼻子，超級靈。
+前一句拉美西班牙文（字幕）：Los helechos te ocultan de sus ojos, pero no de su nariz. El T. rex tiene un olfato finísimo.
+**這句中文：秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。**
+**這句拉美西班牙文（字幕）：Truco dos: si no te mueves, no te puede ver. Otra mentira de las películas. El T. rex quizá vea incluso mejor que un águila.**
+下一句中文：而牠現在，正盯著你的眼睛看。
+下一句拉美西班牙文（字幕）：Ahora mismo te está mirando fijo a los ojos.
+### EP1R-11-05d#1（EP1）
+前一句中文：你一邊跑，一邊回頭舉起相機。手一直在抖，但你還是按下了快門。
+前一句拉美西班牙文（字幕）：Sin dejar de correr, volteas y levantas la cámara. Te tiemblan las manos, pero aun así tomas la foto.
+**這句中文：照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。**
+**這句拉美西班牙文（字幕）：La foto salió algo borrosa, pero se nota que es un T. rex. Media misión cumplida. Falta un diente.**
+下一句中文：你站上倒下來的樹幹，跟牠揮手說再見。
+下一句拉美西班牙文（字幕）：Te subes a un tronco caído y le dices adiós con la mano.
+### ce76e78#1（EP1）
+前一句中文：那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+前一句拉美西班牙文（字幕）：¿Y cómo calcularon los científicos la velocidad del T. rex? En los años 70, el zoólogo británico Alexander
+**這句中文：發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。**
+**這句拉美西班牙文（字幕）：notó algo: del hurón al rinoceronte, la velocidad de un animal sigue la misma regla. Depende del largo de las patas y de lo que avanza cada zancada.**
+下一句中文：所以只要量出恐龍的屁股有多高、一步跨多遠，就能估出牠的速度。就像看鐘擺有多長，就知道它擺得多快。
+下一句拉美西班牙文（字幕）：Si mides a qué altura está el trasero de un dinosaurio y qué tan larga es su zancada, puedes estimar su velocidad. Es como con un péndulo: por su largo sabes a qué ritmo oscila.
+### EP1R-13-06f#1（EP1）
+前一句中文：你想起來，博士還講過一件事，只是那時候，你在打哈欠。跑最快的，不是最大隻的，而是剛剛好的。
+前一句拉美西班牙文（字幕）：Recuerdas otra cosa que dijo el Doc mientras tú bostezabas: los más rápidos no son los más grandes, sino los del tamaño justo.
+**這句中文：想到一半，你背後的蕨類，動了一下。（停）**
+**這句拉美西班牙文（字幕）：A mitad de ese pensamiento, los helechos que tienes atrás se mueven.**
+下一句中文：可是，今天根本沒有風啊。
+下一句拉美西班牙文（字幕）：Pero hoy no hay nada de viento.
+### EP1R-14-03#1（EP1）
+前一句中文：牠時速大概二十四到三十二公里，跟你跑得差不多快。
+前一句拉美西班牙文（字幕）：Corre entre 24 y 32 km/h, más o menos lo mismo que tú.
+**這句中文：你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。**
+**這句拉美西班牙文（字幕）：Te tocas el bolsillo: ¡la pistola sigue ahí! La sacas y aprietas el gatillo.**
+下一句中文：（停）喀。電量，零。
+下一句拉美西班牙文（字幕）：Clic. Batería: cero.
+### S00-4#1（EP2）
+前一句中文：至於天上掉下來的，是一顆顆小玻璃珠。
+前一句拉美西班牙文（字幕）：Y lo que cae del cielo son pequeñas cuentas de vidrio.
+**這句中文：你心裡大概只有一個問題：**
+**這句拉美西班牙文（字幕）：Seguro solo tienes una pregunta en la cabeza:**
+下一句中文：我只是回來拿個背包，
+下一句拉美西班牙文（字幕）：Solo volví por mi mochila,
+### S02-6#1（EP2）
+前一句中文：說完，博士又把那本生存指南推了過來。這一次，你倒是有把它塞進袋子裡。
+前一句拉美西班牙文（字幕）：Dicho esto, el Doc te vuelve a pasar la guía de supervivencia. Y esta vez, sí la metes en la bolsa.
+**這句中文：你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。**
+**這句拉美西班牙文（字幕）：Metes también papitas, comida y agua. Pero todo eso es para un viejo amigo.**
+下一句中文：（停）書上說，想在這次撞擊後活下來，你得帶保暖的衣服，和至少六年份的糧食。
+下一句拉美西班牙文（字幕）：El libro dice que, para sobrevivir a este impacto, tendrías que llevar ropa de abrigo y comida para al menos seis años.
+### S11-1#1（EP2）
+前一句中文：（停）可是你連一隻甲龍都追不上。
+前一句拉美西班牙文（字幕）：Y tú ni siquiera puedes alcanzar a un anquilosaurio.
+**這句中文：撞擊過了十五分鐘左右，**
+**這句拉美西班牙文（字幕）：Unos 15 minutos después del impacto,**
+下一句中文：天上，開始下起小玻璃珠。
+下一句拉美西班牙文（字幕）：del cielo empiezan a llover pequeñas cuentas de vidrio.
+### S12-1#1（EP2）
+前一句中文：牠愣了一下，（停）終於跟著你走了。早知道用講的就好。
+前一句拉美西班牙文（字幕）：Se queda inmóvil un momento, y por fin te sigue. Hubiera bastado con pedírselo.
+**這句中文：你們一路爬到了那個大山洞。**
+**這句拉美西班牙文（字幕）：Los dos suben hasta esa cueva grande.**
+下一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+下一句拉美西班牙文（字幕）：Apenas entran, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra.
+### S12-2#1（EP2）
+前一句中文：你們一路爬到了那個大山洞。
+前一句拉美西班牙文（字幕）：Los dos suben hasta esa cueva grande.
+**這句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。**
+**這句拉美西班牙文（字幕）：Apenas entran, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra.**
+下一句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+下一句拉美西班牙文（字幕）：Es la onda de choque del impacto: el estampido sónico. Tardó unas dos horas y media en llegar a Hell Creek.
+### S12-2#2（EP2）
+前一句中文：才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+前一句拉美西班牙文（字幕）：Apenas entran, un estruendo enorme llega desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra.
+**這句中文：是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。**
+**這句拉美西班牙文（字幕）：Es la onda de choque del impacto: el estampido sónico. Tardó unas dos horas y media en llegar a Hell Creek.**
+下一句中文：（停）聲音在空氣裡，走得最慢。
+下一句拉美西班牙文（字幕）：En el aire, el sonido es lo más lento de todo.

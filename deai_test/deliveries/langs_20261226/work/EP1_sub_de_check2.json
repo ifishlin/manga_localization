@@ -1,0 +1,254 @@
+{
+ "ep": "EP1",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 8,
+  "tic_over": 1,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [],
+  "draft_eps": [],
+  "lines": 205,
+  "sentences": 429,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 4.3,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": false,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {
+  "198": [
+   "[E/tier1] 「(?i)\\b(?:alles in allem|zusammenfassend|unterm Strich|die Moral von der Geschicht|das ist die Macht|und so endet)\\b」本集第 1 行（quota 0）"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    7,
+    12
+   ]
+  },
+  {
+   "id": "de-A-004",
+   "pattern": "\\b[Dd]as heißt\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    72
+   ]
+  },
+  {
+   "id": "de-B-001",
+   "pattern": "\\bGenau\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    9
+   ]
+  },
+  {
+   "id": "de-E-001",
+   "pattern": "(?i)\\bnicht (?:nur |einfach |bloß )?[^.;!?]{1,30}, sondern\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    107,
+    133
+   ]
+  },
+  {
+   "id": "de-E-004",
+   "pattern": "(?i)\\b(?:alles in allem|zusammenfassend|unterm Strich|die Moral von der Geschicht|das ist die Macht|und so endet)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 0,
+   "lids": [
+    198
+   ]
+  },
+  {
+   "id": "de-E-008",
+   "pattern": "(?i)\\b(?:wahrhaft|unglaublich|atemberaubend|beeindruckend|ultimativ|ein Zeugnis|schlichtweg)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    82
+   ]
+  }
+ ],
+ "repeats": {
+  "rennt desto schwerer kommt": [
+   34,
+   171
+  ],
+  "schneller man rennt desto": [
+   34,
+   171
+  ],
+  "obendrein kommt es immer": [
+   5,
+   168
+  ],
+  "man rennt desto schwerer": [
+   34,
+   171
+  ],
+  "desto schwerer kommt man": [
+   34,
+   171
+  ],
+  "schließt sich der tunnel": [
+   49,
+   190
+  ],
+  "einen umgestürzten stamm": [
+   104,
+   143
+  ],
+  "auf deinem schreibtisch": [
+   7,
+   202
+  ],
+  "sondern eins mit genau": [
+   30,
+   133
+  ],
+  "je schneller man rennt": [
+   34,
+   171
+  ],
+  "schon vor zwei jahren": [
+   9,
+   127
+  ],
+  "schwerer kommt man um": [
+   34,
+   171
+  ],
+  "berechnet wie schnell": [
+   112,
+   116
+  ],
+  "plötzlich einen haken": [
+   161,
+   172
+  ],
+  "kommt es immer näher": [
+   5,
+   168
+  ],
+  "zwei von drei fällen": [
+   34,
+   159
+  ],
+  "und obendrein kommt": [
+   5,
+   168
+  ],
+  "nicht bewegst sieht": [
+   83,
+   92
+  ],
+  "etwas schneller als": [
+   120,
+   158
+  ],
+  "fertig sein sollen": [
+   9,
+   127
+  ],
+  "blinzelt der stein": [
+   55,
+   180
+  ],
+  "bewegst sieht dich": [
+   83,
+   92
+  ],
+  "ein riesiges meer": [
+   47,
+   67
+  ],
+  "kommt man um die": [
+   34,
+   171
+  ],
+  "man um die kurve": [
+   34,
+   171
+  ],
+  "doppelt so groß": [
+   27,
+   107
+  ],
+  "achtmal so viel": [
+   28,
+   107
+  ],
+  "am anderen ufer": [
+   60,
+   76
+  ],
+  "leider liegt es": [
+   87,
+   155
+  ],
+  "zu schnell um": [
+   161,
+   166
+  ],
+  "etwa so groß": [
+   60,
+   183
+  ],
+  "kaum bist du": [
+   90,
+   169
+  ],
+  "foto hast du": [
+   126,
+   184
+  ],
+  "bis zu km h": [
+   32,
+   152
+  ],
+  "etwa km h": [
+   32,
+   101
+  ]
+ }
+}

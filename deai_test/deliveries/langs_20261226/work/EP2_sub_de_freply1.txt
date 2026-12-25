@@ -1,0 +1,41 @@
+2 | OK
+10 | OK
+12 | OK
+13 | OK
+20 | OK
+23 | OK
+24 | OK
+30 | OK
+33 | OK
+43 | OK
+46 | OK
+48 | OK
+61 | OK
+64 | OK
+66 | OK
+70 | OK
+71 | OK
+86 | OK
+91 | OK
+95 | OK
+99 | OK
+106 | OK
+111 | OK
+112 | OK
+120 | OK
+125 | OK
+136 | OK
+139 | OK
+143 | Ihre Beine sind wie Säulen. Sie stampfen dicht an euch vorbei und schieben sich genau zwischen euch und den T. rex. Der T. rex macht kehrt und läuft davon. | vorbei 接 stehen 動靜不接
+155 | OK
+164 | OK
+183 | OK
+185 | OK
+187 | Im Buch steht noch etwas: Wenn du dort Hunger kriegst, iss bloß keins von diesen kleinen Tieren, die aussehen wie Spitzmäuse. | damals 配現在式怪
+191 | OK
+192 | OK
+198 | Das Gestein, das der Einschlag hinterlassen hatte, verriet ihnen: Der Brocken war ein dunkler „kohlenstoffhaltiger Asteroid“. Ursprünglich kam er von noch weiter draußen als Jupiter. | Er 指到 Einschlag
+199 | OK
+202 | OK
+203 | OK
+不順 3 行

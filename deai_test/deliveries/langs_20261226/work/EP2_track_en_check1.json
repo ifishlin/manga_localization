@@ -1,0 +1,205 @@
+{
+ "ep": "EP2",
+ "lang": "en",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 6,
+  "tic_over": 0,
+  "repeat_over": 2,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 187,
+  "sentences": 281,
+  "pause_lines": 26,
+  "pause_short": 8,
+  "pause_short_ratio": 0.31,
+  "opener_ratio": 0.17,
+  "sent_len_sd": 5.5,
+  "triple": 0,
+  "pass": false
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": false,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": false
+ },
+ "flagged": {
+  "179": [
+   "[B/集內重複] 「life on earth」本集第 2 次，共 3 次"
+  ],
+  "182": [
+   "[B/集內重複] 「life on earth」本集第 3 次，共 3 次"
+  ],
+  "183": [
+   "[B/集內重複] 「in hell creek」本集第 2 次，共 3 次"
+  ],
+  "185": [
+   "[B/集內重複] 「in hell creek」本集第 3 次，共 3 次"
+  ]
+ },
+ "callbacks": {},
+ "c_flags": [
+  "句首連接詞 48/281 = 17% > 10%（行 2, 10, 12, 14, 15, 20, 21, 23, 26, 30, 36, 42, 46, 59, 61, 66, 70, 71, 78, 86, 91, 93, 99, 106, 112, 116, 118, 120, 125, 126, 137, 141, 143, 153, 155, 159, 164, 170, 174, 177, 183, 189, 191, 199, 202, 203）"
+ ],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    192
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    202
+   ]
+  },
+  {
+   "id": "en-A-007",
+   "pattern": "\\b[Jj]ust like that\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    13
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    1,
+    177
+   ]
+  },
+  {
+   "id": "en-E-008",
+   "pattern": "(?i)\\b(?:truly|incredibly|remarkable|astonishing|mind-blowing|jaw-dropping|unbelievable|staggering|a testament to|game-changer|the ultimate|nothing short of)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    86
+   ]
+  }
+ ],
+ "repeats": {
+  "the cretaceous three days": [
+   12,
+   27
+  ],
+  "it's about miles wide": [
+   19,
+   193
+  ],
+  "around the same time": [
+   60,
+   200
+  ],
+  "like an oven cranked": [
+   103,
+   125
+  ],
+  "than mount everest": [
+   19,
+   82
+  ],
+  "ring of mountains": [
+   84,
+   197
+  ],
+  "tiny glass beads": [
+   3,
+   102
+  ],
+  "oven cranked all": [
+   103,
+   125
+  ],
+  "sky like an oven": [
+   103,
+   125
+  ],
+  "your student id": [
+   10,
+   202
+  ],
+  "three days ago": [
+   12,
+   65
+  ],
+  "the other side": [
+   44,
+   98
+  ],
+  "little peak in": [
+   51,
+   85
+  ],
+  "miles a second": [
+   70,
+   78
+  ],
+  "stay away from": [
+   105,
+   139
+  ],
+  "to high ground": [
+   107,
+   139
+  ],
+  "life on earth": [
+   60,
+   179,
+   182
+  ],
+  "a few seconds": [
+   71,
+   83
+  ],
+  "the whole sky": [
+   71,
+   125
+  ],
+  "in hell creek": [
+   113,
+   183,
+   185
+  ],
+  "layer of dirt": [
+   183,
+   190
+  ],
+  "way up high": [
+   123,
+   124
+  ]
+ }
+}
