@@ -1,0 +1,88 @@
+{
+ "ep": "EP2",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 2,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 308,
+  "pause_lines": 28,
+  "pause_short": 16,
+  "pause_short_ratio": 0.57,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 3.6,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-A-001",
+   "pattern": "\\bAlso\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    14,
+    59
+   ]
+  }
+ ],
+ "repeats": {
+  "backofen auf höchster stufe": [
+   103,
+   125
+  ],
+  "zum backofen auf höchster": [
+   103,
+   125
+  ],
+  "zum mittelpunkt der erde": [
+   161,
+   204
+  ],
+  "zur großen höhle": [
+   138,
+   147
+  ],
+  "ring aus bergen": [
+   84,
+   197
+  ],
+  "hoch höher als": [
+   81,
+   82
+  ],
+  "weg vom wasser": [
+   105,
+   139
+  ],
+  "der boden bebt": [
+   118,
+   142
+  ]
+ }
+}

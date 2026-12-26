@@ -1,0 +1,17 @@
+S01-1a#1 | LOSS | Drops the narrator’s invitation to rewind time. | Rebobinemos un poco. En tu escritorio hay más cuentas por pagar.
+S01-2b#1 | LOSS | Omits that you only realize the card is missing when your turn comes. | Solo al llegar tu turno notas que falta tu credencial de estudiante.
+S01-3b#1 | WRONG | Changes a specific point in the past into a duration. | Tu mochila sigue tirada en el Cretácico de hace tres días.
+S03-4#1 | UNNATURAL | “La segunda bolsa que come” sounds like he eats the bag itself. | Después de todo, es apenas su segunda bolsa de papitas.
+S05-1#1 | UNNATURAL | “Una tenue luna de día” sounds awkward. | Aún es de día y se ve una luna pálida.
+S05-9#1 | WRONG | “Hasta entonces, casi todos” overstates “most at the time.” | Por entonces, la mayoría de los astrónomos creía imposible que a la Tierra le cayera una roca tan grande.
+S08-10#2 | LOSS | Omits the size of the dangerous waves. | Pero hay olas enormes. ¡Qué dilema!
+c4fa9da#2 | WRONG | 發熱 means emitting heat, not shining. | Cuando llegan al suelo, ya no queman. Pero cientos de millones irradian calor a la vez y convierten el cielo entero en un horno al máximo.
+S11-9#1 | UNNATURAL | “Se esconde bajo tierra del calor” is awkward and loses the burrow detail. | Come insectos y se refugia del calor en madrigueras.
+c4f8673#1 | LOSS | “Irse” omits that the T. rex runs away. | El T. rex debe dar media vuelta y salir corriendo.
+S12-2#1 | UNNATURAL | “Apenas llegan, un estruendo enorme llega” repeats the verb awkwardly. | Apenas llegan, se oye un estruendo desde el horizonte, al sur.
+S12-4#1 | LOSS | Omits that the button takes you home. | Por fin recuperas tu mochila con el botón para volver a casa.
+S12-5#1 | LOSS | Omits that you pull Rocky along. | Lo jalas y entran juntos.
+c85f1de#1 | UNNATURAL | “Abres las últimas papitas” awkwardly omits the bag. | Abres la última bolsa de papitas. Mitad para cada uno.
+c629344#1 | LOSS | “Lluvia de vidrio” loses the bead shape. | Afuera va cesando la lluvia de cuentas de vidrio.
+S15-3#1 | LOSS | Omits that the machine is a time machine. | El Doc dice que esta vez no fue un trabajo. Fue a cambio de prestarte la máquina del tiempo. Así que no hay paga.
+DONE 16 problems

@@ -1,0 +1,18 @@
+E=[
+('sub_es','S01-1a#1',"Rebobinemos un poco. En tu escritorio se acumulan más cuentas por pagar.",'LOSS',"漏掉「先把時間倒回去」"),
+('sub_es','S01-2b#1',"Solo al llegar tu turno notas que falta tu credencial de estudiante.",'LOSS',"漏掉「輪到你的時候才發現」"),
+('sub_es','S01-3b#1',"Tu mochila sigue tirada en el Cretácico de hace tres días.",'WRONG',"「desde hace tres días」把時間點改成持續三天"),
+('sub_es','S03-4#1',"Le sirves las papitas y se las come feliz. Después de todo, es la segunda bolsa de papitas de su vida.",'UNNATURAL',"「la segunda bolsa que come」像在吃袋子"),
+('sub_es','S05-1#1',"Esperas y esperas, y el sol empieza a caer hacia el oeste. En el cielo asoma una luna pálida, en pleno día.",'UNNATURAL',"「una tenue luna de día」彆扭"),
+('sub_es','S05-9#1',"Por entonces, la mayoría de los astrónomos creía imposible que a la Tierra le cayera una roca tan grande.",'WRONG',"「Hasta entonces, casi todos」比中文「當時大部分」更誇大"),
+('sub_es','S08-10#2',"El mar suele ser el mejor aislante contra el calor, y la playa, el lugar más fresco. Pero hay olas enormes. Todo un dilema.",'LOSS',"漏掉「大」浪"),
+('sub_es','c4fa9da#2',"Cuando llegan al suelo, ya no queman. El problema son los cientos de millones que irradian calor a la vez allá arriba: calientan el cielo entero como un horno al máximo.",'WRONG',"「brillan」是發光；中文是「發熱」"),
+('sub_es','S11-9#1',"Este come insectos y se refugia del calor en madrigueras. Tiene pelaje, así que no le importa cuánto frío haga después.",'UNNATURAL',"「se esconde bajo tierra del calor」彆扭，也漏掉「洞」"),
+('sub_es','c4f8673#1',"Con patas como columnas, pasan pisando fuerte junto a ustedes. Quedan justo en medio, entre ustedes y el T. rex. Al T. rex no le queda más que dar media vuelta y salir corriendo.",'LOSS',"「irse」漏掉「跑」了"),
+('sub_es','S12-2#1',"Apenas llegan, se oye un estruendo enorme desde el horizonte, al sur. Te zumban los oídos y hasta el aire vibra.",'UNNATURAL',"「Apenas llegan … llega」動詞重複"),
+('sub_es','S12-4#1',"Por fin recuperas tu mochila. Adentro está el botón de regreso a casa.",'LOSS',"「regresar」漏掉「回家」"),
+('sub_es','S12-5#1',"Lo jalas hacia adentro y entran juntos. No son los únicos en la cueva: triceratops y edmontosaurios también entraron apretujados.",'LOSS',"漏掉「拉著牠」"),
+('sub_es','c85f1de#1',"Abres la última bolsa de papitas y la comparten mitad y mitad.",'UNNATURAL',"「las últimas papitas」漏掉「包」"),
+('sub_es','c629344#1',"Pasan toda la noche en la cueva. Afuera, la lluvia de cuentas de vidrio poco a poco se detiene. El cielo pierde su brillo rojo. Solo en los bosques lejanos se ve todavía un poco de fuego. Al final, ya no se oye nada. Excepto los ronquidos del triceratops.",'LOSS',"「lluvia de vidrio」漏掉「珠」"),
+('sub_es','S15-3#1',"Sobre la paga, el Doc dice que esta vez no fue un trabajo: era el trato a cambio de prestarte la máquina del tiempo. Así que no hay dinero.",'LOSS',"「la máquina」漏掉是時光機"),
+]

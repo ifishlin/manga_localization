@@ -1,0 +1,205 @@
+{
+ "ep": "EP2",
+ "lang": "en",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 5,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 326,
+  "pause_lines": 28,
+  "pause_short": 7,
+  "pause_short_ratio": 0.25,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 5.7,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-004",
+   "pattern": "\\b[Tt]urns out\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    192
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    202
+   ]
+  },
+  {
+   "id": "en-B-005",
+   "pattern": "\\bevery single\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    124
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    1,
+    94
+   ]
+  }
+ ],
+ "repeats": {
+  "the ground starts shaking": [
+   114,
+   142
+  ],
+  "minutes after the impact": [
+   113,
+   121
+  ],
+  "about minutes after the": [
+   113,
+   121
+  ],
+  "it's about miles wide": [
+   19,
+   193
+  ],
+  "the school cafeteria": [
+   9,
+   13
+  ],
+  "around the same time": [
+   60,
+   200
+  ],
+  "like an oven cranked": [
+   103,
+   125
+  ],
+  "than mount everest": [
+   19,
+   82
+  ],
+  "though it's called": [
+   46,
+   204
+  ],
+  "ring of mountains": [
+   84,
+   197
+  ],
+  "oven cranked all": [
+   103,
+   125
+  ],
+  "sky like an oven": [
+   103,
+   125
+  ],
+  "your student id": [
+   10,
+   202
+  ],
+  "it wasn't until": [
+   62,
+   196
+  ],
+  "want to survive": [
+   98,
+   107
+  ],
+  "three days ago": [
+   12,
+   65
+  ],
+  "back and forth": [
+   33,
+   117
+  ],
+  "the other side": [
+   44,
+   98
+  ],
+  "little peak in": [
+   51,
+   85
+  ],
+  "miles a second": [
+   70,
+   78
+  ],
+  "stay away from": [
+   105,
+   139
+  ],
+  "life on earth": [
+   60,
+   182
+  ],
+  "a few seconds": [
+   71,
+   83
+  ],
+  "the whole sky": [
+   71,
+   125
+  ],
+  "guide says to": [
+   108,
+   139
+  ],
+  "layer of dirt": [
+   183,
+   190
+  ],
+  "the big cave": [
+   138,
+   147
+  ],
+  "find a cave": [
+   107,
+   139
+  ],
+  "way up high": [
+   123,
+   124
+  ]
+ }
+}
