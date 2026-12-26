@@ -1,0 +1,20 @@
+EP1R-04-N05#1 | LOSS | The Doc holds one dinosaur in each hand. | Der Doc legt los. Lektion eins. Je größer, desto langsamer. In jeder Hand hält er einen Dino. Der große ist doppelt so hoch wie der kleine.
+c47d2a5#1 | UNNATURAL | Dub "Die Beine halten nicht" sounds incomplete. | Das packen sie nicht. Nix mit Tempo.
+c47d2a5#1 | WRONG | Subtitles soften the legs' inability to support the weight to "kaum". | Das halten die Beine nicht aus. So kann er nicht schnell laufen.
+EP1R-04-N18#2 | WRONG | Dub says pressing the button puts the object into the backpack. The button goes in too. | Du stopfst sie samt Knopf in den Rucksack.
+EP1R-08-08#1 | WRONG | "Unterholz" means undergrowth, whereas 草叢 means grass. | im Gras Eidechsen und Schlangen
+EP1R-09-02d#1 | WRONG | In both versions, "ihn" appears to refer to the nonexistent next footprint. | Das Tier ist genau hier stehen geblieben.
+EP1R-09-11#1 | WRONG | "Nächstbesten" means the first convenient tree, whereas 最近 means the nearest. | Du kletterst auf den nächsten.
+EP1R-12-11d#2 | UNNATURAL | "Übers Powerwalking hinaus" awkwardly invokes a specific sport. | So stark er auch ist, er kann höchstens zügig gehen. Sonst brechen ihm die Beinknochen.
+EP1R-12-18d#1 | WRONG | "Sonst noch" implies an additional calculation method that zh does not specify. | Wie haben Forscher denn berechnet, wie schnell der T. rex war?
+ce76e78#1 | UNNATURAL | Subtitle clause "wie schnell ein Tier läuft, folgt derselben Regel" is syntactically awkward. | etwas entdeckt. Ob Frettchen oder Nashorn, für alle gilt dieselbe Regel. Das Lauftempo hängt von Beinlänge und Schrittlänge ab.
+EP1R-13-06f#1 | UNNATURAL | Subtitle "Mitten im Gedanken" is unidiomatic here. | Du überlegst noch, da zuckt der Farn hinter dir.
+EP1R-18-N06#1 | WRONG | Subtitle "Laut Quittung" attributes the debt to the receipt rather than the calculation. | Am Ende schuldest du dem Doc sogar noch Geld.
+EP1R-09-15#1 | LOSS | The generic statement about typing hands loses the joke about your own hands giving out. | Er beißt ins Leere. Glück, kein Reflex. Deine Hände tippen sonst nur und sind längst schlapp.
+EP1R-12-16#1 | LOSS | "Genau die richtige Größe" never identifies medium-sized animals as the fastest. | Am schnellsten sind die Mittelgroßen.
+EP1R-12-16#2 | LOSS | The approximate weight threshold becomes exact. | Dinos ab rund zweitausendsiebenhundert Kilo entkommt wohl, wer jung und fit ist.
+ce76e78#1 | LOSS | The dub omits the discovery and leaves running speed implicit. | etwas entdeckt. Ob Frettchen oder Nashorn, das Tempo hängt immer von Beinlänge und Schrittlänge ab.
+EP1R-13-06f#1 | UNNATURAL | Dub "Mitten im Gedanken" is unidiomatic here. | Du überlegst noch, da zuckt der Farn hinter dir. (pause)
+EP1R-14-16#1 | LOSS | Dub "Sie fliehen" loses the emphasis on fleeing for their lives. | Nicht wegen dir. Insekten und Vögel verstummen. Keins blickt zurück. (pause) Du begreifst, die drei jagen dich nicht. Sie rennen um ihr Leben.
+EP1R-17-07#1 | LOSS | "Landet" omits the tooth bouncing toward your feet. | Da hüpft etwas vor deine Füße.
+DONE 19 problems

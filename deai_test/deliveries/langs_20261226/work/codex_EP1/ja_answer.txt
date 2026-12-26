@@ -1,0 +1,21 @@
+EP1R-09-06d#1 | WRONG | 噛み砕く means crush, whereas 咬得穿 means pierce through. | ひと噛みで、トリケラトプスの骨さえ貫く。
+EP1R-10-09#1 | UNNATURAL | Dub — その目と鼻に awkwardly makes both organs the recipient of 丸見え. | だから、さっきの君の作戦は……(pause) 丸見えで、においも嗅ぎ取られてた。
+EP1R-11-02#1 | WRONG | Specifies a fracture where zh says the leg bones cannot withstand the load. | 走れば、脚の骨がもたないんだ。
+EP1R-12-24#1 | WRONG | 砕ける exaggerates structural failure into shattering. | 結果、早歩きが限界で、走れば脚の骨がもたない。
+EP1R-13-06f#1 | LOSS | Subtitle — 動く loses the brief, single movement in 動了一下. | 考えてると 背後のシダがピクリ
+EP1R-14-17d#1 | UNNATURAL | 大きさが大好物 makes size itself the favorite food. | 若いやつは、君サイズの獲物が大好物だ。
+EP1R-15-10n#1 | TTS | 二三歩 risks being read as twenty-three steps. | 相手があと二、三歩まで迫ったら、
+EP1R-17-05#1 | LOSS | 尻尾 omits the distinctive tail club in 尾錘. | 尾のこん棒で、若いティラノサウルスを吹っ飛ばす。
+EP1R-17-06#1 | LOSS | Drops 早就, which emphasizes how long ago you forgot. | 君は岩なんてとっくに忘れてたけど、(pause) 岩は君を覚えてたよ。
+EP1R-17-14d#1 | WRONG | すぐに adds immediacy absent from 然後. | そしてトンネルが閉じる。(pause)
+EP1R-17-15d#1 | WRONG | だけが asserts that nothing else was left behind. | でも君のリュックは地面に残った。中には財布と学生証。
+EP1R-18-N06#1 | UNNATURAL | 差し引くと 結果は is redundant and weakens the reversal. | 差し引くと 逆に君が博士に借金だ
+EP1R-06-06r#1 | UNNATURAL | 今日初めて lacks the verb expressing your first realization. | 今日初めて、悪くないバイトだと思う。
+EP1R-09-15#1 | LOSS | Drops 毎天 and 早就, weakening the explanation for the lucky escape. | ひと噛み、空振り。反射神経じゃなく運だ。毎日キーしか打たない手はとうに限界。
+EP1R-10-05#1 | LOSS | The ranking now refers to the olfactory bulb without explicitly identifying the sense of smell. | ティラノはここが特に発達し、嗅覚は恐竜屈指だ。
+ce76e78#1 | UNNATURAL | Dub — 速さは同じ法則 equates speed with a law. | あることに気づいた。フェレットもサイも、法則は同じ。速さは脚の長さと歩幅で決まる。
+EP1R-13-06f#1 | LOSS | Dub — 動いた loses the momentary twitch in 動了一下. | 考えてると、背後のシダがぴくり。(pause)
+EP1R-14-03#1 | LOSS | Dub — Omits feeling inside your pocket and discovering the stun gun is still there. | ポケットを探る。スタンガンはまだある。取り出してスイッチを押す。
+EP1R-15-02#1 | LOSS | また研究室だ leaves the guide being left behind unclear. | サバイバルガイドの出番だ。(pause) 残念、また研究室に置きっぱなし。
+EP1R-17-07#1 | WRONG | 転がってきた describes rolling instead of bouncing toward your feet. | その直後、何かが足元に跳ねてきた。バナナほどの歯だ。(pause) 安心して、君のじゃない。
+DONE 20 problems

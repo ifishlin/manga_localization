@@ -1,0 +1,15 @@
+EP1R-02-N03#2 | LOSS | The departmental assistant becomes an unspecified office employee. | A estas alturas, quien más se preocupa por ti es el asistente del departamento.
+EP1R-02-N05#1 | UNNATURAL | «Cable de cargador» sounds awkward for a charging cable. | El problema es que solo tienes un cable de carga.
+EP1R-04-N15#1 | LOSS | «Pistola» omits that it is a stun gun. | El Doc: «¿Traes la pistola eléctrica?». Te palmeas el bolsillo: «Sí, sí».
+EP1R-06-10#1 | LOSS | «Guía del Doc» omits the guide’s survival purpose. | La botella y la guía de supervivencia siguen en el laboratorio.
+EP1R-09-13d#1 | LOSS | The survival guide is again identified only by its owner. | ¿Y la guía de supervivencia? Página uno, solo dos palabras: «¡Sal corriendo!».
+ce76e78#1 | UNNATURAL | «Lo que avanza cada zancada» awkwardly makes the stride itself advance. | Depende de la longitud de las patas y de cada zancada.
+EP1R-14-06#1 | LOSS | «Pistola» drops the electric weapon specification. | Le lanzas la pistola eléctrica y le das en plena cabeza.
+EP1R-14-15#1 | LOSS | The explicit count of three directions is missing. | De repente, salen todos corriendo en tres direcciones distintas.
+EP1R-15-02#1 | WRONG | «Gruesa y pesada» invents physical characteristics and replaces the guide’s purpose. | Ahora deberías abrir la guía de supervivencia.
+EP1R-15-09nW#1 | WRONG | «Nunca» makes the instruction absolute, conflicting with the next tactic. | No te detengas ni bajes la velocidad.
+EP1R-15-10n#1 | LOSS | «Cambia de dirección» loses the sharpness of the turn. | frena en seco, gira de golpe y vuelve a arrancar a toda velocidad.
+EP1R-16-04#2 | WRONG | «Casi en tu nuca» adds extreme proximity absent from the source. | Lo oyes jadear detrás de ti. Huele como si llevara años sin lavarse los dientes.
+EP1R-16-07d#1 | UNNATURAL | «Con 53 km/h encima» is an awkward way to express running speed. | A 53 km/h, ¡no hay forma de que gire!
+EP1R-17-09#1 | LOSS | «Guardando» loses your reluctance to eat the chips throughout the journey. | Recuerdas que en la mochila queda algo que te resististe a comer durante todo el viaje.
+DONE 14 problems
