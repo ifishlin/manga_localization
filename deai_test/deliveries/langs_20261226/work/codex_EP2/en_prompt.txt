@@ -349,3 +349,83 @@ WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = 
   zh: 你要怎麼在冰河時期，活過一個冬天呢？
   OLD: So how do you survive one winter in the Ice Age?
   NEW: How do you survive even one winter in the Ice Age?
+- [國際版英文音軌] S00-4#1
+  zh: 你心裡大概只有一個問題：
+  OLD: Bet you're thinking: I just came back for my backpack. How did this happen?
+  NEW: Bet you're thinking:
+- [國際版英文音軌] S00-4#2
+  zh: 我只是回來拿個背包，
+  OLD: （整格舊稿見 #1）
+  NEW: I just came back for my backpack.
+- [國際版英文音軌] S00-4#3
+  zh: 怎麼會變成這樣？
+  OLD: （整格舊稿見 #1）
+  NEW: How did this happen?
+- [國際版英文音軌] S02-6#1
+  zh: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+  OLD: You also pack chips, food, and water. But they're not for you. They're for an old friend.
+  NEW: You also pack chips, food, and water. All of that's for an old friend, though.
+- [國際版英文音軌] S04-3#1
+  zh: 有一群阿拉摩龍，正把脖子伸到樹頂上吃葉子。
+  OLD: There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves. Those leaves are about four stories off the ground.
+  NEW: There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.
+- [國際版英文音軌] S04-3#2
+  zh: 那些葉子，離地面差不多有四層樓高。
+  OLD: （整格舊稿見 #1）
+  NEW: Those leaves are about four stories off the ground.
+- [國際版英文音軌] S07-9#1
+  zh: 這一撞，等於一座山那麼重的石頭衝下來的速度，一瞬間全變成熱。
+  OLD: In an instant, this impact turns all the motion of a mountain's worth of rock into heat. It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.
+  NEW: In an instant, this impact turns all the motion of a mountain's worth of rock into heat.
+- [國際版英文音軌] S07-9#2
+  zh: 那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。
+  OLD: （整格舊稿見 #1）
+  NEW: It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.
+- [國際版英文音軌] S08-1#1
+  zh: 你從來沒有一刻，像現在這麼想看生存指南。
+  OLD: For the first time ever, you really want to read the survival guide. You run back and pull it from your backpack.
+  NEW: You've never wanted to read the survival guide as badly as you do right now.
+- [國際版英文音軌] S08-1#2
+  zh: 於是你跑回去，從背包裡把它翻出來。
+  OLD: （整格舊稿見 #1）
+  NEW: You run back and dig it out of your backpack.
+- [國際版英文音軌] S11-1#1
+  zh: 撞擊過了十五分鐘左右，
+  OLD: About 15 minutes after the impact, the sky starts raining tiny glass beads.
+  NEW: About 15 minutes after impact,
+- [國際版英文音軌] S11-1#2
+  zh: 天上，開始下起小玻璃珠。
+  OLD: （整格舊稿見 #1）
+  NEW: tiny glass beads start raining down.
+- [國際版英文音軌] c112af3#1
+  zh: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+  OLD: Your first up-close Alamosaurus. Whoa, it's huge. Too bad there's no time for a photo this time.
+  NEW: Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you can't stop for a photo this time.
+- [國際版英文音軌] S12-1#1
+  zh: 你們一路爬到了那個大山洞。
+  OLD: You two finally make it up to the big cave.
+  NEW: You two climb all the way to the big cave.
+- [國際版英文音軌] S12-2#1
+  zh: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+  OLD: A huge boom rolls in from the southern horizon. Your ears ring, and the air shakes. It's the impact's shock wave, a sonic boom. About two and a half hours after impact, it finally reaches Hell Creek. (pause) Sound through air travels slowest of all.
+  NEW: You've barely arrived when a huge boom rolls in from the southern horizon. Your ears ring, the air shakes.
+- [國際版英文音軌] S12-2#2
+  zh: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+  OLD: （整格舊稿見 #1）
+  NEW: The impact's shock wave, a sonic boom, took about two and a half hours to reach Hell Creek.
+- [國際版英文音軌] S12-2#3
+  zh: （停）聲音在空氣裡，走得最慢。
+  OLD: （整格舊稿見 #1）
+  NEW: (pause) Sound through air travels slowest of all.
+- [國際版英文音軌] S13-16#1
+  zh: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+  OLD: (pause) Oh, and the book also says: if you're ever hungry back then, whatever you do, don't eat those little shrew-like animals. Eat the wrong one, and there might not be a you.
+  NEW: (pause) The book adds: if you're hungry back then, never eat those little shrew-like animals.
+- [國際版英文音軌] S13-16#2
+  zh: 吃錯一隻，說不定就沒有你了。
+  OLD: （整格舊稿見 #1）
+  NEW: Eat the wrong one, and there might not be a you.
+- [國際版英文音軌] S15-1#1
+  zh: 回來以後，你把照片交給博士，博士開心到不行。
+  OLD: Once you're back, you hand the photo to the Doc, and he's absolutely thrilled.
+  NEW: Once you're back, you hand the photo to the Doc, and he's thrilled.

@@ -501,3 +501,83 @@ WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = 
   zh: 萬一你這次遇到的，就是讓恐龍滅絕的那一顆，會怎麼樣呢？
   OLD: So what happens if, this time, you run into the one that wiped out the dinosaurs?
   NEW: What if, this time, you run into the one that wiped out the dinosaurs?
+- [國際版英文音軌] EP1R-06-06r#1
+  zh: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+  OLD: Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.
+  NEW: Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.
+- [國際版英文音軌] EP1R-06-11d#1
+  zh: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+  OLD: Just then, you hear running water. (pause) Finally, one good thing today.
+  NEW: Still kicking yourself, you hear water. (pause) Finally, one good thing today.
+- [國際版英文音軌] EP1R-09-02d#1
+  zh: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+  OLD: You look for the next footprint. But there isn't one. (pause) Which means it stopped right here.
+  NEW: You look for the next footprint. There isn't one. (pause) Whatever left it stopped right here.
+- [國際版英文音軌] EP1R-09-10#1
+  zh: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+  OLD: Tip two: if you don't move, it can't see you. Actually, that's just the movies lying to you. A T. rex might even see better than an eagle.
+  NEW: Tip two: hold still and it can't see you. Again, that's the movies lying to you. A T. rex may see better than an eagle.
+- [國際版英文音軌] EP1R-09-15#1
+  zh: 牠這一口，咬了個空。不是你反應快，是運氣好，每天只敲鍵盤的那雙手，早就沒力了。
+  OLD: Its jaws snap shut on thin air. Not because you're quick. Because you got lucky. Those hands of yours, which do nothing but type all day, have already given out.
+  NEW: Its jaws snap shut on air. Not because you're quick. You got lucky: hands that only ever type had already given out.
+- [國際版英文音軌] EP1R-10-04#1
+  zh: 這樣一來，牠很會判斷，你離牠到底有多遠。
+  OLD: Which means it's really good at judging exactly how far away you are.
+  NEW: That makes it really good at judging how far away you are.
+- [國際版英文音軌] EP1R-10-05#1
+  zh: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+  OLD: And its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.
+  NEW: Its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.
+- [國際版英文音軌] EP1R-11-05d#1
+  zh: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+  OLD: The photo's blurry, but it's clearly a T. rex. (pause) Mission: finally half done.
+  NEW: Photo's a bit blurry, but clearly a T. rex. (pause) Mission half done. Now the tooth.
+- [國際版英文音軌] EP1R-12-16#1
+  zh: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+  OLD: The result: the smallest aren't fast, the biggest aren't either. The fastest are in between, just the right size. So any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+  NEW: The result: the smallest aren't fast, the biggest aren't either. The fastest are in between, just the right size.
+- [國際版英文音軌] EP1R-12-16#2
+  zh: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+  OLD: （整格舊稿見 #1）
+  NEW: Any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+- [國際版英文音軌] EP1R-12-18d#1
+  zh: 那科學家，又是怎麼算出暴龍有多快的呢？一九七〇年代，英國的動物學家亞歷山大，
+  OLD: How did scientists even figure out how fast a T. rex was? In the 1970s, British zoologist Alexander said:
+  NEW: How did scientists even figure out how fast a T. rex was? In the 1970s, British zoologist Alexander
+- [國際版英文音軌] ce76e78#1
+  zh: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+  OLD: noticed something: from a ferret to a rhino, every animal runs by the same basic rule, and it comes down to leg length and stride length.
+  NEW: noticed something: from a ferret to a rhino, how fast an animal runs follows one rule: leg length and stride length.
+- [國際版英文音軌] EP1R-13-06f#1
+  zh: 想到一半，你背後的蕨類，動了一下。（停）
+  OLD: Just then, the ferns behind you rustle. (pause) But there's no wind at all today.
+  NEW: Halfway through that thought, the ferns behind you rustle. (pause)
+- [國際版英文音軌] EP1R-13-06f#2
+  zh: 可是，今天根本沒有風啊。
+  OLD: （整格舊稿見 #1）
+  NEW: But there's no wind at all today.
+- [國際版英文音軌] EP1R-14-03#1
+  zh: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+  OLD: That's when you remember: hey, you've still got the stun gun. You whip it out and hit the switch.
+  NEW: You pat your pocket. Hey, the stun gun's still there. You whip it out and hit the switch.
+- [國際版英文音軌] EP1R-14-16#1
+  zh: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+  OLD: And it's not because of you. The bugs go quiet. So do the birds. Those three never looked back. (pause) It hits you: they weren't chasing. They were running for their lives.
+  NEW: It's not because of you. Bugs go quiet. Birds too. Those three never looked back. (pause) It hits you: they weren't chasing you. They were running for their lives.
+- [國際版英文音軌] EP1R-15-02#1
+  zh: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+  OLD: This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again. Oh well. Guess we'll have to do this ourselves.
+  NEW: This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.
+- [國際版英文音軌] EP1R-15-02#2
+  zh: 那沒辦法，只好我們自己來。
+  OLD: （整格舊稿見 #1）
+  NEW: Oh well. Guess we'll have to do this ourselves.
+- [國際版英文音軌] EP1R-17-07#1
+  zh: 緊接著，有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。
+  OLD: Just then, something bounces over to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.
+  NEW: Then something comes bouncing to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.
+- [國際版英文音軌] EP1R-17-12#1
+  zh: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+  OLD: That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.
+  NEW: That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.

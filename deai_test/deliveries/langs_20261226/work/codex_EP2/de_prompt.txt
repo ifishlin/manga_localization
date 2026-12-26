@@ -189,6 +189,10 @@ WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = 
   zh: （停）不過，故事還沒完。
   OLD: Doch die Geschichte geht weiter.
   NEW: Das ist nicht die ganze Geschichte.
+- [德文字幕] S15-1#1
+  zh: 回來以後，你把照片交給博士，博士開心到不行。
+  OLD: Wieder zurück gibst du dem Doc das Foto, und er freut sich wie ein Schneekönig.
+  NEW: Wieder zurück gibst du dem Doc das Foto, und er ist völlig aus dem Häuschen.
 - [德文字幕] S15-2#1
   zh: 當然，你也翻出了你的學生證。
   OLD: Und natürlich kramst du auch deinen Studentenausweis hervor.
@@ -201,3 +205,83 @@ WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = 
   zh: 至於錢嘛，博士說，這次不是打工，是借時光機的交換條件，所以，沒有錢。
   OLD: Und das Geld? Der Doc sagt, diesmal war es kein Nebenjob, sondern die Gegenleistung dafür, dass du die Zeitmaschine leihen durftest. Also: kein Geld.
   NEW: Und das Geld? Der Doc sagt, diesmal war es kein Nebenjob, sondern die Gegenleistung dafür, dass du die Zeitmaschine leihen durftest. Sprich: kein Geld.
+- [國際版德文音軌] S00-4#1
+  zh: 你心裡大概只有一個問題：
+  OLD: Du fragst dich sicher: Nur den Rucksack holen, und jetzt das?
+  NEW: Du fragst dich sicher:
+- [國際版德文音軌] S00-4#2
+  zh: 我只是回來拿個背包，
+  OLD: （整格舊稿見 #1）
+  NEW: Nur den Rucksack holen,
+- [國際版德文音軌] S00-4#3
+  zh: 怎麼會變成這樣？
+  OLD: （整格舊稿見 #1）
+  NEW: und jetzt das?
+- [國際版德文音軌] S02-6#1
+  zh: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+  OLD: Dazu Chips, Essen und Wasser. Nicht für dich, sondern für einen alten Freund.
+  NEW: Chips, Essen und Wasser packst du auch ein. Das ist aber alles für einen alten Freund.
+- [國際版德文音軌] S04-3#1
+  zh: 有一群阿拉摩龍，正把脖子伸到樹頂上吃葉子。
+  OLD: Eine Herde Alamosaurier reckt die Hälse und frisst Blätter aus den Wipfeln, vier Stockwerke hoch.
+  NEW: Eine Herde Alamosaurus reckt die Hälse und frisst Blätter aus den Wipfeln,
+- [國際版德文音軌] S04-3#2
+  zh: 那些葉子，離地面差不多有四層樓高。
+  OLD: （整格舊稿見 #1）
+  NEW: etwa vier Stockwerke hoch.
+- [國際版德文音軌] S07-9#1
+  zh: 這一撞，等於一座山那麼重的石頭衝下來的速度，一瞬間全變成熱。
+  OLD: Ein Fels, schwer wie ein Berg. Sein ganzer Schwung wird schlagartig zu Hitze. Heißer als die Sonnenoberfläche. Die Luft wird zum Feuerball und rast nach außen.
+  NEW: Ein Fels, schwer wie ein Berg. Sein ganzer Schwung wird schlagartig zu Hitze.
+- [國際版德文音軌] S07-9#2
+  zh: 那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。
+  OLD: （整格舊稿見 #1）
+  NEW: Heißer als die Sonnenoberfläche. Die Luft wird zum Feuerball und rast nach außen.
+- [國際版德文音軌] S08-1#1
+  zh: 你從來沒有一刻，像現在這麼想看生存指南。
+  OLD: Zum ersten Mal willst du unbedingt ins Handbuch schauen. Du rennst zurück und holst es raus.
+  NEW: Noch nie wolltest du so dringend ins Handbuch schauen.
+- [國際版德文音軌] S08-1#2
+  zh: 於是你跑回去，從背包裡把它翻出來。
+  OLD: （整格舊稿見 #1）
+  NEW: Du rennst zurück und holst es raus.
+- [國際版德文音軌] S11-1#1
+  zh: 撞擊過了十五分鐘左右，
+  OLD: Etwa fünfzehn Minuten nach dem Einschlag regnet es Glasperlen.
+  NEW: Etwa fünfzehn Minuten nach dem Einschlag
+- [國際版德文音軌] S11-1#2
+  zh: 天上，開始下起小玻璃珠。
+  OLD: （整格舊稿見 #1）
+  NEW: regnet es Glasperlen.
+- [國際版德文音軌] c112af3#1
+  zh: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+  OLD: Zum ersten Mal ein Alamosaurus aus der Nähe. Wow, riesig. Schade, diesmal keine Zeit fürs Foto.
+  NEW: Zum ersten Mal ein Alamosaurus aus der Nähe. Wow, riesig. Schade, diesmal keine Zeit fürs Foto.
+- [國際版德文音軌] S12-1#1
+  zh: 你們一路爬到了那個大山洞。
+  OLD: Endlich seid ihr an der Höhle.
+  NEW: Ihr klettert hoch zur großen Höhle.
+- [國際版德文音軌] S12-2#1
+  zh: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+  OLD: Da dröhnt von Süden ein Knall. Die Ohren pfeifen, die Luft bebt. Die Druckwelle, der Überschallknall. Erst zweieinhalb Stunden nach dem Einschlag ist er in Hell Creek. (pause) Der Schall braucht durch die Luft am längsten.
+  NEW: Kaum da, dröhnt von Süden ein Knall. Die Ohren pfeifen, die Luft bebt.
+- [國際版德文音軌] S12-2#2
+  zh: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+  OLD: （整格舊稿見 #1）
+  NEW: Die Druckwelle, der Überschallknall. Erst zweieinhalb Stunden nach dem Einschlag ist er in Hell Creek.
+- [國際版德文音軌] S12-2#3
+  zh: （停）聲音在空氣裡，走得最慢。
+  OLD: （整格舊稿見 #1）
+  NEW: (pause) Schall in der Luft kommt zuletzt an.
+- [國際版德文音軌] S13-16#1
+  zh: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+  OLD: (pause) Und das Buch sagt: Hast du Hunger, iss bloß keines dieser spitzmausartigen Tierchen. Das falsche, und es gibt dich vielleicht nicht.
+  NEW: (pause) Das Buch warnt: Bei Hunger bloß keine spitzmausartigen Tierchen essen.
+- [國際版德文音軌] S13-16#2
+  zh: 吃錯一隻，說不定就沒有你了。
+  OLD: （整格舊稿見 #1）
+  NEW: Das falsche, und dich gibt es vielleicht nie.
+- [國際版德文音軌] S15-1#1
+  zh: 回來以後，你把照片交給博士，博士開心到不行。
+  OLD: Wieder da, gibst du dem Doc das Foto. Er ist überglücklich.
+  NEW: Wieder da, gibst du dem Doc das Foto. Er ist überglücklich.

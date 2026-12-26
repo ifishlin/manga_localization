@@ -1,0 +1,227 @@
+あなたは日本語ネイティブの編集者です。ナレーション（ElevenLabs TTS 用）の原稿を審査してください。シリーズ：棒人間が白亜紀にタイムスリップ。語り手は視聴者に「君」＋常体で話す。固定訳：ティラノサウルス（追われている個体は「ヤツ」）、EP1 は「博士」、EP2 は「はかせ」と表記、サバイバルガイド、ヘルクリーク、スタンガン、ガムテープ、アラモサウルス、コツその1／その2（秘訣）、「きゅうきゅう」（嗅球、かな表記は意図的）、ティラノ（短縮形も可）。数字は 2700キロ、15分、4階建て のようにアラビア数字＋漢字単位、小さい数は漢字（一本、一匹、三頭）。「(pause)」は台本上のポーズ、残すこと。各セルに厳しい文字数上限（表示）があり、修正案はそれを超えてはいけない。TTS が読み間違えそうな漢字（音読み／訓読み、数字＋助数詞）も指摘すること。
+
+Report ONLY problems, one per line, format:  cell_id | WRONG / LOSS / UNNATURAL / TTS | what is wrong | suggested fix (within budget)
+WRONG = meaning differs from the Chinese. LOSS = a fact, number, joke or callback in the Chinese is missing. UNNATURAL = a native speaker would not say it this way. TTS = likely misread by TTS.
+Do not rewrite lines that are fine. Do not list style preferences. If a cell is fine, do not mention it. Condensation relative to the Chinese is intentional (budget); only flag LOSS when a fact, number, joke or callback is gone.
+The script is split into rows matching the Chinese rows; rows of a cell play back to back. Context lines (previous / next cell) are given for continuity only; do not review them.
+
+=== EP1 EP1R-06-06r  (budget: 50 chars, whole cell)
+  [previous cell, context only]: 座れる草地を探すけど、この時代、草はまだ草原になっていない。あたり一面、腰の高さのシダだ。
+  EP1R-06-06r#1
+    ZH: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+    JA: 幸い、そばに苔むした大岩。平らでひんやり、ちょうどいいサイズ。今日初めて、このバイトも悪くないな。
+  [next cell, context only]: すると、その岩が、まばたきをした。
+
+=== EP1 EP1R-06-11d  (budget: 32 chars, whole cell)
+  [previous cell, context only]: 歩くうちに、のどが渇いてくる。リュックを開けると、水筒の場所が空っぽだ。(pause) 水筒は、サバイバルガイドと一緒に、研究室に置いてきた。
+  EP1R-06-11d#1
+    ZH: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+    JA: まだ悔やんでいると、水の音。(pause) やっと、今日初めてのいい事だ。
+  [next cell, context only]: 川の向こうで、カモノハシ竜の群れが水を飲んでいる。ゾウほど大きく、おとなしそうだ。
+
+=== EP1 EP1R-09-02d  (budget: 47 chars, whole cell)
+  [previous cell, context only]: しかもふちの泥から、まだ水がにじんでいる。
+  EP1R-09-02d#1
+    ZH: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+    JA: 君は次の足跡を探す。でも、次はない。(pause) 足跡の主は、ここで止まったんだ。
+  [next cell, context only]: その時、対岸のカモノハシ竜たちが、一斉に顔を上げた。みんな、君の後ろを見ている。
+
+=== EP1 EP1R-09-10  (budget: 44 chars, whole cell)
+  [previous cell, context only]: シダで目はごまかせても、鼻はごまかせない。ティラノサウルスの鼻は、ものすごく利く。
+  EP1R-09-10#1
+    ZH: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+    JA: コツその2、動かなきゃヤツには見えない。これも映画のウソ。ヤツの目は、ワシ以上かも。
+  [next cell, context only]: ヤツは今、君の目を見つめている。
+
+=== EP1 EP1R-09-15  (budget: 40 chars, whole cell)
+  [previous cell, context only]: ヤツが大口を開ける。歯の一本一本が、はっきり見える。
+  EP1R-09-15#1
+    ZH: 牠這一口，咬了個空。不是你反應快，是運氣好，每天只敲鍵盤的那雙手，早就沒力了。
+    JA: ひと噛みは空振り。速いんじゃない、運だ。キーボードしか打たない手は、もう限界。
+  [next cell, context only]: 着地したとたん、君は走り出す。
+
+=== EP1 EP1R-10-04  (budget: 21 chars, whole cell)
+  [previous cell, context only]: ティラノサウルスの目は、両方とも前を向いている。視野の重なりは約55度で、ワシより広い。
+  EP1R-10-04#1
+    ZH: 這樣一來，牠很會判斷，你離牠到底有多遠。
+    JA: だから、君までの距離が正確に分かる。
+
+=== EP1 EP1R-10-05  (budget: 61 chars, whole cell)
+  EP1R-10-05#1
+    ZH: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+    JA: 鼻はもっとすごい。脳には、においを担当する「きゅうきゅう」がある。ティラノのそれは特に発達し、恐竜でも鼻は指折りだ。
+  [next cell, context only]: 科学者はどうやって知ったのか？
+
+=== EP1 EP1R-11-05d  (budget: 39 chars, whole cell)
+  [previous cell, context only]: 走りながら振り返って、カメラを構える。手が震える。でもシャッターを切る。
+  EP1R-11-05d#1
+    ZH: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+    JA: 写真は少しブレてるが、ティラノだと分かる。(pause) 任務は半分完了。あとは歯が一本。
+  [next cell, context only]: 倒木の上に立って、ヤツにバイバイと手を振る。
+
+=== EP1 EP1R-12-16  (budget: 69 chars, whole cell)
+  [previous cell, context only]: ではティラノサウルスの本当の速さは？2017年、ドイツの科学者ヒルトは、体重だけで動物の速さを割り出した。
+  EP1R-12-16#1
+    ZH: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+    JA: 結果、一番小さいのも大きいのも速くない。一番速いのは、ちょうどいいサイズ。
+  EP1R-12-16#2
+    ZH: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+    JA: 約2700キロ超の恐竜なら、若くて体力がある人はまず逃げ切れる。
+  [next cell, context only]: もちろん、体つきも関係する。同じ体重でも、人とチーターでは、走れば大違いだ。(pause)
+
+=== EP1 ce76e78  (budget: 44 chars, whole cell)
+  [previous cell, context only]: では、その速さはどう計算したのか？1970年代、イギリスの動物学者アレクサンダーが、
+  ce76e78#1
+    ZH: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+    JA: あることに気づいた。フェレットもサイも、速さは同じ法則。脚の長さと歩幅で決まる。
+  [next cell, context only]: だから、恐竜のお尻の高さと歩幅を測れば、速さを推定できる。振り子の長さで、揺れる速さが分かるのと同じだ。
+
+=== EP1 EP1R-13-06f  (budget: 35 chars, whole cell)
+  [previous cell, context only]: 思い出す。あくびしてた時の、博士のもう一言。一番速いのは、一番大きいのじゃなく、ちょうどいいサイズのやつ。
+  EP1R-13-06f#1
+    ZH: 想到一半，你背後的蕨類，動了一下。（停）
+    JA: 考えていると、背後のシダが動いた。(pause)
+  EP1R-13-06f#2
+    ZH: 可是，今天根本沒有風啊。
+    JA: でも今日は、風なんてない。
+  [next cell, context only]: 一頭目はラプトル。君より背が高く、全身羽毛で、足には曲がった刀のようなカギ爪がある。
+
+=== EP1 EP1R-14-03  (budget: 32 chars, whole cell)
+  [previous cell, context only]: 時速はおよそ24から32キロ。君と同じくらいだ。
+  EP1R-14-03#1
+    ZH: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+    JA: ポケットにスタンガン、あるじゃないか。取り出してスイッチを押す。
+  [next cell, context only]: (pause) カチッ。残量、ゼロ。
+
+=== EP1 EP1R-14-16  (budget: 59 chars, whole cell)
+  [previous cell, context only]: すると突然、ヤツらは全員走り去った。しかも三つの別々の方向へ。(pause)
+  EP1R-14-16#1
+    ZH: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+    JA: しかも、君のせいじゃない。虫も鳥も黙った。三頭は振り返りもしない。(pause) 君は気づく。追っていたんじゃない。逃げていたんだ。
+  [next cell, context only]: 暗がりに、光る黄色い目が二つ。14歳の若いティラノサウルスだ。まだ細身で、約900キロ。でも時速53キロで走れる。大人のティラノサウルスの獲物はトリケラトプス。若いやつは、君くらいの大きさが大好物だ。
+
+=== EP1 EP1R-15-02  (budget: 49 chars, whole cell)
+  [previous cell, context only]: 一時停止。
+  EP1R-15-02#1
+    ZH: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+    JA: ここで開くべきは、サバイバルガイド。(pause) でも残念、また研究室だ。
+  EP1R-15-02#2
+    ZH: 那沒辦法，只好我們自己來。
+    JA: しかたない、自分たちでやろう。
+  [next cell, context only]: 動物の走りを研究する、ウィルソンという科学者がいる。チーターやライオン、その獲物にセンサーをつけて、速さと曲がり方を測った人だ。
+
+=== EP1 EP1R-17-07  (budget: 42 chars, whole cell)
+  [previous cell, context only]: 君は岩のことなんて忘れていたけど、(pause) 岩のほうは、君を覚えていた。
+  EP1R-17-07#1
+    ZH: 緊接著，有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。
+    JA: その時、足元に何かが転がってきた。バナナほどの歯だ。(pause) 安心して、君のじゃない。
+  [next cell, context only]: 歯も写真もそろった。任務、ついに完了。その喜びのあまり、カメラを落としてしまう。
+
+=== EP1 EP1R-17-12  (budget: 29 chars, whole cell)
+  [previous cell, context only]: さて、帰る時間だ。リュックから例のボタンを取り出して、押す。(pause) 反応なし。もう一度。やっぱり反応なし。
+  EP1R-17-12#1
+    ZH: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+    JA: 博士のあの直し方を思い出し、ガムテープをバシッとたたく。
+  [next cell, context only]: ボタンが光り、トンネルが開く。やっぱり、博士の作る物は、たたかないと動かない。
+
+=== EP2 S00-4  (budget: 28 chars, whole cell)
+  [previous cell, context only]: 頭上から降ってくるのは、小さなガラス玉。
+  S00-4#1
+    ZH: 你心裡大概只有一個問題：
+    JA: 疑問はひとつ。
+  S00-4#2
+    ZH: 我只是回來拿個背包，
+    JA: リュック取りに来ただけで
+  S00-4#3
+    ZH: 怎麼會變成這樣？
+    JA: なぜこうなった？
+  [next cell, context only]: 少し時間を戻そう。机の請求書が、また増えた。
+
+=== EP2 S02-6  (budget: 39 chars, whole cell)
+  [previous cell, context only]: はかせはまた、サバイバルガイドを差し出す。今回はちゃんと、リュックへ。
+  S02-6#1
+    ZH: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+    JA: ポテチと食べ物と水も持っていく。でも全部、古い友達への差し入れだ。
+  [next cell, context only]: (pause) 本によると、この衝突を生き延びるには、防寒着と6年分以上の食料。
+
+=== EP2 S04-3  (budget: 41 chars, whole cell)
+  [previous cell, context only]: ここからは、白亜紀がまるごと見渡せる。
+  S04-3#1
+    ZH: 有一群阿拉摩龍，正把脖子伸到樹頂上吃葉子。
+    JA: アラモサウルスの群れが首を伸ばし、木のてっぺんの葉を食べている。
+  S04-3#2
+    ZH: 那些葉子，離地面差不多有四層樓高。
+    JA: 4階建ての高さだ。
+  [next cell, context only]: 一枚撮りたい。一歩下がる。もう一歩。
+
+=== EP2 S07-9  (budget: 66 chars, whole cell)
+  [previous cell, context only]: 釘を打ったあとのかなづちは、熱い。
+  S07-9#1
+    ZH: 這一撞，等於一座山那麼重的石頭衝下來的速度，一瞬間全變成熱。
+    JA: この衝突は、山ほど重い岩の速さを、一瞬で全部熱に変える。
+  S07-9#2
+    ZH: 那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。
+    JA: そこは太陽の表面より熱く、空気まで燃えて火の玉となり、外へ突き進む。
+  [next cell, context only]: 衝撃波が時速1600キロで、四方八方へ広がる。
+
+=== EP2 S08-1  (budget: 38 chars, whole cell)
+  [previous cell, context only]: 科学者の計算では、数千個は火星へ落ちたかも。一つ二つは、もっと遠くの木星の衛星に。
+  S08-1#1
+    ZH: 你從來沒有一刻，像現在這麼想看生存指南。
+    JA: 生まれて初めて、サバイバルガイドが読みたい。
+  S08-1#2
+    ZH: 於是你跑回去，從背包裡把它翻出來。
+    JA: 走って戻り、リュックから出す。
+  [next cell, context only]: 開いて、初めて知る。恐竜を絶滅させたのは、これだ。
+
+=== EP2 S11-1  (budget: 25 chars, whole cell)
+  [previous cell, context only]: (pause) なのに、追いつけない。
+  S11-1#1
+    ZH: 撞擊過了十五分鐘左右，
+    JA: 衝突から約15分後、
+  S11-1#2
+    ZH: 天上，開始下起小玻璃珠。
+    JA: 小さなガラス玉が降り始める。
+  [next cell, context only]: 正体は、衝突で飛んだ岩が溶けて、上空で固まったものだ。
+
+=== EP2 c112af3  (budget: 40 chars, whole cell)
+  [previous cell, context only]: 柱のような脚がすぐ横を踏んでいき、ちょうどティラノサウルスとの間に。ヤツは引き返すしかない。
+  c112af3#1
+    ZH: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+    JA: 初めて間近で見るアラモサウルス。うわ、超デカい。残念、今回は撮る暇がない。
+  [next cell, context only]: しゃがんで目を見て言う。「こっちだよ」
+
+=== EP2 S12-1  (budget: 14 chars, whole cell)
+  [previous cell, context only]: ロッキーは一瞬固まり、(pause) ついて来た。最初から言えばよかった。
+  S12-1#1
+    ZH: 你們一路爬到了那個大山洞。
+    JA: あの大きな洞窟まで登った。
+
+=== EP2 S12-2  (budget: 85 chars, whole cell)
+  S12-2#1
+    ZH: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+    JA: 着くなり、南の地平線から轟音。耳がキーンと鳴り、空気まで震える。
+  S12-2#2
+    ZH: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+    JA: 衝突の衝撃波、ソニックブームだ。約2時間半かけて、ヘルクリークに届いた。
+  S12-2#3
+    ZH: （停）聲音在空氣裡，走得最慢。
+    JA: (pause) 空気を伝わる音が、一番遅い。
+  [next cell, context only]: リュックを取り戻した。ボタンも中だ。
+
+=== EP2 S13-16  (budget: 46 chars, whole cell)
+  [previous cell, context only]: トリケラトプスには、ナノティラヌスの歯も刺さっていた。名前は「決闘恐竜」。
+  S13-16#1
+    ZH: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+    JA: (pause) 本の注意：腹が減っても、トガリネズミっぽい小動物は食べるな。
+  S13-16#2
+    ZH: 吃錯一隻，說不定就沒有你了。
+    JA: 一匹間違うと、君は消えるかも。
+  [next cell, context only]: 6600万年後、科学者はどう知ったのか？
+
+=== EP2 S15-1  (budget: 23 chars, whole cell)
+  [previous cell, context only]: 同じ頃、インドでも巨大な噴火があった。恐竜絶滅にはこれもひと役買った、という科学者もいる。
+  S15-1#1
+    ZH: 回來以後，你把照片交給博士，博士開心到不行。
+    JA: 帰って写真をはかせに渡すと、はかせは大喜び。
+  [next cell, context only]: もちろん、学生証も取り戻した。

@@ -1,0 +1,227 @@
+You are a native American English editor reviewing a voice-over narration script (TTS, ElevenLabs). The series: a stickman time-travels to the Cretaceous; narrator speaks to the viewer as "you". Fixed terms: the Doc, T. rex, survival guide, Hell Creek, stun gun, duct tape, Alamosaurus, Dueling Dinosaurs. 6,000 pounds is the established localization of 2700 kg. "(pause)" marks a scripted pause; keep it. Each cell has a strict word budget (shown); suggested fixes must not exceed it.
+
+Report ONLY problems, one per line, format:  cell_id | WRONG / LOSS / UNNATURAL / TTS | what is wrong | suggested fix (within budget)
+WRONG = meaning differs from the Chinese. LOSS = a fact, number, joke or callback in the Chinese is missing. UNNATURAL = a native speaker would not say it this way. TTS = likely misread by TTS.
+Do not rewrite lines that are fine. Do not list style preferences. If a cell is fine, do not mention it. Condensation relative to the Chinese is intentional (budget); only flag LOSS when a fact, number, joke or callback is gone.
+The script is split into rows matching the Chinese rows; rows of a cell play back to back. Context lines (previous / next cell) are given for continuity only; do not review them.
+
+=== EP1 EP1R-06-06r  (budget: 27 words, whole cell)
+  [previous cell, context only]: You look for some grass to sit on. In this era, though, grass hasn't spread into meadows yet. All you see are ferns, waist-high.
+  EP1R-06-06r#1
+    ZH: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+    EN: Luckily, there's a big mossy rock right beside you. Flat, cool, just the right size. For the first time today, you think this job isn't so bad.
+  [next cell, context only]: Then the rock blinks.
+
+=== EP1 EP1R-06-11d  (budget: 12 words, whole cell)
+  [previous cell, context only]: After a while, you get thirsty. You open your backpack, and the water bottle pocket is empty. (pause) The bottle got left in the lab, along with the survival guide.
+  EP1R-06-11d#1
+    ZH: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+    EN: Still kicking yourself, you hear water. (pause) Finally, one good thing today.
+  [next cell, context only]: Across the river, duck-billed Edmontosaurus are drinking. Each one's elephant-sized, and they look pretty easygoing.
+
+=== EP1 EP1R-09-02d  (budget: 22 words, whole cell)
+  [previous cell, context only]: The mud around its edges is still oozing water.
+  EP1R-09-02d#1
+    ZH: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+    EN: You look for the next footprint. There isn't one. (pause) Whatever left it stopped right here.
+  [next cell, context only]: Across the river, the Edmontosaurus all lift their heads at once and stop drinking. They're all looking behind you.
+
+=== EP1 EP1R-09-10  (budget: 25 words, whole cell)
+  [previous cell, context only]: The ferns hide you from its eyes, but not its nose. A T. rex's sense of smell is off the charts.
+  EP1R-09-10#1
+    ZH: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+    EN: Tip two: hold still and it can't see you. Again, that's the movies lying to you. A T. rex may see better than an eagle.
+  [next cell, context only]: And now it's staring you right in the eye.
+
+=== EP1 EP1R-09-15  (budget: 22 words, whole cell)
+  [previous cell, context only]: It opens its huge jaws, and you can see every single tooth.
+  EP1R-09-15#1
+    ZH: 牠這一口，咬了個空。不是你反應快，是運氣好，每天只敲鍵盤的那雙手，早就沒力了。
+    EN: Its jaws snap shut on air. Not because you're quick. You got lucky: hands that only type had already given out.
+  [next cell, context only]: You land and take off running.
+
+=== EP1 EP1R-10-04  (budget: 13 words, whole cell)
+  [previous cell, context only]: A T. rex's eyes both face forward, and their fields of view overlap by about 55 degrees. That's even wider than an eagle's.
+  EP1R-10-04#1
+    ZH: 這樣一來，牠很會判斷，你離牠到底有多遠。
+    EN: That makes it really good at judging how far away you are.
+
+=== EP1 EP1R-10-05  (budget: 32 words, whole cell)
+  EP1R-10-05#1
+    ZH: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+    EN: Its nose is even better. The part of its brain that handles smell, the olfactory bulb, is especially well developed, which puts it among the dinosaurs with the keenest noses.
+  [next cell, context only]: So how do scientists know all this?
+
+=== EP1 EP1R-11-05d  (budget: 15 words, whole cell)
+  [previous cell, context only]: Still running, you turn and raise the camera. Hands shaking, you press the shutter anyway.
+  EP1R-11-05d#1
+    ZH: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+    EN: Photo's a bit blurry, but clearly a T. rex. (pause) Mission half done. Now the tooth.
+  [next cell, context only]: You climb up on a fallen log and wave it goodbye.
+
+=== EP1 EP1R-12-16  (budget: 34 words, whole cell)
+  [previous cell, context only]: How fast can a T. rex really run, then? In 2017, German scientist Hirt worked out animals' top speeds from weight alone.
+  EP1R-12-16#1
+    ZH: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+    EN: The result: the smallest aren't fast, the biggest aren't either. The fastest are in between, just the right size.
+  EP1R-12-16#2
+    ZH: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+    EN: Any dinosaur over about 6,000 pounds? A young, fit person could probably outrun it.
+  [next cell, context only]: Body shape matters too, of course. At the same weight, a person and a cheetah? Not even close. (pause)
+
+=== EP1 ce76e78  (budget: 26 words, whole cell)
+  [previous cell, context only]: How did scientists even figure out how fast a T. rex was? In the 1970s, British zoologist Alexander said:
+  ce76e78#1
+    ZH: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+    EN: noticed something: from a ferret to a rhino, every animal runs by the same basic rule, and it comes down to leg length and stride length.
+  [next cell, context only]: Measure how high a dinosaur's butt is and how long its stride is, and you can estimate its speed. It's like a pendulum: once you know how long it is, you know how fast it swings.
+
+=== EP1 EP1R-13-06f  (budget: 16 words, whole cell)
+  [previous cell, context only]: You remember something else the Doc said, back when you were busy yawning. The fastest ones aren't the biggest. They're the ones that are just the right size.
+  EP1R-13-06f#1
+    ZH: 想到一半，你背後的蕨類，動了一下。（停）
+    EN: Halfway through that thought, the ferns behind you rustle. (pause)
+  EP1R-13-06f#2
+    ZH: 可是，今天根本沒有風啊。
+    EN: But there's no wind at all today.
+  [next cell, context only]: First up: a raptor. Taller than you, covered in feathers, with a curved, blade-like claw on its foot.
+
+=== EP1 EP1R-14-03  (budget: 22 words, whole cell)
+  [previous cell, context only]: It can run about 15 to 20 miles an hour. That's about as fast as you.
+  EP1R-14-03#1
+    ZH: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+    EN: You pat your pocket. Hey, the stun gun's still there. You whip it out and hit the switch.
+  [next cell, context only]: (pause) Click. Battery: zero.
+
+=== EP1 EP1R-14-16  (budget: 30 words, whole cell)
+  [previous cell, context only]: Suddenly, all three take off, running in different directions. (pause)
+  EP1R-14-16#1
+    ZH: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+    EN: It's not because of you. Bugs go quiet. Birds too. Those three never looked back. (pause) It hits you: they weren't chasing you. They were running for their lives.
+  [next cell, context only]: In the shadows, glowing yellow eyes. A 14-year-old T. rex, a teenager. Not bulked up yet, only about 2,000 pounds, but it can hit about 33 miles an hour. Grown-up T. rexes eat Triceratops. A teenage T. rex? Its favorite food is anything your size.
+
+=== EP1 EP1R-15-02  (budget: 26 words, whole cell)
+  [previous cell, context only]: Freeze frame.
+  EP1R-15-02#1
+    ZH: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+    EN: This is where you'd open the survival guide. (pause) Too bad it's back at the lab. Again.
+  EP1R-15-02#2
+    ZH: 那沒辦法，只好我們自己來。
+    EN: Oh well. Guess we'll have to do this ourselves.
+  [next cell, context only]: There's a scientist named Wilson who studies how animals run. He put sensors on cheetahs, lions, and the animals they hunt, to measure exactly how fast they go and how they turn.
+
+=== EP1 EP1R-17-07  (budget: 21 words, whole cell)
+  [previous cell, context only]: You'd forgotten all about that rock, (pause) but the rock sure remembers you.
+  EP1R-17-07#1
+    ZH: 緊接著，有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。
+    EN: Just then, something bounces to your feet. It's a tooth, about the size of a banana. (pause) Relax, it's not yours.
+  [next cell, context only]: Tooth: check. Photo: check. Mission: finally complete! Too excited, you drop the camera.
+
+=== EP1 EP1R-17-12  (budget: 18 words, whole cell)
+  [previous cell, context only]: Okay, time to go home. You dig the home button out of your backpack and press it. (pause) Nothing. You press it again. Still nothing.
+  EP1R-17-12#1
+    ZH: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+    EN: That's when you remember the Doc's go-to repair move, and give the duct tape a good, hard smack.
+  [next cell, context only]: The button lights up, and the tunnel opens. Sure enough, the Doc's gadgets all need a smack to work.
+
+=== EP2 S00-4  (budget: 17 words, whole cell)
+  [previous cell, context only]: As for what's falling from the sky? Tiny glass beads.
+  S00-4#1
+    ZH: 你心裡大概只有一個問題：
+    EN: Bet you're thinking:
+  S00-4#2
+    ZH: 我只是回來拿個背包，
+    EN: I just came back for my backpack.
+  S00-4#3
+    ZH: 怎麼會變成這樣？
+    EN: How did this happen?
+  [next cell, context only]: Let's rewind a little. A few more bills have piled up on your desk.
+
+=== EP2 S02-6  (budget: 23 words, whole cell)
+  [previous cell, context only]: The Doc slides the survival guide over to you again. This time, you actually stuff it in your bag.
+  S02-6#1
+    ZH: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+    EN: You also pack chips, food, and water. All of that's for an old friend, though.
+  [next cell, context only]: (pause) The book says that to survive this impact, you'd need warm clothes and at least six years' worth of food.
+
+=== EP2 S04-3  (budget: 25 words, whole cell)
+  [previous cell, context only]: From up here, the whole Cretaceous spreads out before you.
+  S04-3#1
+    ZH: 有一群阿拉摩龍，正把脖子伸到樹頂上吃葉子。
+    EN: There's a herd of Alamosaurus stretching their necks up to the treetops to eat the leaves.
+  S04-3#2
+    ZH: 那些葉子，離地面差不多有四層樓高。
+    EN: Those leaves are about four stories off the ground.
+  [next cell, context only]: You want a shot. One step back. Then another.
+
+=== EP2 S07-9  (budget: 39 words, whole cell)
+  [previous cell, context only]: When you hammer a nail and then touch the hammer, it's hot.
+  S07-9#1
+    ZH: 這一撞，等於一座山那麼重的石頭衝下來的速度，一瞬間全變成熱。
+    EN: In an instant, this impact turns all the motion of a mountain's worth of rock into heat.
+  S07-9#2
+    ZH: 那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。
+    EN: It gets hotter than the surface of the sun, and even the air turns into a giant fireball that rushes outward.
+  [next cell, context only]: A shock wave pushes out in every direction at 1,000 miles an hour.
+
+=== EP2 S08-1  (budget: 25 words, whole cell)
+  [previous cell, context only]: Scientists figure maybe thousands of them will land on Mars. One or two will go even farther and hit a moon of Jupiter.
+  S08-1#1
+    ZH: 你從來沒有一刻，像現在這麼想看生存指南。
+    EN: You've never wanted to read the survival guide as badly as you do right now.
+  S08-1#2
+    ZH: 於是你跑回去，從背包裡把它翻出來。
+    EN: You run back and dig it out of your backpack.
+  [next cell, context only]: You flip it open. This is the one that wipes out the dinosaurs.
+
+=== EP2 S11-1  (budget: 12 words, whole cell)
+  [previous cell, context only]: (pause) But you can't even keep up with an Ankylosaurus.
+  S11-1#1
+    ZH: 撞擊過了十五分鐘左右，
+    EN: About 15 minutes after impact,
+  S11-1#2
+    ZH: 天上，開始下起小玻璃珠。
+    EN: tiny glass beads start raining down.
+  [next cell, context only]: These beads are rock blasted into the sky, melted, then hardened again way up high.
+
+=== EP2 c112af3  (budget: 21 words, whole cell)
+  [previous cell, context only]: Their legs are like pillars, stomping right past you two, and they happen to end up between you and the T. rex. So the T. rex turns tail and runs.
+  c112af3#1
+    ZH: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+    EN: Your first up-close look at an Alamosaurus. Whoa, it's enormous. Too bad you can't stop for a photo this time.
+  [next cell, context only]: You crouch down, look Rocky in the eye, and tell it, "This way."
+
+=== EP2 S12-1  (budget: 11 words, whole cell)
+  [previous cell, context only]: It freezes for a second, (pause) then finally follows you. Should've just asked in the first place.
+  S12-1#1
+    ZH: 你們一路爬到了那個大山洞。
+    EN: You two climb all the way to the big cave.
+
+=== EP2 S12-2  (budget: 44 words, whole cell)
+  S12-2#1
+    ZH: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+    EN: Barely there, and a huge boom rolls in from the southern horizon. Your ears ring, the air shakes.
+  S12-2#2
+    ZH: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+    EN: The impact's shock wave, a sonic boom. It took about two and a half hours to reach Hell Creek.
+  S12-2#3
+    ZH: （停）聲音在空氣裡，走得最慢。
+    EN: (pause) Sound through air travels slowest of all.
+  [next cell, context only]: You finally get your backpack back. The home button is right inside.
+
+=== EP2 S13-16  (budget: 27 words, whole cell)
+  [previous cell, context only]: There's even a Nanotyrannus tooth stuck in the Triceratops, so scientists call them the "Dueling Dinosaurs."
+  S13-16#1
+    ZH: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+    EN: (pause) The book adds: if you're hungry back then, never eat those little shrew-like animals.
+  S13-16#2
+    ZH: 吃錯一隻，說不定就沒有你了。
+    EN: Eat the wrong one, and there might not be a you.
+  [next cell, context only]: So how did scientists figure this out 66 million years later?
+
+=== EP2 S15-1  (budget: 14 words, whole cell)
+  [previous cell, context only]: Around the same time, there was also a gigantic volcanic eruption in India. Some scientists think it had a hand in wiping out the dinosaurs too.
+  S15-1#1
+    ZH: 回來以後，你把照片交給博士，博士開心到不行。
+    EN: Once you're back, you hand the photo to the Doc, and he's thrilled.
+  [next cell, context only]: Back home, you dig out your student ID.

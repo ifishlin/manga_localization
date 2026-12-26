@@ -1,0 +1,227 @@
+Du bist deutscher Muttersprachler und prüfst ein Sprechertext-Skript (TTS, ElevenLabs, Stimme mit englischem Akzent). Serie: Ein Strichmännchen reist in die Kreidezeit; der Erzähler duzt den Zuschauer. Feste Begriffe: der Doc, T. rex (mit Punkt), Überlebenshandbuch/Handbuch, Hell Creek, Elektroschocker, Klebeband, Alamosaurus, Druckwelle, Überschallknall. Zahlen werden ausgeschrieben (zweitausendsiebenhundert, fünfzehn), außer kurze Ziffern. Keine Gedankenstriche, keine „“-Anführungszeichen, keine Bindestrich-Komposita. "(pause)" ist eine Skriptpause; stehen lassen. Jede Zelle hat ein striktes Zeichenlimit (angezeigt); Korrekturvorschläge dürfen es nicht überschreiten.
+
+Report ONLY problems, one per line, format:  cell_id | WRONG / LOSS / UNNATURAL / TTS | what is wrong | suggested fix (within budget)
+WRONG = meaning differs from the Chinese. LOSS = a fact, number, joke or callback in the Chinese is missing. UNNATURAL = a native speaker would not say it this way. TTS = likely misread by TTS.
+Do not rewrite lines that are fine. Do not list style preferences. If a cell is fine, do not mention it. Condensation relative to the Chinese is intentional (budget); only flag LOSS when a fact, number, joke or callback is gone.
+The script is split into rows matching the Chinese rows; rows of a cell play back to back. Context lines (previous / next cell) are given for continuity only; do not review them.
+
+=== EP1 EP1R-06-06r  (budget: 127 chars, whole cell)
+  [previous cell, context only]: Du suchst Gras zum Hinsetzen. Aber Gras hat es damals noch nicht zur Wiese gebracht. Überall Farne, hüfthoch.
+  EP1R-06-06r#1
+    ZH: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+    DE: Zum Glück: ein großer, bemooster Stein. Flach, kühl, genau die richtige Größe. Zum ersten Mal heute denkst du: Kein übler Job.
+  [next cell, context only]: Dann blinzelt der Stein.
+
+=== EP1 EP1R-06-11d  (budget: 82 chars, whole cell)
+  [previous cell, context only]: Bald hast du Durst. Im Rucksack ist das Fach für die Trinkflasche leer. (pause) Sie liegt im Labor, neben dem Überlebenshandbuch.
+  EP1R-06-11d#1
+    ZH: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+    DE: Du ärgerst dich noch, da hörst du Wasser. (pause) Endlich mal was Gutes heute.
+  [next cell, context only]: Am anderen Ufer trinken Entenschnabelsaurier. Groß wie Elefanten und ganz friedlich.
+
+=== EP1 EP1R-09-02d  (budget: 119 chars, whole cell)
+  [previous cell, context only]: Drei Zehen. Am Rand sickert noch Wasser nach.
+  EP1R-09-02d#1
+    ZH: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+    DE: Du suchst den nächsten Fußabdruck. Aber es gibt keinen. (pause) Wer ihn hinterlassen hat, ist hier stehen geblieben.
+  [next cell, context only]: Drüben heben alle Entenschnabelsaurier den Kopf, keiner trinkt mehr. Alle schauen hinter dich.
+
+=== EP1 EP1R-09-10  (budget: 113 chars, whole cell)
+  [previous cell, context only]: Die Farne täuschen seine Augen, aber nicht seine Nase. Ein T. rex kann extrem gut riechen.
+  EP1R-09-10#1
+    ZH: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+    DE: Tipp zwei. Stillhalten, dann sieht er dich nicht. Wieder nur Kino. Ein T. rex sieht wohl besser als ein Adler.
+  [next cell, context only]: Jetzt starrt er dir in die Augen.
+
+=== EP1 EP1R-09-15  (budget: 101 chars, whole cell)
+  [previous cell, context only]: Er reißt das Maul auf. Du siehst jeden einzelnen Zahn.
+  EP1R-09-15#1
+    ZH: 牠這一口，咬了個空。不是你反應快，是運氣好，每天只敲鍵盤的那雙手，早就沒力了。
+    DE: Der Biss geht ins Leere. Kein Reflex, nur Glück: Hände, die nur tippen, haben längst schlappgemacht.
+  [next cell, context only]: Kaum unten, rennst du los.
+
+=== EP1 EP1R-10-04  (budget: 54 chars, whole cell)
+  [previous cell, context only]: Die Augen zeigen nach vorn. Ihr Blickfeld überlappt sich um rund fünfundfünfzig Grad, mehr als beim Adler.
+  EP1R-10-04#1
+    ZH: 這樣一來，牠很會判斷，你離牠到底有多遠。
+    DE: Also schätzt er sehr gut, wie weit du weg bist.
+
+=== EP1 EP1R-10-05  (budget: 157 chars, whole cell)
+  EP1R-10-05#1
+    ZH: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+    DE: Die Nase ist noch besser. Im Hirn gibt es ein Riechzentrum, den Riechkolben. Beim T. rex ist er riesig. Er hat eine der besten Nasen aller Dinos.
+  [next cell, context only]: Woher wissen Forscher das?
+
+=== EP1 EP1R-11-05d  (budget: 98 chars, whole cell)
+  [previous cell, context only]: Im Laufen drehst du dich um, hebst die Kamera. Die Hände zittern, du drückst ab.
+  EP1R-11-05d#1
+    ZH: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+    DE: Etwas verwackelt, aber klar ein T. rex. (pause) Auftrag halb erledigt. Fehlt noch ein Zahn.
+  [next cell, context only]: Du steigst auf einen Stamm und winkst zum Abschied.
+
+=== EP1 EP1R-12-16  (budget: 177 chars, whole cell)
+  [previous cell, context only]: Wie schnell ist ein T. rex? Zweitausendsiebzehn schätzte die Forscherin Hirt das Tempo von Tieren nur aus dem Gewicht.
+  EP1R-12-16#1
+    ZH: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+    DE: Ergebnis: Ganz Kleine sind langsam, ganz Große auch. Am schnellsten: genau die richtige Größe.
+  EP1R-12-16#2
+    ZH: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+    DE: Dinos über zweitausendsiebenhundert Kilo hängt ein fitter junger Mensch wohl ab.
+  [next cell, context only]: Klar, der Körperbau zählt auch. Gleiches Gewicht, Mensch gegen Gepard, Welten dazwischen. (pause)
+
+=== EP1 ce76e78  (budget: 113 chars, whole cell)
+  [previous cell, context only]: Und wie rechnet man das aus? In den Siebzigern entdeckte der britische Zoologe Alexander etwas.
+  ce76e78#1
+    ZH: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+    DE: Ob Frettchen oder Nashorn, alle laufen nach derselben Regel. Es hängt an Beinlänge und Schrittlänge.
+  [next cell, context only]: Miss, wie hoch der Hintern ist und wie weit ein Schritt geht, und du hast das Tempo. Wie beim Pendel: Die Länge verrät, wie schnell es schwingt.
+
+=== EP1 EP1R-13-06f  (budget: 90 chars, whole cell)
+  [previous cell, context only]: Dir fällt ein, was der Doc sagte, als du gähntest. Am schnellsten ist nicht das Größte, sondern das Mittelgroße.
+  EP1R-13-06f#1
+    ZH: 想到一半，你背後的蕨類，動了一下。（停）
+    DE: Mitten im Gedanken bewegt sich der Farn hinter dir. (pause)
+  EP1R-13-06f#2
+    ZH: 可是，今天根本沒有風啊。
+    DE: Dabei geht heute gar kein Wind.
+  [next cell, context only]: Nummer eins, ein Raptor. Größer als du, voller Federn, und am Fuß eine Kralle wie ein Krummsäbel.
+
+=== EP1 EP1R-14-03  (budget: 84 chars, whole cell)
+  [previous cell, context only]: Tempo vierundzwanzig bis zweiunddreißig, etwa so wie du.
+  EP1R-14-03#1
+    ZH: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+    DE: Du tastest die Tasche ab: Elektroschocker noch da! Raus damit, Schalter drücken.
+  [next cell, context only]: (pause) Klick. Akku leer.
+
+=== EP1 EP1R-14-16  (budget: 151 chars, whole cell)
+  [previous cell, context only]: Dann rennen plötzlich alle weg, in drei Richtungen. (pause)
+  EP1R-14-16#1
+    ZH: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+    DE: Nicht wegen dir. Insekten und Vögel verstummen. Die drei drehen sich nicht mal um. (pause) Da begreifst du: Sie haben dich nie gejagt. Sie fliehen.
+  [next cell, context only]: Im Schatten, zwei leuchtende gelbe Augen. Ein junger T. rex, vierzehn Jahre alt. Noch schlank, etwa neunhundert Kilo, schafft aber Tempo dreiundfünfzig. Erwachsene fressen Triceratops. Junge fressen am liebsten was in deiner Größe.
+
+=== EP1 EP1R-15-02  (budget: 124 chars, whole cell)
+  [previous cell, context only]: Standbild.
+  EP1R-15-02#1
+    ZH: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+    DE: Jetzt wäre das Handbuch dran. (pause) Liegt leider wieder im Labor.
+  EP1R-15-02#2
+    ZH: 那沒辦法，只好我們自己來。
+    DE: Dann machen wir es eben selbst.
+  [next cell, context only]: Ein Forscher namens Wilson untersucht, wie Tiere rennen. Er hat Geparden, Löwen und ihrer Beute Sensoren verpasst und Tempo und Kurven gemessen.
+
+=== EP1 EP1R-17-07  (budget: 109 chars, whole cell)
+  [previous cell, context only]: Du hast den Stein längst vergessen. (pause) Der Stein dich nicht.
+  EP1R-17-07#1
+    ZH: 緊接著，有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。
+    DE: Da landet etwas vor deinen Füßen. Ein Zahn, groß wie eine Banane. (pause) Keine Sorge, nicht deiner.
+  [next cell, context only]: Zahn da, Foto da. Auftrag erledigt! Vor Freude fällt dir die Kamera runter.
+
+=== EP1 EP1R-17-12  (budget: 75 chars, whole cell)
+  [previous cell, context only]: Zeit für den Heimweg. Du kramst den Knopf aus dem Rucksack und drückst. (pause) Nichts. Noch mal. Wieder nichts.
+  EP1R-17-12#1
+    ZH: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+    DE: Da fällt dir der Trick vom Doc ein. Du haust kräftig aufs Klebeband.
+  [next cell, context only]: Der Knopf leuchtet, der Tunnel geht auf. Alles vom Doc läuft erst nach einem Klaps.
+
+=== EP2 S00-4  (budget: 72 chars, whole cell)
+  [previous cell, context only]: Und vom Himmel fallen lauter kleine Glasperlen.
+  S00-4#1
+    ZH: 你心裡大概只有一個問題：
+    DE: Du fragst dich sicher:
+  S00-4#2
+    ZH: 我只是回來拿個背包，
+    DE: Nur den Rucksack holen,
+  S00-4#3
+    ZH: 怎麼會變成這樣？
+    DE: und jetzt das?
+  [next cell, context only]: Kurz zurückgespult. Auf deinem Tisch liegen wieder mehr Rechnungen.
+
+=== EP2 S02-6  (budget: 98 chars, whole cell)
+  [previous cell, context only]: Der Doc schiebt dir wieder das Überlebenshandbuch hin. Diesmal packst du es wirklich ein.
+  S02-6#1
+    ZH: 你還帶了洋芋片、食物和水。不過這些，全都是要帶給一位老朋友的。
+    DE: Chips, Essen und Wasser packst du auch ein. Das ist aber alles für einen alten Freund.
+  [next cell, context only]: (pause) Laut Buch brauchst du zum Überleben warme Kleidung und Vorräte für mindestens sechs Jahre.
+
+=== EP2 S04-3  (budget: 106 chars, whole cell)
+  [previous cell, context only]: Von hier liegt dir die ganze Kreidezeit zu Füßen.
+  S04-3#1
+    ZH: 有一群阿拉摩龍，正把脖子伸到樹頂上吃葉子。
+    DE: Eine Herde Alamosaurus reckt die Hälse und frisst Blätter aus den Wipfeln,
+  S04-3#2
+    ZH: 那些葉子，離地面差不多有四層樓高。
+    DE: vier Stockwerke hoch.
+  [next cell, context only]: Du willst ein Foto. Ein Schritt zurück. Noch einer.
+
+=== EP2 S07-9  (budget: 169 chars, whole cell)
+  [previous cell, context only]: Hau einen Nagel ein, dann fass den Hammer an. Heiß.
+  S07-9#1
+    ZH: 這一撞，等於一座山那麼重的石頭衝下來的速度，一瞬間全變成熱。
+    DE: Ein Fels, schwer wie ein Berg. Sein ganzer Schwung wird schlagartig zu Hitze.
+  S07-9#2
+    ZH: 那裡變得比太陽表面還要燙，連空氣都燒成一團大火球，往外衝。
+    DE: Heißer als die Sonnenoberfläche. Die Luft wird zum Feuerball und rast nach außen.
+  [next cell, context only]: Eine Druckwelle rast mit sechzehnhundert Stundenkilometern in alle Richtungen.
+
+=== EP2 S08-1  (budget: 97 chars, whole cell)
+  [previous cell, context only]: Laut Forschern landeten wohl Tausende auf dem Mars. Ein, zwei flogen weiter, bis auf einen Jupitermond.
+  S08-1#1
+    ZH: 你從來沒有一刻，像現在這麼想看生存指南。
+    DE: Zum ersten Mal willst du unbedingt ins Handbuch schauen.
+  S08-1#2
+    ZH: 於是你跑回去，從背包裡把它翻出來。
+    DE: Du rennst zurück und holst es raus.
+  [next cell, context only]: Du schlägst es auf. Das ist der Asteroid, der die Dinos auslöscht.
+
+=== EP2 S11-1  (budget: 66 chars, whole cell)
+  [previous cell, context only]: (pause) Doch selbst Rocky hängt dich ab.
+  S11-1#1
+    ZH: 撞擊過了十五分鐘左右，
+    DE: Etwa fünfzehn Minuten nach dem Einschlag
+  S11-1#2
+    ZH: 天上，開始下起小玻璃珠。
+    DE: regnet es Glasperlen.
+  [next cell, context only]: Das war Gestein, hochgeschleudert, geschmolzen und oben wieder erstarrt.
+
+=== EP2 c112af3  (budget: 103 chars, whole cell)
+  [previous cell, context only]: Beine wie Säulen stampfen an euch vorbei, mitten zwischen euch und den T. rex. Der muss umkehren und haut ab.
+  c112af3#1
+    ZH: 第一次近距離看到阿拉摩龍，哇，超級大隻。可惜，這次你沒空拍。
+    DE: Zum ersten Mal ein Alamosaurus aus der Nähe. Wow, riesig. Schade, diesmal keine Zeit fürs Foto.
+  [next cell, context only]: Du hockst dich hin, Blick in Rockys Augen: Hier lang.
+
+=== EP2 S12-1  (budget: 37 chars, whole cell)
+  [previous cell, context only]: Er stutzt, (pause) dann folgt er dir. Hättest du gleich reden sollen.
+  S12-1#1
+    ZH: 你們一路爬到了那個大山洞。
+    DE: Ihr klettert hoch zur großen Höhle.
+
+=== EP2 S12-2  (budget: 216 chars, whole cell)
+  S12-2#1
+    ZH: 才剛到，南邊的地平線就傳來一聲巨響，震得你耳朵嗡嗡叫，連空氣都在震。
+    DE: Kaum da, dröhnt von Süden ein Knall. Die Ohren pfeifen, die Luft bebt.
+  S12-2#2
+    ZH: 是撞擊的衝擊波（音爆）。它走了兩個半小時左右，才傳到地獄溪。
+    DE: Die Druckwelle, der Überschallknall. Erst zweieinhalb Stunden nach dem Einschlag ist er in Hell Creek.
+  S12-2#3
+    ZH: （停）聲音在空氣裡，走得最慢。
+    DE: (pause) Schall ist in der Luft am langsamsten.
+  [next cell, context only]: Endlich hast du den Rucksack. Der Knopf ist drin.
+
+=== EP2 S13-16  (budget: 118 chars, whole cell)
+  [previous cell, context only]: Im Triceratops steckt noch ein Zahn vom Nanotyrannus. Darum nennen Forscher sie die Duell-Dinosaurier.
+  S13-16#1
+    ZH: （停）書上還有一條提醒：那時候如果你肚子餓，千萬別吃那種像鼩鼱的小動物。
+    DE: (pause) Das Buch warnt: Bei Hunger bloß keine spitzmausartigen Tierchen essen.
+  S13-16#2
+    ZH: 吃錯一隻，說不定就沒有你了。
+    DE: Das falsche, und dich gibt es vielleicht nicht.
+  [next cell, context only]: Woher weiß man das nach sechsundsechzig Millionen Jahren?
+
+=== EP2 S15-1  (budget: 61 chars, whole cell)
+  [previous cell, context only]: Fast zeitgleich gab es in Indien einen gewaltigen Vulkanausbruch. Manche Forscher sagen, er trug zum Aussterben bei.
+  S15-1#1
+    ZH: 回來以後，你把照片交給博士，博士開心到不行。
+    DE: Wieder da, gibst du dem Doc das Foto. Er ist überglücklich.
+  [next cell, context only]: Und der Studentenausweis? Wieder da.

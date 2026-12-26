@@ -1,0 +1,7 @@
+EP1R-09-15 | UNNATURAL | "nur Glück ... die nur tippen" doubles "nur" in one breath; "haben schlappgemacht" (gave out) is also one step off the Chinese 早就沒力了 (are long since weak) | Der Biss geht ins Leere. Kein Reflex, nur Glück: Hände, die bloß tippen, sind längst schlapp.
+EP1R-10-04 | UNNATURAL | "schätzt er sehr gut, wie weit" is stiff; a native says abschätzen/einschätzen here | Er kann also gut abschätzen, wie weit du weg bist.
+ce76e78 | UNNATURAL | "Es hängt an Beinlänge und Schrittlänge" without articles sounds clipped; idiomatic is "kommt auf ... an" | Ob Frettchen oder Nashorn, alle laufen nach derselben Regel. Es kommt auf Beinlänge und Schrittlänge an.
+S04-3 | LOSS | 差不多 (about four storeys) dropped; German states it as exact | #2: etwa vier Stockwerke hoch.
+S08-1 | WRONG | "Zum ersten Mal willst du unbedingt" = first time you really want it; Chinese says never wanted it as much as now (and in EP1 he already wished for the Handbuch, so "zum ersten Mal" contradicts the callback) | #1: Noch nie wolltest du so dringend ins Handbuch schauen.
+S12-2 | WRONG | #3 "Schall ist in der Luft am langsamsten" reads as sound being slowest in air vs. other media; the point is that of everything from the impact (beads, shaking), the sound through air arrives last | #3: (pause) Schall in der Luft kommt zuletzt an.
+S13-16 | UNNATURAL | #2 "dich gibt es vielleicht nicht" is clipped and sounds like "you'd be dead"; the joke is that you'd never have existed (eating your own ancestor) | #2: Das falsche, und dich gibt es vielleicht nie.

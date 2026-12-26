@@ -261,3 +261,79 @@ WRONG = meaning differs from zh; LOSS = something in zh is missing; UNNATURAL = 
   zh: 不過還好，手機的電是充飽的。
   OLD: Aber immerhin: Dein Handy ist voll aufgeladen.
   NEW: Immerhin: Dein Handy ist voll aufgeladen.
+- [國際版德文音軌] EP1R-06-06r#1
+  zh: 還好旁邊有一顆長滿青苔的大石頭，又平又涼，大小剛剛好。今天第一次，你覺得這份工作還不錯嘛。
+  OLD: Zum Glück: ein großer, bemooster Stein. Flach, kühl, genau richtig. Zum ersten Mal heute denkst du: Gar nicht übel, der Job.
+  NEW: Zum Glück: ein großer, bemooster Stein. Flach, kühl, genau die richtige Größe. Zum ersten Mal heute denkst du: Kein übler Job.
+- [國際版德文音軌] EP1R-06-11d#1
+  zh: 你還在懊惱，就聽到了水聲。（停）今天終於有一件好事了。
+  OLD: Da hörst du Wasser. (pause) Endlich mal was Gutes heute.
+  NEW: Du ärgerst dich noch, da hörst du Wasser. (pause) Endlich mal was Gutes heute.
+- [國際版德文音軌] EP1R-09-02d#1
+  zh: 你想找下一個腳印，可是，沒有下一個。（停）留下腳印的那傢伙，就停在這裡。
+  OLD: Du suchst den nächsten. Es gibt keinen. (pause) Heißt: Es ist genau hier stehen geblieben.
+  NEW: Du suchst den nächsten Fußabdruck. Aber es gibt keinen. (pause) Wer ihn hinterlassen hat, ist hier stehen geblieben.
+- [國際版德文音軌] EP1R-09-10#1
+  zh: 秘訣二：只要不動，牠就看不到你。這一招，又是電影在騙你。暴龍的眼睛，說不定比老鷹還要好。
+  OLD: Tipp zwei. Nicht bewegen, dann sieht er dich nicht. Das ist eine Lüge aus dem Kino. Ein T. rex sieht vielleicht besser als ein Adler.
+  NEW: Tipp zwei. Stillhalten, dann sieht er dich nicht. Wieder nur Kino. Ein T. rex sieht wohl besser als ein Adler.
+- [國際版德文音軌] EP1R-09-15#1
+  zh: 牠這一口，咬了個空。不是你反應快，是運氣好，每天只敲鍵盤的那雙手，早就沒力了。
+  OLD: Der Biss geht ins Leere. Kein Reflex, nur Glück. Deine Hände, die sonst nur tippen, haben längst schlappgemacht.
+  NEW: Der Biss geht ins Leere. Kein Reflex, nur Glück: Hände, die bloß tippen, sind längst schlapp.
+- [國際版德文音軌] EP1R-10-04#1
+  zh: 這樣一來，牠很會判斷，你離牠到底有多遠。
+  OLD: Also schätzt er sehr gut, wie weit du weg bist.
+  NEW: Er kann also gut abschätzen, wie weit du weg bist.
+- [國際版德文音軌] EP1R-10-05#1
+  zh: 鼻子就更厲害了。牠腦袋裡，有個負責聞味道的地方，叫做嗅球。暴龍的嗅球特別發達，所有恐龍裡面，牠的鼻子排在最靈的那一群。
+  OLD: Die Nase ist noch besser. Im Hirn gibt es ein Riechzentrum, den Riechkolben. Beim T. rex ist er riesig. Er hat eine der besten Nasen aller Dinos.
+  NEW: Die Nase ist noch besser. Im Hirn gibt es ein Riechzentrum, den Riechkolben. Beim T. rex ist er riesig. Er hat eine der besten Nasen aller Dinos.
+- [國際版德文音軌] EP1R-11-05d#1
+  zh: 照片有點糊，但看得出來是暴龍。（停）任務完成一半，還差一顆牙齒。
+  OLD: Etwas verwackelt, aber klar ein T. rex. (pause) Der Auftrag ist halb erfüllt.
+  NEW: Etwas verwackelt, aber klar ein T. rex. (pause) Auftrag halb erledigt. Fehlt noch ein Zahn.
+- [國際版德文音軌] EP1R-12-16#1
+  zh: 結果是：最小的跑不快，最大的也跑不快，跑最快的，是不大不小、剛剛好的。
+  OLD: Ergebnis: Ganz Kleine sind langsam, ganz Große auch. Am schnellsten ist die Mitte. Dinos über zweitausendsiebenhundert Kilo kann ein fitter junger Mensch wohl abhängen.
+  NEW: Ergebnis: Ganz Kleine sind langsam, ganz Große auch. Am schnellsten: genau die richtige Größe.
+- [國際版德文音軌] EP1R-12-16#2
+  zh: 只要恐龍超過大約兩千七百公斤，年輕、體能好的人，大概都跑得掉。
+  OLD: （整格舊稿見 #1）
+  NEW: Dinos über zweitausendsiebenhundert Kilo hängt ein fitter junger Mensch wohl ab.
+- [國際版德文音軌] ce76e78#1
+  zh: 發現了一件事：不管是雪貂還是犀牛，動物跑多快，都有同一套規律，看腿有多長、一步跨多遠。
+  OLD: Ob Frettchen oder Nashorn, alle laufen nach derselben Regel. Es hängt an Beinlänge und Schrittlänge.
+  NEW: Ob Frettchen oder Nashorn, alle laufen nach derselben Regel. Es kommt auf Beinlänge und Schrittlänge an.
+- [國際版德文音軌] EP1R-13-06f#1
+  zh: 想到一半，你背後的蕨類，動了一下。（停）
+  OLD: Da bewegt sich der Farn hinter dir. (pause) Dabei weht heute kein Wind.
+  NEW: Mitten im Gedanken bewegt sich der Farn hinter dir. (pause)
+- [國際版德文音軌] EP1R-13-06f#2
+  zh: 可是，今天根本沒有風啊。
+  OLD: （整格舊稿見 #1）
+  NEW: Dabei geht heute gar kein Wind.
+- [國際版德文音軌] EP1R-14-03#1
+  zh: 你一摸口袋，電擊槍還在嘛。你把它掏出來，按下開關。
+  OLD: Da fällt dir der Elektroschocker ein. Du ziehst ihn und drückst den Schalter.
+  NEW: Du tastest die Tasche ab: Elektroschocker noch da! Raus damit, Schalter drücken.
+- [國際版德文音軌] EP1R-14-16#1
+  zh: 而且，不是因為你。蟲不叫了，鳥也不叫了，剛剛那三隻，連頭都沒回。（停）你這才懂了：牠們哪是在追你，牠們是在逃命。
+  OLD: Nicht wegen dir. Insekten und Vögel verstummen. Die drei drehen sich nicht mal um. (pause) Da begreifst du: Sie haben dich nie gejagt. Sie fliehen.
+  NEW: Nicht wegen dir. Insekten und Vögel verstummen. Die drei drehen sich nicht mal um. (pause) Da begreifst du: Sie haben dich nie gejagt. Sie fliehen.
+- [國際版德文音軌] EP1R-15-02#1
+  zh: 照理說，你該翻開生存指南了。（停）可惜啊，它又留在實驗室了。
+  OLD: Jetzt wäre das Handbuch dran. (pause) Liegt leider wieder im Labor. Dann machen wir es eben selbst.
+  NEW: Jetzt wäre das Handbuch dran. (pause) Liegt leider wieder im Labor.
+- [國際版德文音軌] EP1R-15-02#2
+  zh: 那沒辦法，只好我們自己來。
+  OLD: （整格舊稿見 #1）
+  NEW: Dann machen wir es eben selbst.
+- [國際版德文音軌] EP1R-17-07#1
+  zh: 緊接著，有個東西彈到你的腳邊，是一顆牙齒，跟香蕉差不多大。（停）放心，不是你的。
+  OLD: Da landet etwas vor deinen Füßen. Ein Zahn, groß wie eine Banane. (pause) Keine Sorge, nicht deiner.
+  NEW: Da landet etwas vor deinen Füßen. Ein Zahn, groß wie eine Banane. (pause) Keine Sorge, nicht deiner.
+- [國際版德文音軌] EP1R-17-12#1
+  zh: 你想起博士修東西的那一招，照樣往膠帶上用力拍了一下。
+  OLD: Da fällt dir der Trick vom Doc ein. Du haust kräftig aufs Klebeband.
+  NEW: Da fällt dir der Trick vom Doc ein. Du haust kräftig aufs Klebeband.

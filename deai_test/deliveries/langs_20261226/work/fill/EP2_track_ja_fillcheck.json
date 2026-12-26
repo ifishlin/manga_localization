@@ -1,0 +1,166 @@
+{
+ "ep": "EP2",
+ "lang": "ja",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 5,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 1,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP1"
+  ],
+  "draft_eps": [],
+  "lines": 207,
+  "sentences": 305,
+  "pause_lines": 28,
+  "pause_short": 8,
+  "pause_short_ratio": 0.29,
+  "opener_ratio": 0.04,
+  "sent_len_sd": 8.3,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [
+  [
+   "走っている",
+   [
+    1,
+    132
+   ],
+   [
+    "EP1"
+   ]
+  ]
+ ],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "ja-A-002",
+   "pattern": "(んだ|のだ)。",
+   "tier": 2,
+   "cat": "A",
+   "total": 3,
+   "quota": 3,
+   "lids": [
+    80,
+    123,
+    198
+   ]
+  },
+  {
+   "id": "ja-A-004",
+   "pattern": "実は",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    18
+   ]
+  },
+  {
+   "id": "ja-B-002",
+   "pattern": "まさに",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    1
+   ]
+  }
+ ],
+ "repeats": {
+  "エベレストより高い": [
+   19,
+   83
+  ],
+  "火力最大のオーブン": [
+   103,
+   125
+  ],
+  "はるか上空で空気": [
+   69,
+   124
+  ],
+  "学生証がないと": [
+   10,
+   13
+  ],
+  "あの大きな洞窟": [
+   138,
+   147
+  ],
+  "今のメキシコ": [
+   20,
+   168
+  ],
+  "学者の多くは": [
+   53,
+   61
+  ],
+  "が跳ね上がる": [
+   81,
+   82
+  ],
+  "走っている": [
+   1,
+   132
+  ],
+  "降ってくる": [
+   3,
+   102
+  ],
+  "生き延びる": [
+   25,
+   206
+  ],
+  "最後の数日": [
+   28,
+   28
+  ],
+  "石がぶつか": [
+   59,
+   61
+  ],
+  "地球の生命": [
+   60,
+   182
+  ],
+  "がぶつかる": [
+   61,
+   77
+  ],
+  "明るくなる": [
+   66,
+   68
+  ],
+  "この衝突は": [
+   88,
+   91
+  ],
+  "地面が揺れ": [
+   114,
+   142
+  ],
+  "取り戻した": [
+   151,
+   202
+  ]
+ }
+}
