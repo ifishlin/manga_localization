@@ -1,0 +1,23 @@
+EP1R-02-N03#2 | WRONG | “The one person who still cares” implies nobody else cares. The Chinese says who cares most. | (pause) Who cares about you most now? The department admin.  
+EP1R-04-N05#1 | LOSS | “Class is in session” drops the Doc's role in starting the lesson. | The Doc starts class. Lesson one: Bigger animals run slower.  
+c47d2a5#1 | UNNATURAL | “Legs that can't hold it up can't run fast” awkwardly makes the legs the runner. | If its legs can't support it, it can't run fast.  
+EP1R-04-N18#2 | WRONG | Both versions use plural pronouns for singular 它. | You stuff it and the button into your backpack.  
+EP1R-04-17f#1 | LOSS | “Anyway” loses the immediate timing of the punchline. | The Doc says he'll wait till you're ready. (pause) He pulls the lever at once.  
+EP1R-05-01d#2 | UNNATURAL | “Ran down its middle, and you land” creates an abrupt tense shift within one sentence. | A vast sea once split North America in two. You land in the western half.  
+EP1R-06-05d#1 | LOSS | “Some grass to sit on” omits the purpose of resting. | You look for a grassy spot to sit and rest. But grass hasn't formed meadows yet.  
+EP1R-08-05d#1 | WRONG | “Year-round” suggests consistently similar temperatures rather than an annual average. | Warm and humid, averaging 52 to 54 degrees Fahrenheit annually.  
+EP1R-08-05d#1 | UNNATURAL | “Plus cycads and ginkgoes” hangs awkwardly after two complete clauses. | You see ferns underfoot, dawn redwoods by the river, plus cycads and ginkgoes.  
+EP1R-09-01#1 | WRONG | “An inch” invents a specific distance. | Right by your shoe, there's a footprint.  
+EP1R-09-08#1 | UNNATURAL | “Into the ferns you dive” sounds overly literary for casual narration. | You dive into the ferns, but your butt's still sticking out.  
+c74f09a#1 | WRONG | “See for yourself” adds an instruction and loses the emphasis on right now. | Right now, it's staring you dead in the eye.  
+EP1R-11-02#1 | UNNATURAL | “The moment its legs try” awkwardly gives the legs independent agency. | The moment it tries, its leg bones give out.  
+EP1R-12-18d#1 | WRONG | The version ending in “Alexander said” introduces speech and conflicts with the following “noticed something.” | In the 1970s, British zoologist Alexander  
+ce76e78#1 | UNNATURAL | Both versions have the awkward verb sequence “how fast an animal runs follows.” | noticed a pattern. From ferrets to rhinos, running speed depends on leg length and stride length.  
+EP1R-12-25d#1 | LOSS | “Not everyone agrees” weakens the sense of an ongoing debate. | It's still up for debate.  
+EP1R-12-26d#1 | UNNATURAL | “Cutting away hard” is an unclear expression for changing direction while running. | If you're a decent runner, you've got a good shot at losing it by turning as you run.  
+c0a31e6#1 | UNNATURAL | “At least those look” is an awkward reference to the woods. | You head into the woods. At least it looks less like a restaurant in there.  
+EP1R-16-10d#1 | WRONG | “Haven't even passed PE” changes unfinished credit requirements into passing a class. | Problem is, you still need P.E. credits.  
+EP1R-18-N02#1 | WRONG | “Until” introduces a condition or reversal absent from 接著. | Then the Doc flips the camera over and looks.  
+EP1R-09-15#1 | UNNATURAL | “Hands that only ever type” sounds generic and disconnected from the second-person narration. | It bites thin air. Quick reflexes? Pure luck. All you do is type all day. Your grip had already given out.  
+EP1R-11-05d#1 | UNNATURAL | “Photo's a bit blurry, but clearly a T. rex” makes the photo itself sound like the dinosaur. | A blurry shot, but that's clearly a T. rex. (pause) Halfway there. Now the tooth.  
+DONE 22 problems

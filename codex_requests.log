@@ -5,3 +5,4 @@
 2026-12-23T23:10:54 codex exec (read-only, ephemeral) | EP1 de 配音稿定稿整份審查（使用者規則：定稿必經 Codex） | rc=0 | answer: /private/tmp/claude-501/s/144943756547/scratchpad/codex_final/EP1_de/answer.txt
 2026-12-23T23:10:59 codex exec (read-only, ephemeral) | EP2 ja 配音稿定稿整份審查（使用者規則：定稿必經 Codex） | rc=1 | answer: /private/tmp/claude-501/s/144943756547/scratchpad/codex_final/EP2_ja/answer.txt
 2026-12-25 20:43 | EP1 國際英文稿（去 AI 腔測試版）定稿審查 | scratchpad/codex_final/EP1_en_test/answer.txt
+2026-12-26T09:10:50 codex exec (read-only, ephemeral) | EP1 en（正式英文稿＋track_en 音軌，含 27 格補稿）定稿審查（使用者規則：定稿必經 Codex；使用者逐字放行） | rc=0 | 22 findings | answer: /private/tmp/claude-501/s/144943756547/scratchpad/langs/codex_EP1/en_answer.txt (repo copy deai_test/deliveries/langs_20261226/work/codex_EP1/en_answer.txt)
