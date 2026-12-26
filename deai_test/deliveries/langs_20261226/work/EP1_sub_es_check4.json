@@ -1,0 +1,244 @@
+{
+ "ep": "EP1",
+ "lang": "es",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 5,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 1,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP2"
+  ],
+  "draft_eps": [],
+  "lines": 205,
+  "sentences": 415,
+  "pause_lines": 0,
+  "pause_short": 0,
+  "pause_short_ratio": 0.0,
+  "opener_ratio": 0.08,
+  "sent_len_sd": 4.8,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [
+  [
+   "poco a poco",
+   [
+    66,
+    74
+   ],
+   [
+    "EP2"
+   ]
+  ]
+ ],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "es-A-002",
+   "pattern": "\\bResulta que\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    52
+   ]
+  },
+  {
+   "id": "es-A-003",
+   "pattern": "\\bEn realidad\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    160
+   ]
+  },
+  {
+   "id": "es-B-001",
+   "pattern": "\\bClaro\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    52
+   ]
+  },
+  {
+   "id": "es-E-001",
+   "pattern": "(?i)\\bno (?:solo|sólo|solamente|simplemente)? ?[^.;!?]{1,30}, sino\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    89,
+    133
+   ]
+  }
+ ],
+ "repeats": {
+  "norteamérica hace millones de": [
+   20,
+   46
+  ],
+  "rápido corres más difícil": [
+   34,
+   171
+  ],
+  "cuanto más rápido corres": [
+   34,
+   171
+  ],
+  "graduado hace dos años": [
+   9,
+   127
+  ],
+  "encima cada vez está": [
+   5,
+   168
+  ],
+  "una caminata rápida": [
+   111,
+   122
+  ],
+  "de cada tres veces": [
+   34,
+   159
+  ],
+  "y encima cada vez": [
+   5,
+   168
+  ],
+  "cuanto más grande": [
+   27,
+   109
+  ],
+  "tocas el bolsillo": [
+   38,
+   138
+  ],
+  "con toda claridad": [
+   88,
+   98
+  ],
+  "cuatro veces más": [
+   28,
+   108
+  ],
+  "difícil es girar": [
+   34,
+   171
+  ],
+  "dos de cada tres": [
+   34,
+   159
+  ],
+  "la roca parpadea": [
+   55,
+   180
+  ],
+  "no puede correr": [
+   28,
+   100
+  ],
+  "túnel se cierra": [
+   49,
+   190
+  ],
+  "botella de agua": [
+   58,
+   87
+  ],
+  "falta un diente": [
+   103,
+   126
+  ],
+  "un tronco caído": [
+   104,
+   143
+  ],
+  "ocho veces más": [
+   28,
+   107
+  ],
+  "la última vez": [
+   11,
+   201
+  ],
+  "un buen golpe": [
+   45,
+   188
+  ],
+  "en esta época": [
+   50,
+   53
+  ],
+  "doc dice que": [
+   20,
+   201
+  ],
+  "detrás de ti": [
+   49,
+   76
+  ],
+  "no hay señal": [
+   52,
+   140
+  ],
+  "junto al río": [
+   68,
+   128
+  ],
+  "te puede ver": [
+   83,
+   92
+  ],
+  "hace un rato": [
+   98,
+   125
+  ],
+  "un gran mar": [
+   47,
+   67
+  ],
+  "poco a poco": [
+   66,
+   74
+  ],
+  "unos km h": [
+   32,
+   101
+  ],
+  "los km h": [
+   123,
+   152
+  ],
+  "km h más": [
+   123,
+   137
+  ],
+  "a km h": [
+   32,
+   173
+  ]
+ }
+}

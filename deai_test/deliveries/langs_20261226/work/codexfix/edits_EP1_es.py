@@ -1,0 +1,16 @@
+E=[
+('sub_es','EP1R-02-N03#2',"A estas alturas, quien más se preocupa por ti es el asistente del departamento.",'LOSS',"「alguien de la oficina de la facultad」漏掉是系辦助理"),
+('sub_es','EP1R-02-N05#1',"El problema es que solo tienes un cable de carga. Cargaste el celular, claro.",'UNNATURAL',"「cable de cargador」不自然"),
+('sub_es','EP1R-04-N15#1',"El Doc te pregunta: \"¿Traes la pistola eléctrica?\". Te tocas el bolsillo: \"Sí, sí\".",'LOSS',"「pistola」漏掉是電擊槍"),
+('sub_es','EP1R-06-10#1',"Después de caminar un rato, te da sed. Abres la mochila y el lugar de la botella de agua está vacío. La botella se quedó en el laboratorio, junto con la guía de supervivencia.",'LOSS',"「guía del Doc」漏掉是生存指南"),
+('sub_es','EP1R-09-13d#1',"¿Y la guía de supervivencia? La primera página solo dice dos palabras: \"¡Sal corriendo!\". Lástima que está sobre la mesa del laboratorio, junto a tu botella de agua.",'LOSS',"「guía del Doc」漏掉是生存指南"),
+('sub_es','ce76e78#1',"notó algo: del hurón al rinoceronte, la velocidad de un animal sigue la misma regla. Depende del largo de las patas y del alcance de cada zancada.",'UNNATURAL',"「lo que avanza cada zancada」把步伐當主詞，彆扭"),
+('sub_es','EP1R-14-06#1',"Sin más, le arrojas la pistola eléctrica y le das justo en la cabeza.",'LOSS',"「pistola」漏掉是電擊槍"),
+('sub_es','EP1R-14-15#1',"De repente, salen todos corriendo en tres direcciones distintas.",'LOSS',"漏掉「三個」方向"),
+('sub_es','EP1R-15-02#1',"Ahora deberías abrir la guía de supervivencia. Lástima que otra vez se quedó en el laboratorio.",'WRONG',"「gruesa y pesada」是中文沒有的描述"),
+('sub_es','EP1R-15-09nW#1',"Táctica uno: mientras siga lejos, corre en zigzag todo el tiempo. No te detengas ni bajes la velocidad. Primero, gana distancia.",'WRONG',"「Nunca」變成絕對不能停，跟下一招矛盾"),
+('sub_es','EP1R-15-10n#1',"Táctica dos: cuando casi te alcance, a solo dos o tres pasos, frena en seco, gira de golpe y vuelve a arrancar a toda velocidad.",'LOSS',"「cambia de dirección」漏掉「急」轉彎"),
+('sub_es','EP1R-16-04#2',"Lo oyes jadear a tus espaldas, y por el olor, hace mucho que no se cepilla los dientes.",'WRONG',"「casi en tu nuca」多出中文沒有的貼近（不用 detrás de ti：本集已重複 3 次）"),
+('sub_es','EP1R-16-07d#1',"Giras otra vez y se vuelve a pasar de largo. A 53 km/h, ¡no hay forma de que gire!",'UNNATURAL',"「Con 53 km/h encima」講速度不自然"),
+('sub_es','EP1R-17-09#1',"Te acuerdas de que en la mochila te queda algo más, algo que te resististe a comer durante todo el viaje. Le das las papitas al anquilosaurio: \"Gracias, roca\".",'LOSS',"「venías guardando」漏掉「捨不得吃」"),
+]

@@ -1,0 +1,19 @@
+S01-3b#1 | LOSS | Missing “still lying there.” | リュックはまだ三日前の白亜紀に。  
+S05-5#1 | LOSS | The dub omits the crater. | ドイツの天文学者は、月のクレーターで草を食む牛を見たという。  
+S08-12#1 | LOSS | Attribution to the scientist who wrote the guide is missing. | ガイドを書いた科学者いわく、助かるには大陸、場所、標高、タイミングがすべてだ。  
+S10-3#1 | LOSS | 怖い omits the hesitation to approach. | ハンマーにリュックがぶらぶら。取り返したいが怖くて近寄れない。  
+S11-4#1 | LOSS | The pair of horns is unspecified. | トリケラも逃走。二本の角も火には無力。  
+S11-7#2 | UNNATURAL | この手の地上暮らしの鳥 sounds awkwardly compressed. | 木が燃え尽きて 生き残るのは こんなふうに地上で暮らす鳥だ  
+S12-5#1 | LOSS | Missing the action of pulling Rocky along. | ロッキーを引いて中へ。トリケラやカモノハシ竜もぎゅうぎゅうだ。  
+S13-15a#2 | LOSS | 相手 omits the explicit identification of Nanotyrannus. | トリケラトプスに ナノティラヌスの歯が刺さり 科学者は「決闘恐竜」と命名  
+S14-2#1 | LOSS | 落ちた跡 loses the specific meaning of an impact crater. | で、クレーターはどこ？  
+S14-3#1 | UNNATURAL | The dub’s メキシコの石油探しの人たち sounds clumsy and obscures the search location. | 1978年にはメキシコで石油を探す人々がもう見つけていた。  
+S00-4#1 | LOSS | The dub drops the uncertainty expressed by 大概. | 疑問は多分一つ  
+S00-4#2 | LOSS | 来た omits the sense of coming back. | リュック取りに戻っただけ  
+S07-9#1 | UNNATURAL | 岩の速さを熱に変える sounds unnatural in Japanese. | 山ほど重い岩の落ちる勢いが、衝突の瞬間すべて熱に変わる。  
+S07-9#2 | WRONG | 膨れ上がる means swelling instead of rushing outward. | 太陽の表面より熱くなり、空気まで燃えて巨大な火の玉となり噴き出す。  
+S08-1#1 | WRONG | 生まれて初めて means wanting to read it for the first time, rather than wanting it more than ever. | 今ほどサバイバルガイドを読みたい時はない。  
+S08-1#2 | LOSS | 出す omits searching through the backpack. | 駆け戻りリュックから探し出す。  
+S13-16#1 | UNNATURAL | 本の注意 sounds like a written heading, and the emphatic warning is weakened. | (pause) 本いわく、空腹でもトガリネズミ似の小動物は絶対食べるな。  
+S13-16#2 | UNNATURAL | 一匹間違える can sound like miscounting by one. | 一匹選び間違えば君が消えるかも。  
+DONE 18 problems

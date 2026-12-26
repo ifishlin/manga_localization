@@ -73,7 +73,7 @@
 
 - 另改 1 處已交付的列：EP1R-12-18d track_en 句尾「said:」去掉，否則接不上 ce76e78 的「noticed something:」。這格要一併重配。
 
-- Codex 審查：英文、日文已審，見下段；德、西仍待使用者放行。
+- Codex 審查：英、日、德、西四種語言都已審，見下面各段。
 
 ## Codex 定稿審查（英文，2026-12-26）
 
@@ -92,3 +92,21 @@
 - 改完重跑：去 AI 腔檢查 sub_ja、track_ja 都 PASS；27 格預算（06-06r、09-15、10-05、ce76e78、13-06f、14-03、15-02、17-07）都在 90% 以內；其他音軌列不比原稿長；(pause) 數量不變。
 - 讀音：「二三歩」改「二、三歩」避免 TTS 唸成二十三步；其餘讀音政策不變。
 - 這 20 列列在 `EP1_補充改動清單_codex_ja.csv`（也附加到 `EP1_改動清單.csv` 末尾）。
+
+## Codex 定稿審查（德文，2026-12-26）
+
+- 送審範圍：德文字幕 sub_de 與國際版德文音軌 track_de 所有改過的列（含 27 格補稿），共 83 項。
+- Codex 回報 19 條：WRONG 8、LOSS 7、UNNATURAL 4。採用 18 條，實際改 19 列：sub_de 8 列、track_de 11 列。
+- 沒採用 1 條：12-11d#2 字幕「übers Powerwalking hinaus」被說不道地。「Powerwalking」在本集字幕和音軌各用了 3 次（11-03、12-11d、12-24），是刻意統一的術語，單改一處反而不一致，保留。
+- 一條照上下文調整：ce76e78 音軌，Codex 說漏了「發現了一件事」，但上一格 12-18d 音軌已經說了「entdeckte … etwas」，所以只補「跑多快」這層（fürs Tempo gilt dieselbe Regel）。
+- 改完重跑：去 AI 腔檢查 sub_de、track_de 都 PASS；27 格預算（09-02d、ce76e78、13-06f、09-15、12-16、14-16、17-07）都在 90% 以內（14-16 剛好貼著上限）；其他音軌列不比原稿長；(pause) 數量不變。
+- 這 19 列列在 `EP1_補充改動清單_codex_de.csv`（也附加到 `EP1_改動清單.csv` 末尾）。
+
+## Codex 定稿審查（西文字幕，2026-12-26）
+
+- 送審範圍：西文字幕 sub_es 所有改過的列，共 84 項。
+- Codex 回報 14 條：WRONG 4、LOSS 7、UNNATURAL 3，全部採用，實際改 14 列。
+- 主要是去 AI 腔那一輪為了避免重複，把「guía de supervivencia」改成「guía del Doc」、「pistola eléctrica」改成「pistola」，Codex 認為漏了資訊。中文本身就重複「生存指南」「電擊槍」，所以改回去（06-10、09-13d、15-02、04-N15、14-06）。
+- 一處沒照 Codex 字句：16-04#2 用「a tus espaldas」而不是「detrás de ti」（本集已重複 3 次）。
+- 改完重跑：去 AI 腔檢查 PASS。
+- 這 14 列列在 `EP1_補充改動清單_codex_es.csv`（也附加到 `EP1_改動清單.csv` 末尾）。

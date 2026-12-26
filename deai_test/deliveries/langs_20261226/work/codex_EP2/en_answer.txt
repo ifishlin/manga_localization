@@ -1,0 +1,25 @@
+S01-3b#1 | UNNATURAL | [正式英文配音稿] “The backpack that's” leaves the sentence unfinished. | Your backpack's still lying in the Cretaceous, right where you left it three days ago.
+S01-3b#1 | LOSS | [國際版英文音軌] Drops that the backpack is still there. | Three days later, your bag's still in the Cretaceous.
+S01-4#1 | LOSS | [國際版英文音軌] Loses the emphasis that you can't even get a meal. | No ID? You can't even eat in the cafeteria.
+S01-5#1 | LOSS | [國際版英文音軌] “Off you go” loses the sense of having no choice. | You have to borrow the Doc's time machine.
+S02-1#1 | LOSS | [國際版英文音軌] Omits that you're supposed to take the picture. | The Doc wants you to photograph that so-called "new star" up there.
+S02-6#1 | UNNATURAL | Both tracks list chips and food as separate categories. | You also pack chips, other food, and water. It's all for an old friend.
+S03-2#2 | LOSS | [正式英文配音稿] Drops the location-specific reference to spring. | It's most likely spring here.
+S06-5#2 | UNNATURAL | [正式英文配音稿] “It can't hold it back” has two unclear pronoun references. | The air can't stop it.
+S07-1#2 | LOSS | [正式英文配音稿] “That alone” drops the instantaneous vaporization. | That instantly turns vast amounts of seawater below to steam.
+S07-11#2 | WRONG | [國際版英文音軌] Presents past events as future predictions. | Scientists estimate thousands may have landed on Mars. One or two went even farther and hit a moon of Jupiter.
+S10-4#1 | WRONG | [正式英文配音稿] “Anyway” implies defiance instead of necessity. | You have to run after it.
+S11-1#2 | LOSS | [正式英文配音稿] Drops the small size of the beads. | tiny glass beads start falling from the sky.
+c4fa9da#1 | UNNATURAL | [正式英文配音稿] The opening modifiers make friction sound like it's falling. | As they fall back, way up high, friction with the air heats each one until it glows.
+c4fa9da#1 | LOSS | [國際版英文音軌] Omits the very high altitude. | Way up high, air friction heats each falling bead till it glows.
+S11-9#1 | TTS | “Eats bugs and ducks” can sound like ducks are also on the menu. | This one eats bugs and hides in burrows to escape the heat.
+c4f8673#1 | LOSS | The T. rex is forced to retreat. That necessity is missing. | They happen to get between you two and the T. rex, forcing it to turn and run.
+c2370cf#1 | LOSS | Drops that the entire forest is burning. | Rocky's still shaking at the entrance. The whole forest behind it burns.
+S13-11#1 | LOSS | Both tracks omit the explicit worldwide scope. | In the end, about three-quarters of life on Earth disappears.
+S13-12#1 | LOSS | Both tracks omit Earth from the history of life. | It's the biggest moment in the history of life on Earth: the age of dinosaurs ends, and the age of mammals begins.
+S13-13#1 | WRONG | [正式英文配音稿] Replaces Hell Creek with an unsupported exact standing spot and loses present-day visibility. | The layer of dirt this day left behind? You can still see it today at the top of the rocks at Hell Creek.
+S15-2#1 | LOSS | [正式英文配音稿] Drops “of course” and the explicit student ID reference. | Of course, you dig out your student ID, too.
+S15-2#1 | WRONG | [國際版英文音軌] Adds an unsupported home location and loses the playful “of course.” | And yes, you find your student ID too.
+S00-4#1 | LOSS | [國際版英文音軌] Drops the setup that there's just one question. | Just one question:
+S12-2#1 | UNNATURAL | [國際版英文音軌] “Your ears ring, the air shakes” is a comma splice and loses the emphasis on even the air shaking. | Just as you arrive, a huge boom rolls in from the southern horizon. Your ears ring. Even the air shakes.
+DONE 24 problems

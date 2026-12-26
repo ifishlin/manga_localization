@@ -1,0 +1,19 @@
+S04-8#2 | WRONG | The source says that star up there, not a new star. | Nein, falsch. Der Doc will doch den Stern da oben.  
+S05-10#2 | WRONG | The source does not describe the star as new. | Der Stern da oben wird noch heller.  
+S08-10#2 | LOSS | The waves are explicitly large. | Aber die Riesenwellen!  
+S08-11#1 | LOSS | The survival warning and urgency disappear. | Rette dich! Schnell rauf, möglichst tief in eine Höhle!  
+S10-4#1 | LOSS | Missing the forced pursuit and continued shaking. | Du musst ihm nach. Noch bebt’s. Du rennst taumelnd los.  
+c8c24dd#1 | LOSS | Dub omits the heat from above and the condition for survival. | Laut Handbuch: Weg vom Wasser! In der Ebene trifft dich die Hitze von oben. Willst du leben? Rauf in eine Höhle!  
+c4f8673#1 | LOSS | The T. rex has no choice but to retreat. | Der T. rex muss umdrehen und fliehen.  
+S12-8b#1 | WRONG | „Draufhauen“ suggests a harder blow than the single tap described. | Nichts passiert. Du musst einmal draufklopfen.  
+S13-13#1 | LOSS | The source specifies a layer of earth. | Die Erdschicht von diesem Tag siehst du heute noch ganz oben im Gestein von Hell Creek.  
+S13-16#1 | WRONG | Subtitle changes a temporal reference into a spatial one. | Wenn du dann Hunger kriegst,  
+S14-6#1 | LOSS | The laboratory analysis that revealed the asteroid’s composition is missing. | Erst als sie das Gestein vom Einschlag untersuchten, war klar:  
+S15-3#1 | LOSS | Dub omits that the time machine was borrowed. | Geld? Laut Doc kein Job. Dafür durftest du die Zeitmaschine leihen. Macht null.  
+S00-4#1 | LOSS | Dub drops the emphasis on having just one question. | Deine einzige Frage:  
+S04-3#1 | UNNATURAL | „Eine Herde Alamosaurus“ sounds awkward in spoken German. | Eine Alamosaurus-Herde reckt die Hälse und frisst Blätter aus den Wipfeln,  
+S08-1#2 | LOSS | Dub omits the backpack. | Du rennst zum Rucksack. Raus damit!  
+S12-2#1 | UNNATURAL | In the dub, „Kaum da“ grammatically attaches to the bang. | Kaum seid ihr da, kracht’s im Süden. Die Ohren pfeifen, die Luft bebt.  
+S12-2#2 | LOSS | Dub presents the approximate travel time as exact. | Die Druckwelle des Einschlags. Der Überschallknall braucht etwa zweieinhalb Stunden bis Hell Creek.  
+S12-2#3 | WRONG | Arriving last is a consequence, whereas the source explicitly describes propagation speed. | (pause) Schall ist in Luft am langsamsten.  
+DONE 18 problems
