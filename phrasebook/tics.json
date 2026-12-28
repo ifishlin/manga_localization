@@ -883,6 +883,76 @@
       "lang": "de",
       "phrase": "Eiszeit",
       "why": "EP3 主題詞"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ジャケット",
+      "why": "EP3 劇情道具（怪獸外套）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "パヴロフ人",
+      "why": "EP3 固定譯名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "パヴロフの",
+      "why": "EP3 地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "生存ガイド",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "帰宅ボタン",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "産業革命前",
+      "why": "EP3 科學基準點"
+    },
+    {
+      "lang": "de",
+      "phrase": "Monsterjacke",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "Überlebenshandbuch",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "Knopf nach Hause",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "von Pavlov",
+      "why": "EP3 地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "monster jacket",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "Pavlovian",
+      "why": "EP3 固定譯名"
+    },
+    {
+      "lang": "en",
+      "phrase": "pre industrial",
+      "why": "EP3 科學基準點"
+    },
+    {
+      "lang": "de",
+      "phrase": "vor der industrie",
+      "why": "EP3 科學基準點（工業革命前）"
     }
   ],
   "tics": [

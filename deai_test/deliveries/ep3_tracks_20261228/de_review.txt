@@ -1,0 +1,38 @@
+1-03 | UNNATURAL | 「Gewissen kommt, wenn es kühler ist」不是德國人的講法 | Der Ventilator stöhnt wieder. Du beschließt: Gewissen? Erst, wenn es kühler ist. (pause)
+1-09 | TTS | 「Eiszeiteis」三個母音撞在一起，英文母語聲音容易念糊；也不自然 | Sechs Packungen, eine Dose Kondensmilch, Feuerzeug, kleiner Topf. Eis aus der Eiszeit mit Kondensmilch: Menü steht.
+2-01 | UNNATURAL | 「stellst … zurück ein」兩個分離動詞尾巴疊在一起，拗口 | Du stellst ein: fünfundzwanzigtausend Jahre zurück, Sommer. Eiszeit ja, erfrieren nein.
+2-05 | UNNATURAL | 「die ganze Uni kühlte」沒人這樣講（全校開冷氣） | Schuld ist nicht die Zeitmaschine. Zu heiß, alle Klimaanlagen an. Das Netz gab auf.
+3-01 | UNNATURAL | 前一場剛講完停電，開頭「Licht weg」會聽成又斷電，而不是藍光散開 | Das Blau verfliegt. Sommer vor fünfundzwanzigtausend Jahren. Mähren, Tschechien, bei Pavlov.
+3-02 | WRONG | 「dreißig bis fünfundzwanzigtausend」沒連字號就是「三十到兩萬五千」；禁連字號所以要把 tausend 寫兩次 | Vor etwa dreißigtausend bis fünfundzwanzigtausend Jahren lebten hier Jäger. Archäologen: Kultur von Pavlov. Bekannteste Orte: Dolní Věstonice, Pavlov.
+3-06 | UNNATURAL | 連三個「in der」，「in der falschen Saison」翻譯腔，德文講 zur falschen Jahreszeit | Monsterjacke in praller Sonne: ein Maskottchen zur falschen Jahreszeit.
+3-07 | TTS | 溫度缺 Grad Celsius；「Bis zu Eis fehlt aber viel」不是德文講法 | Etwas kühler, ja. Sommer hier: gut zehn Grad Celsius, tags frisch, nachts kalt. Von Eis weit entfernt.
+3-12 | TTS | 溫度缺 Grad Celsius；「über zehn Grad minus」拗口，德文講 unter minus zehn | Winter dagegen: wochenlang unter minus zehn Grad Celsius, bis fast minus zwanzig.
+4-07 | WRONG | 「zwei Drittel der Zeit vor der Industrie」聽起來是「工業前那段時間的三分之二」，不是濃度的三分之二 | Vor fünfundzwanzigtausend Jahren: ganz am kalten Ende. Kohlendioxid: nur etwa zwei Drittel vom Wert vor der Industrie.
+4-08 | UNNATURAL | 「aus dem Kühlen in den Flur」不通，冷氣房掉了；「Eis über dem halben Norden」介系詞怪 | Die Welt im Schnitt: etwa sechs Grad kälter als heute. Klingt wie aus dem kühlen Raum in den Flur. Doch sechs Grad reichen für Eis im halben Norden.
+4-09 | UNNATURAL | 「Wissen fertig」不是德文說法 | So, Lektion vorbei. Zurück zur Steppe, zu dir in der Monsterjacke, immer noch auf Eissuche. (pause)
+5-04 | WRONG | 「zwanzig bis siebzehntausend」同 3-02，會聽成「二十到一萬七千」 | Nur: Europas älteste Speerschleudern sind etwa zwanzigtausend bis siebzehntausend Jahre alt, also nach Pavlov. Hier? Forscher vermuten es nur, aus Spitzen und Wunden.
+6-06 | UNNATURAL | 「früher Gast」聽起來像「以前的客人」（früher＝從前），不是「先到的小客人」 | Die Jäger sehen deine Größe und wissen Bescheid: ein Kind vom Nachbarstamm, erster Gast fürs Fest, im besten Fell der Familie.
+6-10 | UNNATURAL | 「Voll moderne Menschen」的 voll 是年輕人口語「超級」，不是「完完全全」 | Archäologen zählen sie zur Kultur von Pavlov. Echte Homo sapiens, mindestens so klug wie wir.
+7-04 | LOSS | 「Kapuze runter」可以聽成把帽子拿下來；呼應句 13-04 用的是 tiefer，應一致 | Du ziehst die Kapuze tiefer. Die zwei Augen darauf senken sich mit dir.
+7-06 | UNNATURAL | 「Kälte und Mühe」的 Mühe 不是「耗體力」，搭配怪 | Bei so viel Kälte und Plackerei sättigt Fett und Fleisch am längsten. Hier: das Mammut.
+7-07 | UNNATURAL | 「füttert alle Gäste」是餵動物，對客人要用 sättigen | Ein Mammut sättigt alle Gäste tagelang. Hauptgericht auf einen Schlag gelöst. Ein Schnäppchen.
+9-04 | UNNATURAL | 最高級名詞化後關係代名詞要用 was，不是 das | Das Süßeste, was er kennt: reife Beeren. Diese Dose ist etwa hundert reife Beeren auf einmal.
+10-13 | UNNATURAL | 「Das gewinnt nur Zeit」不是慣用語，德文是 Zeit schinden；句首 Aber 可省 | So ein Riese nimmt Kurven schlechter als du. Du rennst Zickzack. Dir ist klar: Das schindet nur Zeit.
+10-14 | WRONG | 「der auf dich zukommt」只是「走過來」，中文是「衝過來」 | Anfang des zwanzigsten Jahrhunderts: Walter Bell, schottischer Elefantenjäger. In seinen Memoiren von neunzehnhundertdreiundzwanzig, The Wanderings of an Elephant Hunter, schrieb er: Ein Elefant, der auf dich losgeht, ist die höchste Prüfung des Mutes.
+10-16 | TTS | 「T. rex」帶句點的縮寫，英文母語聲音可能念成「T 句點 rex」或當成句尾停頓 | Kurzschluss im Hirn. Übrig ein Satz aus dem Handbuch: T Rex gesehen, lauf. Wütender Bulle? Auch laufen, oder?
+10-17 | UNNATURAL | 「Am Boden sticht das Mammut」聽起來是長毛象在地上；中文是「把人撞倒在地之後」 | Liegst du unten, sticht es wohl mit den Stoßzähnen oder trampelt. Die Lektion willst du jetzt nicht wiederholen.
+11-02 | LOSS | 「Knopf dunkel」沒說是回家按鈕，這場第一次提到，聽眾接不上 | Tür auf. Drei Dinge: Zeitmaschine: fünfundzwanzigtausend Jahre, Knopf nach Hause dunkel,
+12-01 | UNNATURAL | 「Mammut sieht runter」缺冠詞，像電報 | Zurück zur Steppe. Das Mammut sieht runter, du hoch. Die Zeit steht still.
+12-04 | LOSS | 「keine Milch」丟掉煉乳罐的呼應詞 Kondensmilch | Es leert sie, trottet froh davon. Ohne Eis brauchst du keine Kondensmilch. (pause)
+13-04 | LOSS | 「又把帽子往下拉」的「又」掉了，和 7-04 的呼應變弱 | Das Essen erinnert an die Hirsche. Schuldbewusst: Kapuze wieder tiefer.
+13-05 | UNNATURAL | 「klopft dir die Schulter」不是德文，要 auf die Schulter | Der Häuptling klopft dir auf die Schulter, Blick zum Jungen: Hirsche kommen wieder, so ein Junge nicht.
+15-01 | WRONG | 「Schlüssel rechts」單獨聽是「鑰匙」，畫面是扳手 | Da stürmt wer ins Lager. Der Doc. Topf als Helm, Elektroschocker links, Schraubenschlüssel rechts, Miene: Duell mit der Eiszeit.
+15-06 | LOSS | 「Und lässt es」只有張嘴又放棄，沒講「決定不解釋」 | Der Doc setzt an. Erklärt doch nichts.
+15-07d | UNNATURAL | 一句裡 reicht 出現三次（reicht … reicht … reicht es），第三個意思不同，聽起來像口吃 | Stumm reicht er dir die Tüte, nimmt den Topf vom Kopf, gibt ihn dazu. Der ist größer als deiner. Jetzt reicht es für alle.
+15-10 | UNNATURAL | 「Nicht ein Bissen」文法不對，德文講 keinen Bissen | Ein ganzer Tag Spaß, dann fällt es dir ein: Du wolltest Eis. Keinen Bissen.
+17-03 | LOSS | 「那碗冰」的碗掉了，和 11-01 的 Schale Eis 接不起來，17-05 的 sie 也沒有先行詞 | Auf dem Tisch: die Schale Eis vom Doc, extra für dich geholt.
+17-05 | WRONG | 「sie」在原稿裡沒有陰性先行詞（17-03 是 das Eis，17-04 是 Zuckerwasser），聽眾不知道喝的是什麼 | Du trinkst es langsam aus. Süß.
+18-03 | UNNATURAL | 「über vorindustriell」是報告用語，口語不會這樣講 | Die Erde: etwa eins Komma vier Grad heißer als vor der Industrie. Letzte zwölf Jahre: die heißesten seit Messbeginn.
+18-05 | WRONG | 「holt es zurück」的 es 前一句是冰，會聽成地球把冰收回去；中文是碳 | Die Erde bindet Kohlendioxid im Gestein. Dauert Hunderttausende Jahre.
+18-06 | WRONG | 「Lieblingskinder」是「最寵的孩子」，暗示還有別的孩子不受寵；「Zuhause」沒有「我們家」 | Nur eine Erde. Zu Hause unsere zwei Schätze.
+共 37 條
