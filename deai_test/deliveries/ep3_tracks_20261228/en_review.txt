@@ -1,0 +1,30 @@
+0-07 | UNNATURAL | 「the word Ice alone feels a degree cooler」主詞錯位，是字覺得涼；中文是「你」覺得涼了一度 | You slump in your chair, staring at the Ice Age poster. Just the title, but the word Ice makes you a degree cooler.
+1-04 | UNNATURAL | 一句裡 clothes 出現兩次（warm clothes…old clothes），念起來重 | The ice age calls for layers. You dig through the box of old clothes and find just one jacket.
+2-04 | UNNATURAL | 「classrooms mid final exam」拗口，美國人說 mid finals | And not just the lab. Library, dorms, classrooms mid finals. The whole campus goes dark.
+3-01 | WRONG | terms.md 定捷克＝the Czech Republic，稿子寫 Czechia（且 ElevenLabs 念 Czechia 不穩） | Blue light fades. Summer, twenty five thousand years ago. Pavlov Hills, Moravia, Czech Republic.
+3-02 | TTS | Dolní Věstonice 帶 í／ě，英文聲音可能念成怪音或跳字；先試聽，念錯才去掉變音符（拼法不變） | Around thirty to twenty five thousand years ago, hunters lived here. Archaeologists call them the Pavlovian culture. The famous sites: Dolni Vestonice and Pavlov.
+3-07 | WRONG | 「十度出頭」譯成 only about ten，少了「出頭」；且美國觀眾聽 ten degrees 會當華氏（零下 12°C），跟「沒有冰」矛盾，補 Celsius 反而更短 | It is a bit cooler. Summer here is just over ten Celsius: cool days, cold nights. But ice? Not even close.
+3-13 | UNNATURAL | 「You were just heat struck」不是美國人的講法（heatstroke 是名詞，沒有 heat struck 這種形容） | You knew all this. It's in the textbook. The heat just fried you. One thing's sure: summer is the only thing you got right today. (pause)
+6-01 | UNNATURAL | 「You crane way, way back」少了 neck，crane 單獨用很怪 | The hunters stand up one by one, and now you see how tall they are. You look way, way up to see their faces. Every one, furious.
+6-04 | UNNATURAL | 「pinches your jacket」聽起來像捏你（的人），中文是捏布料試手感 | Legs shaking, you rehearse your last words, when the lead hunter reaches over and feels your jacket.
+6-09 | WRONG | 「archaeologists once dated it thousands of years later」意思模糊，像是把文物定年定錯；中文是「原本以為要再晚幾千年才會出現」 | Your hosts are nothing like the cartoon caveman in tiger skin with a club. Their tech is so advanced, archaeologists once thought it came thousands of years later.
+7-04 | UNNATURAL | 「The two eyes…lower their heads」眼睛沒有頭，英文聽了會愣；hang their heads 是現成的「低頭認錯」慣用語，剛好接心虛 | You tug your hood down. The two eyes on it hang their heads with you.
+8-03 | UNNATURAL | 「…foxes and reindeer too」too 掛在列舉尾巴很彆扭 | Today's haul: a few hares, a few birds, and a fox. The bones dug up at Pavlov are also mostly birds, hares, foxes and reindeer. Mammoth, not so much.
+9-02 | UNNATURAL | 罐頭（can，9-04／9-05／12-03 都說 can、scoop）不能 squeeze，前後打架 | A Pavlovian boy wanders over, curious. You dab some onto his finger.
+10-05 | UNNATURAL | 前後句都是現在式，這句突然 smelled；且「sweet can」是罐子甜，不是煉乳甜 | So even from that far, it smells the sweet milk. (pause)
+10-10c | UNNATURAL | 「Your feet already run」文法不對，美國人不這樣說 | Hero or coward, this is it. No time to think. Feet already running.
+10-13 | UNNATURAL | 「must turn worse than you」不是英文講法（turn worse＝惡化） | But something that big must be slow to turn, so you zigzag as you run. And you know very well this only buys time.
+10-16 | TTS | 「T. rex」的句點可能讓 ElevenLabs 斷句或念成 tee-period；寫 T rex 最穩 | Your brain's short circuiting. All you recall is the survival guide: see a T rex, run. Angry bull elephant: run too, right?
+10-16b | UNNATURAL | 「Pity you only remember now, too late」Pity 開頭偏英式，整句堆在一起拗口 | And it really chases you. Great. Like dogs when you were a kid: run, they chase. Too bad you only remember now. Too late.
+11-01 | LOSS | 「a bowl of ice」美國人會以為是一碗冰塊，和 17-03／17-04 的 shaved ice、sugar water 接不上；中文「一碗冰」台灣觀眾一聽就知道是剉冰 | Twenty five thousand years later. The Doc's back with a bowl of shaved ice. Campus has power. Only the shack's dark.
+11-08 | LOSS | 「追著你穿越了過去」只剩 follows you，少了「追」的急；hits start 順便呼應 2-02 | Loudest to grumble, fastest to move. The Doc hits start and goes after you.
+12-06 | UNNATURAL | 「Legs too weak to stand, you sit」聽起來像他這時才坐下，其實他已經跌坐在地 | You sit, legs too weak to stand, and behind you a cheer goes up. The whole camp chants: University Tribe.
+13-02 | UNNATURAL | 「All sit by the fire」太書面，口語不會這樣開頭 | Everyone sits by the fire. Out come roast hare, roast bird, crushed roots and seeds.
+13-05 | UNNATURAL | 「A child, there's only one」像在說營地只有一個小孩；中文是「孩子只有這麼一個（跑了就沒了）」 | The chief pats your shoulder, glances at the boy. Meaning: the deer ran, deer come back. A child, you only get one.
+15-06 | UNNATURAL | 「Then doesn't」省略得太狠，聽不出是「不說了」 | The Doc's mouth opens. Then shuts.
+15-07b | UNNATURAL | 「eyes the bag on his back」背上的袋子自己看不到 | The Doc quietly eyes his own bag, as if remembering what's in it.
+15-09 | LOSS | 「意外地跟得上」的「意外」掉了，笑點弱一半 | That night the camp sings and dances. The chief drags the Doc in. Stiff face, but his feet somehow keep up.
+17-03 | LOSS | 「特地買給你」的「特地」掉了，這是 28 場溫情的核心 | On the table, a bowl. The shaved ice the Doc bought just for you.
+17-07 | UNNATURAL | 「The time machine bill」聽起來像帳單，剛好前一句才開冷氣，會誤以為在講電費；中文是「這筆帳明天再算」 | The time machine talk? Tomorrow. (pause)
+18-06 | LOSS | 「地球只有一個」的「只有」掉了，結尾的對比靠這個字 | Just one Earth. We have two precious kids.
+共 29 條
