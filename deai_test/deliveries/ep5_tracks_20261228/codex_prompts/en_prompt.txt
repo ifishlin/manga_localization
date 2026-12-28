@@ -1,0 +1,648 @@
+You are reviewing an American English TTS dub script (ElevenLabs) of a Traditional-Chinese comic narration, episode 5 (Pompeii, AD 79). Second person "you" = the Doc (a grumpy, stingy professor); "your assistant" = his part-time student helper (computer science, overstayed his degree). Neither character has spoken lines; everything is narration. The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Fixed spellings: Pompeii, Vesuvius, Nuceria, the Nucerian Gate, Misenum, Herculaneum, Stabiae, Naples, Pozzuoli, Capri, Campania, Pliny the Elder / the Younger, Loki, National Geographic. Numbers and units stay as in the Chinese (kilometers kept). Hedges in the Chinese (about, probably, scholars still argue, some studies say) must stay hedged.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native American speaker would say it, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 0-01 (limit 128 chars)
+  zh: 晚上十點，校園研究小屋一樓，這間實驗室的主人，也就是你，正窩在那張破沙發上看電視。
+  en: Ten p.m., the campus research shack. The lab's owner, that's you, slumped on the beat up couch, watching TV.
+- 0-02 (limit 100 chars)
+  zh: 頻道是國家地理，節目是一部三集的龐貝城紀錄片，今年七月才剛首播。
+  en: National Geographic. A three part documentary on Pompeii, premiered just this July.
+- 0-03 (limit 68 chars)
+  zh: 主持人一走進鏡頭，你手上的洋芋片就掉了一地。（停）
+  en: The host walks on screen, and your chips hit the floor. (pause)
+- 0-04 (limit 140 chars)
+  zh: 那不是洛基嗎？演詭計之神洛基的那個演員，現在居然拿著麥克風，一臉正經地站在古羅馬的廢墟裡。
+  en: Isn't that Loki? The actor who plays the god of mischief, holding a mic, dead serious, in the ruins of ancient Rome.
+- 0-05 (limit 81 chars)
+  zh: 你的第一個念頭是：完了，洛基不演了，跑去拍紀錄片了。
+  en: First thought: it's over. Loki quit acting to make documentaries.
+- 0-06 (limit 71 chars)
+  zh: 第二個念頭是：詭計之神講的歷史，到底能不能信？
+  en: Second: can you trust history from the god of mischief?
+- 0-07 (limit 90 chars)
+  zh: 這部影集跟著三個真實的羅馬人，一步一步重現龐貝的最後一天。
+  en: The show follows three real Romans through Pompeii's last day, step by step.
+- 0-08 (limit 112 chars)
+  zh: 三集看完，天都快亮了。你盯著黑掉的螢幕，做了一個違反自己所有規矩的決定。（停）
+  en: Three episodes later, almost dawn. You stare at the black screen and break all your rules. (pause)
+- 0-09 (limit 65 chars)
+  zh: 你要親自走一趟，用自己的眼睛去看一眼龐貝。
+  en: You'll go see Pompeii yourself, with your own eyes.
+- 0-10 (limit 68 chars)
+  zh: 就只看一眼，而且要遠遠地看，看完就馬上回家。
+  en: Just one look, from far away. Then straight home.
+- 1-01 (limit 59 chars)
+  zh: 早上八點，你打電話把打工的小助手叫來。
+  en: Eight a.m. You call in your part time assistant.
+- 1-02 (limit 106 chars)
+  zh: 他是資工系的延畢生，不想畢業，也沒有錢，所以只要有時薪，他隨叫隨到。
+  en: Computer science major, won't graduate, no money. Pay by the hour and he comes running.
+- 1-03 (limit 100 chars)
+  zh: 他進門的時候還在打呵欠，一看到你的臉，那個呵欠就硬生生吞了回去。
+  en: He walks in mid yawn, sees your face, and swallows the yawn whole.
+- 1-04 (limit 84 chars)
+  zh: 你先把規矩講清楚：這一趟只在城外遠遠地看，絕對不進城。
+  en: You lay down the rules: watch from outside the walls, and never go in.
+- 1-05 (limit 106 chars)
+  zh: 真正的理由是，你知道那座城裡的人接下來會遇到什麼，看了只會於心不忍。
+  en: The real reason: you know what's coming for the people there, and you can't bear to watch.
+- 1-06 (limit 75 chars)
+  zh: 不過你嘴上說的是，進城浪費時間，而你的時間很貴。
+  en: Out loud: going in wastes time, and your time is expensive.
+- 1-07 (limit 68 chars)
+  zh: 他點點頭，然後很小聲地，替你補了一段歷史課。
+  en: He nods, then very quietly adds a little history lesson.
+- 1-08 (limit 106 chars)
+  zh: 他說，龐貝離維蘇威火山口只有大約十公里，近到從城裡抬頭就看得見山頂。
+  en: Pompeii, he says, is about ten kilometers from Vesuvius. You can see the peak from town.
+- 1-09 (limit 78 chars)
+  zh: 你問他，住得離火山這麼近，那些羅馬人難道不怕死嗎？
+  en: You ask: this close to a volcano, weren't those Romans scared?
+- 1-10 (limit 143 chars)
+  zh: 他說不是不怕，是土太好了。以前一次又一次的噴發，把火山灰鋪成一層又一層的肥土，種什麼長什麼。
+  en: Not fearless, he says. The soil was too good. Eruption after eruption left layers of rich ash. Plant anything, it grew.
+- 1-11 (limit 100 chars)
+  zh: 他從小最愛的就是歷史，可惜大人說歷史養不活自己，他只好改念資工。（停）
+  en: He always loved history. Grown ups said it doesn't pay, so he switched to computers. (pause)
+- 1-12 (limit 90 chars)
+  zh: 所以他現在靠歷史在你這裡賺時薪，多少也算證明了大人是錯的。
+  en: So now history pays his wages. Which kind of proves the grown ups wrong.
+- 2-01 (limit 50 chars)
+  zh: 你按下按鈕，實驗室的燈閃了三下。（停）
+  en: Button pressed. Lights blink three times. (pause)
+- 2-02 (limit 111 chars)
+  zh: 下一秒，你們已經站在一條塵土飛揚的石板路上，頭頂是古羅馬正中午的大太陽。
+  en: A second later, you're standing on a dusty stone road, under the noon sun of ancient Rome.
+- 2-03 (limit 138 chars)
+  zh: 這裡是龐貝城牆的努凱里亞門外。門外的路一路通往內陸的努凱里亞，路邊排著一座又一座的墓。
+  en: This is just outside Pompeii's walls, at the Nucerian Gate. The road runs inland to Nuceria, lined with tomb after tomb.
+- 2-04 (limit 144 chars)
+  zh: 小助手看了看太陽的位置，確認你們落在噴發前一天的中午，分毫不差。這是整趟旅程唯一一次分毫不差。
+  en: Your assistant checks the sun: noon, the day before the eruption. Spot on. The only spot on moment of the whole trip.
+- 2-05 (limit 199 chars)
+  zh: 至於這一天到底是哪一天，學者到現在還在吵。老故事說是八月，可是後來挖出了一行木炭寫的日期，還有一堆秋天的果子，於是又有人改猜是秋天。
+  en: Which day that was, scholars still argue. The old story says August. But then a date written in charcoal turned up, plus a pile of autumn fruit, so now some say autumn.
+- 2-06 (limit 116 chars)
+  zh: 你在墓地旁邊找了一塊陰涼的地方坐下來，打算就在這裡等到明天，遠遠看完就回家。
+  en: You find shade by the graves and sit. The plan: wait till tomorrow, one look from afar, go home.
+- 2-07 (limit 79 chars)
+  zh: 在墓地旁邊等火山爆發，你覺得這個位置選得非常有效率。
+  en: Waiting for a volcano beside a graveyard. Very efficient, you think.
+- 2-08 (limit 74 chars)
+  zh: 然後，你屁股底下的地面，突然晃了一下。（停）
+  en: Then the ground under your backside suddenly lurches. (pause)
+- 2-09 (limit 54 chars)
+  zh: 你還沒回過神來，地面又跟著晃了一下。
+  en: Before you can react, it shakes again.
+- 2-10 (limit 172 chars)
+  zh: 他要你別緊張。當時的人在信裡寫過，噴發前幾天，地就一直在搖，可是坎帕尼亞這一帶本來就常震，大家根本不放在心上。
+  en: He tells you to relax. People back then wrote that the ground shook for days before the eruption, but Campania always shook, so nobody cared.
+- 2-11 (limit 119 chars)
+  zh: 十幾年前，這裡還發生過一場大地震，把城裡震得東倒西歪，很多房子到現在都還沒修好。
+  en: A dozen or so years ago, a big quake rattled the whole city. Plenty of houses still aren't repaired.
+- 2-12 (limit 124 chars)
+  zh: 那一場到底有多大，科學家只能從倒塌的牆壁去回推，只知道很強，精確的數字誰也說不準。
+  en: How big that one was, scientists can only guess from the fallen walls. Strong, yes. Exact number, nobody knows.
+- 2-13 (limit 105 chars)
+  zh: 而且維蘇威已經安靜了好幾百年，上一次冒火，據說是將近三百年前的事了。
+  en: Vesuvius: quiet for centuries. Last fire, they say, nearly three hundred years back.
+- 2-14 (limit 194 chars)
+  zh: 再更早，大約四千年前，維蘇威有過一次比這次還要猛的大爆發，把一整群青銅時代的人都埋了。可是那種事，在羅馬人聽來，跟神話差不多。
+  en: Further back, about four thousand years ago, Vesuvius blew even harder than this and buried a whole Bronze Age community. To Romans, that was practically a myth.
+- 2-15 (limit 101 chars)
+  zh: 所以在龐貝人眼裡，維蘇威不是火山，只是一座長滿葡萄的山。（停）
+  en: So to Pompeians, Vesuvius wasn't a volcano. Just a mountain covered in vines. (pause)
+- 2-16 (limit 71 chars)
+  zh: 你看著那座綠油油的山，總覺得它安靜得有點過分。
+  en: You eye that green mountain and think it's a little too quiet.
+- 3-01 (limit 123 chars)
+  zh: 等待很無聊，小助手決定替你上一堂免費的火山課。考慮到你付的是時薪，其實不太免費。
+  en: Waiting is dull, so your assistant offers a free volcano lesson. You pay by the hour, so not really free.
+- 3-02 (limit 160 chars)
+  zh: 他說，義大利這塊地方的底下，有一小片原本從非洲裂出來的板塊，正慢慢鑽到歐洲板塊底下，一路往地球深處潛。
+  en: Under Italy, he says, a sliver of plate that broke off Africa is slowly sliding beneath the European plate, sinking deep into the Earth.
+- 3-03 (limit 153 chars)
+  zh: 這片板塊以前是海底，吸飽了水。它一鑽到又深又熱的地方，上面的地函就開始熔化，比較輕的岩漿會往上冒。
+  en: That plate was once seabed, soaked with water. Deep down where it's hot, the mantle above it melts, and lighter magma rises.
+- 3-04 (limit 63 chars)
+  zh: 你問他，地底那麼熱，石頭不是早就熔光了嗎？
+  en: You ask: if it's that hot, why isn't the rock melted?
+- 3-05 (limit 139 chars)
+  zh: 他說不會，因為越深壓力越大，壓力會把岩石的熔點撐高，所以深處的岩石雖然熱，還是乖乖維持固體。
+  en: No, he says. Deeper means more pressure, and pressure raises rock's melting point. Hot as it is, deep rock stays solid.
+- 3-06 (limit 124 chars)
+  zh: 要讓石頭熔化，得發生不尋常的事：要嘛壓力突然變小，要嘛混進了別的東西，通常就是水。
+  en: To melt rock, something unusual must happen: the pressure drops, or something mixes in. Usually, water.
+- 3-07 (limit 111 chars)
+  zh: 水會削弱岩石裡的化學鍵，就像冬天在結冰的路上撒鹽，冰就特別容易化掉。
+  en: Water weakens the rock's chemical bonds, like salt on an icy winter road. The ice melts far easier.
+- 3-08 (limit 82 chars)
+  zh: 世界上很多最兇的火山，都是從水滲進地函這一步開始的。
+  en: Many of the nastiest volcanoes start with water seeping into the mantle.
+- 3-09 (limit 134 chars)
+  zh: 維蘇威的岩漿還特別黏，比水黏上成千上萬倍，甚至上百萬倍，氣體卡在裡面，想出也出不來。
+  en: Vesuvius magma is extra sticky, thousands to millions of times thicker than water. Gas gets trapped and can't get out.
+- 3-10 (limit 153 chars)
+  zh: 岩漿往上衝的時候，還會烤到地底的石灰岩，把裡面的二氧化碳逼出來，整鍋岩漿就像一瓶搖過的汽水，拚命冒泡。
+  en: As magma pushes up, it bakes the limestone underground, forcing out carbon dioxide. The whole pot fizzes like a shaken soda.
+- 3-11 (limit 94 chars)
+  zh: 所以，一座安靜了好幾百年的火山，不是睡著了，是在憋氣。（停）
+  en: So a volcano that's been quiet for centuries isn't asleep. It's holding its breath. (pause)
+- 3-12 (limit 127 chars)
+  zh: 壓力一直累積，總有一天，岩漿會衝開上面的岩石，用極快的速度從山頂的噴氣口衝出來。
+  en: Pressure builds until one day magma bursts through the rock above and shoots out the summit vent at huge speed.
+- 3-13 (limit 76 chars)
+  zh: 聽到這裡，你悄悄把屁股往離山遠一點的方向挪了挪。
+  en: Hearing that, you quietly scoot a little further from the mountain.
+- 3-14 (limit 85 chars)
+  zh: 他又說，大家一聽到火山就怕熔岩，其實熔岩是最好躲的那一個。
+  en: He adds: everyone fears lava, but lava is the easiest thing to dodge.
+- 3-15 (limit 170 chars)
+  zh: 熔岩的黏度大約是水的一萬倍到一億倍，就算是最稀的熔岩，也跟室溫的蜂蜜一樣黏。除非是在很陡的坡上，不然人通常跑得過它。
+  en: Lava's about ten thousand to a hundred million times thicker than water. The runniest? Room temperature honey. Unless it's steep, you usually outrun it.
+- 3-16 (limit 129 chars)
+  zh: 美國柏克萊加大的一位火山學家說過，熔岩流會把房子這種不會動的東西輾平，可是人，可以閃開。
+  en: A UC Berkeley volcanologist once said lava flows flatten things that can't move, like houses. People can step aside.
+- 3-17 (limit 66 chars)
+  zh: 你鬆了一口氣，問他，那真正可怕的是什麼。
+  en: You breathe out, and ask what's really dangerous then.
+- 3-18 (limit 49 chars)
+  zh: 他想了想，說等一下你就知道了。（停）
+  en: He thinks. You'll find out soon, he says. (pause)
+- 3-19 (limit 70 chars)
+  zh: 你暗暗下定決心，以後還是少問他一點問題比較好。
+  en: You quietly resolve to ask him fewer questions from now on.
+- 4-01 (limit 81 chars)
+  zh: 過了一會兒，一個背著空布袋的男人，從大路那頭晃了過來。
+  en: A while later, a man with an empty sack comes ambling up the main road.
+- 4-02 (limit 124 chars)
+  zh: 他是個普通的商人，要去龐貝東邊大約十六公里外的內陸小城努凱里亞，批一批涼鞋回去賣。
+  en: A plain trader, headed for Nuceria, an inland town some sixteen kilometers east of Pompeii, to buy sandals.
+- 4-03 (limit 75 chars)
+  zh: 他攤開一張地圖左看右看，臉上寫滿了迷路兩個字。
+  en: He turns a map this way and that. Lost, written all over his face.
+- 4-04 (limit 76 chars)
+  zh: 你還來不及揮手叫他快走，小助手已經熱心地湊了過去。
+  en: Before you can wave him off, your assistant's already bounding over.
+- 4-05 (limit 107 chars)
+  zh: 他就是這樣，走到哪裡都能跟當地人交朋友，就算對方比他早出生將近兩千年。
+  en: That's him. He befriends locals anywhere, even ones born nearly two thousand years before him.
+- 4-06 (limit 82 chars)
+  zh: 他接過地圖，認真研究了很久，然後很有自信地往前一指。
+  en: He takes the map, studies it hard, then points ahead, dead sure.
+- 4-07 (limit 68 chars)
+  zh: 商人連聲道謝，開開心心地往那個方向走了。
+  en: The trader thanks him over and over and heads off happily.
+- 4-08 (limit 68 chars)
+  zh: 可是他指的那個方向，正好就是龐貝的城門。（停）
+  en: Except the way he pointed is straight to Pompeii's gate. (pause)
+- 4-09 (limit 60 chars)
+  zh: 你低頭一看，小助手手上的地圖，是倒著拿的。
+  en: You look down. Your assistant's map is upside down.
+- 4-10 (limit 83 chars)
+  zh: 歷史他懂，數學他也懂，偏偏就是搞不清楚地圖的哪一邊是上面。
+  en: History, he knows. Math, he knows. Which way is up on a map, not a clue.
+- 4-11 (limit 72 chars)
+  zh: 你整個人從墓碑旁邊彈起來，開始歇斯底里地大吼。
+  en: You leap up from beside a tombstone and start screaming.
+- 4-12 (limit 188 chars)
+  zh: 你吼著說，改變過去，最後會毀滅整個世界。這個人本來應該平平安安走到努凱里亞，現在卻被你們親手送進一座明天就要被埋掉的城。
+  en: Change the past, you yell, and the whole world ends. That man should've walked safely to Nuceria. Instead you've sent him into a city that gets buried tomorrow.
+- 4-13 (limit 70 chars)
+  zh: 小助手抖了一下，雙手還捧著那張倒過來的地圖。
+  en: Your assistant flinches, still holding the map upside down.
+- 4-14 (limit 86 chars)
+  zh: 你深深吸了一口氣，宣布今天早上講的那些規矩，全部作廢。（停）
+  en: You take a deep breath and declare this morning's rules null and void. (pause)
+- 4-15 (limit 70 chars)
+  zh: 這個人不該死在這裡。你們得進城，把他找出來。
+  en: That man shouldn't die here. You're going in to find him.
+- 4-16 (limit 103 chars)
+  zh: 你一邊走向城門，一邊告訴自己，進城只是為了救人，別的東西絕對不看。
+  en: Walking to the gate, you tell yourself: rescue only. You won't look at anything else.
+- 5-01 (limit 73 chars)
+  zh: 一走進努凱里亞門，你那句絕對不看，大概只撐了三秒。
+  en: Through the gate, that promise lasts maybe three seconds.
+- 5-02 (limit 131 chars)
+  zh: 這是一座靠海吃飯的港口小鎮，貨船從附近的河口進進出出，把它跟整個羅馬帝國串在一起。
+  en: A port town living off the sea. Cargo ships come and go from a river mouth nearby, tying it to the Roman Empire.
+- 5-03 (limit 130 chars)
+  zh: 城裡大概住了一萬多人。至於到底多少，學者還在吵，有人估一萬出頭，也有人說接近兩萬。
+  en: Over ten thousand people live here. Exactly how many, scholars argue: a bit over ten thousand, or nearly twenty.
+- 5-04 (limit 113 chars)
+  zh: 街上每隔一段就有一座噴泉，水嘩啦嘩啦地流，小助手每經過一座就要停下來洗一次手。
+  en: Fountains every block, water splashing, and your assistant stops to wash his hands at every one.
+- 5-05 (limit 90 chars)
+  zh: 你們要找一個布袋空空的商人，問題是，整條街的人都背著布袋。
+  en: You want a trader with an empty sack. Problem: everyone's carrying one.
+- 5-06 (limit 167 chars)
+  zh: 小助手在腦子裡把整座城攤開：麵包店、中央浴場、市場、大廣場，還有一條條通往城外的路。商人可能在任何一個地方。
+  en: Your assistant lays out the city in his head: bakery, central baths, market, the forum, and every road leading out. The trader could be anywhere.
+- 5-07 (limit 85 chars)
+  zh: 你們從廣場找到市場，從市場找到麵包店，越找越偏題。
+  en: Forum to market, market to bakery. Every stop, you drift further off task.
+- 5-08 (limit 111 chars)
+  zh: 麵包店裡賣一種烤得圓圓的麵包，上面用刀劃成八瓣，一瓣一瓣剝下來，剛剛好。
+  en: The bakery sells round loaves scored into eight wedges. Pull them off one at a time, just right.
+- 5-09 (limit 136 chars)
+  zh: 他說，這一帶有些麵包後來被烤成黑炭，一直留到今天，連麵包師傅蓋上去的印章都看得一清二楚。
+  en: Some of these loaves, he says, were baked to charcoal and survive to this day, baker's stamp and all, clear as can be.
+- 5-10 (limit 77 chars)
+  zh: 你看著手上那塊麵包，突然有點吃不下去。然後你把它吃掉了。
+  en: You look at the bread and lose your appetite. Then you eat it.
+- 5-11 (limit 94 chars)
+  zh: 轉角的攤子還賣酒，是用山坡上那片超肥的火山土種出來的葡萄釀的。
+  en: The corner stall sells wine too, from grapes grown in that rich volcanic soil.
+- 5-12 (limit 78 chars)
+  zh: 攤子的石頭櫃台上嵌著一排陶罐，裡面裝著熱騰騰的菜。
+  en: Its stone counter holds a row of clay jars, full of steaming hot food.
+- 5-13 (limit 80 chars)
+  zh: 他說這就是羅馬人的速食店，下班路過買一碗，站著就能吃。
+  en: Roman fast food, he says. Grab a bowl after work and eat it standing.
+- 5-14 (limit 62 chars)
+  zh: 你嘴上說，你是來救人的，哪有時間吃東西。（停）
+  en: You say you're here to save a man, not to eat. (pause)
+- 5-15 (limit 82 chars)
+  zh: 結果你在熱食攤前面站了四十分鐘，吃掉的量是他的三倍。
+  en: Forty minutes at the hot food stand, and you've eaten triple his share.
+- 5-16 (limit 79 chars)
+  zh: 他默默在心裡算了一下，這一頓，應該不會算進他的打工費裡。
+  en: He quietly calculates this meal probably won't come out of his wages.
+- 6-01 (limit 80 chars)
+  zh: 你們找到天都黑了，那個商人還是連個影子都沒有。（停）
+  en: You search until dark, and still no sign of the trader. (pause)
+- 6-02 (limit 56 chars)
+  zh: 小助手倒是找到了別的東西：兩個新朋友。
+  en: Your assistant, though, found two new friends.
+- 6-03 (limit 94 chars)
+  zh: 一個少年，和他的舅舅。舅舅看起來見過大場面，說起話來一套一套的。
+  en: A teenager and his uncle. The uncle looks like he's seen things, and talks like it.
+- 6-04 (limit 118 chars)
+  zh: 小助手跟他們從葡萄酒聊到天上的星星，從星星聊到海裡的魚，三個人笑到停不下來。
+  en: They go from wine to the stars to the fish in the sea, and the three of them can't stop laughing.
+- 6-05 (limit 84 chars)
+  zh: 你坐在旁邊，一口一口吃著你的第二輪熱食，盡量不去聽。
+  en: You sit nearby with your second round of hot food, trying not to listen.
+- 6-06 (limit 92 chars)
+  zh: 因為你很清楚，在這座城裡交到的朋友，明天會怎麼樣。（停）
+  en: Because you know exactly what happens tomorrow to friends you make in this city. (pause)
+- 6-07 (limit 89 chars)
+  zh: 還好，少年說他們天亮前就要坐船，回到海灣對岸的米塞努姆。
+  en: Luckily, the boy says they sail before dawn, back to Misenum across the bay.
+- 6-08 (limit 102 chars)
+  zh: 米塞努姆隔著海灣，大約三十多公里，在羅馬時代坐船，幾個小時就到了。
+  en: Misenum is thirty some kilometers off, over the water. A Roman ship made it in a few hours.
+- 6-09 (limit 81 chars)
+  zh: 你聽到這句，偷偷鬆了一口氣，然後假裝自己只是吃太飽。
+  en: You hear that and secretly breathe out, then pretend you're just full.
+- 6-10 (limit 93 chars)
+  zh: 臨走前，舅舅拍了拍小助手的肩膀，少年跟他揮了好久好久的手。
+  en: Before leaving, the uncle pats your assistant's shoulder. The boy waves and waves.
+- 6-11 (limit 72 chars)
+  zh: 這時候的你還不知道，自己剛剛跟誰一起吃了一頓宵夜。
+  en: You don't know yet who you just shared a late supper with.
+- 7-01 (limit 90 chars)
+  zh: 隔天早上，你們在城裡的一家小店裡，終於看到了那個熟悉的空布袋。
+  en: Next morning, in a small shop in town, you finally spot that familiar empty sack.
+- 7-02 (limit 104 chars)
+  zh: 商人正蹲在架子前面，一雙一雙地翻涼鞋，一副既然來了就順便看看的樣子。
+  en: He's crouched at a shelf, checking sandals pair by pair. Since he's here, why not browse.
+- 7-03 (limit 75 chars)
+  zh: 你決定用最溫和的方法勸他離開：假扮成算命的。
+  en: You pick the gentlest way to get him out: play fortune teller.
+- 7-04 (limit 101 chars)
+  zh: 你神祕兮兮地抓起他的手，告訴他，今天待在龐貝，會倒大楣。（停）
+  en: You grab his hand, all mysterious, and warn: stay in Pompeii today, you'll regret it. (pause)
+- 7-05 (limit 75 chars)
+  zh: 這是你這輩子算過最準的一個命。可惜，商人完全不信。
+  en: Most accurate fortune you'll ever tell. Sadly, he doesn't buy it.
+- 7-06 (limit 75 chars)
+  zh: 他揮揮手，繼續挑涼鞋，還用很同情的眼神看了你一眼。
+  en: He waves you off, returns to the sandals, with a pitying look.
+- 7-07 (limit 100 chars)
+  zh: 小助手在旁邊看了半天，終於鼓起勇氣，換了一個商人聽得進去的說法。
+  en: Your assistant watches, then works up the nerve: a pitch the trader will buy.
+- 7-08 (limit 89 chars)
+  zh: 他告訴商人，拿坡里那邊的涼鞋正在大特價，晚到就買不到了。
+  en: He says there's a big sale on sandals in Naples. Come late, they're gone.
+- 7-09 (limit 94 chars)
+  zh: 商人的眼睛瞬間亮了起來，手上的涼鞋一放，背起布袋就跟著你們走。
+  en: The trader's eyes light up. Sandals down, sack on, and he's following you out.
+- 7-10 (limit 96 chars)
+  zh: 真相沒人信，特價人人信。你默默記下了這個重大的人類學發現。
+  en: Nobody buys truth. Everyone buys a sale. A major anthropological find, you note.
+- 7-11 (limit 92 chars)
+  zh: 你們當時都沒想到，小助手隨口編出來的那個方向，剛好就是唯一的活路。
+  en: Nobody knew it yet: your assistant's made up route was the only way out alive.
+- 8-01 (limit 72 chars)
+  zh: 中午剛過，你們三個人走到了往拿坡里方向的那座城門。
+  en: Just past noon, you three reach the gate toward Naples.
+- 8-02 (limit 94 chars)
+  zh: 遠方傳來一聲像巨雷一樣的轟隆聲，在整條街上來回迴盪。（停）
+  en: A boom like a huge thunderclap rolls in from afar and echoes down the street. (pause)
+- 8-03 (limit 68 chars)
+  zh: 那是維蘇威的山頂，把岩漿炸上天的聲音。
+  en: That's the top of Vesuvius, blasting magma into the sky.
+- 8-04 (limit 168 chars)
+  zh: 你回頭一看，維蘇威噴出了一大團雲，形狀像一棵雨傘松，直直衝上天。有的地方是白的，有的地方被泥灰染得又髒又暗。
+  en: You turn. Vesuvius has shot a huge cloud straight up, shaped like an umbrella pine. Parts white, parts stained dark and dirty with ash.
+- 8-05 (limit 76 chars)
+  zh: 昨天你說要遠遠看一眼。現在你看到了，而且一點都不遠。
+  en: Yesterday: one look, from far away. You're looking now. Not far.
+- 8-06 (limit 111 chars)
+  zh: 小助手一邊走一邊解釋：地底的岩漿房裡，岩漿被壓得緊緊的，裡面溶滿了氣體。
+  en: He explains as you walk: down in the magma chamber, magma sits squeezed tight, full of gas.
+- 8-07 (limit 128 chars)
+  zh: 山頂一裂開，就像打開一罐巨大的汽水，過熱的氣體會用超音速，從窄窄的噴氣口衝出來。
+  en: The summit cracks open like a giant soda can. Superheated gas rips out the narrow vent at supersonic speed.
+- 8-08 (limit 104 chars)
+  zh: 火山還會把四周的冷空氣吸進去加熱，變成一股往平流層直衝的熱氣流。
+  en: It sucks in the cold air around it, heats it, and fires a hot plume at the stratosphere.
+- 8-09 (limit 148 chars)
+  zh: 最猛的時候，每一秒鐘噴出十幾萬噸的岩石和火山灰，一路衝到三十公里高，遠遠高過客機飛行的高度。
+  en: At its peak, over a hundred thousand tons of rock and ash a second, up to thirty kilometers high. Far above where airliners fly.
+- 8-10 (limit 62 chars)
+  zh: 那團往上衝的雲，熱到可以直接把鉛熔掉。
+  en: That rising cloud is hot enough to melt a lead pipe.
+- 8-11 (limit 103 chars)
+  zh: 整場爆發放出的熱量，大約是當年廣島那顆原子彈的十萬倍。（停）
+  en: The whole eruption released roughly a hundred thousand Hiroshima bombs' worth of heat. (pause)
+- 8-12 (limit 87 chars)
+  zh: 商人聽完，只關心一件事：拿坡里的涼鞋，現在還在特價嗎？
+  en: The trader hears it all and asks one thing: sandals in Naples, still on sale?
+- 8-13 (limit 62 chars)
+  zh: 就在這時候，你們頭頂的天上開始掉東西了。
+  en: That's when things start falling out of the sky.
+- 8-14 (limit 67 chars)
+  zh: 那天的風，正好把高高的噴發柱往龐貝這邊吹。
+  en: The wind that day blew the tall column right at Pompeii.
+- 8-15 (limit 93 chars)
+  zh: 一開始，一顆顆浮石像下雪一樣，輕輕飄下來，打在頭上還有點癢。
+  en: At first, pumice drifts down like snow, soft, a tickle when it lands.
+- 8-16 (limit 116 chars)
+  zh: 可是越落越大，越落越猛，大到後來能把屋頂壓垮，而且一下就是好幾個鐘頭。
+  en: But it falls bigger and harder, until roofs give way, and it keeps up for hours.
+- 8-17 (limit 77 chars)
+  zh: 小助手說，噴發剛開始的這個階段，其實還不是最危險的。
+  en: Your assistant says this first stage isn't the most dangerous part.
+- 8-18 (limit 93 chars)
+  zh: 你問他，這樣還不算危險，那什麼才算。他沒回答，只是走得更快了。
+  en: You ask: if this isn't dangerous, what is? He doesn't answer. He just walks faster.
+- 8-19 (limit 81 chars)
+  zh: 街上的人紛紛躲進屋子裡，關上門，想等落灰過去再說。
+  en: People hurry indoors, shut their doors, and wait for the ash to pass.
+- 8-20 (limit 90 chars)
+  zh: 看起來很小心，其實是錯的。這種時候該做的，是立刻離開。
+  en: Looks sensible. It's wrong. The right move now is to leave, immediately.
+- 8-21 (limit 107 chars)
+  zh: 拿坡里費德里科二世大學有一位法醫人類學家，研究了一輩子的龐貝遇難者。
+  en: A forensic anthropologist at the University of Naples spent his life on Pompeii's dead.
+- 8-22 (limit 123 chars)
+  zh: 他說，很多龐貝人其實逃過了這場噴發，但大概只有那些一看情況不對，就馬上離開的人。
+  en: Many Pompeians escaped, he says, but probably only the ones who left the moment things looked wrong.
+- 8-23 (limit 71 chars)
+  zh: 現在大家都躲進了屋裡，出城的路反而難得這麼空。
+  en: With everyone inside, the road out is strangely empty.
+- 8-24 (limit 59 chars)
+  zh: 你們三個人頂著滿頭浮石，一步也沒有停。
+  en: Pumice on your heads, the three of you never stop.
+- 9-01 (limit 97 chars)
+  zh: 小助手把那張地圖重新攤開，轉正，又確認了三遍，才敢往前指。
+  en: Your assistant unfolds the map, right side up now, triple checks, then dares to point.
+- 9-02 (limit 190 chars)
+  zh: 沿著拿坡里灣，從西往東依序是米塞努姆、波佐利、拿坡里、赫庫蘭尼姆、維蘇威、龐貝，南邊是斯塔比亞，灣口外面則是卡布里島。
+  en: Along the Bay of Naples, west to east: Misenum, Pozzuoli, Naples, Herculaneum, Vesuvius, Pompeii. Stabiae to the south, and Capri out past the mouth of the bay.
+- 9-03 (limit 95 chars)
+  zh: 能逃的方向其實不多：東邊有山擋著，是死路；西邊是一整片大海。
+  en: Not many ways to run: mountains block the east, a dead end. West is open sea.
+- 9-04 (limit 82 chars)
+  zh: 剩下的只有兩條路，往北去拿坡里，或是往南去斯塔比亞。
+  en: That leaves two roads: north to Naples, or south to Stabiae.
+- 9-05 (limit 87 chars)
+  zh: 往南的話，至少得一路跑過龐貝南邊幾公里外的斯塔比亞小鎮。
+  en: South means at least running past Stabiae, a few kilometers south of Pompeii.
+- 9-06 (limit 108 chars)
+  zh: 而且往南是順著風走，那團雲會一路跟著你，把火山灰和浮石往你頭上倒。
+  en: And south is downwind. That cloud follows you, dumping ash and pumice on your head.
+- 9-07 (limit 155 chars)
+  zh: 好消息是，維蘇威不會噴出像河一樣的熔岩；壞消息是，它噴的是又燙又快的火山灰和氣體，所以重點是要跑得夠早。
+  en: Good news: Vesuvius doesn't pour out rivers of lava. Bad news: it hurls scorching, fast ash and gas. So: leave early.
+- 9-08 (limit 190 chars)
+  zh: 拿坡里那位學者說，往北往南都有人逃出去。但從倖存者留下的文字來看，逃出來的人多半往北走，遇難者的遺體則多半是在南邊找到的。
+  en: That scholar in Naples says people fled both north and south. But survivors' accounts mostly point north, and the bodies were mostly found in the south.
+- 9-09 (limit 124 chars)
+  zh: 所以小助手的路線很簡單：往拿坡里的路，走。往維蘇威的路，不走。中央浴場，別停。
+  en: So your assistant's plan is simple: Naples road, go. Vesuvius road, no. Central baths, don't stop.
+- 9-10 (limit 59 chars)
+  zh: 於是你們三個人轉過身，往北邊的拿坡里走。
+  en: So you three turn around and head north, to Naples.
+- 9-11 (limit 66 chars)
+  zh: 從龐貝一路走到拿坡里，大約二十公里出頭。
+  en: Pompeii to Naples is a bit over twenty kilometers.
+- 9-12 (limit 86 chars)
+  zh: 用正常走路的速度，一小時大約五公里，得走上好幾個鐘頭。
+  en: At walking pace, about five kilometers an hour, that's several hours on foot.
+- 9-13 (limit 137 chars)
+  zh: 商人的布袋還空著，你頂著一頭灰，小助手走在最前面，兩條腿一直在抖，可是一步都沒有慢下來。
+  en: The trader's sack still empty, you covered in ash, your assistant up front, legs shaking, never slowing down.
+- 9-14 (limit 144 chars)
+  zh: 他提醒你們別一口氣把力氣用光，走走停停，看到乾淨的水就喝一點。空氣裡都是灰，很容易又熱又喘。
+  en: He says don't burn out: walk, rest, walk, drink wherever you find clean water. All this ash gets you hot and winded fast.
+- 9-15 (limit 74 chars)
+  zh: 你平常最討厭別人管你，這次喝水卻喝得比誰都乖。
+  en: You hate being told what to do. Today you drink like a good boy.
+- 9-16 (limit 64 chars)
+  zh: 到了傍晚，你們終於走到了海邊的赫庫蘭尼姆。
+  en: By evening, you reach Herculaneum on the coast.
+- 9-17 (limit 122 chars)
+  zh: 這裡是羅馬有錢人的海濱度假城，有大理石蓋的大宅，還有收藏古希臘羅馬經典的圖書館。
+  en: A seaside resort for rich Romans: marble villas, and a library of Greek and Roman classics.
+- 9-18 (limit 95 chars)
+  zh: 它在維蘇威的西邊，距離大概只有七公里，比龐貝還要靠近火山。
+  en: It's west of Vesuvius, only about seven kilometers away, closer than Pompeii.
+- 9-19 (limit 114 chars)
+  zh: 噴發的頭幾個鐘頭，風往另一邊吹，這裡幾乎沒落什麼灰，街上的人看起來還算悠閒。
+  en: In the first hours the wind blew the other way. Almost no ash fell, and people look fairly relaxed.
+- 9-20 (limit 81 chars)
+  zh: 商人盯著那些大理石大宅，一看就知道他想在這裡住一晚。
+  en: The trader eyes the marble villas. Clearly, he'd love a night here.
+- 9-21 (limit 154 chars)
+  zh: 小助手搖頭。赫庫蘭尼姆離龐貝才十幾公里，又更靠近火山，那團滾燙的雲會先衝到這裡，躲在這裡一樣躲不掉。
+  en: He shakes his head. Herculaneum's some dozen kilometers from Pompeii, nearer the volcano. The scalding cloud hits here first. No hiding.
+- 9-22 (limit 80 chars)
+  zh: 所以你們沒有在赫庫蘭尼姆停下來，繼續往前走。（停）
+  en: So you don't stop in Herculaneum. You keep walking. (pause)
+- 9-23 (limit 143 chars)
+  zh: 從赫庫蘭尼姆再往拿坡里走上好幾公里，才到得了城邊。想要真正安全，就得離火山越遠越好。
+  en: From Herculaneum it's several more kilometers to the edge of Naples. To be safe, get as far from the volcano as you can.
+- 9-24 (limit 58 chars)
+  zh: 半夜，你們終於在拿坡里城外停了下來。
+  en: Late night, you finally stop outside Naples.
+- 9-25 (limit 114 chars)
+  zh: 商人一屁股坐在地上，把空布袋當枕頭。小助手的腿還在抖，不過這次是累的。
+  en: The trader flops down, sack for a pillow. Your assistant's legs still shake, now from fatigue.
+- 10-01 (limit 47 chars)
+  zh: 你爬上一塊高一點的地方，往回看。
+  en: You climb to higher ground and look back.
+- 10-02 (limit 91 chars)
+  zh: 遠處那根噴發柱還立在那裡。可是，它開始搖晃了。（停）
+  en: The eruption column still stands in the distance. But it's starting to wobble. (pause)
+- 10-03 (limit 84 chars)
+  zh: 小助手說，岩漿裡的氣體快用光了，噴發的衝勁就會減弱。
+  en: The magma's gas is nearly gone, he says. The eruption is losing its push.
+- 10-04 (limit 106 chars)
+  zh: 可是別以為這樣就沒事了。他話還沒說完，撐不住的噴發柱，整個垮了下來。
+  en: But don't think it's over. Before he can finish, the spent column collapses.
+- 10-05 (limit 171 chars)
+  zh: 雲太濃太重，只升了一百公尺上下就往下掉，越掉越快，落到地面，變成一陣超高溫的沙暴，用高速公路的車速往外衝。
+  en: Too dense, too heavy, the cloud rises maybe a hundred meters, then falls faster and faster, hitting the ground as a scorching sandstorm at highway speed.
+- 10-06 (limit 118 chars)
+  zh: 這叫火山碎屑流，最燙可以到攝氏將近一千度，濃到能讓人窒息，一衝就是好幾公里。
+  en: A pyroclastic flow: up to nearly a thousand degrees Celsius, choking thick, racing for kilometers.
+- 10-07 (limit 65 chars)
+  zh: 這就是你昨天問他的那個問題的答案。（停）
+  en: That's the answer to your question from yesterday. (pause)
+- 10-08 (limit 87 chars)
+  zh: 第一波碎屑流，在半夜、天還黑的時候，撲向了西邊的赫庫蘭尼姆。
+  en: The first flow hits Herculaneum, to the west, in the dark of night.
+- 10-09 (limit 76 chars)
+  zh: 那裡有些人逃到海邊的船屋，在等船。（停）
+  en: Some fled to the boathouses on the shore and waited for boats. (pause)
+- 10-10 (limit 56 chars)
+  zh: 他們等的船還沒有來，碎屑流就先一步到了。
+  en: The boats never come. The flow gets there first.
+- 10-11 (limit 57 chars)
+  zh: 你看著遠方那一片暗紅，一句話都沒說。
+  en: You watch that distant dark red, and say nothing.
+- 10-12 (limit 108 chars)
+  zh: 第二天一早，又一股又熱又快的碎屑流衝進了龐貝，把還沒逃走的人全部奪走。
+  en: Early next morning, another hot, fast flow rips into Pompeii and takes everyone still there.
+- 10-13 (limit 76 chars)
+  zh: 那些昨天關上門、乖乖等落灰過去的人，再也沒有出來。
+  en: The ones who shut their doors to wait out the ash never come out.
+- 10-14 (limit 96 chars)
+  zh: 你想起那家熱食攤，那些嘩啦嘩啦的噴泉，還有那塊劃成八瓣的麵包。
+  en: You think of the hot food stand, the fountains, that loaf cut into eight wedges.
+- 10-15 (limit 162 chars)
+  zh: 他輕聲講起後來的事。考古學家在赫庫蘭尼姆古海岸的船屋和沙灘上，找到三百多具骨骸，最新統計是 340 人。
+  en: Softly, he tells you the rest. On Herculaneum's old shore, boathouses and beach, over three hundred skeletons were found. Latest count: 340.
+- 10-16 (limit 95 chars)
+  zh: 從骨頭上的燒灼痕跡推算，撲過去的那團雲，大約有五百度那麼燙。
+  en: Burn marks on the bones suggest the cloud that hit was around five hundred degrees.
+- 10-17 (limit 93 chars)
+  zh: 那些骨骸，大多沒有一般燒傷常見的那種，蜷縮起來的拳擊手姿勢。
+  en: Most of the skeletons lack the curled up boxer pose that burns usually leave.
+- 10-18 (limit 187 chars)
+  zh: 那位研究遇難者的學者認為，他們死得太快，來不及感覺到痛。不過也有研究認為，他們是被慢慢烤熱、悶死的，兩派誰也說服不了誰。
+  en: The scholar studying the victims thinks they died too fast to feel pain. Others say they were slowly baked and suffocated. Neither side convinces the other.
+- 10-19 (limit 123 chars)
+  zh: 他還在一位遇難者的頭骨裡，發現了一塊像玻璃一樣的碎片，檢驗之後才知道，那竟然是那個人的腦。
+  en: Inside one victim's skull, he also found a shard like glass. Tests showed it was the person's brain.
+- 10-20 (limit 147 chars)
+  zh: 超高的溫度，可能一瞬間就把腦燒成了玻璃。這是目前全世界唯一的例子，怎麼發生的，科學家還沒弄懂。
+  en: Extreme heat may have turned the brain to glass instantly. The only known case anywhere. Scientists still don't know how.
+- 10-21 (limit 176 chars)
+  zh: 至於龐貝，整座城被埋在大約四到六公尺厚的火山灰和浮石底下，一睡就是一千多年，直到 1748 年，才開始有系統地挖掘。
+  en: As for Pompeii, it lay under some four to six meters of ash and pumice for over a thousand years, until 1748, when systematic digging began.
+- 10-22 (limit 107 chars)
+  zh: 在龐貝，火山灰把遇難者整個包起來，身體腐爛以後，留下一個又一個人形的空洞。
+  en: In Pompeii, ash wrapped the victims. The bodies decayed, leaving human shaped hollows.
+- 10-23 (limit 130 chars)
+  zh: 1863 年，有一位考古學家想到往空洞裡灌石膏，把他們最後一刻的姿勢，原封不動地翻了出來。
+  en: In 1863, an archaeologist thought to pour plaster into the hollows, casting their final poses exactly as they were.
+- 10-24 (limit 89 chars)
+  zh: 你站在小助手背後，看著那片灰色的天，沉默不語。（停）
+  en: You stand behind your assistant, looking at the gray sky, saying nothing. (pause)
+- 10-25 (limit 65 chars)
+  zh: 這是你第一次，從頭到尾沒有打斷他的歷史課。
+  en: The first time you've let him finish a history lesson.
+- 11-01 (limit 76 chars)
+  zh: 過了很久，小助手才開口，說出昨晚那兩個朋友是誰。
+  en: Much later, he finally says who last night's two friends were.
+- 11-02 (limit 125 chars)
+  zh: 那個少年，叫小普林尼。他的舅舅，是駐守米塞努姆的羅馬艦隊司令，老普林尼。（停）
+  en: The boy was Pliny the Younger. His uncle: commander of the Roman fleet at Misenum, Pliny the Elder. (pause)
+- 11-03 (limit 108 chars)
+  zh: 小普林尼那年大約十七歲，跟媽媽一起住在海灣西北角，米塞努姆的舅舅家。
+  en: The boy, about seventeen, lived with his mother at his uncle's in Misenum, northwest on the bay.
+- 11-04 (limit 121 chars)
+  zh: 那天，老普林尼照樣過他的日子：曬太陽、洗冷水澡、吃一頓簡單的飯，然後躺著讀書。
+  en: That day, Pliny the Elder did his usual: sun, a cold bath, a simple meal, then lay down to read.
+- 11-05 (limit 94 chars)
+  zh: 中午過後，小普林尼的媽媽跑來告訴舅舅，天上出現了一朵奇怪的雲。
+  en: Past noon, the boy's mother ran to tell the uncle of a strange cloud in the sky.
+- 11-06 (limit 98 chars)
+  zh: 老普林尼沒有逃。他帶著船隊衝過海灣去救人，最後死在了斯塔比亞。
+  en: The uncle didn't flee. He took the fleet over to rescue people, and died at Stabiae.
+- 11-07 (limit 115 chars)
+  zh: 小普林尼後來寫了兩封信，把那一天記了下來，這也是這場爆發唯一留下來的目擊紀錄。
+  en: The boy later wrote two letters about that day, the only surviving eyewitness account.
+- 11-08 (limit 133 chars)
+  zh: 他形容那片黑暗，不像沒有月亮的夜晚，也不像陰天的夜晚，而像在一間上了鎖的房間裡，燈突然熄了。
+  en: He said the darkness wasn't like a moonless night, or a cloudy night, but a locked room when the lamp goes out.
+- 11-09 (limit 113 chars)
+  zh: 後來，火山學家把這種直衝上天的噴發柱，叫做普林尼式噴發柱，用的就是他的名字。
+  en: Later, volcanologists named these sky piercing columns Plinian eruption columns, after him.
+- 11-10 (limit 119 chars)
+  zh: 你看著小助手。他昨晚隨手交到的兩個朋友，一個衝進了火山灰裡，一個把那天寫進了歷史。
+  en: You look at him. Of last night's two friends, one charged into the ash, one wrote that day into history.
+- 11-11 (limit 85 chars)
+  zh: 至於那個商人，後來繞了一大圈遠路，總算走到了努凱里亞。
+  en: As for the trader, he took a long detour and finally reached Nuceria.
+- 11-12 (limit 143 chars)
+  zh: 努凱里亞在龐貝東邊大約十六公里的內陸，這次爆發沒有毀掉它，後來還有龐貝的倖存者搬到那裡定居。
+  en: Nuceria, about sixteen kilometers inland and east of Pompeii, survived the eruption. Some Pompeii survivors later settled there.
+- 11-13 (limit 98 chars)
+  zh: 他在那裡批到了一大袋涼鞋，價錢普普通通，沒有特價。（停）
+  en: He bought a big sack of sandals there. Ordinary price. No sale. (pause)
+- 11-14 (limit 65 chars)
+  zh: 他一輩子都不知道，小助手騙了他，也救了他。
+  en: He never knew your assistant lied to him, and saved him.
+- 12-01 (limit 109 chars)
+  zh: 你按下按鈕，一眨眼，你們就回到了實驗室。這次按鈕很乖，什麼狀況都沒出。
+  en: You press the button. In a blink, you're back in the lab. This time, it behaves perfectly.
+- 12-02 (limit 75 chars)
+  zh: 那張破沙發上，還散著你看電視時掉了一地的洋芋片。
+  en: The beat up couch is still littered with the chips you dropped.
+- 12-03 (limit 87 chars)
+  zh: 小助手拍掉身上最後一點火山灰，順手查了一下今天的維蘇威。
+  en: Your assistant brushes off the last ash and looks up today's Vesuvius.
+- 12-04 (limit 128 chars)
+  zh: 它上一次噴發是在 1944 年。而今天，它周圍的危險區裡，還住著大約六、七十萬人。
+  en: Last eruption: 1944. Today, some six or seven hundred thousand people live in the danger zone around it.
+- 12-05 (limit 128 chars)
+  zh: 美國地質調查局一位退休的火山學家說過，躲過火山噴發最好的辦法很簡單：別住在火山旁。
+  en: A retired U.S. Geological Survey volcanologist said the best way to dodge an eruption: don't live near one.
+- 12-06 (limit 56 chars)
+  zh: 你覺得這是你聽過最有道理的科學建議。
+  en: The soundest science advice you've ever heard.
+- 12-07 (limit 90 chars)
+  zh: 你打開抽屜，把這趟的打工錢一張一張數給小助手，一塊都沒少。（停）
+  en: You open the drawer and count out his pay, bill by bill. Not one short. (pause)
+- 12-08 (limit 90 chars)
+  zh: 他盯著那疊錢看了很久，懷疑自己是不是又穿越到了另一個世界。
+  en: He stares at the stack, wondering if he's crossed into another world again.
+- 12-09 (limit 109 chars)
+  zh: 你沒解釋，只是把電視轉回國家地理，又從頭看了一遍洛基拍的龐貝城紀錄片。
+  en: No explanation. You flip back to National Geographic and rewatch Loki's Pompeii documentary.
+- 12-10 (limit 53 chars)
+  zh: 這一次，你覺得洛基說的，句句屬實。
+  en: This time, you believe every word Loki says.
+- 13-01 (limit 55 chars)
+  zh: 那麼，到了下一集，你們又要去哪裡呢？（停）
+  en: So, next episode, where are you two headed? (pause)
+- 13-02 (limit 55 chars)
+  zh: 老實說，這個問題連你自己都還沒想好。
+  en: Honestly, even you haven't figured that out yet.
+- 13-03 (limit 62 chars)
+  zh: 要去哪裡、要做什麼，全部都還是一片空白。
+  en: Where to go, what to do, all still a blank.
+- 13-04 (limit 59 chars)
+  zh: 總之，下一集的冒險，請大家繼續期待吧。
+  en: Anyway, stay tuned for the next adventure.

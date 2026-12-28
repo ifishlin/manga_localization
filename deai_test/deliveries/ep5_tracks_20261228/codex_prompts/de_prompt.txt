@@ -1,0 +1,648 @@
+You are reviewing a German TTS dub script (ElevenLabs, voice reads German) of a Traditional-Chinese comic narration, episode 5 (Pompeji, AD 79). Second person "du" = der Doc (a grumpy, stingy professor); "dein Assistent" = his part-time student helper (computer science, overstayed his degree). Neither character has spoken lines; everything is narration. The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Script conventions (do not flag these): informal du throughout, never Sie; all numbers and years spelled out in words (neunzehnhundertvierundvierzig); no hyphens anywhere, compounds written solid or as separate words; no German quotation marks; "ppm" written as "p p m"; kilometers kept as Kilometer. Fixed spellings: Pompeji, Vesuv, Nuceria, das Nuceria Tor, Misenum, Herculaneum, Stabiae, Neapel, Pozzuoli, Capri, Kampanien, Plinius der Ältere / der Jüngere, Loki, National Geographic. Hedges in the Chinese (etwa, wohl, Forscher streiten, manche Studien) must stay hedged.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native German speaker would say it, wrong grammar or case, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 0-01 (limit 119 chars)
+  zh: 晚上十點，校園研究小屋一樓，這間實驗室的主人，也就是你，正窩在那張破沙發上看電視。
+  de: Zehn Uhr abends im Campuslabor. Der Chef hier, also du, hängst auf dem alten Sofa vor dem Fernseher.
+- 0-02 (limit 93 chars)
+  zh: 頻道是國家地理，節目是一部三集的龐貝城紀錄片，今年七月才剛首播。
+  de: National Geographic. Drei Folgen über Pompeji, erst seit Juli zu sehen.
+- 0-03 (limit 64 chars)
+  zh: 主持人一走進鏡頭，你手上的洋芋片就掉了一地。（停）
+  de: Der Moderator kommt, deine Chips fallen runter. (pause)
+- 0-04 (limit 131 chars)
+  zh: 那不是洛基嗎？演詭計之神洛基的那個演員，現在居然拿著麥克風，一臉正經地站在古羅馬的廢墟裡。
+  de: Ist das nicht Loki? Der Mann, der den Gott der Tricks spielt, steht mit Mikrofon todernst in römischen Ruinen.
+- 0-05 (limit 75 chars)
+  zh: 你的第一個念頭是：完了，洛基不演了，跑去拍紀錄片了。
+  de: Erster Gedanke: Vorbei. Loki hört auf, dreht jetzt Dokus.
+- 0-06 (limit 67 chars)
+  zh: 第二個念頭是：詭計之神講的歷史，到底能不能信？
+  de: Zweitens: Geschichte vom Gott der Tricks, glaubwürdig?
+- 0-07 (limit 84 chars)
+  zh: 這部影集跟著三個真實的羅馬人，一步一步重現龐貝的最後一天。
+  de: Die Serie folgt drei echten Römern durch den letzten Tag von Pompeji.
+- 0-08 (limit 105 chars)
+  zh: 三集看完，天都快亮了。你盯著黑掉的螢幕，做了一個違反自己所有規矩的決定。（停）
+  de: Drei Folgen, fast hell. Vor dem schwarzen Bildschirm brichst du alle Regeln. (pause)
+- 0-09 (limit 61 chars)
+  zh: 你要親自走一趟，用自己的眼睛去看一眼龐貝。
+  de: Du willst Pompeji mit eigenen Augen sehen.
+- 0-10 (limit 64 chars)
+  zh: 就只看一眼，而且要遠遠地看，看完就馬上回家。
+  de: Nur ein Blick, von weitem. Gleich danach nach Hause.
+- 1-01 (limit 55 chars)
+  zh: 早上八點，你打電話把打工的小助手叫來。
+  de: Acht Uhr früh. Du rufst deinen Assistenten an.
+- 1-02 (limit 99 chars)
+  zh: 他是資工系的延畢生，不想畢業，也沒有錢，所以只要有時薪，他隨叫隨到。
+  de: Informatik, Langzeitstudent, ohne Geld. Für Stundenlohn kommt er immer.
+- 1-03 (limit 93 chars)
+  zh: 他進門的時候還在打呵欠，一看到你的臉，那個呵欠就硬生生吞了回去。
+  de: Er kommt gähnend rein. Ein Blick auf dich, das Gähnen bleibt im Hals stecken.
+- 1-04 (limit 78 chars)
+  zh: 你先把規矩講清楚：這一趟只在城外遠遠地看，絕對不進城。
+  de: Erst die Regeln: Nur von weitem gucken, nie in die Stadt.
+- 1-05 (limit 99 chars)
+  zh: 真正的理由是，你知道那座城裡的人接下來會遇到什麼，看了只會於心不忍。
+  de: Der wahre Grund: Du weißt, was den Leuten dort bevorsteht. Das erträgst du nicht.
+- 1-06 (limit 70 chars)
+  zh: 不過你嘴上說的是，進城浪費時間，而你的時間很貴。
+  de: Offiziell: Die Stadt kostet Zeit. Deine Zeit ist teuer.
+- 1-07 (limit 64 chars)
+  zh: 他點點頭，然後很小聲地，替你補了一段歷史課。
+  de: Er nickt. Ganz leise folgt eine Geschichtsstunde.
+- 1-08 (limit 99 chars)
+  zh: 他說，龐貝離維蘇威火山口只有大約十公里，近到從城裡抬頭就看得見山頂。
+  de: Etwa zehn Kilometer bis zum Vesuv, sagt er. Den Gipfel sieht man von der Stadt aus.
+- 1-09 (limit 72 chars)
+  zh: 你問他，住得離火山這麼近，那些羅馬人難道不怕死嗎？
+  de: Du fragst: So nah am Vulkan, hatten die Römer keine Angst?
+- 1-10 (limit 134 chars)
+  zh: 他說不是不怕，是土太好了。以前一次又一次的噴發，把火山灰鋪成一層又一層的肥土，種什麼長什麼。
+  de: Doch, sagt er. Nur der Boden war zu gut. Jeder Ausbruch legte eine Schicht fette Asche nach. Da wuchs alles.
+- 1-11 (limit 93 chars)
+  zh: 他從小最愛的就是歷史，可惜大人說歷史養不活自己，他只好改念資工。（停）
+  de: Geschichte war sein Ding. Davon lebt man nicht, hieß es. Daher Informatik. (pause)
+- 1-12 (limit 84 chars)
+  zh: 所以他現在靠歷史在你這裡賺時薪，多少也算證明了大人是錯的。
+  de: Jetzt bringt Geschichte Stundenlohn. Die Erwachsenen lagen wohl falsch.
+- 2-01 (limit 46 chars)
+  zh: 你按下按鈕，實驗室的燈閃了三下。（停）
+  de: Knopf gedrückt. Licht blinkt dreimal. (pause)
+- 2-02 (limit 103 chars)
+  zh: 下一秒，你們已經站在一條塵土飛揚的石板路上，頭頂是古羅馬正中午的大太陽。
+  de: Eine Sekunde später: staubige Pflasterstraße, über euch die Mittagssonne des alten Rom.
+- 2-03 (limit 129 chars)
+  zh: 這裡是龐貝城牆的努凱里亞門外。門外的路一路通往內陸的努凱里亞，路邊排著一座又一座的墓。
+  de: Vor dem Nuceria Tor von Pompeji. Die Straße führt landeinwärts nach Nuceria, Grab an Grab am Rand.
+- 2-04 (limit 134 chars)
+  zh: 小助手看了看太陽的位置，確認你們落在噴發前一天的中午，分毫不差。這是整趟旅程唯一一次分毫不差。
+  de: Dein Assistent prüft die Sonne: Mittag, Tag vor dem Ausbruch, auf die Minute. Das einzige Mal auf der ganzen Reise.
+- 2-05 (limit 186 chars)
+  zh: 至於這一天到底是哪一天，學者到現在還在吵。老故事說是八月，可是後來挖出了一行木炭寫的日期，還有一堆秋天的果子，於是又有人改猜是秋天。
+  de: Welcher Tag genau, da streiten die Forscher noch. Die alte Version: August. Dann fand man ein Datum in Holzkohle, dazu Herbstfrüchte. Jetzt tippen manche auf Herbst.
+- 2-06 (limit 108 chars)
+  zh: 你在墓地旁邊找了一塊陰涼的地方坐下來，打算就在這裡等到明天，遠遠看完就回家。
+  de: Du setzt dich neben die Gräber in den Schatten. Bis morgen warten, von weitem gucken, heim.
+- 2-07 (limit 74 chars)
+  zh: 在墓地旁邊等火山爆發，你覺得這個位置選得非常有效率。
+  de: Ausbruch abwarten, direkt am Friedhof. Sehr effizient, findest du.
+- 2-08 (limit 69 chars)
+  zh: 然後，你屁股底下的地面，突然晃了一下。（停）
+  de: Plötzlich wackelt der Boden unter deinem Hintern. (pause)
+- 2-09 (limit 50 chars)
+  zh: 你還沒回過神來，地面又跟著晃了一下。
+  de: Kaum gefasst, wackelt es noch einmal.
+- 2-10 (limit 160 chars)
+  zh: 他要你別緊張。當時的人在信裡寫過，噴發前幾天，地就一直在搖，可是坎帕尼亞這一帶本來就常震，大家根本不放在心上。
+  de: Keine Panik, sagt er. Laut alten Briefen bebte es tagelang vor dem Ausbruch. In Kampanien bebt es dauernd. Niemand nahm das ernst.
+- 2-11 (limit 111 chars)
+  zh: 十幾年前，這裡還發生過一場大地震，把城裡震得東倒西歪，很多房子到現在都還沒修好。
+  de: Vor gut zehn Jahren ein schweres Beben. Die Stadt lag schief, vieles ist bis heute nicht repariert.
+- 2-12 (limit 116 chars)
+  zh: 那一場到底有多大，科學家只能從倒塌的牆壁去回推，只知道很強，精確的數字誰也說不準。
+  de: Wie stark, lesen Forscher nur aus eingestürzten Mauern ab. Sehr stark. Genaue Zahl: kennt keiner.
+- 2-13 (limit 98 chars)
+  zh: 而且維蘇威已經安靜了好幾百年，上一次冒火，據說是將近三百年前的事了。
+  de: Der Vesuv schwieg Jahrhunderte. Zuletzt Feuer, angeblich vor fast dreihundert Jahren.
+- 2-14 (limit 181 chars)
+  zh: 再更早，大約四千年前，維蘇威有過一次比這次還要猛的大爆發，把一整群青銅時代的人都埋了。可是那種事，在羅馬人聽來，跟神話差不多。
+  de: Noch früher, vor etwa viertausend Jahren, ein noch heftigerer Ausbruch. Er begrub eine ganze Siedlung der Bronzezeit. Für die Römer klang das wie ein Mythos.
+- 2-15 (limit 94 chars)
+  zh: 所以在龐貝人眼裡，維蘇威不是火山，只是一座長滿葡萄的山。（停）
+  de: Für die Leute in Pompeji war der Vesuv kein Vulkan, nur ein Berg voller Weinreben. (pause)
+- 2-16 (limit 66 chars)
+  zh: 你看著那座綠油油的山，總覺得它安靜得有點過分。
+  de: Du siehst den grünen Berg an. Eine Spur zu still.
+- 3-01 (limit 115 chars)
+  zh: 等待很無聊，小助手決定替你上一堂免費的火山課。考慮到你付的是時薪，其實不太免費。
+  de: Warten ist öde. Dein Assistent hält eine Gratisstunde Vulkankunde. Bei Stundenlohn nicht ganz gratis.
+- 3-02 (limit 149 chars)
+  zh: 他說，義大利這塊地方的底下，有一小片原本從非洲裂出來的板塊，正慢慢鑽到歐洲板塊底下，一路往地球深處潛。
+  de: Unter Italien, sagt er, taucht ein Plattenstück, einst von Afrika gelöst, langsam unter die europäische Platte, immer tiefer.
+- 3-03 (limit 143 chars)
+  zh: 這片板塊以前是海底，吸飽了水。它一鑽到又深又熱的地方，上面的地函就開始熔化，比較輕的岩漿會往上冒。
+  de: Die Platte war Meeresboden, voll Wasser. Tief und heiß genug, schmilzt der Erdmantel darüber. Leichtes Magma steigt auf.
+- 3-04 (limit 59 chars)
+  zh: 你問他，地底那麼熱，石頭不是早就熔光了嗎？
+  de: Du fragst: So heiß, und der Fels schmilzt nicht?
+- 3-05 (limit 129 chars)
+  zh: 他說不會，因為越深壓力越大，壓力會把岩石的熔點撐高，所以深處的岩石雖然熱，還是乖乖維持固體。
+  de: Nein, sagt er. Je tiefer, desto mehr Druck. Druck hebt den Schmelzpunkt. Der Fels ist heiß, bleibt aber brav fest.
+- 3-06 (limit 116 chars)
+  zh: 要讓石頭熔化，得發生不尋常的事：要嘛壓力突然變小，要嘛混進了別的東西，通常就是水。
+  de: Schmelzen braucht etwas Besonderes: Der Druck fällt plötzlich, oder etwas mischt mit. Meist Wasser.
+- 3-07 (limit 104 chars)
+  zh: 水會削弱岩石裡的化學鍵，就像冬天在結冰的路上撒鹽，冰就特別容易化掉。
+  de: Wasser schwächt die Bindungen im Fels. Wie Streusalz im Winter: Das Eis taut viel leichter.
+- 3-08 (limit 77 chars)
+  zh: 世界上很多最兇的火山，都是從水滲進地函這一步開始的。
+  de: Viele wilde Vulkane beginnen so: Wasser sickert in den Erdmantel.
+- 3-09 (limit 125 chars)
+  zh: 維蘇威的岩漿還特別黏，比水黏上成千上萬倍，甚至上百萬倍，氣體卡在裡面，想出也出不來。
+  de: Das Magma des Vesuv ist extrem zäh, tausendfach bis millionenfach zäher als Wasser. Die Gase stecken fest.
+- 3-10 (limit 143 chars)
+  zh: 岩漿往上衝的時候，還會烤到地底的石灰岩，把裡面的二氧化碳逼出來，整鍋岩漿就像一瓶搖過的汽水，拚命冒泡。
+  de: Beim Aufstieg röstet das Magma den Kalkstein, Kohlendioxid entweicht. Der Topf schäumt wie geschüttelte Limonade.
+- 3-11 (limit 88 chars)
+  zh: 所以，一座安靜了好幾百年的火山，不是睡著了，是在憋氣。（停）
+  de: Ein jahrhundertelang stiller Vulkan schläft nicht. Er hält die Luft an. (pause)
+- 3-12 (limit 118 chars)
+  zh: 壓力一直累積，總有一天，岩漿會衝開上面的岩石，用極快的速度從山頂的噴氣口衝出來。
+  de: Der Druck wächst. Irgendwann sprengt das Magma den Fels darüber und rast aus dem Schlot am Gipfel.
+- 3-13 (limit 71 chars)
+  zh: 聽到這裡，你悄悄把屁股往離山遠一點的方向挪了挪。
+  de: Da rückst du deinen Hintern heimlich ein Stück vom Berg weg.
+- 3-14 (limit 79 chars)
+  zh: 他又說，大家一聽到火山就怕熔岩，其實熔岩是最好躲的那一個。
+  de: Alle fürchten Lava, sagt er. Dabei ist Lava am leichtesten zu umgehen.
+- 3-15 (limit 158 chars)
+  zh: 熔岩的黏度大約是水的一萬倍到一億倍，就算是最稀的熔岩，也跟室溫的蜂蜜一樣黏。除非是在很陡的坡上，不然人通常跑得過它。
+  de: Lava: etwa zehntausend bis hundert Millionen Mal zäher als Wasser. Die dünnste noch zäh wie Honig. Außer am Steilhang entkommt man ihr meist.
+- 3-16 (limit 120 chars)
+  zh: 美國柏克萊加大的一位火山學家說過，熔岩流會把房子這種不會動的東西輾平，可是人，可以閃開。
+  de: Ein Vulkanologe der Universität Berkeley sagte mal: Lava walzt Häuser platt. Menschen weichen aus.
+- 3-17 (limit 62 chars)
+  zh: 你鬆了一口氣，問他，那真正可怕的是什麼。
+  de: Du atmest auf. Was ist dann wirklich gefährlich?
+- 3-18 (limit 46 chars)
+  zh: 他想了想，說等一下你就知道了。（停）
+  de: Er überlegt kurz. Das siehst du gleich. (pause)
+- 3-19 (limit 65 chars)
+  zh: 你暗暗下定決心，以後還是少問他一點問題比較好。
+  de: Du beschließt still, ihn künftig weniger zu fragen.
+- 4-01 (limit 76 chars)
+  zh: 過了一會兒，一個背著空布袋的男人，從大路那頭晃了過來。
+  de: Kurz darauf schlendert ein Mann mit leerem Sack die Straße herunter.
+- 4-02 (limit 116 chars)
+  zh: 他是個普通的商人，要去龐貝東邊大約十六公里外的內陸小城努凱里亞，批一批涼鞋回去賣。
+  de: Ein einfacher Händler. Ziel: Nuceria, etwa sechzehn Kilometer östlich im Inland, Sandalen einkaufen.
+- 4-03 (limit 70 chars)
+  zh: 他攤開一張地圖左看右看，臉上寫滿了迷路兩個字。
+  de: Er dreht eine Karte hin und her, im Gesicht steht: verlaufen.
+- 4-04 (limit 71 chars)
+  zh: 你還來不及揮手叫他快走，小助手已經熱心地湊了過去。
+  de: Noch ehe du wegwinkst, ist dein Assistent eifrig bei ihm.
+- 4-05 (limit 100 chars)
+  zh: 他就是這樣，走到哪裡都能跟當地人交朋友，就算對方比他早出生將近兩千年。
+  de: So ist er. Überall findet er Freunde. Auch wenn die fast zweitausend Jahre älter sind.
+- 4-06 (limit 76 chars)
+  zh: 他接過地圖，認真研究了很久，然後很有自信地往前一指。
+  de: Er nimmt die Karte, studiert sie lange und zeigt souverän nach vorn.
+- 4-07 (limit 63 chars)
+  zh: 商人連聲道謝，開開心心地往那個方向走了。
+  de: Der Händler dankt vielmals und zieht fröhlich los.
+- 4-08 (limit 63 chars)
+  zh: 可是他指的那個方向，正好就是龐貝的城門。（停）
+  de: Nur zeigt der Finger genau aufs Stadttor von Pompeji. (pause)
+- 4-09 (limit 56 chars)
+  zh: 你低頭一看，小助手手上的地圖，是倒著拿的。
+  de: Ein Blick: Er hält die Karte verkehrt herum.
+- 4-10 (limit 77 chars)
+  zh: 歷史他懂，數學他也懂，偏偏就是搞不清楚地圖的哪一邊是上面。
+  de: Geschichte kann er, Mathe auch. Nur nicht, wo bei Karten oben ist.
+- 4-11 (limit 67 chars)
+  zh: 你整個人從墓碑旁邊彈起來，開始歇斯底里地大吼。
+  de: Du springst vom Grabstein hoch und brüllst hysterisch los.
+- 4-12 (limit 175 chars)
+  zh: 你吼著說，改變過去，最後會毀滅整個世界。這個人本來應該平平安安走到努凱里亞，現在卻被你們親手送進一座明天就要被埋掉的城。
+  de: Wer die Vergangenheit ändert, brüllst du, zerstört die Welt. Der Mann sollte heil nach Nuceria. Jetzt landet er in einer Stadt, die morgen begraben wird.
+- 4-13 (limit 65 chars)
+  zh: 小助手抖了一下，雙手還捧著那張倒過來的地圖。
+  de: Dein Assistent zuckt, die Karte noch verkehrt in der Hand.
+- 4-14 (limit 80 chars)
+  zh: 你深深吸了一口氣，宣布今天早上講的那些規矩，全部作廢。（停）
+  de: Du atmest tief durch. Die Regeln von heute Morgen: alle gestrichen. (pause)
+- 4-15 (limit 65 chars)
+  zh: 這個人不該死在這裡。你們得進城，把他找出來。
+  de: Der Mann darf hier nicht sterben. Rein, ihn suchen.
+- 4-16 (limit 96 chars)
+  zh: 你一邊走向城門，一邊告訴自己，進城只是為了救人，別的東西絕對不看。
+  de: Auf dem Weg zum Tor sagst du dir: Nur den Mann retten. Sonst nichts anschauen.
+- 5-01 (limit 68 chars)
+  zh: 一走進努凱里亞門，你那句絕對不看，大概只撐了三秒。
+  de: Durchs Tor. Dein Vorsatz hält etwa drei Sekunden.
+- 5-02 (limit 122 chars)
+  zh: 這是一座靠海吃飯的港口小鎮，貨船從附近的河口進進出出，把它跟整個羅馬帝國串在一起。
+  de: Eine kleine Hafenstadt. Frachter an der nahen Flussmündung verbinden sie mit dem ganzen Römischen Reich.
+- 5-03 (limit 121 chars)
+  zh: 城裡大概住了一萬多人。至於到底多少，學者還在吵，有人估一萬出頭，也有人說接近兩萬。
+  de: Über zehntausend Leute wohnen hier. Forscher streiten: gut zehntausend oder fast zwanzigtausend.
+- 5-04 (limit 105 chars)
+  zh: 街上每隔一段就有一座噴泉，水嘩啦嘩啦地流，小助手每經過一座就要停下來洗一次手。
+  de: Alle paar Schritte ein plätschernder Brunnen. Dein Assistent wäscht sich an jedem die Hände.
+- 5-05 (limit 84 chars)
+  zh: 你們要找一個布袋空空的商人，問題是，整條街的人都背著布袋。
+  de: Gesucht: ein Händler mit leerem Sack. Nur trägt hier jeder einen Sack.
+- 5-06 (limit 156 chars)
+  zh: 小助手在腦子裡把整座城攤開：麵包店、中央浴場、市場、大廣場，還有一條條通往城外的路。商人可能在任何一個地方。
+  de: Dein Assistent geht die Stadt im Kopf durch: Bäckerei, Zentralthermen, Markt, Forum, Straßen nach draußen. Der Händler kann überall sein.
+- 5-07 (limit 79 chars)
+  zh: 你們從廣場找到市場，從市場找到麵包店，越找越偏題。
+  de: Forum, Markt, Bäckerei. Immer weiter weg vom Thema.
+- 5-08 (limit 103 chars)
+  zh: 麵包店裡賣一種烤得圓圓的麵包，上面用刀劃成八瓣，一瓣一瓣剝下來，剛剛好。
+  de: Runde Brote, oben in acht Teile geritzt. Teil für Teil abbrechen, passt genau.
+- 5-09 (limit 127 chars)
+  zh: 他說，這一帶有些麵包後來被烤成黑炭，一直留到今天，連麵包師傅蓋上去的印章都看得一清二楚。
+  de: Manche Brote hier verkohlten später, sagt er, und blieben erhalten. Sogar der Bäckerstempel ist klar zu sehen.
+- 5-10 (limit 72 chars)
+  zh: 你看著手上那塊麵包，突然有點吃不下去。然後你把它吃掉了。
+  de: Du siehst das Brot an. Appetit weg. Du isst es trotzdem.
+- 5-11 (limit 88 chars)
+  zh: 轉角的攤子還賣酒，是用山坡上那片超肥的火山土種出來的葡萄釀的。
+  de: An der Ecke gibt es Wein, aus Trauben vom superfetten Vulkanboden am Hang.
+- 5-12 (limit 72 chars)
+  zh: 攤子的石頭櫃台上嵌著一排陶罐，裡面裝著熱騰騰的菜。
+  de: Im Steintresen stecken Tonkrüge, voll mit heißem Essen.
+- 5-13 (limit 75 chars)
+  zh: 他說這就是羅馬人的速食店，下班路過買一碗，站著就能吃。
+  de: Römisches Fastfood, sagt er. Feierabend, eine Schale, im Stehen.
+- 5-14 (limit 58 chars)
+  zh: 你嘴上說，你是來救人的，哪有時間吃東西。（停）
+  de: Zum Retten hier, sagst du, nicht zum Essen. (pause)
+- 5-15 (limit 77 chars)
+  zh: 結果你在熱食攤前面站了四十分鐘，吃掉的量是他的三倍。
+  de: Ergebnis: vierzig Minuten am Imbiss, dreimal so viel wie er.
+- 5-16 (limit 74 chars)
+  zh: 他默默在心裡算了一下，這一頓，應該不會算進他的打工費裡。
+  de: Er rechnet still: Das geht hoffentlich nicht vom Lohn ab.
+- 6-01 (limit 75 chars)
+  zh: 你們找到天都黑了，那個商人還是連個影子都沒有。（停）
+  de: Gesucht bis in die Nacht. Vom Händler keine Spur. (pause)
+- 6-02 (limit 52 chars)
+  zh: 小助手倒是找到了別的東西：兩個新朋友。
+  de: Dein Assistent findet dafür zwei neue Freunde.
+- 6-03 (limit 88 chars)
+  zh: 一個少年，和他的舅舅。舅舅看起來見過大場面，說起話來一套一套的。
+  de: Ein Junge und sein Onkel. Der Onkel wirkt weltgewandt und redet wie ein Buch.
+- 6-04 (limit 110 chars)
+  zh: 小助手跟他們從葡萄酒聊到天上的星星，從星星聊到海裡的魚，三個人笑到停不下來。
+  de: Vom Wein zu den Sternen, von Sternen zu Fischen. Die drei lachen ohne Pause.
+- 6-05 (limit 78 chars)
+  zh: 你坐在旁邊，一口一口吃著你的第二輪熱食，盡量不去聽。
+  de: Du sitzt daneben, kaust an Runde zwei und hörst möglichst nicht zu.
+- 6-06 (limit 85 chars)
+  zh: 因為你很清楚，在這座城裡交到的朋友，明天會怎麼樣。（停）
+  de: Denn du weißt genau, was aus Freunden in dieser Stadt morgen wird. (pause)
+- 6-07 (limit 83 chars)
+  zh: 還好，少年說他們天亮前就要坐船，回到海灣對岸的米塞努姆。
+  de: Zum Glück, sagt der Junge, fahren sie vor dem Morgen heim nach Misenum.
+- 6-08 (limit 95 chars)
+  zh: 米塞努姆隔著海灣，大約三十多公里，在羅馬時代坐船，幾個小時就到了。
+  de: Misenum, gut dreißig Kilometer über die Bucht. Per römischem Schiff ein paar Stunden.
+- 6-09 (limit 76 chars)
+  zh: 你聽到這句，偷偷鬆了一口氣，然後假裝自己只是吃太飽。
+  de: Du atmest heimlich auf und tust so, als wärst du nur zu satt.
+- 6-10 (limit 86 chars)
+  zh: 臨走前，舅舅拍了拍小助手的肩膀，少年跟他揮了好久好久的手。
+  de: Beim Abschied ein Schulterklopfen vom Onkel. Der Junge winkt lange, lange.
+- 6-11 (limit 67 chars)
+  zh: 這時候的你還不知道，自己剛剛跟誰一起吃了一頓宵夜。
+  de: Noch ahnst du nicht, mit wem du gerade gegessen hast.
+- 7-01 (limit 84 chars)
+  zh: 隔天早上，你們在城裡的一家小店裡，終於看到了那個熟悉的空布袋。
+  de: Nächster Morgen, ein kleiner Laden: endlich der vertraute leere Sack.
+- 7-02 (limit 97 chars)
+  zh: 商人正蹲在架子前面，一雙一雙地翻涼鞋，一副既然來了就順便看看的樣子。
+  de: Der Händler hockt vorm Regal, Sandale für Sandale. Motto: Wenn ich schon mal da bin.
+- 7-03 (limit 70 chars)
+  zh: 你決定用最溫和的方法勸他離開：假扮成算命的。
+  de: Du wählst die sanfteste Methode: Du spielst Wahrsager.
+- 7-04 (limit 94 chars)
+  zh: 你神祕兮兮地抓起他的手，告訴他，今天待在龐貝，會倒大楣。（停）
+  de: Geheimnisvoll nimmst du seine Hand: Wer heute in Pompeji bleibt, dem droht Unheil. (pause)
+- 7-05 (limit 70 chars)
+  zh: 這是你這輩子算過最準的一個命。可惜，商人完全不信。
+  de: Die genaueste Prophezeiung deines Lebens. Er glaubt kein Wort.
+- 7-06 (limit 70 chars)
+  zh: 他揮揮手，繼續挑涼鞋，還用很同情的眼神看了你一眼。
+  de: Er winkt ab, sucht weiter Sandalen. Sein Blick: pures Mitleid.
+- 7-07 (limit 93 chars)
+  zh: 小助手在旁邊看了半天，終於鼓起勇氣，換了一個商人聽得進去的說法。
+  de: Dein Assistent sieht lange zu, fasst Mut, redet wie ein Händler.
+- 7-08 (limit 83 chars)
+  zh: 他告訴商人，拿坡里那邊的涼鞋正在大特價，晚到就買不到了。
+  de: Neapel hat Sandalen im Angebot, sagt er. Wer spät kommt, kriegt nichts.
+- 7-09 (limit 87 chars)
+  zh: 商人的眼睛瞬間亮了起來，手上的涼鞋一放，背起布袋就跟著你們走。
+  de: Dem Händler leuchten die Augen. Sandale weg, Sack geschultert, er folgt euch.
+- 7-10 (limit 89 chars)
+  zh: 真相沒人信，特價人人信。你默默記下了這個重大的人類學發現。
+  de: Wahrheit glaubt keiner, Angebote jeder. Anthropologische Erkenntnis, notiert.
+- 7-11 (limit 86 chars)
+  zh: 你們當時都沒想到，小助手隨口編出來的那個方向，剛好就是唯一的活路。
+  de: Noch ahnt keiner: Seine erfundene Richtung ist der einzige Fluchtweg.
+- 8-01 (limit 67 chars)
+  zh: 中午剛過，你們三個人走到了往拿坡里方向的那座城門。
+  de: Kurz nach Mittag erreicht ihr drei das Tor Richtung Neapel.
+- 8-02 (limit 87 chars)
+  zh: 遠方傳來一聲像巨雷一樣的轟隆聲，在整條街上來回迴盪。（停）
+  de: Von fern ein Grollen wie gewaltiger Donner, es hallt durch die Straße. (pause)
+- 8-03 (limit 64 chars)
+  zh: 那是維蘇威的山頂，把岩漿炸上天的聲音。
+  de: Das Geräusch: Der Vesuv sprengt Magma in den Himmel.
+- 8-04 (limit 157 chars)
+  zh: 你回頭一看，維蘇威噴出了一大團雲，形狀像一棵雨傘松，直直衝上天。有的地方是白的，有的地方被泥灰染得又髒又暗。
+  de: Du drehst dich um. Über dem Vesuv eine riesige Wolke, wie eine Pinie, senkrecht nach oben. Teils weiß, teils dreckig dunkel von Asche.
+- 8-05 (limit 71 chars)
+  zh: 昨天你說要遠遠看一眼。現在你看到了，而且一點都不遠。
+  de: Ein Blick von weitem, sagtest du. Jetzt siehst du es. Ganz nah.
+- 8-06 (limit 104 chars)
+  zh: 小助手一邊走一邊解釋：地底的岩漿房裡，岩漿被壓得緊緊的，裡面溶滿了氣體。
+  de: Dein Assistent erklärt im Gehen: In der Magmakammer steht das Magma unter Druck, voll Gas.
+- 8-07 (limit 119 chars)
+  zh: 山頂一裂開，就像打開一罐巨大的汽水，過熱的氣體會用超音速，從窄窄的噴氣口衝出來。
+  de: Der Gipfel platzt wie eine Limonadenflasche. Überhitztes Gas schießt mit Überschall aus dem engen Schlot.
+- 8-08 (limit 97 chars)
+  zh: 火山還會把四周的冷空氣吸進去加熱，變成一股往平流層直衝的熱氣流。
+  de: Der Vulkan saugt kalte Luft an, heizt sie auf: heißer Strom bis in die Stratosphäre.
+- 8-09 (limit 138 chars)
+  zh: 最猛的時候，每一秒鐘噴出十幾萬噸的岩石和火山灰，一路衝到三十公里高，遠遠高過客機飛行的高度。
+  de: Auf dem Höhepunkt: über hunderttausend Tonnen Fels und Asche pro Sekunde, dreißig Kilometer hoch. Weit über jedem Jet.
+- 8-10 (limit 58 chars)
+  zh: 那團往上衝的雲，熱到可以直接把鉛熔掉。
+  de: Die Wolke ist heiß genug, um Blei zu schmelzen.
+- 8-11 (limit 96 chars)
+  zh: 整場爆發放出的熱量，大約是當年廣島那顆原子彈的十萬倍。（停）
+  de: Die Hitze des Ausbruchs: etwa hunderttausend Atombomben von Hiroshima. (pause)
+- 8-12 (limit 81 chars)
+  zh: 商人聽完，只關心一件事：拿坡里的涼鞋，現在還在特價嗎？
+  de: Den Händler interessiert nur: Sandalen in Neapel, noch im Angebot?
+- 8-13 (limit 58 chars)
+  zh: 就在這時候，你們頭頂的天上開始掉東西了。
+  de: Da beginnt über euch etwas vom Himmel zu fallen.
+- 8-14 (limit 63 chars)
+  zh: 那天的風，正好把高高的噴發柱往龐貝這邊吹。
+  de: Der Wind treibt die Eruptionssäule genau nach Pompeji.
+- 8-15 (limit 87 chars)
+  zh: 一開始，一顆顆浮石像下雪一樣，輕輕飄下來，打在頭上還有點癢。
+  de: Erst rieselt Bimsstein wie Schnee herab, sanft. Auf dem Kopf kitzelt es nur.
+- 8-16 (limit 108 chars)
+  zh: 可是越落越大，越落越猛，大到後來能把屋頂壓垮，而且一下就是好幾個鐘頭。
+  de: Doch die Brocken werden größer, heftiger, bis sie Dächer eindrücken. Stundenlang.
+- 8-17 (limit 72 chars)
+  zh: 小助手說，噴發剛開始的這個階段，其實還不是最危險的。
+  de: Diese erste Phase, sagt er, ist noch nicht die gefährlichste.
+- 8-18 (limit 86 chars)
+  zh: 你問他，這樣還不算危險，那什麼才算。他沒回答，只是走得更快了。
+  de: Wenn das nicht gefährlich ist, was dann? Er schweigt und geht schneller.
+- 8-19 (limit 75 chars)
+  zh: 街上的人紛紛躲進屋子裡，關上門，想等落灰過去再說。
+  de: Alle flüchten in die Häuser, Türen zu, den Ascheregen aussitzen.
+- 8-20 (limit 84 chars)
+  zh: 看起來很小心，其實是錯的。這種時候該做的，是立刻離開。
+  de: Sieht vorsichtig aus, ist aber falsch. Jetzt heißt es: sofort weg.
+- 8-21 (limit 100 chars)
+  zh: 拿坡里費德里科二世大學有一位法醫人類學家，研究了一輩子的龐貝遇難者。
+  de: Ein Anthropologe der Universität Neapel erforscht sein Leben lang die Opfer von Pompeji.
+- 8-22 (limit 115 chars)
+  zh: 他說，很多龐貝人其實逃過了這場噴發，但大概只有那些一看情況不對，就馬上離開的人。
+  de: Viele in Pompeji überlebten, sagt er. Aber wohl nur, wer beim ersten Anzeichen sofort ging.
+- 8-23 (limit 67 chars)
+  zh: 現在大家都躲進了屋裡，出城的路反而難得這麼空。
+  de: Alle sitzen drinnen. Der Weg raus: so leer wie nie.
+- 8-24 (limit 55 chars)
+  zh: 你們三個人頂著滿頭浮石，一步也沒有停。
+  de: Bimsstein im Haar, ihr drei haltet nicht an.
+- 9-01 (limit 91 chars)
+  zh: 小助手把那張地圖重新攤開，轉正，又確認了三遍，才敢往前指。
+  de: Die Karte neu aufgefaltet, richtig herum, dreimal geprüft. Erst danach zeigt er.
+- 9-02 (limit 178 chars)
+  zh: 沿著拿坡里灣，從西往東依序是米塞努姆、波佐利、拿坡里、赫庫蘭尼姆、維蘇威、龐貝，南邊是斯塔比亞，灣口外面則是卡布里島。
+  de: An der Bucht von Neapel, von West nach Ost: Misenum, Pozzuoli, Neapel, Herculaneum, der Vesuv, Pompeji. Im Süden Stabiae, draußen vor der Bucht Capri.
+- 9-03 (limit 88 chars)
+  zh: 能逃的方向其實不多：東邊有山擋著，是死路；西邊是一整片大海。
+  de: Viele Wege gibt es nicht: Im Osten Berge, Sackgasse. Im Westen nur Meer.
+- 9-04 (limit 76 chars)
+  zh: 剩下的只有兩條路，往北去拿坡里，或是往南去斯塔比亞。
+  de: Bleiben zwei Wege: nördlich nach Neapel oder südlich nach Stabiae.
+- 9-05 (limit 81 chars)
+  zh: 往南的話，至少得一路跑過龐貝南邊幾公里外的斯塔比亞小鎮。
+  de: Nach Süden heißt: erst durch Stabiae, ein paar Kilometer entfernt.
+- 9-06 (limit 101 chars)
+  zh: 而且往南是順著風走，那團雲會一路跟著你，把火山灰和浮石往你頭上倒。
+  de: Südwärts bläst der Wind. Die Wolke folgt dir, kippt Asche und Bimsstein auf dich.
+- 9-07 (limit 145 chars)
+  zh: 好消息是，維蘇威不會噴出像河一樣的熔岩；壞消息是，它噴的是又燙又快的火山灰和氣體，所以重點是要跑得夠早。
+  de: Gute Nachricht: Der Vesuv spuckt keine Lavaflüsse. Schlechte: Er spuckt heiße, schnelle Asche und Gas. Heißt: früh genug weg.
+- 9-08 (limit 178 chars)
+  zh: 拿坡里那位學者說，往北往南都有人逃出去。但從倖存者留下的文字來看，逃出來的人多半往北走，遇難者的遺體則多半是在南邊找到的。
+  de: Der Forscher aus Neapel sagt: Geflohen wurde in beide Richtungen. Doch laut Überlebenden meist nach Norden. Die Toten fand man meist im Süden.
+- 9-09 (limit 116 chars)
+  zh: 所以小助手的路線很簡單：往拿坡里的路，走。往維蘇威的路，不走。中央浴場，別停。
+  de: Seine Route ist simpel: Richtung Neapel, ja. Richtung Vesuv, nein. Zentralthermen, kein Stopp.
+- 9-10 (limit 55 chars)
+  zh: 於是你們三個人轉過身，往北邊的拿坡里走。
+  de: Zu dritt dreht ihr um, nordwärts nach Neapel.
+- 9-11 (limit 61 chars)
+  zh: 從龐貝一路走到拿坡里，大約二十公里出頭。
+  de: Pompeji bis Neapel: gut zwanzig Kilometer.
+- 9-12 (limit 81 chars)
+  zh: 用正常走路的速度，一小時大約五公里，得走上好幾個鐘頭。
+  de: Normaltempo, etwa fünf Kilometer pro Stunde: Das dauert Stunden.
+- 9-13 (limit 128 chars)
+  zh: 商人的布袋還空著，你頂著一頭灰，小助手走在最前面，兩條腿一直在抖，可是一步都沒有慢下來。
+  de: Der Händler mit leerem Sack, du mit Asche im Haar. Vorne dein Assistent, Beine zitternd, nie langsamer.
+- 9-14 (limit 135 chars)
+  zh: 他提醒你們別一口氣把力氣用光，走走停停，看到乾淨的水就喝一點。空氣裡都是灰，很容易又熱又喘。
+  de: Er mahnt: Kräfte einteilen, Pausen machen, sauberes Wasser trinken. Die Luft voll Asche: Schnell heiß, schnell atemlos.
+- 9-15 (limit 69 chars)
+  zh: 你平常最討厭別人管你，這次喝水卻喝得比誰都乖。
+  de: Du hasst Vorschriften. Beim Trinken bist du heute der Bravste.
+- 9-16 (limit 60 chars)
+  zh: 到了傍晚，你們終於走到了海邊的赫庫蘭尼姆。
+  de: Gegen Abend erreicht ihr endlich Herculaneum am Meer.
+- 9-17 (limit 114 chars)
+  zh: 這裡是羅馬有錢人的海濱度假城，有大理石蓋的大宅，還有收藏古希臘羅馬經典的圖書館。
+  de: Badeort der reichen Römer: Marmorvillen, eine Bibliothek voll griechischer und römischer Klassiker.
+- 9-18 (limit 88 chars)
+  zh: 它在維蘇威的西邊，距離大概只有七公里，比龐貝還要靠近火山。
+  de: Westlich vom Vesuv, nur etwa sieben Kilometer weg. Näher dran als Pompeji.
+- 9-19 (limit 107 chars)
+  zh: 噴發的頭幾個鐘頭，風往另一邊吹，這裡幾乎沒落什麼灰，街上的人看起來還算悠閒。
+  de: Die ersten Stunden blies der Wind anders. Kaum Asche hier, die Leute wirken fast entspannt.
+- 9-20 (limit 75 chars)
+  zh: 商人盯著那些大理石大宅，一看就知道他想在這裡住一晚。
+  de: Der Händler starrt die Villen an. Klar will er hier schlafen.
+- 9-21 (limit 143 chars)
+  zh: 小助手搖頭。赫庫蘭尼姆離龐貝才十幾公里，又更靠近火山，那團滾燙的雲會先衝到這裡，躲在這裡一樣躲不掉。
+  de: Er schüttelt den Kopf. Gut zehn Kilometer von Pompeji, näher am Vulkan. Die Glutwolke trifft hier zuerst. Verstecken: zwecklos.
+- 9-22 (limit 75 chars)
+  zh: 所以你們沒有在赫庫蘭尼姆停下來，繼續往前走。（停）
+  de: Darum kein Halt in Herculaneum, ihr geht weiter. (pause)
+- 9-23 (limit 133 chars)
+  zh: 從赫庫蘭尼姆再往拿坡里走上好幾公里，才到得了城邊。想要真正安全，就得離火山越遠越好。
+  de: Von Herculaneum noch etliche Kilometer bis Neapel. Wirklich sicher heißt: so weit weg vom Vulkan wie möglich.
+- 9-24 (limit 54 chars)
+  zh: 半夜，你們終於在拿坡里城外停了下來。
+  de: Mitternacht. Endlich haltet ihr vor Neapel an.
+- 9-25 (limit 106 chars)
+  zh: 商人一屁股坐在地上，把空布袋當枕頭。小助手的腿還在抖，不過這次是累的。
+  de: Der Händler liegt, Sack als Kissen. Dem Assistenten zittern die Beine, diesmal vor Müdigkeit.
+- 10-01 (limit 44 chars)
+  zh: 你爬上一塊高一點的地方，往回看。
+  de: Du steigst höher, blickst zurück.
+- 10-02 (limit 85 chars)
+  zh: 遠處那根噴發柱還立在那裡。可是，它開始搖晃了。（停）
+  de: In der Ferne steht die Eruptionssäule noch. Aber sie beginnt zu schwanken. (pause)
+- 10-03 (limit 78 chars)
+  zh: 小助手說，岩漿裡的氣體快用光了，噴發的衝勁就會減弱。
+  de: Er sagt, dem Magma geht das Gas aus. Der Ausbruch verliert an Schub.
+- 10-04 (limit 99 chars)
+  zh: 可是別以為這樣就沒事了。他話還沒說完，撐不住的噴發柱，整個垮了下來。
+  de: Aber vorbei ist es nicht. Noch während er redet, bricht die Säule in sich zusammen.
+- 10-05 (limit 160 chars)
+  zh: 雲太濃太重，只升了一百公尺上下就往下掉，越掉越快，落到地面，變成一陣超高溫的沙暴，用高速公路的車速往外衝。
+  de: Zu dicht, zu schwer. Rund hundert Meter steigt sie, dann fällt sie, immer schneller, zum Boden: ein glühender Sandsturm im Autobahntempo.
+- 10-06 (limit 110 chars)
+  zh: 這叫火山碎屑流，最燙可以到攝氏將近一千度，濃到能讓人窒息，一衝就是好幾公里。
+  de: Pyroklastischer Strom. Bis fast tausend Grad, dicht genug zum Ersticken, kilometerweit.
+- 10-07 (limit 61 chars)
+  zh: 這就是你昨天問他的那個問題的答案。（停）
+  de: Das ist die Antwort auf deine Frage von gestern. (pause)
+- 10-08 (limit 81 chars)
+  zh: 第一波碎屑流，在半夜、天還黑的時候，撲向了西邊的赫庫蘭尼姆。
+  de: Der erste Strom traf nachts, im Dunkeln, Herculaneum im Westen.
+- 10-09 (limit 71 chars)
+  zh: 那裡有些人逃到海邊的船屋，在等船。（停）
+  de: Dort warteten Menschen in Bootshäusern am Strand auf Schiffe. (pause)
+- 10-10 (limit 52 chars)
+  zh: 他們等的船還沒有來，碎屑流就先一步到了。
+  de: Noch kein Schiff. Der Strom kam zuerst.
+- 10-11 (limit 53 chars)
+  zh: 你看著遠方那一片暗紅，一句話都沒說。
+  de: Dunkles Rot in der Ferne. Du sagst kein Wort.
+- 10-12 (limit 101 chars)
+  zh: 第二天一早，又一股又熱又快的碎屑流衝進了龐貝，把還沒逃走的人全部奪走。
+  de: Früh am Morgen raste ein heißer Strom nach Pompeji. Er holte alle, die noch da waren.
+- 10-13 (limit 71 chars)
+  zh: 那些昨天關上門、乖乖等落灰過去的人，再也沒有出來。
+  de: Wer gestern Türen schloss und brav wartete, kam nie mehr raus.
+- 10-14 (limit 90 chars)
+  zh: 你想起那家熱食攤，那些嘩啦嘩啦的噴泉，還有那塊劃成八瓣的麵包。
+  de: Du denkst an den Imbiss, die plätschernden Brunnen, das Brot mit den acht Teilen.
+- 10-15 (limit 151 chars)
+  zh: 他輕聲講起後來的事。考古學家在赫庫蘭尼姆古海岸的船屋和沙灘上，找到三百多具骨骸，最新統計是 340 人。
+  de: Leise erzählt er weiter. In Bootshäusern und am Strand von Herculaneum: über dreihundert Skelette, zuletzt dreihundertvierzig.
+- 10-16 (limit 88 chars)
+  zh: 從骨頭上的燒灼痕跡推算，撲過去的那團雲，大約有五百度那麼燙。
+  de: Nach den Brandspuren an den Knochen war die Wolke etwa fünfhundert Grad heiß.
+- 10-17 (limit 87 chars)
+  zh: 那些骨骸，大多沒有一般燒傷常見的那種，蜷縮起來的拳擊手姿勢。
+  de: Die meisten zeigen nicht die gekrümmte Boxerstellung von Brandopfern.
+- 10-18 (limit 175 chars)
+  zh: 那位研究遇難者的學者認為，他們死得太快，來不及感覺到痛。不過也有研究認為，他們是被慢慢烤熱、悶死的，兩派誰也說服不了誰。
+  de: Der Forscher meint, sie starben zu schnell für Schmerz. Andere Studien: langsam erhitzt, erstickt. Keine Seite überzeugt die andere.
+- 10-19 (limit 115 chars)
+  zh: 他還在一位遇難者的頭骨裡，發現了一塊像玻璃一樣的碎片，檢驗之後才知道，那竟然是那個人的腦。
+  de: Im Schädel eines Opfers fand er einen Splitter wie Glas. Die Analyse: Es war sein Gehirn.
+- 10-20 (limit 137 chars)
+  zh: 超高的溫度，可能一瞬間就把腦燒成了玻璃。這是目前全世界唯一的例子，怎麼發生的，科學家還沒弄懂。
+  de: Extreme Hitze machte das Hirn wohl im Nu zu Glas. Weltweit der einzige Fall. Wie, wissen die Forscher noch nicht.
+- 10-21 (limit 164 chars)
+  zh: 至於龐貝，整座城被埋在大約四到六公尺厚的火山灰和浮石底下，一睡就是一千多年，直到 1748 年，才開始有系統地挖掘。
+  de: Pompeji: etwa vier bis sechs Meter Asche und Bimsstein, über tausend Jahre Schlaf. Erst siebzehnhundertachtundvierzig begannen echte Grabungen.
+- 10-22 (limit 99 chars)
+  zh: 在龐貝，火山灰把遇難者整個包起來，身體腐爛以後，留下一個又一個人形的空洞。
+  de: Die Asche umschloss die Opfer. Nach der Verwesung blieben Hohlräume in Menschenform.
+- 10-23 (limit 121 chars)
+  zh: 1863 年，有一位考古學家想到往空洞裡灌石膏，把他們最後一刻的姿勢，原封不動地翻了出來。
+  de: Achtzehnhundertdreiundsechzig goss ein Archäologe Gips hinein. Heraus kam ihr letzter Moment, exakt.
+- 10-24 (limit 83 chars)
+  zh: 你站在小助手背後，看著那片灰色的天，沉默不語。（停）
+  de: Du stehst hinter ihm, blickst in den grauen Himmel und schweigst. (pause)
+- 10-25 (limit 61 chars)
+  zh: 這是你第一次，從頭到尾沒有打斷他的歷史課。
+  de: Zum ersten Mal störst du seine Geschichtsstunde nicht.
+- 11-01 (limit 71 chars)
+  zh: 過了很久，小助手才開口，說出昨晚那兩個朋友是誰。
+  de: Viel später verrät er, wer die zwei Freunde von gestern waren.
+- 11-02 (limit 117 chars)
+  zh: 那個少年，叫小普林尼。他的舅舅，是駐守米塞努姆的羅馬艦隊司令，老普林尼。（停）
+  de: Der Junge: Plinius der Jüngere. Der Onkel: Plinius der Ältere, Chef der römischen Flotte in Misenum. (pause)
+- 11-03 (limit 101 chars)
+  zh: 小普林尼那年大約十七歲，跟媽媽一起住在海灣西北角，米塞努姆的舅舅家。
+  de: Der Junge, etwa siebzehn, wohnte bei Mutter und Onkel in Misenum, im Nordwesten der Bucht.
+- 11-04 (limit 113 chars)
+  zh: 那天，老普林尼照樣過他的日子：曬太陽、洗冷水澡、吃一頓簡單的飯，然後躺著讀書。
+  de: An dem Tag lebte der Ältere wie immer: Sonne, kaltes Bad, einfaches Essen, dann lesen im Liegen.
+- 11-05 (limit 87 chars)
+  zh: 中午過後，小普林尼的媽媽跑來告訴舅舅，天上出現了一朵奇怪的雲。
+  de: Nach Mittag lief die Mutter zum Onkel: Am Himmel steht eine seltsame Wolke.
+- 11-06 (limit 91 chars)
+  zh: 老普林尼沒有逃。他帶著船隊衝過海灣去救人，最後死在了斯塔比亞。
+  de: Der Ältere floh nicht. Mit der Flotte fuhr er zu Hilfe, starb in Stabiae.
+- 11-07 (limit 107 chars)
+  zh: 小普林尼後來寫了兩封信，把那一天記了下來，這也是這場爆發唯一留下來的目擊紀錄。
+  de: Der Jüngere hielt den Tag in zwei Briefen fest. Der einzige Augenzeugenbericht des Ausbruchs.
+- 11-08 (limit 124 chars)
+  zh: 他形容那片黑暗，不像沒有月亮的夜晚，也不像陰天的夜晚，而像在一間上了鎖的房間裡，燈突然熄了。
+  de: Das Dunkel, schrieb er: keine mondlose Nacht, keine trübe. Eher ein verriegeltes Zimmer, Licht plötzlich aus.
+- 11-09 (limit 105 chars)
+  zh: 後來，火山學家把這種直衝上天的噴發柱，叫做普林尼式噴發柱，用的就是他的名字。
+  de: Vulkanologen nennen so eine Säule heute plinianische Eruptionssäule. Nach seinem Namen.
+- 11-10 (limit 111 chars)
+  zh: 你看著小助手。他昨晚隨手交到的兩個朋友，一個衝進了火山灰裡，一個把那天寫進了歷史。
+  de: Du siehst ihn an. Zwei Freunde von gestern: Einer lief in die Asche, einer schrieb den Tag auf.
+- 11-11 (limit 80 chars)
+  zh: 至於那個商人，後來繞了一大圈遠路，總算走到了努凱里亞。
+  de: Der Händler kam nach einem großen Umweg endlich in Nuceria an.
+- 11-12 (limit 133 chars)
+  zh: 努凱里亞在龐貝東邊大約十六公里的內陸，這次爆發沒有毀掉它，後來還有龐貝的倖存者搬到那裡定居。
+  de: Nuceria, etwa sechzehn Kilometer östlich im Inland, blieb verschont. Überlebende aus Pompeji zogen später hin.
+- 11-13 (limit 91 chars)
+  zh: 他在那裡批到了一大袋涼鞋，價錢普普通通，沒有特價。（停）
+  de: Dort kaufte er einen großen Sack Sandalen. Normaler Preis. Kein Angebot. (pause)
+- 11-14 (limit 60 chars)
+  zh: 他一輩子都不知道，小助手騙了他，也救了他。
+  de: Er erfuhr nie: Der Assistent belog und rettete ihn.
+- 12-01 (limit 102 chars)
+  zh: 你按下按鈕，一眨眼，你們就回到了實驗室。這次按鈕很乖，什麼狀況都沒出。
+  de: Knopf gedrückt, ein Blinzeln, ihr seid im Labor. Diesmal spurt der Knopf, keine Panne.
+- 12-02 (limit 70 chars)
+  zh: 那張破沙發上，還散著你看電視時掉了一地的洋芋片。
+  de: Auf dem alten Sofa: noch deine Chips vom Fernsehen.
+- 12-03 (limit 81 chars)
+  zh: 小助手拍掉身上最後一點火山灰，順手查了一下今天的維蘇威。
+  de: Er klopft die letzte Asche ab und checkt den Vesuv von heute.
+- 12-04 (limit 119 chars)
+  zh: 它上一次噴發是在 1944 年。而今天，它周圍的危險區裡，還住著大約六、七十萬人。
+  de: Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone: an die siebenhunderttausend Leute.
+- 12-05 (limit 119 chars)
+  zh: 美國地質調查局一位退休的火山學家說過，躲過火山噴發最好的辦法很簡單：別住在火山旁。
+  de: Ein Vulkanologe der amerikanischen Geologiebehörde sagte: Bester Schutz? Nicht am Vulkan wohnen.
+- 12-06 (limit 52 chars)
+  zh: 你覺得這是你聽過最有道理的科學建議。
+  de: Der klügste Rat der Forschung, findest du.
+- 12-07 (limit 84 chars)
+  zh: 你打開抽屜，把這趟的打工錢一張一張數給小助手，一塊都沒少。（停）
+  de: Schublade auf, Lohn vorgezählt, Schein für Schein. Nichts fehlt. (pause)
+- 12-08 (limit 84 chars)
+  zh: 他盯著那疊錢看了很久，懷疑自己是不是又穿越到了另一個世界。
+  de: Er starrt lange aufs Geld. Wieder in eine andere Welt gereist?
+- 12-09 (limit 102 chars)
+  zh: 你沒解釋，只是把電視轉回國家地理，又從頭看了一遍洛基拍的龐貝城紀錄片。
+  de: Keine Erklärung. Zurück zu National Geographic, Lokis Doku noch mal von vorn.
+- 12-10 (limit 49 chars)
+  zh: 這一次，你覺得洛基說的，句句屬實。
+  de: Diesmal glaubst du Loki jedes Wort.
+- 13-01 (limit 52 chars)
+  zh: 那麼，到了下一集，你們又要去哪裡呢？（停）
+  de: Wohin geht es also in der nächsten Folge? (pause)
+- 13-02 (limit 52 chars)
+  zh: 老實說，這個問題連你自己都還沒想好。
+  de: Ehrlich: Das weißt du selbst noch nicht.
+- 13-03 (limit 58 chars)
+  zh: 要去哪裡、要做什麼，全部都還是一片空白。
+  de: Wohin, was tun, alles noch völlig offen.
+- 13-04 (limit 55 chars)
+  zh: 總之，下一集的冒險，請大家繼續期待吧。
+  de: Freut euch aufs nächste Abenteuer.

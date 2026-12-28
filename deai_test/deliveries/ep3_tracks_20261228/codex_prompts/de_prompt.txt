@@ -1,0 +1,551 @@
+You are reviewing a German TTS dub script (ElevenLabs, voice reads German) of a Traditional-Chinese comic narration, episode 3 (Eiszeit, Mähren, vor 25.000 Jahren). Second person "du" = the part-time student helper (Informatik, overstayed his degree, very short, wearing a green Monsterjacke, mistaken for a child by the hunters); "der Doc" = his boss, a grumpy, stingy professor. Neither character has spoken lines; everything is narration. The hunters call the university "der Stamm Universität" (they think it is a tribe name).
+
+Script conventions (do not flag these): informal du throughout, never Sie; all numbers and years spelled out in words; no hyphens anywhere, compounds written solid or as separate words; no German quotation marks; "ppm" written as "p p m"; Kilometer kept. Fixed spellings: die Pavlov Kultur, die Leute von Pavlov, Dolní Věstonice, Pavlov, Mähren, Tschechien, Skandinavien, Grönland, die Antarktis, das Mammut, Rentier, T. rex, Ice Age (the film), das Überlebenshandbuch, der Knopf nach Hause, die Zeitmaschine, Kondensmilch, Instantnudeln. Hedges in the Chinese must stay hedged.
+
+The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native speaker would say it, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 0-01 (limit 147 chars)
+  zh: 盛夏，正中午。研究小屋一樓的實驗室，熱得跟蒸籠一樣。你坐著不動，汗還是一直流，流到整件衣服都黏在背上。
+  de: Hochsommer, Mittag. Das Labor in der Hütte: wie in der Sauna. Du sitzt still und schwitzt, das Hemd klebt am Rücken.
+- 0-02 (limit 125 chars)
+  zh: 整間屋子只有一台電風扇。它很努力，努力到每次搖頭都會哀號一聲，可惜吹出來的全是熱風。
+  de: Im ganzen Haus: ein Ventilator. Er gibt alles, stöhnt bei jeder Drehung auf. Leider kommt nur heiße Luft.
+- 0-03 (limit 99 chars)
+  zh: 冷氣就掛在牆上，乾乾淨淨，一點灰都沒有。因為博士規定：不准開。（停）
+  de: Die Klimaanlage hängt an der Wand, ohne ein Staubkorn. Regel vom Doc: nicht anschalten. (pause)
+- 0-04 (limit 89 chars)
+  zh: 照博士的說法，年輕人流點汗，對身體好。對他的電費帳單，更好。
+  de: Laut Doc tut Schwitzen jungen Leuten gut. Seiner Stromrechnung noch mehr.
+- 0-05 (limit 95 chars)
+  zh: 那台電風扇有一隻腳比較短，老是喀喀地晃，所以有人拿了一本書墊在下面。
+  de: Dem Ventilator fehlt ein Stück Bein, er klackert. Jemand hat ein Buch druntergelegt.
+- 0-06 (limit 72 chars)
+  zh: 被拿去墊腳的那本書，不是別的，正是你的生存指南。（停）
+  de: Das Buch unter dem Bein: dein Überlebenshandbuch. (pause)
+- 0-07 (limit 129 chars)
+  zh: 你癱在椅子上盯著牆上那張「冰原歷險記」的海報。海報上只有片名，可是光看那個「冰」字，你就覺得涼快了一度。
+  de: Du hängst im Stuhl, starrst aufs Poster: Ice Age. Nur der Titel. Doch allein das Wort Ice kühlt dich um ein Grad.
+- 0-08 (limit 106 chars)
+  zh: 你的腦袋熱到只剩一個念頭：冰河時期一定很涼快，說不定隨手一挖，就有冰可以吃。
+  de: Dein Hirn hat nur einen Gedanken: Eiszeit heißt kühl. Einmal graben, vielleicht liegt da Eis.
+- 0-09 (limit 104 chars)
+  zh: 歷史你明明熟得很，可是人一熱到這種程度，腦袋就當機了，只剩下一個字：冰。
+  de: Geschichte kannst du gut. Nur stürzt bei der Hitze das Hirn ab. Bleibt ein Wort: Eis.
+- 1-01 (limit 86 chars)
+  zh: 剛好，博士今天出門了。實驗室裡只剩下你，跟時光機大眼瞪小眼。
+  de: Passt: Der Doc ist heute weg. Nur du und die Zeitmaschine, Auge in Auge.
+- 1-02 (limit 115 chars)
+  zh: 你很清楚，要是偷用時光機被博士知道，扣的不只是薪水，搞不好連你的延畢都要再多延一年。
+  de: Du weißt: Erwischt dich der Doc, ist der Lohn weg. Vielleicht kommt noch ein Jahr Studium dazu.
+- 1-03 (limit 94 chars)
+  zh: 可是電風扇又哀號了一聲。你決定，良心這種東西，等涼快一點再說。（停）
+  de: Der Ventilator stöhnt wieder. Du beschließt: Gewissen? Erst, wenn es kühler ist. (pause)
+- 1-04 (limit 107 chars)
+  zh: 要去冰河時期，總得穿厚一點。你翻遍了實驗室的舊衣服箱，結果只翻出一件外套。
+  de: Für die Eiszeit braucht es was Dickes. Du durchwühlst die Kleiderkiste. Drin: genau eine Jacke.
+- 1-05 (limit 162 chars)
+  zh: 橄欖綠，布料滑滑的，帽子是一顆恐龍頭，兩顆生氣的大眼睛，一排白白的尖牙。怎麼看，都是小孩子萬聖節穿的那種怪獸裝。
+  de: Olivgrün, glatter Stoff, Kapuze als Dinokopf: zwei wütende Augen, weiße Spitzzähne. Ganz klar ein Monsterkostüm für Kinder an Halloween.
+- 1-06 (limit 110 chars)
+  zh: 偏偏只有它穿得下。因為你從國二以後，就再也沒長高過。這件事，你一直不太想提。
+  de: Nur die passt. Seit der Achten bist du nicht mehr gewachsen. Darüber redest du nicht gern.
+- 1-07 (limit 98 chars)
+  zh: 穿上去剛剛好，連袖子都剛剛好。小孩的衣服穿得剛剛好，這就更不想提了。
+  de: Passt perfekt, sogar die Ärmel. Kinderkleidung, die passt. Noch so ein Thema.
+- 1-08 (limit 130 chars)
+  zh: 接著，你打開博士放在廚房的袋子，裡面塞滿了泡麵。看來博士接下來一個月的宵夜，全都在這裡了。
+  de: Du öffnest die Tüte vom Doc in der Küche: voller Instantnudeln. Wohl sein Nachtsnack für einen ganzen Monat.
+- 1-09 (limit 139 chars)
+  zh: 你拿了六包，再帶上一罐煉乳、一個打火機，還有一個小鍋子。冰河時期的冰，淋上煉乳，你連菜單都想好了。
+  de: Sechs Packungen, eine Dose Kondensmilch, Feuerzeug, kleiner Topf. Eis aus der Eiszeit mit Kondensmilch: Menü steht.
+- 2-01 (limit 112 chars)
+  zh: 你把時間設在兩萬五千年前，季節選了夏天。就算要去冰河時期，你也沒打算凍死。
+  de: Du stellst ein: fünfundzwanzigtausend Jahre zurück, Sommer. Eiszeit ja, erfrieren nein.
+- 2-02 (limit 75 chars)
+  zh: 你按下啟動鍵。時光機嗡嗡作響，藍光一閃，你就不見了。
+  de: Start gedrückt. Die Maschine brummt, blaues Licht, weg bist du.
+- 2-03 (limit 55 chars)
+  zh: 下一秒，整間實驗室的燈，全部一起滅了。（停）
+  de: Gleich darauf: Das ganze Labor wird dunkel. (pause)
+- 2-04 (limit 110 chars)
+  zh: 而且不只實驗室。圖書館、宿舍，還有正在考期末考的教室，整個學校全部一起黑掉。
+  de: Nicht nur das Labor. Bibliothek, Wohnheim, Säle mitten in der Klausur: Alles schwarz.
+- 2-05 (limit 107 chars)
+  zh: 這件事跟時光機無關。天氣實在太熱，全校每個人都在開冷氣，電路終於撐不住了。
+  de: Schuld ist nicht die Zeitmaschine. Zu heiß, alle Klimaanlagen an. Das Netz gab auf.
+- 2-06 (limit 86 chars)
+  zh: 回家按鈕上的小燈，也跟著熄了。現在按下去，什麼事都不會發生。
+  de: Das Lämpchen am Knopf nach Hause erlischt. Drücken bringt jetzt nichts.
+- 2-07 (limit 86 chars)
+  zh: 這件事，你當然不知道。你連試都沒試，因為你正忙著期待你的冰。（停）
+  de: Das ahnst du nicht. Du probierst nicht mal. Du freust dich aufs Eis. (pause)
+- 3-01 (limit 110 chars)
+  zh: 藍光散開，你站在兩萬五千年前的夏天。地點是今天捷克的摩拉維亞，帕夫洛夫丘陵。
+  de: Das Blau verfliegt. Sommer vor fünfundzwanzigtausend Jahren. Mähren, Tschechien, bei Pavlov.
+- 3-02 (limit 176 chars)
+  zh: 大約三萬到兩萬五千年前，這一帶住著一群獵人。考古學家叫他們「帕夫洛夫文化」，最有名的遺址，就在 Dolní Věstonice 和 Pavlov 這兩個地方。
+  de: Vor etwa dreißigtausend bis fünfundzwanzigtausend Jahren lebten hier Jäger. Archäologen: Pavlov Kultur. Bekannteste Orte: Dolní Věstonice, Pavlov.
+- 3-03 (limit 84 chars)
+  zh: 你張開雙手，準備迎接冰天雪地。結果你看到的是：草。（停）
+  de: Du breitest die Arme aus, bereit für Eis und Schnee. Du siehst: Gras. (pause)
+- 3-04 (limit 102 chars)
+  zh: 一大片晴朗又乾燥的草原。天空藍到一朵雲都沒有，連一點要下雨的意思都沒有。
+  de: Weite Steppe, sonnig, trocken. Der Himmel blau, keine Wolke, kein Hauch von Regen.
+- 3-05 (limit 83 chars)
+  zh: 沒有冰，沒有雪。你撿起一顆石頭貼在臉上，結果連石頭都不涼。
+  de: Kein Eis, kein Schnee. Ein Stein an der Wange: nicht mal der ist kühl.
+- 3-06 (limit 91 chars)
+  zh: 你穿著怪獸外套站在大太陽底下，看起來就像一隻走錯季節的吉祥物。
+  de: Monsterjacke in praller Sonne: ein Maskottchen zur falschen Jahreszeit.
+- 3-07 (limit 124 chars)
+  zh: 涼是涼了一點。這裡的夏天大概只有十度出頭，白天涼涼的，晚上會冷。可是要結冰，還差得遠。
+  de: Etwas kühler, ja. Sommer hier: gut zehn Grad Celsius, tags frisch, nachts kalt. Von Eis weit entfernt.
+- 3-08 (limit 107 chars)
+  zh: 那個年代的地球，比現在冷很多。北半球一大片土地，都被又厚又大的冰層蓋住了。
+  de: Die Erde war damals viel kälter. Ein großer Teil der Nordhalbkugel lag unter dickem Eis.
+- 3-09 (limit 132 chars)
+  zh: 比摩天大樓還高的冰河，蓋住了加拿大、斯堪地那維亞和北歐。不過被冰壓著的是那裡，不是這裡。
+  de: Gletscher höher als Wolkenkratzer bedeckten Kanada, Skandinavien, Nordeuropa. Das Eis lag dort, nicht hier.
+- 3-10 (limit 141 chars)
+  zh: 北邊那片斯堪地那維亞冰層，就像一道牆，把大西洋吹來的水氣擋在外面。所以這裡的雨，少得跟沙漠差不多。
+  de: Der skandinavische Eisschild: eine Mauer gegen feuchte Atlantikluft. Regen gab es hier fast so wenig wie in der Wüste.
+- 3-11 (limit 132 chars)
+  zh: 乾燥的高地上，動物少得可憐。有水的河谷就不一樣了，比較綠，也比較熱鬧，大群的動物都往河谷邊擠。
+  de: Auf dem trockenen Hochland kaum Tiere. In den Flusstälern: grüner, voller Leben. Dort drängen sich die Herden.
+- 3-12 (limit 109 chars)
+  zh: 至於冬天，這裡會連續好幾個星期都是零下十幾度，最冷的時候，接近零下二十度。
+  de: Winter dagegen: wochenlang unter minus zehn Grad Celsius, bis fast minus zwanzig.
+- 3-13 (limit 148 chars)
+  zh: 這些你其實都知道，課本上寫得清清楚楚，只是剛才熱昏了頭。現在你很確定一件事：選夏天來，是你今天唯一做對的決定。（停）
+  de: Das weißt du, steht im Lehrbuch. Die Hitze hatte dich benebelt. Eins ist sicher: Sommer war heute deine einzige gute Entscheidung. (pause)
+- 4-01 (limit 84 chars)
+  zh: 趁你還站在那裡發呆，我們先暫停一下，聊聊冰河期到底是怎麼來的。
+  de: Während du dastehst, kurze Pause: Woher kommt eigentlich eine Eiszeit?
+- 4-02 (limit 107 chars)
+  zh: 有件事聽起來很怪：我們現在還活在同一個冰河期裡，只是剛好碰上比較暖的一段。
+  de: Klingt seltsam: Wir leben noch in derselben Eiszeit, nur gerade in einer warmen Phase.
+- 4-03 (limit 167 chars)
+  zh: 空氣裡的二氧化碳，就像地球的棉被，會把本來要跑掉的熱留住。棉被越厚，地球就越暖。讓地球變暖的原因不只這一個，不過它很重要。
+  de: Kohlendioxid ist die Decke der Erde: Es hält Wärme fest, die sonst entkäme. Dickere Decke, wärmere Erde. Nicht der einzige Grund, aber wichtig.
+- 4-04 (limit 161 chars)
+  zh: 大約三百萬年前，這條棉被開始越蓋越薄，地球越來越冷，北邊一片接一片結起冰來。這個冰河期，就是從那時候開始的。
+  de: Vor etwa drei Millionen Jahren wurde die Decke dünner. Die Erde kühlte ab, im Norden fror Stück um Stück zu. Da begann diese Eiszeit.
+- 4-05 (limit 225 chars)
+  zh: 棉被為什麼會變薄？有一個很多科學家支持的說法：熱帶的大陸撞上火山島，把會吸收二氧化碳的岩石推出了地表。不過這只是其中一種說法，也不是每次變薄都是同一個原因。
+  de: Warum wird die Decke dünner? Viele Forscher: Ein tropischer Kontinent traf auf Vulkaninseln, Gestein kam hoch, das Kohlendioxid schluckt. Nur eine Theorie, nicht jedes Mal derselbe Grund.
+- 4-06 (limit 167 chars)
+  zh: 就算在冰河期裡，地球也不是一路冷到底。它像一顆會慢慢點頭的陀螺，大約每四萬年擺一個來回，天氣也就跟著一陣子暖、一陣子冷。
+  de: In der Eiszeit ist es nicht stur kalt. Die Erde nickt wie ein Kreisel, etwa alle vierzigtausend Jahre hin und her. Das Klima pendelt mit, warm, kalt.
+- 4-07 (limit 132 chars)
+  zh: 兩萬五千年前，正好擺到很冷的那一頭。那時空氣裡的二氧化碳，只剩下工業時代以前的三分之二左右。
+  de: Vor fünfundzwanzigtausend Jahren: ganz am kalten Ende. Kohlendioxid: nur etwa zwei Drittel vom Wert vor der Industrie.
+- 4-08 (limit 173 chars)
+  zh: 那時候的全球平均氣溫，比現在冷了大約六度。聽起來好像只是從冷氣房走到走廊，可是這六度，就足夠讓冰層鋪滿北方的大半片土地。
+  de: Die Welt im Schnitt: etwa sechs Grad kälter als heute. Klingt wie aus dem kühlen Raum in den Flur. Doch sechs Grad reichen für Eis im halben Norden.
+- 4-09 (limit 104 chars)
+  zh: 好，知識講完了。回到草原，回到那個穿著怪獸外套、還在原地找冰的你。（停）
+  de: So, Lektion vorbei. Zurück zur Steppe, zu dir in der Monsterjacke, immer noch auf Eissuche. (pause)
+- 5-01 (limit 83 chars)
+  zh: 你沒注意到河谷邊的草叢裡有一群人，正趴得低低的，動都不動。
+  de: Du merkst nicht: Im Gras am Fluss liegen Leute, flach und reglos.
+- 5-02 (limit 110 chars)
+  zh: 這是帕夫洛夫的獵人。手上的矛，矛桿是木頭或骨頭做的，前端裝著削得尖尖的燧石。
+  de: Die Jäger von Pavlov. Speerschaft aus Holz oder Knochen, vorn scharfer Feuerstein.
+- 5-03 (limit 159 chars)
+  zh: 有些人手上還多拿了一根短短扁扁的棒子，一頭勾住矛，一頭握在手裡。這叫投矛器，等於把手臂接長了一截，矛才丟得遠。
+  de: Manche haben dazu einen kurzen Stab, ein Ende am Speer, eins in der Hand. Speerschleuder: verlängert den Arm, der Speer fliegt weiter.
+- 5-04 (limit 208 chars)
+  zh: 只是這東西有個問題：歐洲目前挖到最早的投矛器，大約是兩萬年到一萬七千年前的，比帕夫洛夫人還晚。他們到底用不用，是考古學家從矛頭和傷口推測出來的。
+  de: Nur: Europas älteste Speerschleudern sind etwa zwanzigtausend bis siebzehntausend Jahre alt, also nach Pavlov. Hier? Forscher vermuten es nur, aus Spitzen und Wunden.
+- 5-05 (limit 63 chars)
+  zh: 獵人們盯著的，是河谷邊一群正在低頭吃草的鹿。
+  de: Die Jäger starren auf grasende Hirsche am Fluss.
+- 5-06 (limit 147 chars)
+  zh: 今晚營地有慶典，附近的部落都要來吃飯，這群鹿就是主菜。獵人們已經在草裡爬了快一個小時，膝蓋都快磨破了。
+  de: Heute Abend ist Fest, die Nachbarn kommen. Die Hirsche: das Hauptgericht. Fast eine Stunde robben die Jäger, Knie wund.
+- 5-07 (limit 139 chars)
+  zh: 這片草原熱鬧得很。跟人類住在同一片土地上的，還有鬣狗、熊、狼、馴鹿、披毛犀、長毛象，還有獅子。
+  de: Diese Steppe ist voll. Mit den Menschen leben hier Hyänen, Bären, Wölfe, Rentiere, Wollnashörner, Mammuts und Löwen.
+- 5-08 (limit 98 chars)
+  zh: 河邊那片會淹水的平地，草長得特別好，是野牛、馬和長毛象最愛的大牧場。
+  de: Die flache Flussaue hat bestes Gras: Weide für Bison, Pferd und Mammut.
+- 5-09 (limit 147 chars)
+  zh: 不遠的草叢裡，一頭豹壓低身子，慢慢靠近。是豹，不是獵豹。獵豹早在幾十萬年前就從歐洲消失了，這裡看不到。
+  de: Im Gras duckt sich ein Leopard, kommt näher. Leopard, kein Gepard. Geparden sind hier seit Hunderttausenden Jahren weg.
+- 5-10 (limit 183 chars)
+  zh: 更遠的坡上，還有洞獅在走動。洞獅比今天的非洲獅還要大上一點點。而且從古人畫在洞穴牆上的樣子來看，公洞獅好像沒有那一圈大鬃毛。
+  de: Weiter am Hang: Höhlenlöwen, etwas größer als heutige Löwen in Afrika. Nach den Höhlenmalereien zu urteilen, hatten die Männchen wohl keine große Mähne.
+- 5-11 (limit 105 chars)
+  zh: 獵人們屏住呼吸，慢慢舉起了矛。再等三秒，今晚的主菜就到手了。（停）
+  de: Die Jäger halten den Atem an, heben die Speere. Drei Sekunden noch, das Hauptgericht ist da. (pause)
+- 5-12 (limit 112 chars)
+  zh: 你偏偏挑在這一秒，對著整片草原抬頭大叫，叫得又長又慘。意思大概是：說好的冰呢？
+  de: Genau jetzt brüllst du über die Steppe, lang und jämmerlich. Sinngemäß: Wo bleibt mein Eis?
+- 5-13 (limit 112 chars)
+  zh: 鹿群抬頭、轉身、跑掉，整群一個動作，一下子就消失在河谷另一頭，好像早就排練過。
+  de: Köpfe hoch, kehrt, weg. Die ganze Herde eine Bewegung, verschwunden im Tal. Wie einstudiert.
+- 5-14 (limit 62 chars)
+  zh: 草叢裡，十幾雙眼睛慢慢轉過來，看著你。（停）
+  de: Im Gras drehen sich ein Dutzend Augenpaare. Zu dir. (pause)
+- 6-01 (limit 147 chars)
+  zh: 獵人們一個接一個站起來，你這才發現他們有多高。你得把頭抬得很高很高，才看得到他們的臉。每一張，都很臭。
+  de: Einer nach dem anderen steht auf. Jetzt siehst du, wie groß sie sind. Kopf in den Nacken für die Gesichter. Alle finster.
+- 6-02 (limit 183 chars)
+  zh: 帕夫洛夫人長得特別高，男人平均差不多一百八十公分，跟今天全世界最高的荷蘭人差不多。確切的數字科學家還在吵，但不管怎麼算，都比你高。
+  de: Die Leute von Pavlov waren groß. Männer etwa eins achtzig, wie die Niederländer heute, die Größten der Welt. Die Zahl? Forscher streiten. Jede ist größer als du.
+- 6-03 (limit 101 chars)
+  zh: 他們眼睛是棕色的，皮膚是深色的。現在，這一整排棕色的眼睛，全都瞪著你。
+  de: Braune Augen, dunkle Haut. Jetzt starrt dich eine ganze Reihe brauner Augen an.
+- 6-04 (limit 112 chars)
+  zh: 你的雙腳開始發抖，正在心裡默念遺言，帶頭的獵人卻突然伸出手，捏了捏你外套的布。
+  de: Beine zittern, du formulierst dein Testament. Da befühlt der Anführer den Stoff deiner Jacke.
+- 6-05 (limit 130 chars)
+  zh: 他們從來沒摸過這麼滑的皮，也沒看過綠色的動物。心裡只有一個想法：這一定是什麼很厲害的動物。（停）
+  de: So glattes Fell kannten sie nicht, ein grünes Tier auch nicht. Ein Gedanke: Das muss ein mächtiges Tier sein. (pause)
+- 6-06 (limit 145 chars)
+  zh: 獵人們看了看你的身高，心裡就有數了：這是隔壁部落的孩子，是今晚慶典先到的小客人，身上還穿著家裡最好的一件皮。
+  de: Die Jäger sehen deine Größe und wissen Bescheid: ein Kind vom Nachbarstamm, erster Gast fürs Fest, im besten Fell der Familie.
+- 6-07 (limit 86 chars)
+  zh: 你比手畫腳，拚命解釋：對不起，這件外套是假的，不是真的獸皮。
+  de: Du gestikulierst wild: Entschuldigung, die Jacke ist unecht, kein Fell.
+- 6-07b (limit 124 chars)
+  zh: 而且我已經唸大學了，不是孩子了好嗎。他們聽完點點頭，把「大學」當成了另一個部落的名字。
+  de: Und ich bin schon an der Universität, kein Kind, ja? Alle nicken. Universität: wohl ein anderer Stamm.
+- 6-08 (limit 55 chars)
+  zh: 從這一刻起，你就是大學部落的小朋友了。
+  de: Ab jetzt: das Kind vom Stamm Universität.
+- 6-09 (limit 193 chars)
+  zh: 收留你的這群人，跟卡通裡那種披著虎皮、揮著大棍子的笨蛋野人，完全是兩回事。他們的技術，先進到考古學家原本以為，要再晚好幾千年才會出現。
+  de: Diese Leute sind nicht die Tölpel im Tigerfell mit Keule aus dem Cartoon. Ihre Technik war so modern, dass Archäologen sie erst Jahrtausende später erwartet hätten.
+- 6-10 (limit 113 chars)
+  zh: 考古學家把他們歸在帕夫洛夫文化。他們是完完全全的現代智人，至少跟我們一樣聰明。
+  de: Archäologen zählen sie zur Pavlov Kultur. Echte Homo sapiens, mindestens so klug wie wir.
+- 6-11 (limit 125 chars)
+  zh: 他們用的燧石，有些是從一百公里以外的地方來的。所以他們要不是走了很遠的路，就是跟遠方的人群有來往。
+  de: Mancher Feuerstein kam von hundert Kilometer weit her. Entweder liefen sie weit, oder sie kannten ferne Gruppen.
+- 6-12 (limit 150 chars)
+  zh: 像帕夫洛夫這樣的大營地，可能一年四季都有人住，也可能是附近好幾群人定期聚會的地方。今晚的慶典，就是這樣的聚會。
+  de: Ein Lager wie Pavlov war vielleicht ganzjährig bewohnt, vielleicht Treffpunkt für mehrere Gruppen. Das Fest heute ist so ein Treffen.
+- 6-13 (limit 133 chars)
+  zh: 於是，一群一百八十公分的大個子圍著你，往營地走。你的腳還在抖，不過從遠處看，大概很像在跳舞。
+  de: Riesen von eins achtzig führen dich zum Lager. Die Beine zittern noch. Von weitem sieht es wohl aus wie Tanzen.
+- 7-01 (limit 136 chars)
+  zh: 營地蓋在河谷上方的高處。從這裡往下看，整片草原和河谷，誰在吃草、誰在走動，都看得一清二楚。
+  de: Das Lager liegt hoch über dem Tal. Von hier siehst du alles: wer unten grast, wer läuft, jedes Tier.
+- 7-02 (limit 87 chars)
+  zh: 營地裡有幾間圓圓的小屋。考古學家推測，小屋裡面可能還有火堆。
+  de: Ein paar runde Hütten. Archäologen vermuten darin Feuerstellen.
+- 7-03 (limit 110 chars)
+  zh: 獵人們一回來，族人就圍上來問：主菜呢？獵人們一句話也沒說，全都轉過頭，看著你。（停）
+  de: Die Jäger kommen, alle fragen: Das Hauptgericht? Kein Wort. Alle Köpfe drehen sich. Zu dir. (pause)
+- 7-04 (limit 79 chars)
+  zh: 你把帽子往下拉。帽子上的兩顆眼睛，也跟著你一起低下了頭。
+  de: Du ziehst die Kapuze tiefer. Die zwei Augen darauf senken sich mit dir.
+- 7-05 (limit 78 chars)
+  zh: 有個族人指著河谷。下面有一頭長毛象，正慢條斯理地吃草。
+  de: Einer zeigt ins Tal. Unten grast gemütlich ein Mammut.
+- 7-06 (limit 121 chars)
+  zh: 天氣這麼冷，又這麼耗體力，最耐餓的食物，就是又有肉又有油的那種。在這裡，就是長毛象。
+  de: Bei so viel Kälte und Plackerei sättigt Fett und Fleisch am längsten. Hier: das Mammut.
+- 7-07 (limit 105 chars)
+  zh: 一頭長毛象，夠所有客人吃上好幾天。主菜的問題一次解決，聽起來非常划算。
+  de: Ein Mammut sättigt alle Gäste tagelang. Hauptgericht auf einen Schlag gelöst. Ein Schnäppchen.
+- 7-08 (limit 75 chars)
+  zh: 可是獵長毛象這種事，一個人做不來，得要很多人一起合作。
+  de: Nur: Mammutjagd schafft keiner allein. Da braucht es viele Leute.
+- 7-09 (limit 179 chars)
+  zh: 先從象群裡把一頭隔開，最好挑看起來虛弱或受傷的，再把牠趕進死路。比方說一面是岩壁，另外兩面是窪地和峽谷，三面都走不通的地方。
+  de: Eins von der Herde trennen, am besten ein schwaches oder verletztes. In eine Sackgasse treiben: Felswand, Senke, Schlucht, drei Seiten dicht.
+- 7-10 (limit 107 chars)
+  zh: 然後，獵人要站在牠的正前方，好幾個人一起，一支接一支地投矛，才放得倒牠。
+  de: Die Jäger stellen sich direkt davor, mehrere auf einmal, Speer um Speer, bis es fällt.
+- 7-11 (limit 208 chars)
+  zh: 這可不是瞎猜。考古學家在波蘭找到一根兩萬多年前的長毛象肋骨，裡面還卡著一截斷掉的燧石矛尖。這證明人類是真的拿矛刺中過牠，不是撿死掉的象來吃。
+  de: Kein Raten. In Polen fand man eine Mammutrippe, über zwanzigtausend Jahre alt, drin eine abgebrochene Feuersteinspitze. Beweis: Menschen stachen wirklich zu, statt nur Kadaver zu sammeln.
+- 7-12 (limit 119 chars)
+  zh: 問題是，客人傍晚就要到了。要在今天臨時湊齊那麼多人，再去找一條那樣的死路，根本來不及。
+  de: Problem: Die Gäste kommen am Abend. So viele Leute und so eine Sackgasse bis dahin? Unmöglich.
+- 7-13 (limit 121 chars)
+  zh: 族人們看著那頭長毛象，長毛象也抬頭看了他們一眼，然後繼續吃草。這個念頭，沒有人再提了。（停）
+  de: Alle sehen das Mammut an. Es hebt den Kopf, sieht zurück, grast weiter. Von der Idee redet keiner mehr. (pause)
+- 8-01 (limit 118 chars)
+  zh: 沒有主菜，只好東湊西湊。全營地的人分頭出動，你也一路跟著幫忙。畢竟，鹿是你嚇跑的。
+  de: Ohne Hauptgericht heißt es sammeln. Das Lager schwärmt aus, du mit. Die Hirsche hast ja du verjagt.
+- 8-02 (limit 127 chars)
+  zh: 第一組去收陷阱和網子。他們用網子和陷阱抓小動物，剝下來的毛皮，做成像大衣一樣保暖的衣服。
+  de: Gruppe eins leert Fallen und Netze. Damit fangen sie Kleintiere, aus den Fellen werden Mäntel, schön warm.
+- 8-03 (limit 177 chars)
+  zh: 今天收到的，是幾隻野兔、幾隻鳥，還有一隻狐狸。考古學家在帕夫洛夫挖到的動物骨頭，也是以鳥、野兔、狐狸和馴鹿為主，長毛象反而不多。
+  de: Heute drin: ein paar Hasen, ein paar Vögel, ein Fuchs. Archäologen finden in Pavlov auch meist Vogel, Hase, Fuchs und Rentier. Mammut eher selten.
+- 8-04 (limit 133 chars)
+  zh: 你想幫忙解網子。結果網子沒解開，你背上那排刺倒先纏了進去，最後是兩個獵人拿燧石把你割出來的。
+  de: Du hilfst beim Netz. Es bleibt zu, deine Rückenstacheln hängen drin. Zwei Jäger schneiden dich frei.
+- 8-05 (limit 167 chars)
+  zh: 回到營地，第二組正在搗植物。他們把植物的根莖和種子放在石頭上搗碎來吃。這不是猜的，他們的牙垢和搗石上，都還留著澱粉。
+  de: Im Lager stampft Gruppe zwei Pflanzen: Wurzeln und Samen, auf Steinen zerstoßen. Kein Raten, in Zahnstein und auf Steinen klebt noch Stärke.
+- 8-06 (limit 115 chars)
+  zh: 你接過石頭，一下搗到地上，一下搗到自己的手指。旁邊的族人看了看，把石頭拿了回去。
+  de: Du versuchst es: Boden, Finger, Boden. Der Nachbar nimmt den Stein wortlos zurück.
+- 8-07 (limit 139 chars)
+  zh: 第三組負責生火。這裡幾乎沒有樹，木柴沒幾根，所以除了撿來的一點木頭，他們還會把骨頭丟進火堆裡當燃料。
+  de: Gruppe drei macht Feuer. Bäume gibt es kaum, Holz fast keins. Neben ein paar Ästen brennen hier Knochen.
+- 8-08 (limit 191 chars)
+  zh: 一個族人拿起燧石，用力敲一塊礦石，想打出火花。這種打火方法是考古學家推測的，證據是在別的舊石器時代晚期遺址找到的，帕夫洛夫這裡沒有。
+  de: Einer schlägt Feuerstein auf Erz, will Funken. Die Methode vermuten Archäologen nur, Belege gibt es aus anderen Orten der späten Altsteinzeit, nicht aus Pavlov.
+- 8-09 (limit 59 chars)
+  zh: 他敲了很久，火花濺了好幾次，就是點不著。
+  de: Er schlägt lange, Funken sprühen, es zündet nicht.
+- 8-10 (limit 67 chars)
+  zh: 你從口袋裡掏出打火機，喀的一聲，火就著了。（停）
+  de: Du ziehst das Feuerzeug aus der Tasche. Klick. Feuer. (pause)
+- 8-11 (limit 95 chars)
+  zh: 全場安靜。接著，所有人都用非常崇拜的眼神看著你：大學部落，好厲害。
+  de: Stille. Dann alle Blicke voller Ehrfurcht: Stamm Universität, Wahnsinn.
+- 8-12 (limit 156 chars)
+  zh: 可是不到十分鐘，他們又想起你搗石頭搗到手指、收網子把自己也收了進去，眼神就變成了：大學部落，怎麼什麼都不會？
+  de: Keine zehn Minuten später fällt ihnen der Finger ein, und das Netz. Jetzt sagen die Blicke: Stamm Universität, kann der gar nichts?
+- 9-01 (limit 124 chars)
+  zh: 天色慢慢暗了下來。大家忙著擺晚餐，你拿出那罐煉乳，心想，至少自己可以貢獻一點餐後甜點。
+  de: Es dämmert. Alle richten das Essen. Du holst die Kondensmilch: Wenigstens ein Nachtisch, denkst du.
+- 9-02 (limit 88 chars)
+  zh: 一個帕夫洛夫少年好奇地湊了過來。你擠了一點煉乳在他的手指上。
+  de: Ein Junge kommt neugierig näher. Du drückst ihm Kondensmilch auf den Finger.
+- 9-03 (limit 72 chars)
+  zh: 少年舔了一口，接著整個人就定在原地，半天沒有反應。（停）
+  de: Er leckt einmal. Dann friert er ein, lange, keine Reaktion. (pause)
+- 9-04 (limit 121 chars)
+  zh: 他吃過最甜的東西，大概就是熟透的野莓。這罐煉乳呢，差不多是一百顆熟透的野莓疊在一起。
+  de: Das Süßeste, was er kennt: reife Beeren. Diese Dose ist etwa hundert reife Beeren auf einmal.
+- 9-05 (limit 127 chars)
+  zh: 他的眼睛亮得像第一次看見火。他比了比罐子，意思是：好好吃，可以拿去給別人嚐嚐嗎？你說好。
+  de: Augen leuchten wie beim ersten Feuer. Er zeigt auf die Dose: Lecker, darf ich das rumgeben? Du nickst.
+- 9-06 (limit 75 chars)
+  zh: 他小心地捧著罐子走出營地，要去河邊找正在打水的爸爸。
+  de: Vorsichtig trägt er die Dose Richtung Fluss, zu seinem Vater.
+- 10-01 (limit 69 chars)
+  zh: 可是他才走到一半，河谷裡就出現了一個很大的影子。
+  de: Auf halbem Weg taucht im Tal ein riesiger Schatten auf.
+- 10-02 (limit 66 chars)
+  zh: 是那頭長毛象。牠抬起了鼻子，在空氣裡聞了又聞。
+  de: Das Mammut. Es hebt den Rüssel und schnuppert, lange.
+- 10-03 (limit 179 chars)
+  zh: 非洲象身上管嗅覺的基因，大約有兩千個，是目前研究過的哺乳類裡最多的，很遠的食物都聞得到。長毛象是大象的近親，鼻子應該也很靈。
+  de: Afrikanische Elefanten: etwa zweitausend Riechgene, Rekord bei erforschten Säugern. Futter wittern sie weit. Mammut, nah verwandt, Nase wohl ähnlich.
+- 10-04 (limit 130 chars)
+  zh: 而且大象特別愛吃甜的。成熟的水果、甘蔗，牠們一聞到，就會一路找進農田，甚至找進人住的地方。
+  de: Elefanten lieben Süßes. Reife Frucht, Zuckerrohr: Einmal gerochen, gehen sie bis aufs Feld, sogar ins Dorf.
+- 10-05 (limit 61 chars)
+  zh: 所以，隔著那麼遠，牠還是聞到了那罐煉乳的甜味。（停）
+  de: Aus dieser Ferne riecht es die süße Kondensmilch. (pause)
+- 10-06 (limit 156 chars)
+  zh: 長毛象一步一步走上坡來。等牠走近了，你才看清楚：牠的肩膀離地大約三公尺，比小屋的屋頂還高，整隻大約有六噸重。
+  de: Schritt für Schritt kommt es den Hang hoch. Jetzt siehst du es: Schulter etwa drei Meter, höher als die Hütten, etwa sechs Tonnen.
+- 10-07 (limit 86 chars)
+  zh: 牠看了看四周，然後把鼻子對準了一個方向：那個捧著煉乳的少年。
+  de: Es schaut sich um, dann zielt der Rüssel: auf den Jungen mit der Dose.
+- 10-08 (limit 81 chars)
+  zh: 少年嚇呆了，站在原地一動也不動。營地裡所有人也都愣住了。
+  de: Der Junge erstarrt, keine Bewegung. Das ganze Lager auch.
+- 10-09 (limit 67 chars)
+  zh: 你的腳在抖，抖得非常厲害，連背上那排刺都在抖。（停）
+  de: Deine Beine zittern, heftig, bis in die Rückenstacheln. (pause)
+- 10-10 (limit 98 chars)
+  zh: 還好你剛剛有認真聽我講科普：大象鼻子靈，又愛吃甜的。一定是那罐煉乳！
+  de: Zum Glück hast du zugehört: Elefant, feine Nase, liebt Süßes. Die Kondensmilch!
+- 10-10b (limit 101 chars)
+  zh: 你大喊：快丟掉！快丟掉！可是少年聽不懂，也聽不到，他整個人已經嚇呆了。
+  de: Du brüllst: Weg damit! Weg damit! Er versteht nicht, hört nicht, starr vor Schreck.
+- 10-10c (limit 83 chars)
+  zh: 是英雄還是狗熊，就看這一刻。你沒時間想，因為腳已經先跑了。
+  de: Held oder Feigling? Jetzt. Denken geht nicht, die Beine laufen schon.
+- 10-11 (limit 95 chars)
+  zh: 你從少年手上一把搶走煉乳。長毛象的鼻子跟著甜味轉了個彎，對準了你。
+  de: Du reißt dem Jungen die Dose weg. Der Rüssel folgt dem Duft, schwenkt auf dich.
+- 10-14 (limit 324 chars)
+  zh: 二十世紀初，有一位叫 Walter Bell 的蘇格蘭獵象人。他在 1923 年出版的回憶錄《The Wanderings of an Elephant Hunter》裡寫過：大象朝你衝過來的時候，就是對膽量最高等級的考驗。
+  de: Anfang des zwanzigsten Jahrhunderts: Walter Bell, schottischer Elefantenjäger. In seinen Memoiren von neunzehnhundertdreiundzwanzig, The Wanderings of an Elephant Hunter, schrieb er: Ein Elefant, der auf dich losgeht, ist die höchste Prüfung des Mutes.
+- 10-15 (limit 107 chars)
+  zh: 他的建議是：不要慌，站穩。因為有時候，大象只是想嚇跑你，你不動，牠就停了。
+  de: Sein Rat: Ruhe, stehen bleiben. Manchmal will er nur drohen. Stehst du still, stoppt er.
+- 10-16 (limit 138 chars)
+  zh: 可是你的腦子已經快短路了，只記得生存指南說過：看到暴龍，快跑。那看到生氣的公象，應該也是快跑吧？
+  de: Hirn: Kurzschluss. Übrig ein Satz aus dem Handbuch: T. rex gesehen, lauf. Wütender Elefantenbulle? Auch laufen, oder?
+- 10-16b (limit 136 chars)
+  zh: 結果牠真的追上來了。慘了，你小時候遇到狗也是這樣，一跑就被追。可惜現在才想起來，已經來不及了。
+  de: Das Mammut jagt dich. Mist. Bei Hunden war das als Kind genauso: Wer rennt, wird gejagt. Fällt dir zu spät ein.
+- 10-12 (limit 147 chars)
+  zh: 別以為長毛象笨重，就跑得慢。牠衝起來，跟你拚命衝刺差不多快，而且體力比你好太多。硬比腳程，你絕對甩不掉牠。
+  de: Mammut heißt nicht langsam. Es rennt so schnell wie du im Sprint, mit viel mehr Puste. Im Wettlauf wirst du es nie los.
+- 10-13 (limit 129 chars)
+  zh: 不過牠那麼大一隻，轉彎一定比你笨，所以你邊跑邊左右換方向。但你心裡也很清楚，這只是在拖時間。
+  de: So ein Riese nimmt Kurven schlechter als du. Du rennst Zickzack. Dir ist klar: Das schindet nur Zeit.
+- 10-17 (limit 137 chars)
+  zh: 長毛象要是真的把人撞倒在地，牠大概會用象牙刺，不然就用腳踩。這個知識，你現在一點都不想複習。
+  de: Liegst du unten, sticht es wohl mit den Stoßzähnen oder trampelt. Die Lektion willst du jetzt nicht wiederholen.
+- 10-18 (limit 81 chars)
+  zh: 你左轉，右轉，再左轉，結果腳下一滑，一屁股跌坐在草地上。
+  de: Links, rechts, links. Du rutschst aus, Hintern im Gras.
+- 10-19 (limit 64 chars)
+  zh: 一大片影子罩住了你。長毛象，就站在你的眼前。（停）
+  de: Ein Schatten deckt dich zu. Das Mammut, direkt vor dir. (pause)
+- 11-01 (limit 133 chars)
+  zh: 同一時間，兩萬五千年後的晚上。博士提著一碗冰回來。學校早就恢復供電了，只有研究小屋還是黑的。
+  de: Derweil, fünfundzwanzigtausend Jahre später: Der Doc bringt eine Schale Eis. Die Uni hat Strom, die Hütte nicht.
+- 11-02 (limit 110 chars)
+  zh: 他推開實驗室的門，看見了三件事：時光機的紀錄停在兩萬五千年前，回家按鈕暗著，
+  de: Tür auf, drei Dinge: Zeitmaschine fünfundzwanzigtausend Jahre zurück, Knopf nach Hause aus,
+- 11-02b (limit 60 chars)
+  zh: 還有一台墊著生存指南、已經不會轉的電風扇。
+  de: und ein stiller Ventilator auf dem Handbuch.
+- 11-03 (limit 75 chars)
+  zh: 看到這三件事，博士的臉色，比這間沒開燈的小屋還要黑。（停）
+  de: Das Gesicht vom Doc: dunkler als die Hütte ohne Licht. (pause)
+- 11-04 (limit 141 chars)
+  zh: 原來是電閘跳了，一直沒有人來重開。他把冰往桌上一放，衝過去把電閘用力推上，燈亮了，回家按鈕也亮了。
+  de: Die Sicherung war raus, keiner hat sie reingedrückt. Eis auf den Tisch, Sicherung hoch: Licht an, Knopf an.
+- 11-05 (limit 110 chars)
+  zh: 接著，他開始找武器，有什麼帶什麼：電擊棒、扳手、捕蟲網、滅火器，還有手電筒。
+  de: Jetzt Waffen: Elektroschocker, Schraubenschlüssel, Kescher, Feuerlöscher, Taschenlampe.
+- 11-06 (limit 52 chars)
+  zh: 他把一個中型鍋子扣在頭上，當作頭盔。
+  de: Ein mittlerer Topf auf dem Kopf, als Helm.
+- 11-07 (limit 78 chars)
+  zh: 最後，他隨手抓起一個鼓鼓的袋子，看都沒看，就背上了肩。
+  de: Zuletzt schultert er eine pralle Tüte, ohne hinzusehen.
+- 11-08 (limit 92 chars)
+  zh: 嘴上罵得最兇的人，腳步卻最快。博士啟動時光機，追著你穿越了過去。
+  de: Wer am lautesten schimpft, ist am schnellsten. Der Doc springt dir hinterher.
+- 12-01 (limit 88 chars)
+  zh: 回到草原。長毛象低頭看著你，你抬頭看著長毛象，時間好像停住了。
+  de: Zurück zur Steppe. Das Mammut sieht runter, du hoch. Die Zeit steht still.
+- 12-02 (limit 127 chars)
+  zh: 牠盯著你帽子上的兩顆眼睛，又盯著那一排白白的尖牙，看了很久，好像在想，這到底是哪一種動物。
+  de: Es starrt auf die zwei Kapuzenaugen, dann auf die weißen Zähne. Lange. Als überlege es: Was für ein Tier ist das?
+- 12-03 (limit 83 chars)
+  zh: 你知道牠要吃的是煉乳，於是用手挖了一瓢，遞到牠的鼻子前面。
+  de: Du weißt: Es will die Kondensmilch. Eine Handvoll, hin zum Rüssel.
+- 12-03b (limit 83 chars)
+  zh: 你發現，牠好像沒有要傷害你的意思，就把整罐煉乳都遞了上去。
+  de: Es will dir wohl nichts tun, merkst du. Du reichst ihm die ganze Dose.
+- 12-04 (limit 92 chars)
+  zh: 牠吃得一乾二淨，開開心心地走了。反正這裡沒有冰，也不需要煉乳了。（停）
+  de: Es leert sie, trottet froh davon. Ohne Eis brauchst du keine Kondensmilch. (pause)
+- 12-06 (limit 121 chars)
+  zh: 你坐在地上，腿軟到站不起來，身後卻傳來一陣歡呼。全營地的人都在喊同一個詞：大學部落。
+  de: Du sitzt, Beine wie Pudding. Hinter dir bricht Jubel los. Das ganze Lager ruft: Stamm Universität.
+- 13-01 (limit 81 chars)
+  zh: 天黑以後，客人陸續到了，營地裡的火堆也一堆一堆點了起來。
+  de: Es wird Nacht, die Gäste kommen, überall flammen Feuer auf.
+- 13-02 (limit 98 chars)
+  zh: 大家圍著火坐下，菜一樣一樣端上來：烤野兔、烤鳥，還有搗碎的根莖和種子。
+  de: Alle sitzen am Feuer. Aufgetischt: Hase und Vogel gegrillt, Wurzeln und Samen zerstoßen.
+- 13-03 (limit 98 chars)
+  zh: 說難吃倒也不難吃，只是每一樣都是平常就在吃的東西，怎麼看都不像在請客。
+  de: Schlecht ist es nicht. Nur ist es alles Alltagskost, nichts sieht nach Festessen aus.
+- 13-04 (limit 92 chars)
+  zh: 你看著這些菜，想起那群被你嚇跑的鹿，心虛得又把帽子往下拉了一點。
+  de: Das Essen erinnert an die Hirsche. Schuldbewusst: Kapuze wieder tiefer.
+- 13-07 (limit 101 chars)
+  zh: 煉乳沒了，你更沒有東西可以招待大家。這時候你才想起來，你還有六包泡麵。
+  de: Kondensmilch weg, nichts zu bieten. Da fällt dir ein: sechs Packungen Instantnudeln.
+- 14-06 (limit 78 chars)
+  zh: 帕夫洛夫人其實也會煮水。他們沒有鍋子，但是他們有石頭。
+  de: Die Leute hier kochen auch Wasser. Kein Topf, aber Steine.
+- 14-07 (limit 138 chars)
+  zh: 他們在地上挖一個小坑，裝滿水，再把燒得燙燙的石頭，一顆一顆丟進去。水一下子就咕嘟咕嘟地冒起泡來。
+  de: Kleine Grube, voll Wasser, dann glühende Steine rein, einer nach dem anderen. Sofort blubbert es.
+- 14-08 (limit 223 chars)
+  zh: 考古學家真的在帕夫洛夫的遺址裡找到過這種坑：中間是一個大約一點二公尺寬的烤坑，周圍一圈小坑，直徑十五到二十五公分，深大約十五公分，就是拿燒燙的石頭來煮水用的。
+  de: Archäologen fanden in Pavlov solche Gruben: mittig eine Bratgrube, etwa eins Komma zwei Meter, rundum kleine, fünfzehn bis fünfundzwanzig Zentimeter weit, etwa fünfzehn tief, zum Kochen mit Steinen.
+- 14-01 (limit 86 chars)
+  zh: 不過，泡麵這樣煮就不好吃了。所以你拿出小鍋子，自己把麵煮好。
+  de: So schmecken Nudeln aber nicht. Du holst den kleinen Topf, kochst selbst.
+- 14-04 (limit 78 chars)
+  zh: 可是泡麵只有六包，今晚營地大約有二十個人，根本不夠吃。
+  de: Sechs Packungen, aber etwa zwanzig Leute im Lager. Viel zu wenig.
+- 13-05 (limit 127 chars)
+  zh: 族長走過來，拍拍你的肩膀，看了看旁邊的少年，意思是：鹿跑了，還會再來。孩子，就這麼一個。
+  de: Der Häuptling klopft dir auf die Schulter, Blick zum Jungen: Hirsche kommen wieder, so ein Junge nicht.
+- 13-06 (limit 82 chars)
+  zh: 接著，族長又問你：你爸爸在哪裡？怎麼會讓一個小孩子自己先跑來？（停）
+  de: Er fragt noch: Wo ist dein Vater? Ein Kind, ganz allein vorgeschickt? (pause)
+- 15-01 (limit 162 chars)
+  zh: 忽然，一個人影衝進了營地。是博士。他頭上頂著鍋子，一手舉著電擊棒，一手舉著扳手，表情像是準備跟整個冰河時期決鬥。
+  de: Da stürmt wer ins Lager. Der Doc. Topf als Helm, Elektroschocker links, Schraubenschlüssel rechts, Miene: Duell mit der Eiszeit.
+- 15-03 (limit 104 chars)
+  zh: 然後他看見了：你好端端地坐在火堆旁邊，捧著麵在吃，旁邊一圈人也都在吃麵。（停）
+  de: Da sieht er: Du sitzt heil am Feuer, Nudeln in der Hand, ringsum essen alle Nudeln. (pause)
+- 15-04 (limit 60 chars)
+  zh: 博士舉著電擊棒和扳手的手，慢慢地放了下來。
+  de: Elektroschocker und Schraubenschlüssel sinken.
+- 15-05 (limit 133 chars)
+  zh: 族長看看博士，又看看你，恍然大悟，走上前去，熱情地握住博士的手：小朋友的爸爸，終於來接他了。
+  de: Der Häuptling sieht den Doc, dann dich. Aha. Herzlicher Händedruck: Der Papa des Kleinen, endlich holt er ihn.
+- 15-06 (limit 49 chars)
+  zh: 博士張了張嘴，最後決定，不解釋了。
+  de: Der Doc setzt an. Erklärt doch nichts.
+- 15-07 (limit 60 chars)
+  zh: 你告訴他：泡麵大受歡迎，可惜我只帶了六包。
+  de: Du sagst: Nudeln kommen super an, leider nur sechs.
+- 15-07b (limit 89 chars)
+  zh: 博士默默看著自己背來的袋子，好像想起來，這個袋子是放什麼的了。
+  de: Der Doc sieht still auf seine Tüte. Ihm dämmert wohl, was da drin ist.
+- 15-07c (limit 78 chars)
+  zh: 他打開袋子。裡面，全是泡麵。那是他接下來一個月的宵夜。
+  de: Er öffnet sie. Lauter Instantnudeln. Nachtsnack für einen Monat.
+- 15-07d (limit 150 chars)
+  zh: 他默默地，把整袋泡麵遞給你，再把頭上的鍋子也拿下來，一起遞給你。這個鍋子比你的大，這下每個人都分得到了。
+  de: Stumm reicht er dir die Tüte, nimmt den Topf vom Kopf, gibt ihn dazu. Der ist größer als deiner. Jetzt reicht es für alle.
+- 15-08 (limit 156 chars)
+  zh: 帕夫洛夫人跟我們一樣，會開玩笑、會說八卦、會笑、會唱歌、會玩音樂，大概也會跳舞。他們有自己的信仰，也有自己的習俗。
+  de: Die Leute von Pavlov sind wie wir: Witze, Tratsch, Lachen, Singen, Musik, wohl auch Tanz. Mit eigenem Glauben und eigenen Bräuchen.
+- 15-09 (limit 123 chars)
+  zh: 所以那天晚上，營地裡又唱又跳。博士被族長拉去跳舞，臉很僵，腳步倒是意外地跟得上。
+  de: Der Abend: Singen, Tanzen. Der Häuptling zerrt den Doc mit: steifes Gesicht, die Füße erstaunlich im Takt.
+- 15-10 (limit 104 chars)
+  zh: 你開開心心地玩了一整天，才忽然想起來：你是來吃冰的。結果，一口都沒吃到。
+  de: Ein ganzer Tag Spaß, dann fällt es dir ein: Du wolltest Eis. Keinen Bissen.
+- 17-01 (limit 53 chars)
+  zh: 深夜，你和博士回到了現代的實驗室。
+  de: Spät nachts: du und der Doc, zurück im Labor.
+- 17-02 (limit 102 chars)
+  zh: 電已經來了。冷氣還是沒開，電風扇還是墊著你的生存指南，喀喀地搖著頭。
+  de: Strom ist da. Klimaanlage aus, der Ventilator klackert auf deinem Handbuch.
+- 17-03 (limit 75 chars)
+  zh: 桌上放著一個碗。那是博士回來的時候，特地買給你的一碗冰。
+  de: Auf dem Tisch: die Schale Eis vom Doc, extra für dich geholt.
+- 17-04 (limit 57 chars)
+  zh: 可是放到現在，冰早就化了，變成一碗糖水。（停）
+  de: Längst geschmolzen. Nur noch Zuckerwasser. (pause)
+- 17-05 (limit 40 chars)
+  zh: 你端起來，慢慢喝完了。很甜。
+  de: Du trinkst es langsam aus. Süß.
+- 17-06 (limit 60 chars)
+  zh: 博士什麼也沒說，只是走過去，把冷氣打開了。
+  de: Der Doc schweigt. Er schaltet die Klimaanlage ein.
+- 17-07 (limit 46 chars)
+  zh: 至於偷用時光機這筆帳，明天再算。（停）
+  de: Die Zeitmaschine? Abrechnung morgen. (pause)
+- 18-01 (limit 124 chars)
+  zh: 還記得二氧化碳這條棉被嗎？冰河期的時候，它很薄。工業革命以前，大約是 278 ppm。
+  de: Kohlendioxid Decke, weißt du noch? Eiszeit: dünn. Vor der Industrie etwa zweihundertachtundsiebzig p p m.
+- 18-02 (limit 107 chars)
+  zh: 後來我們燒煤、燒油、燒天然氣，現在已經超過 420 ppm，厚了一半以上。
+  de: Wir verbrannten Kohle, Öl, Gas. Nun über vierhundertzwanzig p p m, um gut die Hälfte mehr.
+- 18-03 (limit 141 chars)
+  zh: 地球也真的變熱了，比工業革命以前，高了大約 1.4 度。最近這十二年，就是有紀錄以來最熱的十二年。
+  de: Die Erde: etwa eins Komma vier Grad heißer als vor der Industrie. Letzte zwölf Jahre: die heißesten seit Messbeginn.
+- 18-04 (limit 130 chars)
+  zh: 格陵蘭和南極的冰，平均每年少掉大約四千億噸。算起來，每一秒鐘，就少掉五個奧運游泳池那麼多。
+  de: Grönland, Antarktis: etwa vierhundert Milliarden Tonnen Eis weniger im Jahr. Jede Sekunde fünf Olympiabecken.
+- 18-05 (limit 89 chars)
+  zh: 地球自己也會把碳收回去，慢慢鎖進岩石裡。只是，要花上幾十萬年。
+  de: Die Erde bindet Kohlendioxid im Gestein. Dauert Hunderttausende Jahre.
+- 18-06 (limit 52 chars)
+  zh: 地球只有一個，我們家寶貝孩子有兩個。
+  de: Nur eine Erde. Unsere lieben Kinder: zwei.
