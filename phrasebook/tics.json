@@ -1,2142 +1,2412 @@
 {
- "_doc": "黑名單。規則與欄位定義在 narration-localization/references/DEAI_STANDARD.md §2a。tier 0 永遠不用；tier 2 一集 quota 次；tier 3 最近做完的兩集用過就避開。cat A 口頭禪、B 招牌說法、C 節奏（用 thresholds）、D 純機器字。status retired 的不刪。 thresholds.tic_over=999 表示命中總數只列報告不當門檻（2026-12-25 EP1~3 測試後定：硬門檻＝超 quota 的行 0）。",
- "thresholds": {
-  "*": {
-   "tic_over": 999,
-   "pause_short_ratio": 0.6,
-   "opener_ratio": 0.1,
-   "triple": 1
+  "_doc": "黑名單。規則與欄位定義在 narration-localization/references/DEAI_STANDARD.md §2a。tier 0 永遠不用；tier 2 一集 quota 次；tier 3 最近做完的兩集用過就避開。cat A 口頭禪、B 招牌說法、C 節奏（用 thresholds）、D 純機器字。status retired 的不刪。 thresholds.tic_over=999 表示命中總數只列報告不當門檻（2026-12-25 EP1~3 測試後定：硬門檻＝超 quota 的行 0）。",
+  "thresholds": {
+    "*": {
+      "tic_over": 999,
+      "pause_short_ratio": 0.6,
+      "opener_ratio": 0.1,
+      "triple": 1
+    },
+    "zh": {
+      "tic_over": 999,
+      "pause_short_ratio": 0.6,
+      "triple": 1
+    },
+    "ja": {
+      "tic_over": 999,
+      "pause_short_ratio": 0.6,
+      "opener_ratio": 0.1
+    }
   },
-  "zh": {
-   "tic_over": 999,
-   "pause_short_ratio": 0.6,
-   "triple": 1
-  },
-  "ja": {
-   "tic_over": 999,
-   "pause_short_ratio": 0.6,
-   "opener_ratio": 0.1
+  "allow": [
+    {
+      "lang": "*",
+      "phrase": "博士",
+      "why": "系列固定角色"
+    },
+    {
+      "lang": "zh",
+      "phrase": "回家按鈕",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "zh",
+      "phrase": "生存指南",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "zh",
+      "phrase": "時光機",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "zh",
+      "phrase": "六千六百萬年",
+      "why": "科學數字"
+    },
+    {
+      "lang": "zh",
+      "phrase": "百萬年前",
+      "why": "科學數字"
+    },
+    {
+      "lang": "zh",
+      "phrase": "二氧化碳",
+      "why": "科學名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "考古學家",
+      "why": "名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "科學家",
+      "why": "名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "實驗室",
+      "why": "固定場景"
+    },
+    {
+      "lang": "zh",
+      "phrase": "你的背包",
+      "why": "劇情道具"
+    },
+    {
+      "lang": "zh",
+      "phrase": "洋芋片",
+      "why": "劇情道具"
+    },
+    {
+      "lang": "zh",
+      "phrase": "冰河時期",
+      "why": "名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "希克蘇魯伯",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "帕夫洛夫",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "赫庫蘭尼姆",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "聖甲蟲",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "暴龍",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "三角龍",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "zh",
+      "phrase": "甲龍",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "en",
+      "phrase": "t rex",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "en",
+      "phrase": "the doc",
+      "why": "系列固定角色"
+    },
+    {
+      "lang": "en",
+      "phrase": "home button",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "survival guide",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "million years",
+      "why": "科學數字"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ティラノサウルス",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "ja",
+      "phrase": "サウルス",
+      "why": "恐龍名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "はかせ",
+      "why": "系列固定角色"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ロッキー",
+      "why": "劇情角色"
+    },
+    {
+      "lang": "ja",
+      "phrase": "スタンガン",
+      "why": "劇情道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "サバイバルガイド",
+      "why": "系列固定道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "t rex",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "de",
+      "phrase": "der doc",
+      "why": "系列固定角色"
+    },
+    {
+      "lang": "de",
+      "phrase": "millionen jahre",
+      "why": "科學數字"
+    },
+    {
+      "lang": "es",
+      "phrase": "t rex",
+      "why": "專有名詞"
+    },
+    {
+      "lang": "es",
+      "phrase": "millones de años",
+      "why": "科學數字"
+    },
+    {
+      "lang": "es",
+      "phrase": "el doc",
+      "why": "系列固定角色"
+    },
+    {
+      "lang": "en",
+      "phrase": "the lab",
+      "why": "固定場景"
+    },
+    {
+      "lang": "en",
+      "phrase": "the stun gun",
+      "why": "固定道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "the button",
+      "why": "固定道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "das labor",
+      "why": "固定場景"
+    },
+    {
+      "lang": "de",
+      "phrase": "im labor",
+      "why": "固定場景"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ラボ",
+      "why": "固定場景"
+    },
+    {
+      "lang": "ja",
+      "phrase": "実験室",
+      "why": "固定場景"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ちょうどいいサイズ",
+      "why": "EP1 劇情回收句（博士講義→主角想起）"
+    },
+    {
+      "lang": "zh",
+      "phrase": "不大不小",
+      "why": "EP1 劇情回收句"
+    },
+    {
+      "lang": "en",
+      "phrase": "miles an hour",
+      "why": "單位"
+    },
+    {
+      "lang": "en",
+      "phrase": "kilometers an hour",
+      "why": "單位"
+    },
+    {
+      "lang": "en",
+      "phrase": "the right size",
+      "why": "EP1 劇情回收句（不大不小）"
+    },
+    {
+      "lang": "de",
+      "phrase": "kilometer pro stunde",
+      "why": "單位"
+    },
+    {
+      "lang": "ja",
+      "phrase": "キロ",
+      "why": "單位"
+    },
+    {
+      "lang": "en",
+      "phrase": "bag of chips",
+      "why": "劇情道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "the chips",
+      "why": "劇情道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "leg bones",
+      "why": "科學內容"
+    },
+    {
+      "lang": "ja",
+      "phrase": "トリケラトプス",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ナノティラヌス",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ヘルクリーク",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "クレーター",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "リュック",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "帰還ボタン",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ガラス玉",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "エドモントサウルス",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "アンキロサウルス",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "アラモサウルス",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ポテチ",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "研究室",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "タイムマシン",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "小惑星",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "衝撃波",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ソニックブーム",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "hell creek",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "krater",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "rucksack",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "glasperlen",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "überlebenshandbuch",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "triceratops",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "nanotyrannus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "asteroid",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "einschlag",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "druckwelle",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "labor",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "zeitmaschine",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "elektroschocker",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "klebeband",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "hell creek",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "cráter",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "mochila",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "cuentas de vidrio",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "guía de supervivencia",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "triceratops",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "nanotyrannus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "asteroide",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "impacto",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "onda de choque",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "laboratorio",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "papitas",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "máquina del tiempo",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "pistola eléctrica",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "es",
+      "phrase": "cinta adhesiva",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "hell creek",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "crater",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "backpack",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "glass beads",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "triceratops",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "nanotyrannus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "asteroid",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "shock wave",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "sonic boom",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "time machine",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "stun gun",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "duct tape",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "edmontosaurus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "ankylosaurus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "en",
+      "phrase": "alamosaurus",
+      "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
+    },
+    {
+      "lang": "de",
+      "phrase": "genau der richtigen größe",
+      "why": "EP1 劇情回收句（博士教學：剛剛好的體型）"
+    },
+    {
+      "lang": "es",
+      "phrase": "tamaño justo",
+      "why": "EP1 劇情回收句"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ちょうどいいサイズ",
+      "why": "EP1 劇情回收句"
+    },
+    {
+      "lang": "en",
+      "phrase": "just the right size",
+      "why": "EP1 劇情回收句"
+    },
+    {
+      "lang": "ja",
+      "phrase": "番速いのは",
+      "why": "EP1 劇情回收句（中文「跑最快的」講義、結果、回想三次）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ポンペイ",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ベスビオ",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "スタビアエ",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ヌケリア",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ヘルクラネウム",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ミセヌム",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ナポリ",
+      "why": "地名"
+    },
+    {
+      "lang": "ja",
+      "phrase": "サンダル",
+      "why": "EP5 劇情道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "空っぽの袋",
+      "why": "EP5 劇情呼應（空布袋）"
+    },
+    {
+      "lang": "ja",
+      "phrase": "助手",
+      "why": "EP5 固定角色"
+    },
+    {
+      "lang": "de",
+      "phrase": "Pompeji",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Vesuv",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Nuceria",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Neapel",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Herculaneum",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Stabiae",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Misenum",
+      "why": "地名"
+    },
+    {
+      "lang": "de",
+      "phrase": "mit leerem sack",
+      "why": "EP5 劇情呼應（空布袋）"
+    },
+    {
+      "lang": "de",
+      "phrase": "Sandalen",
+      "why": "EP5 劇情道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "Assistent",
+      "why": "EP5 固定角色"
+    },
+    {
+      "lang": "en",
+      "phrase": "Pompeii",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Vesuvius",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Nuceria",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Herculaneum",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Stabiae",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Misenum",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Naples",
+      "why": "地名"
+    },
+    {
+      "lang": "en",
+      "phrase": "your assistant",
+      "why": "EP5 固定角色"
+    },
+    {
+      "lang": "en",
+      "phrase": "University Tribe",
+      "why": "EP3 固定稱呼"
+    },
+    {
+      "lang": "en",
+      "phrase": "the Doc",
+      "why": "固定角色"
+    },
+    {
+      "lang": "ja",
+      "phrase": "ダイガク族",
+      "why": "EP3 固定稱呼"
+    },
+    {
+      "lang": "de",
+      "phrase": "Stamm Universität",
+      "why": "EP3 固定稱呼"
+    },
+    {
+      "lang": "ja",
+      "phrase": "マンモス",
+      "why": "EP3 動物"
+    },
+    {
+      "lang": "de",
+      "phrase": "Mammut",
+      "why": "EP3 動物"
+    },
+    {
+      "lang": "en",
+      "phrase": "mammoth",
+      "why": "EP3 動物"
+    },
+    {
+      "lang": "ja",
+      "phrase": "練乳",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "Kondensmilch",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "condensed milk",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "en",
+      "phrase": "instant noodles",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "インスタント麺",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "de",
+      "phrase": "Instantnudeln",
+      "why": "EP3 劇情道具"
+    },
+    {
+      "lang": "ja",
+      "phrase": "プリニウス",
+      "why": "人名"
+    },
+    {
+      "lang": "de",
+      "phrase": "Plinius",
+      "why": "人名"
+    },
+    {
+      "lang": "en",
+      "phrase": "Pliny",
+      "why": "人名"
+    },
+    {
+      "lang": "en",
+      "phrase": "the ice age",
+      "why": "EP3 主題詞，中文原文「冰河期」"
+    },
+    {
+      "lang": "en",
+      "phrase": "twenty five thousand years",
+      "why": "EP3 年代數字，中文原文「兩萬五千年」"
+    },
+    {
+      "lang": "en",
+      "phrase": "five thousand years ago",
+      "why": "EP3 年代數字"
+    },
+    {
+      "lang": "en",
+      "phrase": "to twenty five",
+      "why": "EP3 數字區間"
+    },
+    {
+      "lang": "en",
+      "phrase": "years ago the",
+      "why": "EP3 年代數字接句"
+    },
+    {
+      "lang": "en",
+      "phrase": "thousands of years",
+      "why": "EP3 事實數字"
+    },
+    {
+      "lang": "ja",
+      "phrase": "2万5千年",
+      "why": "EP3 年代數字"
+    },
+    {
+      "lang": "ja",
+      "phrase": "氷河期",
+      "why": "EP3 主題詞"
+    },
+    {
+      "lang": "de",
+      "phrase": "fünfundzwanzigtausend Jahre",
+      "why": "EP3 年代數字"
+    },
+    {
+      "lang": "de",
+      "phrase": "Eiszeit",
+      "why": "EP3 主題詞"
+    }
+  ],
+  "tics": [
+    {
+      "id": "zh-A-001",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "就在這時候",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1~EP5 共 5 次、4 集（量測 2026-12-25）",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "retired",
+      "retired_why": "被 zh-A-002 涵蓋，重複計次（2026-12-25）"
+    },
+    {
+      "id": "zh-A-002",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "就在這時",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1~EP5「就在這時」6 次＋「就在這時候」5 次（量測 2026-12-25）",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-003",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "這時候，?你",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1~EP5 共 9 次、5 集都有",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-004",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "其實啊",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-005",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "其實呢",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP2 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-006",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "先說(一個|清楚|好)",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-007",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "不過話要?說清楚",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-008",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "順便一提",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3、EP4",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-009",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "老實說",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP4、EP5；EP3 測試時編輯拿它來替換「話要說清楚」",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-010",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "對了，",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP2；EP3 測試時編輯拿它替換「順便一提」",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-011",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "我們先暫停|先暫停一下",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-012",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "好，(知識|科普|故事|課)(講完|上完)",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-013",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "就這樣[^，。]{0,4}了",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1~EP4 共 5 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-014",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "得出了?一個結論",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-015",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "從這一刻起",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-016",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "也就是說",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-017",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "換句話說|簡單來說",
+      "regex": true,
+      "quota": 1,
+      "evidence": "解釋標籤",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-018",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "故事還沒完",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP2",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-019",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "說不定",
+      "regex": false,
+      "quota": 2,
+      "evidence": "EP1 4 次；保留語氣，一集 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-020",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "嚴格來(講|說)",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-A-021",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "某種程度上",
+      "regex": false,
+      "quota": 0,
+      "evidence": "EP5；真人口語幾乎不講",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-D-001",
+      "lang": "zh",
+      "tier": 0,
+      "cat": "D",
+      "pattern": "翻譯成人話",
+      "regex": false,
+      "quota": 0,
+      "evidence": "EP3；measure＋編輯子代理測試都標（兩個來源）",
+      "source": "measure+reviewer",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-001",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "得不得了",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP2 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-002",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "一清二楚",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1、EP3、EP5",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-003",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "清清楚楚",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1、EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-004",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "少得可憐",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-005",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "熱鬧得很",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-006",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "整整齊齊",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-007",
+      "lang": "zh",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "像是?排練過",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-008",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "你這輩子",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1、EP2、EP5",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-009",
+      "lang": "zh",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "一動也不動",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP3",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-B-010",
+      "lang": "zh",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "走錯(片場|季節)",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP3、EP4",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-001",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Ww]hich means\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-002",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Tt]hat means\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-003",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Ii]n other words\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "解釋標籤",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-004",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Tt]urns out\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1、EP2",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-005",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Oo]f course\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-006",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Ss]ure enough\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-A-007",
+      "lang": "en",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Jj]ust like that\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP2 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-001",
+      "lang": "en",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "\\bplain as day\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-002",
+      "lang": "en",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "\\bclear as day\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-003",
+      "lang": "en",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "\\boff the charts\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-004",
+      "lang": "en",
+      "tier": 3,
+      "cat": "B",
+      "pattern": "\\bnot even close\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-005",
+      "lang": "en",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\bevery single\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-006",
+      "lang": "en",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\b[Rr]ight now\\b",
+      "regex": true,
+      "quota": 2,
+      "evidence": "EP1 3 次、國際英文稿 4 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-B-007",
+      "lang": "en",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\b[Nn]o choice but\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP2 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-D-001",
+      "lang": "en",
+      "tier": 0,
+      "cat": "D",
+      "pattern": "\\b(crucial|delve|delves|pivotal|testament|showcase|showcases|vibrant|robust|landscape|enhance|additionally|tapestry|realm|embark|unleash|elevate|seamless|leverage)\\b",
+      "regex": true,
+      "quota": 0,
+      "evidence": "humanizer §12（TRANSLATION_RULES §5.7 已採用）＋ Wikipedia Signs of AI writing（兩個來源）",
+      "source": "reviewer+measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-001",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "そして",
+      "regex": false,
+      "quota": 3,
+      "evidence": "EP1 字幕 22 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-002",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "(んだ|のだ)。",
+      "regex": true,
+      "quota": 3,
+      "evidence": "EP1 字幕 19 次、配音稿 13 次；解釋腔句尾",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-003",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "ちなみに",
+      "regex": false,
+      "quota": 1,
+      "evidence": "預告式開頭",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-004",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "実は",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1 5 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-005",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "つまり",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1 4 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-006",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "ところが",
+      "regex": false,
+      "quota": 2,
+      "evidence": "EP1 7 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-A-007",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "というわけ",
+      "regex": false,
+      "quota": 1,
+      "evidence": "收尾標籤",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-B-001",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "なんと",
+      "regex": false,
+      "quota": 1,
+      "evidence": "EP1 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-B-002",
+      "lang": "ja",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "まさに",
+      "regex": false,
+      "quota": 1,
+      "evidence": "強調詞",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-A-001",
+      "lang": "de",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\bAlso\\b",
+      "regex": true,
+      "quota": 2,
+      "evidence": "EP1 字幕 8 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-A-002",
+      "lang": "de",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Üü]brigens\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "預告式開頭",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-A-003",
+      "lang": "de",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Tt]atsächlich\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP2",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-A-004",
+      "lang": "de",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Dd]as heißt\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-A-005",
+      "lang": "de",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\b[Kk]urz gesagt\\b|\\b[Mm]it anderen Worten\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "解釋標籤",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-B-001",
+      "lang": "de",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\bGenau\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 5 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-B-002",
+      "lang": "de",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\bund zwar\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1、EP2",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-A-001",
+      "lang": "es",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\bBueno\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 5 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-A-002",
+      "lang": "es",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\bResulta que\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-A-003",
+      "lang": "es",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\bEn realidad\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 3 次、EP2 2 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-A-004",
+      "lang": "es",
+      "tier": 2,
+      "cat": "A",
+      "pattern": "\\bPor cierto\\b|\\bDe hecho\\b|\\bEs decir\\b|\\bEn otras palabras\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "預告／解釋標籤",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-B-001",
+      "lang": "es",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\bClaro\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1 3 次",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-B-002",
+      "lang": "es",
+      "tier": 2,
+      "cat": "B",
+      "pattern": "\\bAsí es\\b",
+      "regex": true,
+      "quota": 1,
+      "evidence": "EP1",
+      "source": "measure",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-001",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "不(?:是|只是|只|僅|光是|單是)[^，。！？]{1,15}[，,]?\\s*(?:而是|更是|而在於|才是真正)|與其說[^，。]{1,12}不如說",
+      "regex": true,
+      "quota": 2,
+      "show": "不是A，而是B／不只是A，更是B／與其說A不如說B",
+      "evidence": "否定對比句型；真的在糾正誤解時可留，一集最多 2 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-002",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "這意味著|換言之|這代表著?|這說明了?|說白了|簡單說",
+      "regex": true,
+      "quota": 0,
+      "show": "這意味著／換言之／這代表／這說明／說白了",
+      "evidence": "解說導引句：直接講結論就好",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-003",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "說到底|歸根究柢|歸根結底|本質上|真正的問題|關鍵在於|重點在於|問題的關鍵|核心在於|追根究柢",
+      "regex": true,
+      "quota": 0,
+      "show": "說到底／歸根究柢／本質上／真正的問題在於／關鍵在於",
+      "evidence": "說教偽深度腔",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-004",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "這就是[^。！？]{0,8}的(?:力量|意義|代價|魅力|真諦)|正是[^。！？]{0,10}的(?:寫照|縮影)|綜上所述|總的來說|總而言之|一言以蔽之|由此可見|不得不說|不禁讓人|令人不禁|引人深思|發人深省|值得我們深思|這才是真正的",
+      "regex": true,
+      "quota": 0,
+      "show": "這就是…的力量／綜上所述／總而言之／由此可見／不禁讓人／引人深省",
+      "evidence": "金句公式與總結升華收尾",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-005",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "說真的|講白了|講真的|不騙你|說實話|坦白說|坦白講|老實講|你沒看錯|告訴你一個秘密",
+      "regex": true,
+      "quota": 1,
+      "show": "說真的／講白了／不騙你／說實話／坦白說／你沒看錯",
+      "evidence": "假坦白鉤子，一集 1 行內可留（「老實說」另在 A-009）",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-006",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "你(?:嚇壞了|嚇了一大?跳|愣了一下|愣住了|倒吸一?口(?:涼)?氣|冷汗直流|心跳加速|心臟漏跳|鬆了一?口氣|目瞪口呆|瞠目結舌|心裡一緊|胸口一緊|不敢相信自己的眼睛|全身發抖|毛骨悚然)",
+      "regex": true,
+      "quota": 1,
+      "show": "你嚇壞了／你愣了一下／你倒吸一口氣／你鬆了一口氣／目瞪口呆",
+      "evidence": "替觀眾講情緒的罐頭反應；畫面已經畫了，改成動作或刪；（停）後的反應梗是笑點時留",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-007",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "應有盡有|無所不包|不一而足|林林總總|各式各樣|琳瑯滿目",
+      "regex": true,
+      "quota": 0,
+      "show": "應有盡有／無所不包／各式各樣／琳瑯滿目",
+      "evidence": "假範圍假窮舉",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-008",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "值得注意的是|需要注意的是|值得一提的是|話不多說|廢話不多說|讓我們一起|接下來讓我們|讓我們來看看|一起來看看|讓我們回到",
+      "regex": true,
+      "quota": 0,
+      "show": "值得注意的是／值得一提的是／話不多說／讓我們一起來看看",
+      "evidence": "路標預告句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-009",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "作為一[個種名位隻]|被[^，。]{1,6}所[^，。]{1,4}|在很大程度上|對[^，。]{1,8}而言|進行了?一?[個場次]?[^，。]{1,4}(?:處理|分析|研究|觀察|調整)|具有[^，。]{1,8}的(?:特性|特徵|能力)|扮演著?[^，。]{1,10}角色|不可或缺|至關重要|舉足輕重",
+      "regex": true,
+      "quota": 0,
+      "show": "作為一個…／被…所…／在很大程度上／對…而言／進行了…分析／具有…的特性／扮演…角色／至關重要",
+      "evidence": "歐化翻譯腔與名詞化",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-010",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "堪稱|可謂|可說是|不折不扣|名副其實|名符其實|當之無愧|無與倫比|前所未有|令人驚嘆|嘆為觀止|不可思議|難以置信|令人震驚|令人意外的是|有趣的是|諷刺的是|可怕的是|驚人的是",
+      "regex": true,
+      "quota": 1,
+      "show": "堪稱／可謂／名副其實／前所未有／令人驚嘆／不可思議／有趣的是／諷刺的是",
+      "evidence": "裝腔系詞與空泛驚嘆，一集 1 行內可留",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "zh-E-011",
+      "lang": "zh",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "因人而異|各有優劣|各有利弊|見仁見智|視情況而定|有利有弊",
+      "regex": true,
+      "quota": 0,
+      "show": "因人而異／各有優劣／見仁見智／視情況而定",
+      "evidence": "無立場退讓",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-001",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\bnot (?:just|only|merely|simply) [^.;!?]{1,30}, (?:but|it's)\\b|\\bit's not (?:about|that) [^.;!?]{1,30}, it's\\b|\\bnot because [^.;!?]{1,30}, but because\\b",
+      "regex": true,
+      "quota": 2,
+      "show": "not just A, but B / it's not about A, it's about B",
+      "evidence": "否定對比句型；真實糾錯可留，一集 2 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-002",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:this means|that is to say|put simply|simply put|what this means is|in short|in essence|essentially|basically)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "this means / put simply / in short / essentially / basically",
+      "evidence": "解說導引句（which means／in other words 另在 A 類）",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-003",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:at the end of the day|when it comes down to it|the key (?:here )?is|the real (?:question|problem|issue) is|here's the thing|the thing is|the bottom line|it all comes down to|what matters is)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "at the end of the day / here's the thing / the key is / it all comes down to",
+      "evidence": "說教偽深度腔",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-004",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:so there you have it|all in all|in conclusion|to sum up|the takeaway|long story short|moral of the story|that's the power of|and that, my friend|and that's the story of)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "so there you have it / long story short / moral of the story / that's the power of",
+      "evidence": "總結升華收尾",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-005",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:honestly|to be honest|let's be honest|truth be told|believe it or not|spoiler alert|fun fact|plot twist|pro tip|here's a secret)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "honestly / believe it or not / spoiler alert / fun fact / plot twist / pro tip",
+      "evidence": "假坦白鉤子，一集 1 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-006",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\byou (?:freeze|gasp|gulp|shudder|hold your breath|breathe a sigh of relief|can't believe your eyes|feel a chill|go pale)\\b|\\byour (?:heart (?:races|pounds|skips a beat|sinks)|blood runs cold|stomach drops|jaw drops)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "you freeze / you gasp / your heart races / your jaw drops / your blood runs cold",
+      "evidence": "替觀眾講情緒的罐頭反應",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-007",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:let's dive in|let's take a look|it's worth noting|worth noting|it should be noted|note that|notably|interestingly|surprisingly|remarkably|importantly|ironically)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "let's dive in / it's worth noting / interestingly / surprisingly / notably",
+      "evidence": "路標預告句與評價副詞",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-008",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:truly|incredibly|remarkable|astonishing|mind-blowing|jaw-dropping|unbelievable|staggering|a testament to|game-changer|the ultimate|nothing short of)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "truly / incredibly / astonishing / mind-blowing / staggering / nothing short of",
+      "evidence": "空泛驚嘆，一集 1 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "en-E-009",
+      "lang": "en",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:it depends|there are pros and cons|everyone is different|the jury is still out)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "it depends / pros and cons / the jury is still out",
+      "evidence": "無立場退讓",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-001",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?:ではなく|だけでなく|のみならず)[^。]{1,20}(?:むしろ|こそ)",
+      "regex": true,
+      "quota": 2,
+      "show": "AではなくB／AだけでなくBこそ",
+      "evidence": "否定對比句型，一集 2 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-002",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "言い換えれば|すなわち|要するに|簡単に言うと|つまるところ",
+      "regex": true,
+      "quota": 2,
+      "show": "言い換えれば／要するに／簡単に言うと（つまり 另在 A 類）",
+      "evidence": "解說導引句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-003",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "結局のところ|本質的に|重要なのは|鍵となるのは|ポイントは|肝心なのは",
+      "regex": true,
+      "quota": 0,
+      "show": "結局のところ／本質的に／重要なのは／ポイントは",
+      "evidence": "說教偽深度腔",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-004",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "このように|以上のように|まとめると|こうして[^。]{0,10}の(?:力|意味|物語)",
+      "regex": true,
+      "quota": 1,
+      "show": "このように／以上のように／まとめると",
+      "evidence": "總結收尾",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-005",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "正直に言うと|正直なところ|ぶっちゃけ|信じられないかもしれ|ここだけの話",
+      "regex": true,
+      "quota": 1,
+      "show": "正直に言うと／ぶっちゃけ／信じられないかもしれないが",
+      "evidence": "假坦白鉤子",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-006",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "息を呑|息をのむ|凍りつ|冷や汗|心臓が(?:止ま|跳ね|高鳴)|目を疑|安堵の|鳥肌",
+      "regex": true,
+      "quota": 1,
+      "show": "息を呑む／凍りつく／心臓が跳ねる／目を疑う",
+      "evidence": "替觀眾講情緒",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-007",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "注目すべきは|見てみましょう|見ていきましょう|興味深いことに|驚くべきことに|言うまでもなく|特筆すべき",
+      "regex": true,
+      "quota": 0,
+      "show": "注目すべきは／見ていきましょう／興味深いことに／驚くべきことに",
+      "evidence": "路標預告句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "ja-E-008",
+      "lang": "ja",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "驚異的|信じがたい|圧倒的|究極の|まさしく|正真正銘",
+      "regex": true,
+      "quota": 1,
+      "show": "驚異的／圧倒的／究極の／正真正銘（まさに 另在 B 類）",
+      "evidence": "空泛驚嘆",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-001",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\bnicht (?:nur |einfach |bloß )?[^.;!?]{1,30}, sondern\\b",
+      "regex": true,
+      "quota": 2,
+      "show": "nicht nur A, sondern B",
+      "evidence": "否定對比句型，一集 2 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-002",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:das bedeutet|anders gesagt|einfach gesagt|im Klartext|sprich)\\b",
+      "regex": true,
+      "quota": 2,
+      "show": "das bedeutet / anders gesagt / im Klartext（das heißt／kurz gesagt 另在 A 類）",
+      "evidence": "解說導引句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-003",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:am Ende des Tages|letztlich|letztendlich|im Grunde|im Kern|der Punkt ist|die Sache ist|entscheidend ist|der Schlüssel (?:ist|liegt))\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "am Ende des Tages / im Grunde / der Punkt ist / entscheidend ist",
+      "evidence": "說教偽深度腔",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-004",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:alles in allem|zusammenfassend|unterm Strich|die Moral von der Geschicht|das ist die Macht|und so endet)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "alles in allem / unterm Strich / die Moral von der Geschicht",
+      "evidence": "總結收尾",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-005",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:ehrlich gesagt|seien wir ehrlich|ganz ehrlich|ob du es glaubst oder nicht|Spoiler|Fun Fact)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "ehrlich gesagt / seien wir ehrlich / ob du es glaubst oder nicht",
+      "evidence": "假坦白鉤子",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-006",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:du erstarrst|dir stockt der Atem|du schluckst|Gänsehaut|dein Herz (?:rast|setzt aus|bleibt stehen)|du atmest auf|du traust deinen Augen nicht|dir wird kalt)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "du erstarrst / dir stockt der Atem / dein Herz rast / Gänsehaut",
+      "evidence": "替觀眾講情緒",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-007",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:schauen wir uns|werfen wir einen Blick|bemerkenswert|interessanterweise|erstaunlicherweise|wohlgemerkt|es sei angemerkt|ironischerweise)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "schauen wir uns … an / interessanterweise / bemerkenswert",
+      "evidence": "路標預告句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "de-E-008",
+      "lang": "de",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:wahrhaft|unglaublich|atemberaubend|beeindruckend|ultimativ|ein Zeugnis|schlichtweg)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "wahrhaft / unglaublich / atemberaubend / ultimativ",
+      "evidence": "空泛驚嘆",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-001",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\bno (?:solo|sólo|solamente|simplemente)? ?[^.;!?]{1,30}, sino\\b",
+      "regex": true,
+      "quota": 2,
+      "show": "no solo A, sino B",
+      "evidence": "否定對比句型，一集 2 行",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-002",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:esto significa|dicho de otro modo|en pocas palabras|básicamente|en esencia)\\b",
+      "regex": true,
+      "quota": 2,
+      "show": "esto significa / en pocas palabras / básicamente（es decir／en otras palabras 另在 A 類）",
+      "evidence": "解說導引句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-003",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:al final del día|a fin de cuentas|en el fondo|la clave es|lo importante es|el punto es|la cosa es|todo se reduce a)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "al final del día / en el fondo / la clave es / todo se reduce a",
+      "evidence": "說教偽深度腔",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-004",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:en resumen|en conclusión|en definitiva|moraleja|ese es el poder|y así termina)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "en resumen / en definitiva / moraleja",
+      "evidence": "總結收尾",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-005",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:sinceramente|honestamente|seamos honestos|aunque no lo creas|dato curioso|spoiler)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "sinceramente / seamos honestos / aunque no lo creas / dato curioso",
+      "evidence": "假坦白鉤子",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-006",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:te quedas helado|se te corta la respiración|tragas saliva|tu corazón (?:late|se acelera|se detiene)|suspiras de alivio|no puedes creer lo que ves|se te pone la piel de gallina)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "te quedas helado / tu corazón se acelera / suspiras de alivio",
+      "evidence": "替觀眾講情緒",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-007",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:veamos|echemos un vistazo|cabe destacar|vale la pena mencionar|curiosamente|sorprendentemente|notablemente|irónicamente)\\b",
+      "regex": true,
+      "quota": 0,
+      "show": "veamos / cabe destacar / curiosamente / sorprendentemente",
+      "evidence": "路標預告句",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "id": "es-E-008",
+      "lang": "es",
+      "tier": 1,
+      "cat": "E",
+      "pattern": "(?i)\\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\\b",
+      "regex": true,
+      "quota": 1,
+      "show": "verdaderamente / asombroso / impresionante / alucinante",
+      "evidence": "空泛驚嘆",
+      "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
+      "added": "2026-12-25",
+      "status": "active"
+    }
+  ],
+  "sources": {
+    "E": {
+      "speak-human-tw": "https://github.com/Raymondhou0917/speak-human-tw (MIT)",
+      "delete-ai": "https://github.com/KerryChia/delete-ai (MIT)",
+      "humanizer-chinese": "https://github.com/jiji262/humanizer-chinese (MIT)",
+      "humanizer": "https://github.com/blader/humanizer (MIT)"
+    }
   }
- },
- "allow": [
-  {
-   "lang": "*",
-   "phrase": "博士",
-   "why": "系列固定角色"
-  },
-  {
-   "lang": "zh",
-   "phrase": "回家按鈕",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "zh",
-   "phrase": "生存指南",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "zh",
-   "phrase": "時光機",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "zh",
-   "phrase": "六千六百萬年",
-   "why": "科學數字"
-  },
-  {
-   "lang": "zh",
-   "phrase": "百萬年前",
-   "why": "科學數字"
-  },
-  {
-   "lang": "zh",
-   "phrase": "二氧化碳",
-   "why": "科學名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "考古學家",
-   "why": "名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "科學家",
-   "why": "名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "實驗室",
-   "why": "固定場景"
-  },
-  {
-   "lang": "zh",
-   "phrase": "你的背包",
-   "why": "劇情道具"
-  },
-  {
-   "lang": "zh",
-   "phrase": "洋芋片",
-   "why": "劇情道具"
-  },
-  {
-   "lang": "zh",
-   "phrase": "冰河時期",
-   "why": "名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "希克蘇魯伯",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "帕夫洛夫",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "赫庫蘭尼姆",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "聖甲蟲",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "暴龍",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "三角龍",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "zh",
-   "phrase": "甲龍",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "en",
-   "phrase": "t rex",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "en",
-   "phrase": "the doc",
-   "why": "系列固定角色"
-  },
-  {
-   "lang": "en",
-   "phrase": "home button",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "en",
-   "phrase": "survival guide",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "en",
-   "phrase": "million years",
-   "why": "科學數字"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ティラノサウルス",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "ja",
-   "phrase": "サウルス",
-   "why": "恐龍名"
-  },
-  {
-   "lang": "ja",
-   "phrase": "はかせ",
-   "why": "系列固定角色"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ロッキー",
-   "why": "劇情角色"
-  },
-  {
-   "lang": "ja",
-   "phrase": "スタンガン",
-   "why": "劇情道具"
-  },
-  {
-   "lang": "ja",
-   "phrase": "サバイバルガイド",
-   "why": "系列固定道具"
-  },
-  {
-   "lang": "de",
-   "phrase": "t rex",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "de",
-   "phrase": "der doc",
-   "why": "系列固定角色"
-  },
-  {
-   "lang": "de",
-   "phrase": "millionen jahre",
-   "why": "科學數字"
-  },
-  {
-   "lang": "es",
-   "phrase": "t rex",
-   "why": "專有名詞"
-  },
-  {
-   "lang": "es",
-   "phrase": "millones de años",
-   "why": "科學數字"
-  },
-  {
-   "lang": "es",
-   "phrase": "el doc",
-   "why": "系列固定角色"
-  },
-  {
-   "lang": "en",
-   "phrase": "the lab",
-   "why": "固定場景"
-  },
-  {
-   "lang": "en",
-   "phrase": "the stun gun",
-   "why": "固定道具"
-  },
-  {
-   "lang": "en",
-   "phrase": "the button",
-   "why": "固定道具"
-  },
-  {
-   "lang": "de",
-   "phrase": "das labor",
-   "why": "固定場景"
-  },
-  {
-   "lang": "de",
-   "phrase": "im labor",
-   "why": "固定場景"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ラボ",
-   "why": "固定場景"
-  },
-  {
-   "lang": "ja",
-   "phrase": "実験室",
-   "why": "固定場景"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ちょうどいいサイズ",
-   "why": "EP1 劇情回收句（博士講義→主角想起）"
-  },
-  {
-   "lang": "zh",
-   "phrase": "不大不小",
-   "why": "EP1 劇情回收句"
-  },
-  {
-   "lang": "en",
-   "phrase": "miles an hour",
-   "why": "單位"
-  },
-  {
-   "lang": "en",
-   "phrase": "kilometers an hour",
-   "why": "單位"
-  },
-  {
-   "lang": "en",
-   "phrase": "the right size",
-   "why": "EP1 劇情回收句（不大不小）"
-  },
-  {
-   "lang": "de",
-   "phrase": "kilometer pro stunde",
-   "why": "單位"
-  },
-  {
-   "lang": "ja",
-   "phrase": "キロ",
-   "why": "單位"
-  },
-  {
-   "lang": "en",
-   "phrase": "bag of chips",
-   "why": "劇情道具"
-  },
-  {
-   "lang": "en",
-   "phrase": "the chips",
-   "why": "劇情道具"
-  },
-  {
-   "lang": "en",
-   "phrase": "leg bones",
-   "why": "科學內容"
-  },
-  {
-   "lang": "ja",
-   "phrase": "トリケラトプス",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ナノティラヌス",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ヘルクリーク",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "クレーター",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "リュック",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "帰還ボタン",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ガラス玉",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "エドモントサウルス",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "アンキロサウルス",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "アラモサウルス",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ポテチ",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "研究室",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "タイムマシン",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "小惑星",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "衝撃波",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ソニックブーム",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "hell creek",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "krater",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "rucksack",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "glasperlen",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "überlebenshandbuch",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "triceratops",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "nanotyrannus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "asteroid",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "einschlag",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "druckwelle",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "labor",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "zeitmaschine",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "elektroschocker",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "klebeband",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "hell creek",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "cráter",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "mochila",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "cuentas de vidrio",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "guía de supervivencia",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "triceratops",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "nanotyrannus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "asteroide",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "impacto",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "onda de choque",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "laboratorio",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "papitas",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "máquina del tiempo",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "pistola eléctrica",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "es",
-   "phrase": "cinta adhesiva",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "hell creek",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "crater",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "backpack",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "glass beads",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "triceratops",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "nanotyrannus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "asteroid",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "shock wave",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "sonic boom",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "time machine",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "stun gun",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "duct tape",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "edmontosaurus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "ankylosaurus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "en",
-   "phrase": "alamosaurus",
-   "why": "專有名詞／劇情道具（2026-12-26 外語稿）"
-  },
-  {
-   "lang": "de",
-   "phrase": "genau der richtigen größe",
-   "why": "EP1 劇情回收句（博士教學：剛剛好的體型）"
-  },
-  {
-   "lang": "es",
-   "phrase": "tamaño justo",
-   "why": "EP1 劇情回收句"
-  },
-  {
-   "lang": "ja",
-   "phrase": "ちょうどいいサイズ",
-   "why": "EP1 劇情回收句"
-  },
-  {
-   "lang": "en",
-   "phrase": "just the right size",
-   "why": "EP1 劇情回收句"
-  },
-  {
-   "lang": "ja",
-   "phrase": "番速いのは",
-   "why": "EP1 劇情回收句（中文「跑最快的」講義、結果、回想三次）"
-  }
- ],
- "tics": [
-  {
-   "id": "zh-A-001",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "就在這時候",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1~EP5 共 5 次、4 集（量測 2026-12-25）",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "retired",
-   "retired_why": "被 zh-A-002 涵蓋，重複計次（2026-12-25）"
-  },
-  {
-   "id": "zh-A-002",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "就在這時",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1~EP5「就在這時」6 次＋「就在這時候」5 次（量測 2026-12-25）",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-003",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "這時候，?你",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1~EP5 共 9 次、5 集都有",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-004",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "其實啊",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-005",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "其實呢",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP2 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-006",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "先說(一個|清楚|好)",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-007",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "不過話要?說清楚",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-008",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "順便一提",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3、EP4",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-009",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "老實說",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP4、EP5；EP3 測試時編輯拿它來替換「話要說清楚」",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-010",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "對了，",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP2；EP3 測試時編輯拿它替換「順便一提」",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-011",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "我們先暫停|先暫停一下",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-012",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "好，(知識|科普|故事|課)(講完|上完)",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-013",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "就這樣[^，。]{0,4}了",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1~EP4 共 5 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-014",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "得出了?一個結論",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-015",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "從這一刻起",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-016",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "也就是說",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-017",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "換句話說|簡單來說",
-   "regex": true,
-   "quota": 1,
-   "evidence": "解釋標籤",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-018",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "故事還沒完",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP2",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-019",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "說不定",
-   "regex": false,
-   "quota": 2,
-   "evidence": "EP1 4 次；保留語氣，一集 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-020",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "嚴格來(講|說)",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-A-021",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "某種程度上",
-   "regex": false,
-   "quota": 0,
-   "evidence": "EP5；真人口語幾乎不講",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-D-001",
-   "lang": "zh",
-   "tier": 0,
-   "cat": "D",
-   "pattern": "翻譯成人話",
-   "regex": false,
-   "quota": 0,
-   "evidence": "EP3；measure＋編輯子代理測試都標（兩個來源）",
-   "source": "measure+reviewer",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-001",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "得不得了",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP2 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-002",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "一清二楚",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1、EP3、EP5",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-003",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "清清楚楚",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1、EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-004",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "少得可憐",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-005",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "熱鬧得很",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-006",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "整整齊齊",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-007",
-   "lang": "zh",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "像是?排練過",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-008",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "你這輩子",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1、EP2、EP5",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-009",
-   "lang": "zh",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "一動也不動",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP3",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-B-010",
-   "lang": "zh",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "走錯(片場|季節)",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP3、EP4",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-001",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Ww]hich means\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-002",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Tt]hat means\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-003",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Ii]n other words\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "解釋標籤",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-004",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Tt]urns out\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1、EP2",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-005",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Oo]f course\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-006",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Ss]ure enough\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-A-007",
-   "lang": "en",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Jj]ust like that\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP2 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-001",
-   "lang": "en",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "\\bplain as day\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-002",
-   "lang": "en",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "\\bclear as day\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-003",
-   "lang": "en",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "\\boff the charts\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-004",
-   "lang": "en",
-   "tier": 3,
-   "cat": "B",
-   "pattern": "\\bnot even close\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-005",
-   "lang": "en",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\bevery single\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-006",
-   "lang": "en",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\b[Rr]ight now\\b",
-   "regex": true,
-   "quota": 2,
-   "evidence": "EP1 3 次、國際英文稿 4 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-B-007",
-   "lang": "en",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\b[Nn]o choice but\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP2 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-D-001",
-   "lang": "en",
-   "tier": 0,
-   "cat": "D",
-   "pattern": "\\b(crucial|delve|delves|pivotal|testament|showcase|showcases|vibrant|robust|landscape|enhance|additionally|tapestry|realm|embark|unleash|elevate|seamless|leverage)\\b",
-   "regex": true,
-   "quota": 0,
-   "evidence": "humanizer §12（TRANSLATION_RULES §5.7 已採用）＋ Wikipedia Signs of AI writing（兩個來源）",
-   "source": "reviewer+measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-001",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "そして",
-   "regex": false,
-   "quota": 3,
-   "evidence": "EP1 字幕 22 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-002",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "(んだ|のだ)。",
-   "regex": true,
-   "quota": 3,
-   "evidence": "EP1 字幕 19 次、配音稿 13 次；解釋腔句尾",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-003",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "ちなみに",
-   "regex": false,
-   "quota": 1,
-   "evidence": "預告式開頭",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-004",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "実は",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1 5 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-005",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "つまり",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1 4 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-006",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "ところが",
-   "regex": false,
-   "quota": 2,
-   "evidence": "EP1 7 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-A-007",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "というわけ",
-   "regex": false,
-   "quota": 1,
-   "evidence": "收尾標籤",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-B-001",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "なんと",
-   "regex": false,
-   "quota": 1,
-   "evidence": "EP1 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-B-002",
-   "lang": "ja",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "まさに",
-   "regex": false,
-   "quota": 1,
-   "evidence": "強調詞",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-A-001",
-   "lang": "de",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\bAlso\\b",
-   "regex": true,
-   "quota": 2,
-   "evidence": "EP1 字幕 8 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-A-002",
-   "lang": "de",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Üü]brigens\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "預告式開頭",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-A-003",
-   "lang": "de",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Tt]atsächlich\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP2",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-A-004",
-   "lang": "de",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Dd]as heißt\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-A-005",
-   "lang": "de",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\b[Kk]urz gesagt\\b|\\b[Mm]it anderen Worten\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "解釋標籤",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-B-001",
-   "lang": "de",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\bGenau\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 5 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-B-002",
-   "lang": "de",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\bund zwar\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1、EP2",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-A-001",
-   "lang": "es",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\bBueno\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 5 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-A-002",
-   "lang": "es",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\bResulta que\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-A-003",
-   "lang": "es",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\bEn realidad\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 3 次、EP2 2 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-A-004",
-   "lang": "es",
-   "tier": 2,
-   "cat": "A",
-   "pattern": "\\bPor cierto\\b|\\bDe hecho\\b|\\bEs decir\\b|\\bEn otras palabras\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "預告／解釋標籤",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-B-001",
-   "lang": "es",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\bClaro\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1 3 次",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-B-002",
-   "lang": "es",
-   "tier": 2,
-   "cat": "B",
-   "pattern": "\\bAsí es\\b",
-   "regex": true,
-   "quota": 1,
-   "evidence": "EP1",
-   "source": "measure",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-001",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "不(?:是|只是|只|僅|光是|單是)[^，。！？]{1,15}[，,]?\\s*(?:而是|更是|而在於|才是真正)|與其說[^，。]{1,12}不如說",
-   "regex": true,
-   "quota": 2,
-   "show": "不是A，而是B／不只是A，更是B／與其說A不如說B",
-   "evidence": "否定對比句型；真的在糾正誤解時可留，一集最多 2 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-002",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "這意味著|換言之|這代表著?|這說明了?|說白了|簡單說",
-   "regex": true,
-   "quota": 0,
-   "show": "這意味著／換言之／這代表／這說明／說白了",
-   "evidence": "解說導引句：直接講結論就好",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-003",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "說到底|歸根究柢|歸根結底|本質上|真正的問題|關鍵在於|重點在於|問題的關鍵|核心在於|追根究柢",
-   "regex": true,
-   "quota": 0,
-   "show": "說到底／歸根究柢／本質上／真正的問題在於／關鍵在於",
-   "evidence": "說教偽深度腔",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-004",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "這就是[^。！？]{0,8}的(?:力量|意義|代價|魅力|真諦)|正是[^。！？]{0,10}的(?:寫照|縮影)|綜上所述|總的來說|總而言之|一言以蔽之|由此可見|不得不說|不禁讓人|令人不禁|引人深思|發人深省|值得我們深思|這才是真正的",
-   "regex": true,
-   "quota": 0,
-   "show": "這就是…的力量／綜上所述／總而言之／由此可見／不禁讓人／引人深省",
-   "evidence": "金句公式與總結升華收尾",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-005",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "說真的|講白了|講真的|不騙你|說實話|坦白說|坦白講|老實講|你沒看錯|告訴你一個秘密",
-   "regex": true,
-   "quota": 1,
-   "show": "說真的／講白了／不騙你／說實話／坦白說／你沒看錯",
-   "evidence": "假坦白鉤子，一集 1 行內可留（「老實說」另在 A-009）",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-006",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "你(?:嚇壞了|嚇了一大?跳|愣了一下|愣住了|倒吸一?口(?:涼)?氣|冷汗直流|心跳加速|心臟漏跳|鬆了一?口氣|目瞪口呆|瞠目結舌|心裡一緊|胸口一緊|不敢相信自己的眼睛|全身發抖|毛骨悚然)",
-   "regex": true,
-   "quota": 1,
-   "show": "你嚇壞了／你愣了一下／你倒吸一口氣／你鬆了一口氣／目瞪口呆",
-   "evidence": "替觀眾講情緒的罐頭反應；畫面已經畫了，改成動作或刪；（停）後的反應梗是笑點時留",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-007",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "應有盡有|無所不包|不一而足|林林總總|各式各樣|琳瑯滿目",
-   "regex": true,
-   "quota": 0,
-   "show": "應有盡有／無所不包／各式各樣／琳瑯滿目",
-   "evidence": "假範圍假窮舉",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-008",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "值得注意的是|需要注意的是|值得一提的是|話不多說|廢話不多說|讓我們一起|接下來讓我們|讓我們來看看|一起來看看|讓我們回到",
-   "regex": true,
-   "quota": 0,
-   "show": "值得注意的是／值得一提的是／話不多說／讓我們一起來看看",
-   "evidence": "路標預告句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-009",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "作為一[個種名位隻]|被[^，。]{1,6}所[^，。]{1,4}|在很大程度上|對[^，。]{1,8}而言|進行了?一?[個場次]?[^，。]{1,4}(?:處理|分析|研究|觀察|調整)|具有[^，。]{1,8}的(?:特性|特徵|能力)|扮演著?[^，。]{1,10}角色|不可或缺|至關重要|舉足輕重",
-   "regex": true,
-   "quota": 0,
-   "show": "作為一個…／被…所…／在很大程度上／對…而言／進行了…分析／具有…的特性／扮演…角色／至關重要",
-   "evidence": "歐化翻譯腔與名詞化",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-010",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "堪稱|可謂|可說是|不折不扣|名副其實|名符其實|當之無愧|無與倫比|前所未有|令人驚嘆|嘆為觀止|不可思議|難以置信|令人震驚|令人意外的是|有趣的是|諷刺的是|可怕的是|驚人的是",
-   "regex": true,
-   "quota": 1,
-   "show": "堪稱／可謂／名副其實／前所未有／令人驚嘆／不可思議／有趣的是／諷刺的是",
-   "evidence": "裝腔系詞與空泛驚嘆，一集 1 行內可留",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "zh-E-011",
-   "lang": "zh",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "因人而異|各有優劣|各有利弊|見仁見智|視情況而定|有利有弊",
-   "regex": true,
-   "quota": 0,
-   "show": "因人而異／各有優劣／見仁見智／視情況而定",
-   "evidence": "無立場退讓",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-001",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\bnot (?:just|only|merely|simply) [^.;!?]{1,30}, (?:but|it's)\\b|\\bit's not (?:about|that) [^.;!?]{1,30}, it's\\b|\\bnot because [^.;!?]{1,30}, but because\\b",
-   "regex": true,
-   "quota": 2,
-   "show": "not just A, but B / it's not about A, it's about B",
-   "evidence": "否定對比句型；真實糾錯可留，一集 2 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-002",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:this means|that is to say|put simply|simply put|what this means is|in short|in essence|essentially|basically)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "this means / put simply / in short / essentially / basically",
-   "evidence": "解說導引句（which means／in other words 另在 A 類）",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-003",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:at the end of the day|when it comes down to it|the key (?:here )?is|the real (?:question|problem|issue) is|here's the thing|the thing is|the bottom line|it all comes down to|what matters is)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "at the end of the day / here's the thing / the key is / it all comes down to",
-   "evidence": "說教偽深度腔",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-004",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:so there you have it|all in all|in conclusion|to sum up|the takeaway|long story short|moral of the story|that's the power of|and that, my friend|and that's the story of)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "so there you have it / long story short / moral of the story / that's the power of",
-   "evidence": "總結升華收尾",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-005",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:honestly|to be honest|let's be honest|truth be told|believe it or not|spoiler alert|fun fact|plot twist|pro tip|here's a secret)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "honestly / believe it or not / spoiler alert / fun fact / plot twist / pro tip",
-   "evidence": "假坦白鉤子，一集 1 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-006",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\byou (?:freeze|gasp|gulp|shudder|hold your breath|breathe a sigh of relief|can't believe your eyes|feel a chill|go pale)\\b|\\byour (?:heart (?:races|pounds|skips a beat|sinks)|blood runs cold|stomach drops|jaw drops)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "you freeze / you gasp / your heart races / your jaw drops / your blood runs cold",
-   "evidence": "替觀眾講情緒的罐頭反應",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-007",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:let's dive in|let's take a look|it's worth noting|worth noting|it should be noted|note that|notably|interestingly|surprisingly|remarkably|importantly|ironically)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "let's dive in / it's worth noting / interestingly / surprisingly / notably",
-   "evidence": "路標預告句與評價副詞",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-008",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:truly|incredibly|remarkable|astonishing|mind-blowing|jaw-dropping|unbelievable|staggering|a testament to|game-changer|the ultimate|nothing short of)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "truly / incredibly / astonishing / mind-blowing / staggering / nothing short of",
-   "evidence": "空泛驚嘆，一集 1 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "en-E-009",
-   "lang": "en",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:it depends|there are pros and cons|everyone is different|the jury is still out)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "it depends / pros and cons / the jury is still out",
-   "evidence": "無立場退讓",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-001",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?:ではなく|だけでなく|のみならず)[^。]{1,20}(?:むしろ|こそ)",
-   "regex": true,
-   "quota": 2,
-   "show": "AではなくB／AだけでなくBこそ",
-   "evidence": "否定對比句型，一集 2 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-002",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "言い換えれば|すなわち|要するに|簡単に言うと|つまるところ",
-   "regex": true,
-   "quota": 2,
-   "show": "言い換えれば／要するに／簡単に言うと（つまり 另在 A 類）",
-   "evidence": "解說導引句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-003",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "結局のところ|本質的に|重要なのは|鍵となるのは|ポイントは|肝心なのは",
-   "regex": true,
-   "quota": 0,
-   "show": "結局のところ／本質的に／重要なのは／ポイントは",
-   "evidence": "說教偽深度腔",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-004",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "このように|以上のように|まとめると|こうして[^。]{0,10}の(?:力|意味|物語)",
-   "regex": true,
-   "quota": 1,
-   "show": "このように／以上のように／まとめると",
-   "evidence": "總結收尾",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-005",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "正直に言うと|正直なところ|ぶっちゃけ|信じられないかもしれ|ここだけの話",
-   "regex": true,
-   "quota": 1,
-   "show": "正直に言うと／ぶっちゃけ／信じられないかもしれないが",
-   "evidence": "假坦白鉤子",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-006",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "息を呑|息をのむ|凍りつ|冷や汗|心臓が(?:止ま|跳ね|高鳴)|目を疑|安堵の|鳥肌",
-   "regex": true,
-   "quota": 1,
-   "show": "息を呑む／凍りつく／心臓が跳ねる／目を疑う",
-   "evidence": "替觀眾講情緒",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-007",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "注目すべきは|見てみましょう|見ていきましょう|興味深いことに|驚くべきことに|言うまでもなく|特筆すべき",
-   "regex": true,
-   "quota": 0,
-   "show": "注目すべきは／見ていきましょう／興味深いことに／驚くべきことに",
-   "evidence": "路標預告句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "ja-E-008",
-   "lang": "ja",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "驚異的|信じがたい|圧倒的|究極の|まさしく|正真正銘",
-   "regex": true,
-   "quota": 1,
-   "show": "驚異的／圧倒的／究極の／正真正銘（まさに 另在 B 類）",
-   "evidence": "空泛驚嘆",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-001",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\bnicht (?:nur |einfach |bloß )?[^.;!?]{1,30}, sondern\\b",
-   "regex": true,
-   "quota": 2,
-   "show": "nicht nur A, sondern B",
-   "evidence": "否定對比句型，一集 2 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-002",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:das bedeutet|anders gesagt|einfach gesagt|im Klartext|sprich)\\b",
-   "regex": true,
-   "quota": 2,
-   "show": "das bedeutet / anders gesagt / im Klartext（das heißt／kurz gesagt 另在 A 類）",
-   "evidence": "解說導引句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-003",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:am Ende des Tages|letztlich|letztendlich|im Grunde|im Kern|der Punkt ist|die Sache ist|entscheidend ist|der Schlüssel (?:ist|liegt))\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "am Ende des Tages / im Grunde / der Punkt ist / entscheidend ist",
-   "evidence": "說教偽深度腔",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-004",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:alles in allem|zusammenfassend|unterm Strich|die Moral von der Geschicht|das ist die Macht|und so endet)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "alles in allem / unterm Strich / die Moral von der Geschicht",
-   "evidence": "總結收尾",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-005",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:ehrlich gesagt|seien wir ehrlich|ganz ehrlich|ob du es glaubst oder nicht|Spoiler|Fun Fact)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "ehrlich gesagt / seien wir ehrlich / ob du es glaubst oder nicht",
-   "evidence": "假坦白鉤子",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-006",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:du erstarrst|dir stockt der Atem|du schluckst|Gänsehaut|dein Herz (?:rast|setzt aus|bleibt stehen)|du atmest auf|du traust deinen Augen nicht|dir wird kalt)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "du erstarrst / dir stockt der Atem / dein Herz rast / Gänsehaut",
-   "evidence": "替觀眾講情緒",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-007",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:schauen wir uns|werfen wir einen Blick|bemerkenswert|interessanterweise|erstaunlicherweise|wohlgemerkt|es sei angemerkt|ironischerweise)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "schauen wir uns … an / interessanterweise / bemerkenswert",
-   "evidence": "路標預告句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "de-E-008",
-   "lang": "de",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:wahrhaft|unglaublich|atemberaubend|beeindruckend|ultimativ|ein Zeugnis|schlichtweg)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "wahrhaft / unglaublich / atemberaubend / ultimativ",
-   "evidence": "空泛驚嘆",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-001",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\bno (?:solo|sólo|solamente|simplemente)? ?[^.;!?]{1,30}, sino\\b",
-   "regex": true,
-   "quota": 2,
-   "show": "no solo A, sino B",
-   "evidence": "否定對比句型，一集 2 行",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-002",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:esto significa|dicho de otro modo|en pocas palabras|básicamente|en esencia)\\b",
-   "regex": true,
-   "quota": 2,
-   "show": "esto significa / en pocas palabras / básicamente（es decir／en otras palabras 另在 A 類）",
-   "evidence": "解說導引句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-003",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:al final del día|a fin de cuentas|en el fondo|la clave es|lo importante es|el punto es|la cosa es|todo se reduce a)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "al final del día / en el fondo / la clave es / todo se reduce a",
-   "evidence": "說教偽深度腔",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-004",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:en resumen|en conclusión|en definitiva|moraleja|ese es el poder|y así termina)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "en resumen / en definitiva / moraleja",
-   "evidence": "總結收尾",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-005",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:sinceramente|honestamente|seamos honestos|aunque no lo creas|dato curioso|spoiler)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "sinceramente / seamos honestos / aunque no lo creas / dato curioso",
-   "evidence": "假坦白鉤子",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-006",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:te quedas helado|se te corta la respiración|tragas saliva|tu corazón (?:late|se acelera|se detiene)|suspiras de alivio|no puedes creer lo que ves|se te pone la piel de gallina)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "te quedas helado / tu corazón se acelera / suspiras de alivio",
-   "evidence": "替觀眾講情緒",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-007",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:veamos|echemos un vistazo|cabe destacar|vale la pena mencionar|curiosamente|sorprendentemente|notablemente|irónicamente)\\b",
-   "regex": true,
-   "quota": 0,
-   "show": "veamos / cabe destacar / curiosamente / sorprendentemente",
-   "evidence": "路標預告句",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  },
-  {
-   "id": "es-E-008",
-   "lang": "es",
-   "tier": 1,
-   "cat": "E",
-   "pattern": "(?i)\\b(?:verdaderamente|increíble|asombroso|impresionante|alucinante|definitivo|nada menos que)\\b",
-   "regex": true,
-   "quota": 1,
-   "show": "verdaderamente / asombroso / impresionante / alucinante",
-   "evidence": "空泛驚嘆",
-   "source": "speak-human-tw / delete-ai / humanizer-chinese / blader-humanizer（MIT，2026-12-25 抄規則，旁白版改寫）",
-   "added": "2026-12-25",
-   "status": "active"
-  }
- ],
- "sources": {
-  "E": {
-   "speak-human-tw": "https://github.com/Raymondhou0917/speak-human-tw (MIT)",
-   "delete-ai": "https://github.com/KerryChia/delete-ai (MIT)",
-   "humanizer-chinese": "https://github.com/jiji262/humanizer-chinese (MIT)",
-   "humanizer": "https://github.com/blader/humanizer (MIT)"
-  }
- }
 }

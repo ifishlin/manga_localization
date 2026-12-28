@@ -1,0 +1,38 @@
+1-06 | UNNATURAL | 「it wastes time」的 it 指涉不清（前一句講的是不忍心看），聽眾不一定接得到「進城」 | Out loud: going in wastes time, and your time is expensive.
+1-07 | UNNATURAL | 「then very quietly, adds」逗號位置怪，TTS 會在 quietly 後硬停一拍 | He nods, then very quietly adds a little history lesson.
+1-09 | UNNATURAL | 「weren't Romans scared?」少了限定詞，美國人會說 those/the Romans；中文是「那些羅馬人」 | You ask: this close to a volcano, weren't those Romans scared?
+2-06 | LOSS | 「look from afar」偏書面，且沒對上 0-10／8-05 的呼應句型「one look, from far away」 | You find shade by the graves and sit. The plan: wait till tomorrow, one look from far away, go home.
+2-13 | WRONG | 中文「據說是將近三百年前」是傳聞語氣，英文「Last fire: nearly three hundred years back」變成肯定 | Vesuvius: quiet for centuries. Last fire, they say, near three hundred years back.
+2-16 | UNNATURAL | 前一句才說「Just a mountain covered in vines」，下一句又變 hill，維蘇威一千多公尺不是 hill | You eye that green mountain and think it's a little too quiet.
+3-15 | WRONG | 中文「人通常跑得過它」和「大約一萬倍」，英文「you outrun it」變肯定、「大約」也掉了 | Lava's about ten thousand to a hundred million times thicker than water. The runniest? Room temperature honey. Unless it's steep, you usually outrun it.
+3-18 | LOSS | 「You'll find out soon.」沒有 he says，聽起來像旁白在對觀眾預告，不是小助手的回答（設定：全部旁白轉述） | He thinks. You'll find out soon, he says. (pause)
+4-05 | WRONG | 中文「將近兩千年」，英文「two thousand years」掉了「將近」 | That's him. He befriends locals anywhere, even ones born nearly two thousand years before him.
+4-12 | UNNATURAL | 「you end the whole world」不是美國人的講法（end 不這樣用） | Change the past, you yell, and the whole world ends. That man should've walked safely to Nuceria. Instead you've sent him into a city that gets buried tomorrow.
+5-01 | UNNATURAL | 「that not looking lasts」拗口，母語者不會這樣講；前一句剛講完 You won't look at anything else，用 that promise 就接得上 | Through the gate, that promise lasts maybe three seconds.
+5-05 | UNNATURAL | 「the whole street has sacks」生硬；中文是「整條街的人都背著」 | You want a trader with an empty sack. Problem: everyone's carrying one.
+5-15 | UNNATURAL | 「Forty minutes at the hot food stand later」結構拗口（X later 中間夾了地點片語） | Forty minutes at the hot food stand, and you've eaten triple his share.
+6-02 | LOSS | 中文「倒是找到了別的東西」的轉折（商人沒找到，朋友倒是找到了）在英文裡掉了 | Your assistant, though, found two new friends.
+7-04 | UNNATURAL | 「all mystery」口語裡少見，一般說 all mysterious | You grab his hand, all mysterious, and warn: stay in Pompeii today, you'll regret it. (pause)
+7-07 | UNNATURAL | 「a pitch the trader can hear」直譯「聽得進去」，英文不通；「鼓起勇氣」也只剩 dares | Your assistant watches, then works up the nerve: a pitch the trader will buy.
+7-08 | UNNATURAL | 「on big sale」不是英文講法，terms.md 定的是 a big sale on sandals；8-12 的 still on sale 不受影響 | He says there's a big sale on sandals in Naples. Come late, they're gone.
+7-10 | LOSS | 中文笑點在「重大的人類學發現」這個煞有介事的學術口吻，「finding about humans」把它講平了 | Nobody buys truth. Everyone buys a sale. A major anthropological find, you note.
+7-11 | UNNATURAL | 「the way ... was the only way」同字重複，念起來繞 | Nobody knew it yet: your assistant's made up route was the only way out alive.
+8-02 | UNNATURAL | 「like giant thunder」怪，thunder 不可數，母語者會說 a huge thunderclap | A boom like a huge thunderclap rolls in from afar and echoes down the street. (pause)
+8-04 | UNNATURAL | 「thrown up a huge cloud ... straight up」兩個 up 撞在一起 | You turn. Vesuvius has shot a huge cloud straight up, shaped like an umbrella pine. Parts white, parts stained dark and dirty with ash.
+8-15 | WRONG | 中文「打在頭上還有點癢」是輕輕打到頭、癢癢的（tickle），itchy 是皮膚發癢，意思跑掉 | At first, pumice drifts down like snow, soft, a tickle when it lands.
+8-20 | UNNATURAL | 「It looks careful」不自然（careful 不這樣形容做法） | Looks sensible. It's wrong. The right move now is to leave, immediately.
+8-21 | TTS | 「Federico II」ElevenLabs 很可能念成 eye-eye 或 two；羅馬數字要寫成字，或乾脆省略校名後綴 | A forensic anthropologist at the University of Naples spent his life on Pompeii's dead.
+9-01 | LOSS | 中文「才敢往前指」是 4-09 的回馬槍笑點，英文只剩 points | Your assistant unfolds the map, right side up now, triple checks, then dares to point.
+9-05 | LOSS | 中文「至少得一路跑過」的「至少」掉了；below 指南邊也不夠清楚 | South means at least running past Stabiae, a few kilometers from Pompeii.
+9-21 | LOSS | 中文結尾「躲在這裡一樣躲不掉」是否決住一晚的理由，英文沒收尾；「十幾公里」也變成剛好 a dozen | He shakes his head. Herculaneum's a dozen kilometers from Pompeii, nearer the volcano. The scalding cloud hits here first. No hiding.
+9-23 | UNNATURAL | 「truly safe」是 AI 腔 | From Herculaneum it's several more kilometers to the edge of Naples. To be safe, get as far from the volcano as you can.
+9-24 | WRONG | 中文「半夜」是深夜，不是整點 midnight | Late night, you finally stop outside Naples.
+10-06 | WRONG | 中文「最燙可以到將近一千度」是上限，英文「nearly a thousand degrees」變成常態溫度 | A pyroclastic flow: up to nearly a thousand degrees Celsius, choking thick, for kilometers.
+10-16 | WRONG | 中文「推算」是估計，英文 show 變成確證 | Burn marks on the bones suggest the cloud that hit was around five hundred degrees.
+10-20 | UNNATURAL | 「turned brain to glass」少冠詞，念起來像翻譯腔 | Extreme heat may have turned the brain to glass instantly. The only known case anywhere. Scientists still don't know how.
+10-21 | WRONG | 中文「大約四到六公尺」的「大約」掉了 | As for Pompeii, it lay under some four to six meters of ash and pumice for over a thousand years, until 1748, when systematic digging began.
+11-01 | LOSS | 中文「才開口」（憋了很久終於說）掉了 | Much later, he finally says who last night's two friends were.
+11-05 | LOSS | 中文「跑來告訴」的急迫感掉了 | Past noon, the boy's mother ran to tell the uncle of a strange cloud in the sky.
+12-05 | TTS | 「US」ElevenLabs 常念成 us；要寫 U.S. | A retired U.S. Geological Survey volcanologist said the best way to dodge an eruption: don't live near one.
+13-02 | UNNATURAL | 開頭「Honestly」是簡報列的 AI 腔 | Truth is, even you haven't figured that out yet.
+共 37 條

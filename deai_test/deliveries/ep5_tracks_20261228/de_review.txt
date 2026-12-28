@@ -1,0 +1,28 @@
+0-05 | UNNATURAL | 「Aus.」單獨當「完了」不自然，聽起來像「關掉」；德國人會說 Vorbei／Das war's（後者有縮寫，避免） | Erster Gedanke: Vorbei. Loki hört auf, dreht jetzt Dokus.
+0-08 | UNNATURAL | 「Schirm」單獨用主要是雨傘，螢幕要說 Bildschirm；「fast Morgen」也偏電報體 | Drei Folgen, fast hell. Vor dem schwarzen Bildschirm brichst du alle Regeln.
+1-01 | UNNATURAL | 「Du rufst deinen Assistenten」少了 an／her，聽起來像對他喊而不是打電話叫來 | Acht Uhr früh. Du rufst den Assistenten an.
+3-10 | TTS | 「Limo」英文母語聲音可能念成英文 limo（禮車）；用全稱較保險 | Beim Aufstieg röstet das Magma den Kalkstein, Kohlendioxid entweicht. Der Topf schäumt wie geschüttelte Limonade.
+3-15 | UNNATURAL | 「wie Honig im Zimmer」聽起來是「房間裡的蜂蜜」，不是「室溫的蜂蜜」 | Lava: etwa zehntausend bis hundert Millionen Mal zäher als Wasser. Die dünnste noch zäh wie Honig. Außer am Steilhang entkommt man ihr.
+5-01 | UNNATURAL | 「Dein Nichts anschauen」沒有引號，用聽的無法把它當成一句被引用的話，會聽成病句；上一句剛講過「Sonst nichts anschauen」，用 Vorsatz 指回去即可 | Durchs Tor. Dein Vorsatz hält etwa drei Sekunden.
+5-03 | WRONG | 中文「一萬多人」是一萬出頭，「Rund zehntausend」是「大約一萬」，且後半句又用 gut zehntausend，數字前後不一 | Über zehntausend Leute wohnen hier. Forscher streiten: gut zehntausend oder fast zwanzigtausend.
+5-07 | UNNATURAL | 「Mit jedem Schritt weiter vom Thema ab」缺動詞（abkommen），德國人不會這樣省 | Forum, Markt, Bäckerei. Immer weiter weg vom Thema.
+5-09 | UNNATURAL | 「halten bis heute」不是「保存至今」的說法（halten 是撐住／耐用） | Manche Brote hier verkohlten später, sagt er, und blieben erhalten. Sogar der Bäckerstempel ist klar zu sehen.
+6-07 | LOSS | 中文是「少年說」，德文掉了說話者；這個少年後面會揭曉是小普林尼，誰開口有意義 | Zum Glück, sagt der Junge, fahren sie vor dem Morgen heim nach Misenum.
+7-07 | UNNATURAL | 「redet Händlersprache」是硬造的說法，母語者不會這樣講 | Dein Assistent sieht lange zu, fasst Mut, redet wie ein Händler.
+8-07 | UNNATURAL | 「Der Gipfel reißt auf, wie eine riesige Limo」是把山頂比成一瓶汽水，中文是「像打開一罐汽水」；「im Überschall」應為 mit Überschall；「Limo」同 3-10 有英文念法風險 | Der Gipfel platzt wie eine Limonadenflasche. Überhitztes Gas schießt mit Überschall aus dem engen Schlot.
+8-08 | UNNATURAL | 「heizt sie」少了可分動詞的 auf（aufheizen），聽起來沒講完 | Der Vulkan saugt kalte Luft an, heizt sie auf: heißer Strom bis in die Stratosphäre.
+8-11 | UNNATURAL | 「hunderttausend Mal die Atombombe」是省略過頭的比較句，德語要嘛 so viel wie，要嘛直接數原子彈 | Die Hitze des Ausbruchs: etwa hunderttausend Atombomben von Hiroshima.
+8-14 | UNNATURAL | 風「drückt」噴發柱不是慣用說法，風吹送用 treibt | Der Wind treibt die Eruptionssäule genau nach Pompeji.
+8-24 | WRONG | 「haltet nie an」是「從來不停」的通則，中文是「這次一步也沒停」；nie 把一次性的事變成常態 | Bimsstein im Haar, ihr drei haltet nicht an.
+9-06 | UNNATURAL | 「Süden liegt im Wind」聽不出「順風」（im Wind liegen 通常是迎風／暴露在風中），意思反了的風險 | Südwärts bläst der Wind. Die Wolke folgt dir, kippt Asche und Bimsstein auf dich.
+9-14 | UNNATURAL | 「macht schnell heiß und atemlos」缺受詞（einem），德語不能這樣用 machen | Er mahnt: Kräfte einteilen, Pausen machen, sauberes Wasser trinken. Die Luft voll Asche: Schnell heiß, schnell atemlos.
+10-10 | WRONG | 中文「船還沒有來」是還沒到，「Kein Schiff kam」是「根本沒有船來」，把未知講成肯定 | Noch kein Schiff. Der Strom kam zuerst.
+10-13 | TTS | 「Tür zu machte」分寫錯誤（zumachen 的過去式應連寫 zumachte），TTS 會念成三個斷開的字 | Wer gestern Türen schloss und brav wartete, kam nie mehr raus.
+10-25 | UNNATURAL | 「Zum ersten Mal … kein einziges Mal」兩個 Mal 疊在一句裡很拗口；中文的「歷史課」也掉了 | Zum ersten Mal unterbrichst du seine Stunde nicht.
+11-01 | UNNATURAL | 「Lange später」不是德語說法，應為 Viel später 或 Erst nach langer Zeit | Viel später verrät er, wer die zwei Freunde von gestern waren.
+11-06 | UNNATURAL | 「fuhr er retten」（fahren＋不定詞）在這裡很生硬，慣用是 zu Hilfe fahren | Der Ältere floh nicht. Mit der Flotte fuhr er zu Hilfe, starb in Stabiae.
+12-02 | WRONG | 「Am alten Sofa」是在沙發旁邊，中文是「沙發上」散著洋芋片 | Auf dem alten Sofa: noch deine Chips vom Fernsehen.
+12-04 | TTS | 「sechs bis siebenhunderttausend」沒有連字號會被念成「六到七十萬」；數字要念全 | Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone: sechshundert bis siebenhunderttausend.
+12-05 | UNNATURAL | 一句裡兩個冒號（…Geologiebehörde: Bester Schutz, simpel: Nicht…），用聽的會斷不開誰說了什麼 | Ein Vulkanologe der amerikanischen Geologiebehörde sagte: Bester Schutz? Nicht am Vulkan wohnen.
+13-04 | UNNATURAL | 句首「Also:」是翻譯腔的「總之」，片尾直接講就好 | Freut euch aufs nächste Abenteuer.
+共 27 條
