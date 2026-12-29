@@ -1,0 +1,106 @@
+{
+ "ep": "EP5",
+ "lang": "de",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 1,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP2",
+   "EP1"
+  ],
+  "draft_eps": [
+   "EP3"
+  ],
+  "lines": 213,
+  "sentences": 367,
+  "pause_lines": 25,
+  "pause_short": 1,
+  "pause_short_ratio": 0.04,
+  "opener_ratio": 0.02,
+  "sent_len_sd": 3.2,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "de-E-006",
+   "pattern": "(?i)\\b(?:du erstarrst|dir stockt der Atem|du schluckst|Gänsehaut|dein Herz (?:rast|setzt aus|bleibt stehen)|du atmest auf|du traust deinen Augen nicht|dir wird kalt)\\b",
+   "tier": 1,
+   "cat": "E",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    55
+   ]
+  }
+ ],
+ "repeats": {
+  "nuceria etwa sechzehn kilometer": [
+   59,
+   197
+  ],
+  "etwa sechzehn kilometer östlich": [
+   59,
+   197
+  ],
+  "sechzehn kilometer östlich im": [
+   59,
+   197
+  ],
+  "kilometer östlich im inland": [
+   59,
+   197
+  ],
+  "zwei freunde von gestern": [
+   186,
+   195
+  ],
+  "asche und bimsstein": [
+   141,
+   181
+  ],
+  "von weitem gucken": [
+   14,
+   28
+  ],
+  "blick von weitem": [
+   10,
+   116
+  ],
+  "vor dem ausbruch": [
+   26,
+   32
+  ],
+  "zäher als wasser": [
+   47,
+   53
+  ],
+  "gott der tricks": [
+   4,
+   6
+  ],
+  "dem alten sofa": [
+   1,
+   201
+  ]
+ }
+}

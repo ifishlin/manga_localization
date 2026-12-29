@@ -5,11 +5,11 @@ lang,draft=sys.argv[1],sys.argv[2]
 col={'en':'en字元上限','ja':'ja字數上限','de':'de字元上限'}[lang]
 rows=list(csv.DictReader(open(__file__.rsplit('/',1)[0]+'/送出.csv',encoding='utf-8-sig')))
 spec=importlib.util.spec_from_file_location('d',draft); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-D=m.D
+D=m.D; LIM=getattr(m,'LIM',{})  # 實測後放寬的上限 {id: chars}
 def n(t): return len(t.replace('(pause) ','').replace('(pause)',''))
 probs=[];tot=0;over90=0
 for r in rows:
-    i=r['id']; lim=int(r[col]); est=r['估的']=='是'
+    i=r['id']; lim=LIM.get(r['id'],int(r[col])); est=r['估的']=='是'
     if i not in D: probs.append((i,'缺')); continue
     t=D[i].strip(); tot+=1
     zp=r['中文'].count('（停）'); tp=t.count('(pause)')

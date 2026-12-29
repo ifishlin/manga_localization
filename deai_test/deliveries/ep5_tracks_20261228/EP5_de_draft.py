@@ -202,7 +202,7 @@ D = {
  "12-01": "Knopf gedrückt, ein Blinzeln, ihr seid im Labor. Diesmal spurt der Knopf, keine Panne.",
  "12-02": "Auf dem alten Sofa: noch deine Chips vom Fernsehen.",
  "12-03": "Er klopft die letzte Asche ab und checkt den Vesuv von heute.",
- "12-04": "Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone: an die siebenhunderttausend Leute.",
+ "12-04": "Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone heute: sechshunderttausend bis siebenhunderttausend Leute.",
  "12-05": "Ein Vulkanologe der amerikanischen Geologiebehörde sagte: Bester Schutz? Nicht am Vulkan wohnen.",
  "12-06": "Der klügste Rat der Forschung, findest du.",
  "12-07": "Schublade auf, Lohn vorgezählt, Schein für Schein. Nichts fehlt. (pause)",
@@ -228,7 +228,9 @@ N = {
  "9-08": "Forscher aus Neapel = Universität Neapel aus 8-21.",
  "10-15": "Archäologen weggelassen, Fundort und Zahlen bleiben; 340 ausgeschrieben.",
  "11-02": "Flottenkommandant zu Chef der römischen Flotte (TTS, Budget).",
- "12-04": "Menschen weggelassen; Gefahrenzone + Zahl reicht. Sehr knapp.",
+ "12-04": "stickman 實測：原句音檔只佔 0.86 倍，可到 1.4 倍 → 補回六十到七十萬、heute。字元上限依實測放寬到 142（LIM）。",
  "12-05": "pensioniert weggelassen, Behörde nach terms (amerikanische Geologiebehörde).",
  "12-09": "Lokis Doku statt Pompeji Doku, da kein Bindestrich erlaubt.",
 }
+
+LIM={"12-04":142}  # 實測音檔長度換算（98 字＝0.86 倍 → 1.25 倍≈142 字）

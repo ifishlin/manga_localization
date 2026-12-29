@@ -615,7 +615,7 @@ WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is m
   de: Er klopft die letzte Asche ab und checkt den Vesuv von heute.
 - 12-04 (limit 119 chars)
   zh: 它上一次噴發是在 1944 年。而今天，它周圍的危險區裡，還住著大約六、七十萬人。
-  de: Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone: an die siebenhunderttausend Leute.
+  de: Letzter Ausbruch neunzehnhundertvierundvierzig. Gefahrenzone heute: sechshunderttausend bis siebenhunderttausend Leute.
 - 12-05 (limit 119 chars)
   zh: 美國地質調查局一位退休的火山學家說過，躲過火山噴發最好的辦法很簡單：別住在火山旁。
   de: Ein Vulkanologe der amerikanischen Geologiebehörde sagte: Bester Schutz? Nicht am Vulkan wohnen.
