@@ -1,0 +1,112 @@
+0-01 | LOSS | The research hut’s ground floor is missing. | 夜十時、大学の研究小屋の一階。あるじの君はボロソファでテレビを見ていた。
+0-02 | LOSS | The channel name is shortened against the fixed spelling, and 番組 drops the documentary format. | ナショナルジオグラフィック、今年7月初放送のポンペイの記録3部作。
+0-03 | LOSS | The chips fall from your hand as soon as the host comes into frame. | 司会者が映るや、手のポテチが床に散った。(pause)
+0-04 | WRONG | いたずらの神のあの俳優 leaves it unclear that the actor played Loki. | あれはロキ役の俳優じゃないか。いたずらの神を演じた男が、古代ローマの遺跡でマイクを手に真顔だ。
+0-05 | LOSS | The joke is that Loki has switched to making documentaries. | ロキが役者をやめて記録番組に転向かと、まず思う。
+0-06 | LOSS | The professor doubts the trickster’s account of history specifically. | 次に、いたずらの神の語る歴史は信じていいのか。
+0-07 | UNNATURAL | ローマ人三人で makes the Romans sound like the people staging the reenactment. | 実在したローマ人三人を追い、ポンペイ最後の日を再現する。
+0-08 | WRONG | 三話で夜明け puts the scene at dawn. The source says dawn is still approaching. | 三話を見終えると夜明け前。暗い画面を見つめ、君は自分の掟を全部破ると決めた。(pause)
+1-01 | LOSS | The professor calls the assistant by phone. | 朝八時、電話でバイトの助手を呼ぶ。
+1-02 | WRONG | 卒業はせず states what he does. The joke is that he does not want to graduate. | 情報工学の留年生。卒業したくないし金もない。時給が出ればすぐ来る。
+1-03 | UNNATURAL | あくびしつつ来た彼 is stiff and loses the doorway beat. | 戸口であくびをしていたが、君の顔を見るなり飲み込んだ。
+1-05 | WRONG | 人々の明日を知っていて vaguely suggests knowing their future. He knows what is about to happen to them. | 町の人々に何が起こるか知っていて、見るに忍びないのが本音だ。
+1-06 | UNNATURAL | 町は時間の無駄 and 君の時間は高い sound translated. The excuse is about entering the town. | 町に入るのは時間の無駄、君の時間は貴重だという理屈だ。
+1-10 | LOSS | The repeated eruptions built up layer upon layer of fertile soil. | 怖いが、土が良すぎたのだ。噴火のたびに灰が積もって肥えた土の層になり、何でも育つ。
+1-11 | UNNATURAL | 食えぬと言われ can sound as if the adults called him personally incapable of making a living. | 歴史が大好きだった。だが大人に歴史じゃ食えないと言われ、情報工学へ。(pause)
+1-12 | LOSS | He earns his hourly wage from the professor by using history. | 今や君相手に歴史で時給を稼ぎ、大人の誤りを少しは証明した。
+2-01 | UNNATURAL | ボタン一つ does not clearly narrate the press, and the lights lose their setting. | 押すと、研究室の灯りが三度瞬く。(pause)
+2-02 | UNNATURAL | 土ぼこりの石畳の上 reads like a fragment of a literal translation. | 次の瞬間、二人は土ぼこりの舞う石畳に立つ。古代ローマの真昼の太陽が照りつける。
+2-04 | LOSS | The assistant checks the sun’s position. | 助手が太陽の位置を確かめる。噴火前日の正午ぴったり。時刻に狂いがなかったのはこの一度だけだ。
+2-10 | UNNATURAL | 慌てるな、と彼 and the dangling 誰も気にせず make the narration choppy. | 助手は君をなだめる。当時の手紙では噴火前から揺れが続いたが、地震の多いカンパニアでは誰も気にしなかった。
+2-12 | UNNATURAL | 強かったこと以外、正確な数字は不明だ awkwardly sets the known strength against the unknown figure. | 崩れた壁から推定するしかなく、強い地震だったが正確な規模は分からない。
+2-14 | UNNATURAL | 大噴火が、人々をまるごと埋めた sounds awkward, and the group is indistinct. | 約4000年前には、今回より激しい大噴火で青銅器時代の一団が丸ごと埋まった。ローマ人には神話も同然だ。
+3-02 | LOSS | The fragment sinks beneath the European plate and deeper into Earth. | イタリアの地下では、アフリカから分かれた小さなプレートが、欧州のプレートの下をゆっくり地球の奥へ沈む。
+3-04 | WRONG | The professor expects the rocks to have melted long ago. 溶けないのか loses that premise. | 地下の石はとっくに溶けたはずでは、と君。
+3-06 | UNNATURAL | 異変がいる sounds mechanical in this explanation. | 岩が溶けるには、急に圧力が下がるか、別の物質が混ざる必要がある。混ざるのはたいてい水だ。
+3-07 | UNNATURAL | 溶ける leaves the listener to infer whether the road, salt, or ice melts. | 水は岩の化学結合を弱める。凍った道に塩をまくと氷が溶けやすいのと同じだ。
+3-08 | UNNATURAL | 凶暴な火山 and マントルに染みて sound awkward aloud. | 激しく噴火する火山の多くは、水がマントルに入り込んで生まれる。
+3-09 | UNNATURAL | 水の何千倍、何百万倍も trails off without saying what is multiplied. | ベスビオのマグマは水の数千倍、時に数百万倍も粘る。中のガスは抜けられない。
+3-10 | UNNATURAL | 振った炭酸 sounds like someone shook carbonation itself. | 昇るマグマが地下の石灰岩を熱し、二酸化炭素を放出させる。マグマは振った炭酸飲料のように泡立つ。
+3-14 | WRONG | 溶岩が一番逃げやすい makes lava sound like the thing doing the escaping. | 火山といえば溶岩が怖いが、実は一番よけやすいと助手。
+3-15 | WRONG | The source says people can usually outrun lava, with an exception for very steep slopes. The Japanese makes escape categorical. | 溶岩の粘度は水の約1万倍から1億倍。さらさらでも室温の蜂蜜並み。よほどの急坂でなければ大抵逃げ切れる。
+3-16 | LOSS | バークレー omits the university affiliation. | 米カリフォルニア大バークレー校の火山学者いわく、溶岩流は家を潰すが、人は逃げられる。
+4-01 | UNNATURAL | 道をぶらぶら来た sounds awkward and loses his approach from farther down the road. | やがて空の布袋を背負った男が、道の先からぶらりと来た。
+4-04 | UNNATURAL | 親切に寄って行った attaches kindness awkwardly to the movement. | 追い払う間もなく、助手は世話を焼きに近寄った。
+4-05 | LOSS | 二千年近く前の生まれ loses the comparison with the assistant’s own birth. | 彼はどこでも地元の人と友達になる。相手が二千年近く年上でも。
+4-07 | LOSS | The merchant thanks the assistant repeatedly. | 商人は何度も礼を言い、嬉しそうにそちらへ。
+4-09 | LOSS | The professor looks down and sees the map upside down in the assistant’s hands. | 見下ろすと、助手の手の地図が逆さまだ。
+4-11 | WRONG | 墓石から suggests the professor gets up off the gravestone. He is beside it. | 君は墓石の脇で跳ね起き、半狂乱で怒鳴った。
+4-13 | UNNATURAL | 震え、両手には shifts abruptly from action to a static caption. | 助手はびくりと震え、逆さの地図を両手で抱えた。
+5-01 | LOSS | The Nunacria Gate name and the hedge on three seconds are both missing. | ヌケリア門をくぐり、誓いはたぶん三秒で崩れた。
+5-03 | WRONG | The opening states the population as settled before introducing the competing estimates. | 住人はおよそ1万人余り。学者の説は割れ、1万強とも2万近いとも。
+5-05 | UNNATURAL | 空っぽの袋の商人 and 袋持ち obscure the gag that everyone is carrying the same kind of sack. | 空の布袋を背負う商人を探すが、皆が布袋を背負っている。
+5-06 | UNNATURAL | 頭の中で町を広げる sounds literal. The assistant is mentally laying out a map. | 助手は頭の中に町の地図を広げる。パン屋、中央浴場、いちば、大広場、町の外への道。商人はどこにいてもおかしくない。
+5-10 | LOSS | Looking at the bread in his hand sets up the immediate reversal. | 手のパンを見て、少し食べる気が失せた。で、食べた。
+5-11 | LOSS | The exceptionally fertile volcanic soil on the slope is a callback to the earlier explanation. | 角の屋台は酒も売る。山の肥えた火山土で育ったブドウの酒だ。
+5-12 | LOSS | The earthenware pots are set into the counter. | 石の台に埋め込んだ陶器の壺がずらり。中には熱々の料理。
+5-16 | WRONG | 飯はバイト代に入る can sound like the meal itself counts as pay. He is thinking about whether he will be paid for the time. | この食事の時間は時給に入るまいと、彼は胸算用する。
+6-04 | UNNATURAL | 三人で笑いが止まらない is an awkward attachment. | ワインから星、星から海の魚へと話が弾み、三人の笑いが止まらない。
+6-05 | WRONG | 聞かぬふり means he pretends not to listen. He tries to avoid listening. | 君は横で二度目の屋台飯を食べ、なるべく耳を貸さない。
+6-08 | WRONG | 30キロ以上 gives a lower bound. The source estimates a little over 30 kilometres. | ミセヌムは湾の対岸、30キロ余り。ローマ時代の船で数時間だ。
+6-10 | UNNATURAL | 長く長く手を振った sounds translated. | 別れ際、おじは助手の肩を叩き、少年はいつまでも手を振った。
+7-02 | LOSS | The merchant is crouching and going through the sandals pair by pair. | 商人は棚の前にしゃがみ、サンダルを一足ずつ見る。来たついでらしい。
+7-03 | WRONG | 帰らせる implies sending him home. The professor wants to get him out of town. | 穏便に町から出すため、占い師のふりをする。
+7-04 | UNNATURAL | 災いが来る sounds translated and weakens the fortune-teller delivery. | 思わせぶりに手を取り、今日ポンペイに残ると大変な目に遭うと告げる。(pause)
+7-06 | UNNATURAL | 選びに戻り is awkward aloud, and the dismissive wave is missing. | 手を振ってサンダル選びを続け、君を哀れむ目で見た。
+7-07 | WRONG | 見かねた adds exasperation. The assistant watches for a while and finally plucks up the courage. | そばで見ていた助手が、意を決して商人に響く言い方を試す。
+7-08 | UNNATURAL | ナポリはサンダルの大安売り中 makes the whole city the subject of 安売り中. | ナポリでサンダルが大安売りで、急がないと売り切れると伝える。
+7-10 | LOSS | The nobody-believes/everybody-believes punch line becomes a general preference. | 真実は誰も信じず、安売りは皆信じる。君は人類学の大発見を胸に刻む。
+7-11 | WRONG | The direction he invents is the sole escape route. 助手の出まかせ makes the lie itself the route. | 助手がでっち上げた行き先が唯一の活路とは、まだ誰も知らない。
+8-02 | UNNATURAL | 通りを何度も反響した uses the wrong particle with 反響する. | 遠くで大きな雷のような音がして、通りに何度もこだました。(pause)
+8-03 | LOSS | The sound comes from the summit blasting magma upwards. | ベスビオの山頂がマグマを噴き上げた音だ。
+8-04 | LOSS | The darker patches are stained by mud and ash. | 振り返ると、ベスビオから巨大な雲が傘松の形で真っすぐ天へ伸びる。白い所も、泥や灰で黒ずんだ所もある。
+8-05 | UNNATURAL | 全然遠くない leaves the narrator’s callback hanging without a clear viewpoint. | 昨日は遠くからひと目のはずが、今はすぐ目の前だ。
+8-06 | WRONG | The gas is dissolved in the compressed magma. The current syntax leaves it dissolved somewhere in the chamber. | 歩きながら助手が解説。地下のマグマだまりは高圧で、ガスはマグマに溶け込む。
+8-07 | UNNATURAL | 巨大な炭酸を開ける omits the can being opened. | 山頂が裂けると、巨大な炭酸飲料の缶を開けたように、過熱ガスが狭い口から超音速で噴き出す。
+8-08 | UNNATURAL | The dangling subject makes the thing drawing in the air sound as though it becomes the hot current. | 周りの冷たい空気も吸い込まれて熱せられ、熱気流となって成層圏へ昇る。
+8-14 | UNNATURAL | 風が噴煙柱を向けた sounds mechanical. The wind happens to carry the high plume toward town. | 折しも風は高い噴煙柱をポンペイへ流す。
+8-18 | UNNATURAL | 何が、と君 leaves the question sounding cut off. | 何なら危険なのかと君が聞くと、助手は黙って足を速めた。
+8-21 | LOSS | ナポリ大学 omits Federico II from the university name. | ナポリ・フェデリコ二世大の法医人類学者は、生涯ポンペイの犠牲者を研究した。
+9-02 | LOSS | 湾 drops the name of the Bay of Naples from the route explanation. | ナポリ湾を西から東へ、ミセヌム、ポッツオーリ、ナポリ、ヘルクラネウム、ベスビオ、ポンペイ。南にスタビアエ、沖にカプリ島。
+9-05 | LOSS | At a minimum, they would have to run all the way through Stabiae. | 南なら、少なくとも数キロ先のスタビアエを走り抜く。
+9-07 | WRONG | 早さ is ambiguous between running speed and an early departure. The source stresses getting out early. | 朗報、ベスビオは溶岩の川を流さない。悲報、熱い灰とガスを高速で噴く。だから早く逃げるのが肝心だ。
+9-08 | UNNATURAL | 多くが北へ、遺体は leaves the first clause unfinished and blurs what the survivors’ records establish. | ナポリの学者によれば、北にも南にも逃げた人はいた。生存者の記録では大半が北へ逃げ、犠牲者の遺体は主に南で見つかった。
+9-09 | LOSS | 浴場 drops the callback to the central baths on the assistant’s mental map. | 助手の方針は単純。ナポリへ行く。ベスビオへは行かない。中央浴場にも寄らない。
+9-11 | LOSS | The source explicitly hedges the estimate of just over 20 kilometres. | ポンペイからナポリまで、およそ20キロ強。
+9-13 | UNNATURAL | The repeated は makes the final clause stumble, and 灰まみれ loses the ash on the professor’s head. | 商人の袋は空っぽ、君の頭は灰だらけ。先頭の助手は脚が震えても歩みを緩めない。
+9-14 | LOSS | The advice includes drinking a little when clean water is available, and the ash makes them hot as well as breathless. | 力を温存し、休み休み歩けと助手。きれいな水があれば少し飲む。灰で暑く、息が上がりやすい。
+9-17 | LOSS | 古典 leaves out that the library held Greek and Roman classics. | ローマの富裕層の保養地だ。大理石の邸宅やギリシャとローマの古典を収めた図書館も。
+9-19 | WRONG | 風向きが逆 suggests a reversal or an exact opposite direction. The wind is blowing elsewhere. | 噴火から数時間は風がよそへ吹き、灰はほぼ降らず、通りの人ものんびりしていた。
+9-23 | UNNATURAL | 安全は火山から遠いほどいい attaches the comparison awkwardly to 安全. | ヘルクラネウムからナポリの町外れまでさらに数キロ。安全を考えれば、火山から遠いほどいい。
+9-24 | WRONG | They finally stop outside Naples. 端に着いた only says they reach its edge. | 真夜中、やっとナポリの町の外で止まる。
+10-05 | UNNATURAL | 高速道路の速さ attributes speed to the road, and 100メートルほどで leaves the ascent implicit. | 雲は濃く重く、100メートルほどしか昇れず、加速して地面へ落ち、灼熱の砂嵐となって高速を走る車の速さで迫る。
+10-10 | UNNATURAL | 前に and 先に repeat the same comparison, and 着いた sounds mild for a pyroclastic flow. | 船より先に火砕流が押し寄せた。
+10-11 | UNNATURAL | 遠くの暗い赤 sounds like a color swatch. | 遠くの赤黒い光を見つめ、君は黙った。
+10-12 | UNNATURAL | 人を全て奪った leaves out 命 and sounds incomplete. | 翌朝、また灼熱の火砕流がポンペイを襲い、残っていた人の命を全て奪った。
+10-13 | LOSS | 昨日 ties the deaths back to the people who shut their doors the previous day. | 昨日、戸を閉めて灰がやむのを待った人は出てこない。
+10-15 | WRONG | The count is of people represented by the remains, and the beach is the ancient shoreline. | 彼は静かに続ける。考古学者がヘルクラネウムの旧海岸の船小屋と浜で発見した遺骨は、最新集計で340人分。
+10-17 | UNNATURAL | 骨に姿勢がない sounds as though individual bones should have a posture. | 遺骨の多くに、焼死体に多い体を丸めたボクサーの姿勢はない。
+10-18 | UNNATURAL | 死が速すぎて痛む間もなかった is less natural than describing the victims’ experience. | あの学者は、死があまりに早く痛みを感じる暇もなかったと見る。一方、じわじわ熱せられ窒息したという研究もあり、決着はつかない。
+10-19 | LOSS | The fragment was inside one victim’s skull and was identified as that person’s brain. | その学者は犠牲者の頭蓋骨の中にガラス状の破片を発見。調べると、その人の脳だった。
+10-21 | TTS | 約4から6メートル leaves the first number without its unit and makes the approximation’s scope less clear aloud. | ポンペイは厚さ4メートルから6メートルほどの灰と軽石に埋もれ、千年以上眠った。1748年に本格的な発掘が始まる。
+10-24 | UNNATURAL | 灰色の上空 sounds technical for someone silently looking at the sky. | 君は助手の後ろで、灰色の空を見つめ、黙っていた。(pause)
+10-25 | LOSS | 歴史 is missing from the callback to the assistant’s history lessons. | 歴史講義を一度も遮らないのは初めてだ。
+11-01 | UNNATURAL | 助手が昨夜の友達が誰か stacks two が clauses and makes the reveal stumble. | 長い沈黙のあと、助手は昨夜の友達の正体を明かす。
+11-02 | WRONG | Both Pliny names depart from the requested fixed spellings. | 少年は小プリニウス。おじはミセヌム駐留のローマ艦隊司令官、大プリニウス。(pause)
+11-03 | LOSS | The fixed spelling, the bay’s northwest corner, and the fact that he lived there need restoring. | 小プリニウスは約17歳。湾の北西、ミセヌムのおじ宅に母と住んでいた。
+11-04 | WRONG | だいプリニウス departs from the fixed spelling. | その日の大プリニウスはいつも通り。日光浴、水風呂、軽食、寝転んで読書。
+11-05 | LOSS | The boy’s mother runs over to tell his uncle about the cloud. | 昼過ぎ、少年の母が奇妙な雲を知らせにおじの所へ駆けてきた。
+11-06 | LOSS | The fleet crosses the bay to rescue people, and the fixed spelling needs restoring. | 大プリニウスは逃げず、救助に艦隊で湾を渡り、スタビアエで死んだ。
+11-07 | WRONG | しょうプリニウス departs from the fixed spelling. | 小プリニウスはその日を手紙二通に記した。この噴火唯一の目撃記録だ。
+11-08 | LOSS | The light goes out suddenly in the locked room. | その闇は月のない夜でも曇りの夜でもなく、鍵をかけた部屋で急に灯りが消えたようだ、と。
+11-10 | LOSS | ひとりは歴史へ loses the payoff that he wrote the day into history. | 助手を見る。昨夜の友達ふたり。ひとりは灰へ、ひとりはあの日を書いて歴史に残した。
+11-12 | LOSS | The town is inland, and survivors moved there to settle. | ヌケリアはポンペイの東約16キロの内陸だ。噴火で壊れず、のちにポンペイの生存者も移り住んだ。
+11-14 | UNNATURAL | 一生知らない hangs as a separate statement and weakens the paired reveal. | 助手が騙して救ったとは、生涯知らない。
+12-05 | LOSS | The volcanologist gives this as the best way to survive an eruption. | 米国地質調査所の元火山学者いわく、噴火を逃れる最善策は火山のそばに住まないことだ。
+12-07 | LOSS | Opening the drawer is part of the payment beat. | 引き出しを開け、バイト代を一枚ずつ数えて渡す。一円も欠かさず。(pause)
+12-09 | LOSS | The channel uses the fixed full name, and he rewatches from the beginning. | 黙ってナショナルジオグラフィックに戻し、ロキのポンペイを頭から見直す。
+12-10 | WRONG | The source gives the professor’s judgment. The Japanese states it outright. | 今度はロキの話が全部本当だと思う。
+13-01 | UNNATURAL | でしょう switches the storyteller to polite style. | さて、次はどこへ行くのだろう？(pause)
+13-02 | UNNATURAL | 決めていません switches the storyteller to polite style. | 正直、はかせ自身もまだ決めていない。
+13-03 | UNNATURAL | です switches the storyteller to polite style. | 行き先も、やることも、全部まだ白紙だ。
+DONE 111 problems

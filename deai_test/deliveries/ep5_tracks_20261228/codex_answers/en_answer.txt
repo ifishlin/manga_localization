@@ -1,0 +1,92 @@
+0-01 | LOSS | The lab’s first-floor location is missing. | First floor of the campus research shack, ten p.m. You run the lab. You're sunk into a beat-up couch watching TV.  
+0-02 | UNNATURAL | The comma before “premiered” makes the sentence stumble. | National Geographic. A three-part Pompeii documentary that just premiered this July.  
+0-08 | LOSS | The Doc makes a decision here. “Break all your rules” makes it sound as if he’s already acted. | Three episodes later, it's nearly dawn. You stare at the black screen and decide to break every rule. (pause)  
+1-01 | LOSS | “Call in” leaves the phone call implicit. | At eight a.m., you phone your part-time assistant to come in.  
+1-02 | LOSS | “Won’t graduate” misses that he’s already overdue and is in no hurry to finish. | Broke, overdue for his computer science degree, and in no rush. Pay hourly and he comes running.  
+1-04 | LOSS | The rule requires keeping well away from the city walls. | You lay down the rules. Watch from way outside the walls. No going in.  
+1-06 | UNNATURAL | “Your time is expensive” sounds translated. | You say going in wastes time, and your time doesn't come cheap.  
+1-08 | LOSS | The distance is measured from the crater. | Pompeii's only about ten kilometers from Vesuvius's crater, he says. You can see the peak from town.  
+1-09 | LOSS | The Doc asks whether they were afraid of dying. | You ask if those Romans feared for their lives that close to a volcano.  
+1-10 | WRONG | The eruptions left ash that formed fertile soil. “Rich ash” skips that distinction. | They were scared, he says, but the soil was too good. Eruptions left layers of ash that made rich soil. Anything you planted grew.  
+1-11 | LOSS | “Computers” drops the computer science degree callback. | He loved history as a kid. Adults said it wouldn't pay, so he chose computer science. (pause)  
+1-12 | LOSS | The joke is that the Doc is now paying him by the hour for history. | Now you're paying him by the hour for history. That kind of proves the grown-ups wrong.  
+2-01 | UNNATURAL | “Button pressed” sounds like a status message. | You press it. Lights flash three times. (pause)  
+2-04 | UNNATURAL | “The only spot on moment” makes the timing joke hard to parse. | Your assistant checks the sun. Noon, the day before the eruption. Your timing is spot on, for the only time this whole trip.  
+2-05 | UNNATURAL | “Which day that was, scholars still argue” sounds translated. | Scholars still argue over the date. Tradition says August, but a date written in charcoal and a pile of fall fruit turned up. Now some think it was in the fall.  
+2-07 | UNNATURAL | “Waiting for a volcano” sounds as though you’re waiting for the mountain itself. | Waiting for an eruption beside a graveyard. Very efficient, you think.  
+2-10 | LOSS | The source specifies letters. “Campania always shook” overstates how often it happened. | He says relax. Letters from back then say the ground shook for days before the eruption. Quakes were common in Campania, so nobody gave it much thought.  
+2-11 | LOSS | “Rattled” downplays the widespread damage. | A dozen or so years back, a major quake wrecked much of the city. Lots of houses still need repairs.  
+2-12 | UNNATURAL | “How big that one was, scientists can only guess” and “Exact number, nobody knows” sound translated. | Scientists can only estimate from the collapsed walls. It was a strong quake, but nobody knows exactly how strong.  
+2-13 | UNNATURAL | “Last fire” sounds like a wildfire or a fire on the mountain. | Vesuvius has been quiet for centuries. They say it last erupted nearly three hundred years ago.  
+2-15 | LOSS | “Vines” drops the grapes and weakens the later wine callback. | To Pompeians, Vesuvius was just a mountain covered in grapevines, not a volcano. (pause)  
+3-04 | LOSS | The Doc asks why all the rock hasn’t melted already. | You ask why all the rock down there hasn't melted by now.  
+3-06 | LOSS | The pressure drop is sudden. | To melt rock, the pressure has to drop suddenly, or something has to mix in. Usually that's water.  
+3-07 | UNNATURAL | “The ice melts far easier” sounds awkward in this explanation. | Water weakens bonds in rock. Think of salt on an icy road, making the ice melt faster.  
+3-09 | LOSS | “Thousands to millions” flattens the escalation to “even millions,” and “thicker” can suggest density. | Vesuvius's magma is thousands, even millions, of times as viscous as water. Gas gets trapped inside.  
+3-12 | UNNATURAL | “At huge speed” is unidiomatic. | Pressure builds until magma bursts through the rock above and shoots out of the summit vent at tremendous speed.  
+3-15 | WRONG | “Unless it’s steep” leaves the terrain unnamed and drops “very.” | Lava's about ten thousand to a hundred million times as viscous as water. The runniest is like room-temp honey. You can usually outrun it, except on very steep slopes.  
+3-17 | LOSS | “You breathe out” leaves out the Doc’s relief. | Relieved, you ask what the real danger is.  
+4-02 | LOSS | The trader is buying sandals in bulk to resell. | A trader bound for Nuceria, an inland town about sixteen kilometers east of Pompeii, to buy sandals in bulk to resell.  
+4-03 | LOSS | The trader first unfolds the map. | He unfolds a map and turns it this way and that. He looks utterly lost.  
+4-06 | LOSS | The long look at the map sets up the confidence of the wrong answer. | He takes the map, pores over it awhile, then points ahead with total confidence.  
+4-08 | UNNATURAL | “The way he pointed is straight to” is awkward aloud. | Except he pointed straight at Pompeii's gate. (pause)  
+4-09 | LOSS | The reveal is that the assistant is holding the map upside down. | You look down. He's holding the map upside down.  
+4-15 | LOSS | They have to get the trader out as well as find him. | That man shouldn't die here. You have to go in and get him out.  
+5-01 | LOSS | The entrance is specifically the Nucerian Gate. | You enter through the Nucerian Gate. That vow lasts maybe three seconds.  
+5-03 | WRONG | The opening turns an estimate into a certainty, and “nearly twenty” drops “thousand.” | About ten thousand or more live here. Scholars still argue. Just over ten thousand, some say. Nearly twenty thousand, say others.  
+5-04 | WRONG | “Every block” introduces a regular spacing the Chinese doesn’t give. | Fountains splash all along the street. Your assistant stops to wash his hands at every one.  
+5-07 | UNNATURAL | “Drift further off task” sounds like workplace feedback. | You search the forum, the market, then the bakery. You keep getting sidetracked.  
+5-10 | WRONG | He hesitates briefly over the bread in his hand. “Lose your appetite” is stronger. | You look at the bread in your hand and hesitate. Then you eat it.  
+5-11 | LOSS | The grapes grow on the mountainside, linking the wine to the earlier view of Vesuvius. | The corner stall sells wine made from grapes grown in that rich volcanic soil up the slope.  
+5-12 | LOSS | The jars are set into the counter. | Clay jars of steaming food are set into the stall's stone counter.  
+5-15 | WRONG | “Triple his share” suggests assigned portions. The comparison is how much each ate. | Forty minutes at the food stand, and you eat three times as much as he does.  
+5-16 | WRONG | The assistant figures the meal probably won’t count as part of his compensation. “Come out of his wages” means a deduction. | He figures the meal probably won't count as part of his pay.  
+6-02 | UNNATURAL | “Found” breaks the present-tense narration. | Your assistant does find something. Two new friends.  
+6-03 | WRONG | “He’s seen things” suggests trauma. The uncle comes across as worldly and talkative. | A teenager and his uncle, who looks like he's been around and has plenty to say.  
+6-05 | LOSS | The Doc is actively eating his second round while trying to tune them out. | You sit nearby, eating your second round of hot food, trying not to listen.  
+6-08 | UNNATURAL | “Thirty some kilometers off, over the water” and “a Roman ship made it” sound stiff. | Misenum is thirty-odd kilometers across the bay. A Roman ship could get there in a few hours.  
+6-09 | UNNATURAL | “Secretly breathe out” sounds translated and obscures the sigh of relief. | You let out a quiet sigh of relief, then pretend you just ate too much.  
+7-02 | UNNATURAL | “Crouched at a shelf” and “Since he’s here, why not browse” sound stiff together. | He's crouched by a shelf, looking at sandals pair by pair. Might as well browse while he's here.  
+7-06 | UNNATURAL | The hanging “with a pitying look” makes the action awkward to read aloud. | He waves you off, gives you a pitying look, and goes back to the sandals.  
+7-07 | LOSS | He watches for a while before working up the nerve to intervene. | After watching awhile, your assistant works up the nerve to try a pitch the trader will buy.  
+7-08 | UNNATURAL | “Come late, they’re gone” sounds translated. | He says there's a big sandal sale in Naples. Get there late and they'll be gone.  
+7-10 | UNNATURAL | “Everyone buys a sale” blunts the punch line. | Nobody buys the truth. Everybody buys a bargain. A major anthropological discovery, you note.  
+7-11 | WRONG | The assistant made up a reason to head toward Naples. He didn’t invent the route itself. | You don't know it yet, but his made-up lead just sent you the only way out alive.  
+8-04 | LOSS | The dark parts are stained by dirt as well as ash. | You turn. Vesuvius shoots up a huge cloud shaped like an umbrella pine. It's white in places and stained dark elsewhere by dirt and ash.  
+8-06 | LOSS | The gas is dissolved in the magma under pressure. | As you walk, he explains that the magma chamber holds magma under pressure, full of dissolved gas.  
+8-08 | WRONG | “Fires a hot plume at” makes the stratosphere sound like a target. The plume rises into it. | It draws in cold air, heats it, and sends a hot plume straight up into the stratosphere.  
+8-10 | WRONG | The source says the cloud can melt lead and specifies no object. | That rising cloud is hot enough to melt lead.  
+8-15 | LOSS | The falling pumice tickles their heads. | At first, bits of pumice drift down like snow and tickle the tops of your heads.  
+8-16 | UNNATURAL | “It falls bigger” is unidiomatic and obscures that larger pieces weigh down the roofs. | Bigger pieces come down harder, hour after hour, until their weight starts caving in roofs.  
+8-21 | LOSS | “University of Naples” drops Federico II from the university’s name. | A forensic anthropologist at Naples Federico II University spent his life studying Pompeii's dead.  
+8-24 | UNNATURAL | “Pumice on your heads” turns the continuing fallout into a static description. | Pumice rains on your heads. None of you stops.  
+9-07 | UNNATURAL | “Scorching, fast ash and gas” sounds translated. | Good news, no rivers of lava from Vesuvius. Bad news, scorching ash and gas rush out. You need to leave early.  
+9-08 | LOSS | “Accounts mostly point north” is vague about the claim that most survivors went north. | The Naples scholar says people escaped north and south. From survivors' accounts, most went north. Most of the victims' bodies turned up in the south.  
+9-13 | UNNATURAL | The string of fragments leaves the main action without a finite verb. | The trader's sack is still empty. You're covered in ash. Your assistant leads, his legs shaking, but he never slows down.  
+9-21 | UNNATURAL | “Some dozen kilometers” is awkward American English. The cloud’s arrival is still ahead of them. | He shakes his head. Herculaneum's only a dozen or so kilometers from Pompeii and closer to Vesuvius. The scorching cloud will hit here first. No hiding.  
+9-24 | UNNATURAL | “Late night, you finally stop” is awkward and loses the middle-of-the-night timing. | At midnight, you finally stop outside Naples.  
+9-25 | LOSS | The empty sack is a callback to the sandals the trader still hasn’t bought. | The trader flops down, his empty sack for a pillow. Your assistant's legs still shake, now from exhaustion.  
+10-03 | UNNATURAL | “Losing its push” sounds translated and turns an imminent change into one already underway. | Gas in the magma is running out, he says, so the eruption will lose force.  
+10-05 | LOSS | The flow hits the ground and then races outward at highway speed. | Too heavy, the cloud rises about a hundred meters, then falls faster and faster. It hits the ground and races outward like a scorching sandstorm at highway speed.  
+10-06 | UNNATURAL | “Choking thick” is awkward, and “for kilometers” drops “several.” | A pyroclastic flow can hit nearly a thousand degrees Celsius, choke you, and race for several kilometers.  
+10-08 | LOSS | “In the dark of night” drops the middle-of-the-night timing. | Around midnight, the first flow hits Herculaneum, to the west, while it's still dark.  
+10-11 | UNNATURAL | “Watch that distant dark red” leaves the color without a noun. | You stare at the dark red glow and say nothing.  
+10-14 | LOSS | The sound of the fountains and the scoring on the loaf are callbacks. | You think of the hot food stand, the splashing fountains, that loaf scored into eight wedges.  
+10-15 | UNNATURAL | “On Herculaneum’s old shore, boathouses and beach” is hard to parse aloud and leaves out the archaeologists. | He speaks softly. Archaeologists found over three hundred skeletons in boathouses and on the beach at Herculaneum's old shore. The latest count is 340.  
+10-17 | UNNATURAL | “The curled up boxer pose that burns usually leave” sounds translated. | Most skeletons lack the curled-up boxer's pose typical of burn victims.  
+10-18 | LOSS | “Others say” drops the attribution to other studies. | The scholar thinks they died too fast to feel pain. Some studies say they were slowly baked and suffocated. Neither side has convinced the other.  
+10-22 | UNNATURAL | “Ash wrapped the victims” sounds too gentle for the bodies being encased. | Ash encased Pompeii's victims. As their bodies decayed, they left human-shaped cavities.  
+10-25 | LOSS | The callback is that the Doc listened from start to finish without interrupting. | It's the first history lesson you let him finish uninterrupted.  
+11-03 | UNNATURAL | “At his uncle’s in Misenum, northwest on the bay” is awkward as spoken geography. | About seventeen, he lived with his mom at his uncle's place in Misenum, at the bay's northwest corner.  
+11-04 | UNNATURAL | “Did his usual: sun” sounds like a list of notes. | Pliny the Elder followed his usual routine. He sunbathed, took a cold bath, ate a simple meal, then lay down to read.  
+11-05 | UNNATURAL | “Tell the uncle of a strange cloud” sounds stiff and impersonal. | After noon, the boy's mother rushed to tell his uncle about a strange cloud in the sky.  
+11-06 | LOSS | “Took the fleet over” drops the crossing of the bay. | He didn't flee. He took the fleet across the bay to rescue people and died at Stabiae.  
+11-08 | LOSS | The lamp goes out suddenly, and the listener is meant to imagine being inside the locked room. | He said it wasn't like a moonless or cloudy night. It was like being in a locked room when the lamp suddenly goes out.  
+11-09 | UNNATURAL | “Named these sky piercing columns Plinian eruption columns” repeats “columns” awkwardly. | Volcanologists later called these towering columns Plinian eruption columns, after him.  
+11-13 | LOSS | The trader finally makes the bulk purchase he set out to make. | He bought a sackful of sandals in bulk. Regular price. No sale. (pause)  
+12-03 | UNNATURAL | “Looks up today’s Vesuvius” sounds like he’s looking up a daily edition. | Your assistant dusts off the last ash and looks up how Vesuvius is doing today.  
+12-05 | UNNATURAL | “Said the best way to dodge an eruption” hangs before the quoted advice. | A retired U.S. Geological Survey volcanologist said the best way to survive an eruption was simple. Don't live near a volcano.  
+12-06 | UNNATURAL | “Soundest science advice” is awkward American English. | The best scientific advice you've ever heard.  
+12-07 | UNNATURAL | “Not one short” leaves the unit unclear and weakens the stingy Doc’s punch line. | You open the drawer and count out his pay, bill by bill. Every last dollar. (pause)  
+13-03 | UNNATURAL | “All still a blank” sounds translated. | Where to go, what to do. It's all still up in the air.  
+DONE 91 problems

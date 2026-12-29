@@ -1,0 +1,112 @@
+0-01 | LOSS | The lab’s location on the ground floor and the battered sofa are missing. | Zehn Uhr abends, unten im Forschungshäuschen. Du hast das Labor und hängst auf dem ollen Sofa vorm Fernseher.
+0-02 | LOSS | It is a documentary that premiered in July this year. | National Geographic. Dreiteilige Pompejidoku, Premiere erst im Juli.
+0-03 | LOSS | The host steps into frame and the chips scatter. | Der Moderator im Bild, deine Chips überall. (pause)
+0-04 | UNNATURAL | Gott der Tricks sounds translated and Der Mann blurs the actor reveal. | Ist das nicht Loki? Der Schauspieler, der den Gott der List spielt, steht todernst mit Mikrofon in Roms Ruinen.
+0-05 | WRONG | Vorbei sounds final on its own and hört auf leaves out what Loki quits. | Erster Gedanke: Oje. Loki spielt nicht mehr, er dreht Dokus.
+0-06 | UNNATURAL | Geschichte vom Gott der Tricks can sound like a story about him. | Und kann man dem Gott der List Geschichte abnehmen?
+0-08 | WRONG | You make a decision that goes against your own rules here. | Drei Folgen später dämmert es. Der Schirm ist schwarz. Dein Entschluss sprengt jede Regel. (pause)
+1-01 | LOSS | You call the assistant over. | Acht Uhr. Anruf: Dein Assistent soll kommen.
+1-02 | LOSS | The student actively avoids graduating. | Informatik. Will ewig studieren. Pleite. Für Stundenlohn stets parat.
+1-03 | UNNATURAL | A yawn getting stuck in the throat sounds awkward in German. | Er kommt gähnend rein. Er sieht dich und schluckt das Gähnen runter.
+1-04 | LOSS | The rules explicitly require staying outside the city. | Die Regeln: Draußen bleiben, nur von Weitem gucken.
+1-06 | WRONG | It is entering the city that would waste your time. | Reingehen kostet Zeit. Und deine ist teuer, sagst du.
+1-07 | LOSS | The assistant gives the quiet history lesson himself. | Er nickt und gibt dir leise Geschichtsunterricht.
+1-08 | WRONG | The distance is to the crater, distinct from the visible summit. | Etwa zehn Kilometer bis zum Krater, sagt er. Den Gipfel sieht man aus der Stadt.
+1-09 | LOSS | You ask whether the Romans fear for their lives. | Du fragst: So nah am Vulkan, hatten die keine Todesangst?
+1-10 | WRONG | The eruptions leave layers of fertile soil. Fette Asche makes the ash itself sound rich. | Doch, sagt er. Aber jede Ascheschicht machte den Boden fruchtbarer. Da wuchs alles.
+1-11 | LOSS | He has loved history since childhood. | Seit Kindheit liebt er Geschichte. Brotlos, hieß es. Also Informatik. (pause)
+1-12 | LOSS | You are the one paying him for his history knowledge. | Jetzt zahlst du ihm für Geschichte. Die Erwachsenen lagen wohl falsch.
+2-05 | UNNATURAL | Ein Datum in Holzkohle sounds like a date found in charcoal. | Über den Tag streiten Forscher. Früher hieß es August. Dann fand man ein mit Kohle geschriebenes Datum und Herbstfrüchte. Nun tippen manche auf Herbst.
+2-09 | WRONG | Kaum gefasst suggests you have already recovered somewhat. | Eh du dich fängst, bebt es schon wieder.
+2-10 | WRONG | The letters are from that time, and earthquakes are common in Kampanien. Dauernd overstates it. | Keine Panik, sagt er. Briefe von damals berichten von tagelangem Beben. In Kampanien bebt es oft. Keiner nahm das ernst.
+2-11 | UNNATURAL | Die Stadt lag schief sounds as if the entire city tilted. | Vor gut zehn Jahren gab es ein schweres Beben. Viele Häuser sind bis heute beschädigt.
+2-12 | WRONG | Scientists infer the severity from the ruins. Ablesen suggests a direct reading. | Aus Mauerresten schließen Forscher: Das Beben war heftig. Wie heftig, weiß keiner.
+2-13 | UNNATURAL | Zuletzt Feuer is a stiff fragment for the previous eruption. | Der Vesuv schwieg Jahrhunderte. Letzter Ausbruch wohl vor knapp dreihundert Jahren.
+2-14 | WRONG | The source describes people being buried. It does not specify a whole settlement. | Vor etwa viertausend Jahren brach der Vesuv noch heftiger aus und begrub Menschen der Bronzezeit. Für die Römer klang das wie ein Mythos.
+3-03 | UNNATURAL | Tief und heiß genug attaches to the wrong subject, and Leichtes drops the comparison. | Die Platte war nasser Meeresboden. Sinkt sie tief genug, schmilzt der Erdmantel darüber. Das leichtere Magma steigt auf.
+3-04 | WRONG | You ask why all the rock has not already melted. | Du fragst: Ist bei der Hitze längst alles geschmolzen?
+3-06 | UNNATURAL | Etwas mischt mit sounds like someone getting involved. | Damit Fels schmilzt, muss der Druck plötzlich sinken oder etwas dazukommen. Meist ist es Wasser.
+3-08 | LOSS | This refers to many of the world’s fiercest volcanoes. Wilde Vulkane is vague. | Bei vielen der heftigsten Vulkane sickert erst Wasser in den Erdmantel.
+3-09 | UNNATURAL | The genitive is des Vesuvs. | Das Magma des Vesuvs ist tausendfach bis millionenfach so zäh wie Wasser. Darin stecken die Gase fest.
+3-10 | WRONG | The magma itself bubbles as heating releases carbon dioxide from the limestone. | Aufsteigendes Magma erhitzt Kalkstein. Kohlendioxid wird frei, das Magma sprudelt wie geschüttelte Limo.
+3-15 | LOSS | The comparison specifies room temperature honey and says people can usually outrun lava. | Lava: etwa zehntausend bis hundert Millionen Mal so zäh wie Wasser. Selbst dünne ist honigzäh. Außer am Steilhang läuft man ihr meist davon.
+3-19 | UNNATURAL | Still beschließen reads like a literal translation. | Du nimmst dir vor, ihn künftig weniger zu fragen.
+4-01 | LOSS | He carries the empty cloth sack on his back. | Ein Mann schlendert heran, einen leeren Stoffsack auf dem Rücken.
+4-02 | LOSS | The merchant is sourcing sandals to resell. | Ein Händler will Sandalen zum Weiterverkauf holen. Nuceria, rund sechzehn Kilometer östlich im Inland.
+4-03 | WRONG | He unfolds the map and looks back and forth. He does not turn it around. | Er klappt die Karte auf, schaut hin und her. Sichtlich verirrt.
+4-04 | LOSS | The unfinished gesture is an attempt to wave the merchant away. | Bevor du ihn wegwinken kannst, eilt dein Assistent zu ihm.
+4-08 | UNNATURAL | Der Finger is clumsy as the subject of the reveal. | Nur zeigt er genau aufs Tor von Pompeji. (pause)
+4-10 | UNNATURAL | Nur nicht has no suitable verb to carry over from the previous sentence. | Geschichte kann er, Mathe auch. Aber wo ist bei der Karte oben?
+4-11 | WRONG | You leap up from beside the gravestone. | Du springst neben dem Grabstein auf und brüllst los.
+4-12 | LOSS | Jetzt landet er drops your responsibility for sending him into Pompeji. | Wer die Vergangenheit ändert, zerstört die Welt, brüllst du. Er sollte heil nach Nuceria. Ihr schickt ihn in eine Stadt, die morgen begraben wird.
+4-13 | UNNATURAL | Die Karte verkehrt in der Hand sounds awkward. | Dein Assistent zuckt, die Karte noch immer kopfüber.
+4-15 | LOSS | The task is to find him. Rein, ihn suchen stops at searching. | Er darf hier nicht sterben. Ihr müsst rein und ihn finden.
+5-01 | LOSS | The Nuceria Tor is named again as you go in. | Nuceria Tor. Der Vorsatz hält rund drei Sekunden.
+5-02 | LOSS | Cargo ships sail in and out through the river mouth. | Eine Hafenstadt. Frachter fahren durch die Flussmündung ein und aus, vernetzen sie mit dem Römischen Reich.
+5-03 | LOSS | The opening population estimate needs its hedge. | Wohl über zehntausend Einwohner. Forscher streiten: gut zehntausend oder fast zwanzigtausend.
+5-07 | UNNATURAL | Weg vom Thema sounds like a discussion rather than a search turning into sightseeing. | Forum, Markt, Bäckerei. Ihr lasst euch ablenken.
+5-10 | LOSS | The joke starts with the piece of bread already in your hand. | Das Brot in deiner Hand. Kein Appetit. Du isst es trotzdem.
+5-11 | UNNATURAL | Superfetter Vulkanboden sounds awkward even in casual narration. | Am Eckstand gibt es Wein aus Trauben vom fruchtbaren Vulkanhang.
+5-12 | WRONG | The counter contains earthenware pots for food. Tonkrüge suggests pouring vessels. | Im Steintresen stecken Tontöpfe mit heißem Essen.
+5-13 | LOSS | The joke includes picking up dinner on the way home from work. | Römerimbiss, sagt er. Nach Feierabend eine Schale auf die Hand.
+5-16 | WRONG | The assistant reckons the meal break probably will not count as paid time. | Er rechnet still: Die Essenspause wird wohl nicht bezahlt.
+6-03 | UNNATURAL | Redet wie ein Buch suggests talking at length. The uncle comes across as poised and articulate. | Ein Junge und sein Onkel. Der Onkel wirkt weltgewandt und weiß zu reden.
+6-05 | UNNATURAL | Kaust an Runde zwei sounds as if Runde zwei were the food itself. | Du sitzt dabei, isst die zweite Portion und hörst kaum hin.
+6-07 | LOSS | They sail home before daybreak. Vor dem Morgen is awkward and omits the boat. | Zum Glück segeln sie vor Tagesanbruch heim nach Misenum, sagt der Junge.
+6-08 | WRONG | The time reference is to the Roman era. Per römischem Schiff describes the ship instead. | Misenum, gut dreißig Kilometer über die Bucht. Damals per Schiff ein paar Stunden.
+6-11 | LOSS | The meal was a late night snack. | Noch ahnst du nicht, mit wem du nachts am Imbiss saßt.
+7-02 | WRONG | He looks through pairs of sandals. Sandale für Sandale has him checking single shoes. | Er hockt vorm Regal und prüft Sandalen paarweise. Wenn er schon mal da ist.
+7-07 | WRONG | He finds an argument the merchant will listen to. | Dein Assistent sieht lange zu. Dann wagt er ein Argument, das beim Händler zieht.
+7-08 | LOSS | The lie is about a steep discount. | In Neapel sind Sandalen spottbillig, sagt er. Bald sind sie weg.
+7-10 | LOSS | The joke treats the discovery as momentous and has you quietly take note. | Wahrheit glaubt keiner, Rabatte jeder. Ein Meilenstein, merkst du dir still.
+7-11 | UNNATURAL | Erfundene Richtung sounds as if he invented a direction. The sale was made up. | Keiner ahnt: Der Weg zum erfundenen Sonderangebot ist der einzige Ausweg.
+8-03 | LOSS | The sound comes from the summit blasting magma into the sky. | Am Vesuvgipfel schießt Magma mit Getöse in den Himmel.
+8-04 | LOSS | The cloud looks like a stone pine, with ash and mud darkening part of it. | Du drehst dich um. Über dem Vesuv schießt eine Wolke hoch wie eine Schirmpinie. Teils weiß, teils dunkel von Schlamm und Asche.
+8-05 | LOSS | Gestern makes the promise from the previous day explicit. | Gestern wolltest du von Weitem gucken. Jetzt siehst du es nah.
+8-06 | WRONG | The gas is dissolved in the pressurized magma. Voll Gas can also sound like the driving expression. | Im Gehen erklärt er: In der Magmakammer steht Magma mit gelöstem Gas unter Druck.
+8-07 | WRONG | It is like opening a giant soda container. The German makes the bottle itself burst. | Der Gipfel bricht auf, wie eine Riesendose Limo. Überhitztes Gas jagt mit Überschall durch den engen Schlot.
+8-09 | WRONG | The comparison is to passenger aircraft cruising altitude. Jedem Jet goes further. | Über hunderttausend Tonnen Gestein und Asche pro Sekunde, dreißig Kilometer hoch. Weit über der Flughöhe von Passagierjets.
+8-11 | WRONG | The comparison measures thermal energy released. Hitze can sound like a temperature comparison. | Wärme wie bei etwa hunderttausend Hiroshimabomben. (pause)
+8-13 | UNNATURAL | Über euch etwas vom Himmel zu fallen sounds stiff for the sudden transition. | Da fällt auf einmal etwas vom Himmel.
+8-15 | UNNATURAL | The trailing sanft is awkward, and Auf dem Kopf kitzelt es leaves the cause vague. | Erst rieselt Bimsstein wie Schnee. Die Körnchen kitzeln euch am Kopf.
+8-16 | UNNATURAL | Heftiger describes the bombardment. It does not naturally describe the individual rocks. | Doch es hagelt immer größere Brocken, stundenlang, bis Dächer einbrechen.
+8-21 | LOSS | The scholar specializes in forensic anthropology. | Ein forensischer Anthropologe der Uni Neapel erforscht seit jeher Pompejis Opfer.
+9-04 | UNNATURAL | Nördlich and südlich describe position awkwardly here, where the line gives directions of travel. | Bleiben zwei Wege: nach Norden bis Neapel, nach Süden bis Stabiae.
+9-05 | LOSS | Going south means running at least as far as and through Stabiae. | Nach Süden müsst ihr durch Stabiae rennen, ein paar Kilometer weiter.
+9-07 | UNNATURAL | Schnelle Asche sounds awkward. The ash and gas are moving at speed. | Gute Nachricht: keine Lavaflüsse. Schlechte: Heiße Asche und Gas rasen heran. Ihr müsst früh genug weg.
+9-08 | LOSS | The conclusion comes specifically from written accounts left by survivors. | Der Forscher aus Neapel: Beide Wege führten raus. Briefen und Berichten zufolge flohen Überlebende meist nach Norden. Die Toten lagen meist im Süden.
+9-13 | UNNATURAL | Beine zitternd, nie langsamer reads like a list of notes. | Der Händler hat den leeren Sack, du Asche im Haar. Dein Assistent geht vorn, mit zitternden Beinen, ohne zu bremsen.
+9-14 | UNNATURAL | Schnell heiß, schnell atemlos is detached from the people struggling in the ash. | Er mahnt: Kräfte einteilen, rasten, sauberes Wasser trinken. In der Ascheluft wird euch schnell heiß und ihr kommt außer Atem.
+9-15 | WRONG | The Doc hates being told what to do. Hating regulations is narrower. | Du lässt dir ungern was sagen. Heute trinkst du am bravsten.
+9-17 | WRONG | Badeort implies a bathing resort. The source describes a seaside retreat. | Ferienort reicher Römer am Meer: Marmorvillen und eine Bibliothek voll antiker Klassiker.
+9-19 | UNNATURAL | Der Wind blies anders sounds vague in German. The wind was blowing the ash elsewhere. | Anfangs trieb der Wind die Asche woandershin. Hier wirken die Leute fast entspannt.
+9-23 | LOSS | The remaining distance is to the edge of Neapel. | Von Herculaneum sind es noch Kilometer bis vor Neapel. Sicher seid ihr erst weit weg vom Vulkan.
+9-25 | WRONG | The merchant plops down on the ground. | Der Händler plumpst hin, der leere Sack als Kissen. Dem Assistenten zittern vor Müdigkeit die Beine.
+10-05 | UNNATURAL | Dann fällt sie, immer schneller, zum Boden sounds stiff and drops the outward rush. | Zu dicht, zu schwer. Nach rund hundert Metern stürzt die Wolke ab. Am Boden rast sie als glühender Sandsturm davon.
+10-09 | LOSS | Some people fled to the waterfront boat shelters to wait for rescue. | Manche fliehen in Bootshäuser am Strand und warten dort. (pause)
+10-12 | LOSS | Another flow hits Pompeji the following morning. | Am nächsten Morgen rast ein heißer Strom nach Pompeji. Wer noch dort ist, stirbt.
+10-13 | LOSS | The callback is to people waiting specifically for the ashfall to end. | Wer gestern bei geschlossener Tür den Ascheregen abwartete, blieb drin.
+10-14 | LOSS | The callback is to the cuts that divide the loaf into eight. | Du denkst an den Imbiss, die Brunnen und das achtfach eingeschnittene Brot.
+10-15 | LOSS | Archaeologists found the remains on the ancient shoreline, and the final number is the latest count. | Er erzählt leise: Archäologen fanden an der alten Küste Herculaneums über dreihundert Skelette. Letzter Stand: dreihundertvierzig.
+10-17 | WRONG | Boxerstellung von Brandopfern makes it sound like a defining posture. The source says it is common in burn cases. | Meist fehlt die für Verbrennungen typische gekrümmte Boxerhaltung.
+10-18 | UNNATURAL | Zu schnell für Schmerz sounds like a calque. | Der Forscher meint, sie starben, bevor sie Schmerz spürten. Andere Studien: langsam erhitzt, erstickt. Der Streit bleibt offen.
+10-21 | WRONG | Echte Grabungen implies earlier digging did not count. The source says systematic excavation began then. | Pompeji lag gut tausend Jahre unter etwa vier bis sechs Metern Asche und Bimsstein. Ab siebzehnhundertachtundvierzig grub man systematisch.
+10-23 | WRONG | The plaster preserves their exact final poses. Heraus kam ihr letzter Moment is too abstract. | Achtzehnhundertdreiundsechzig machte Gips in den Hohlräumen ihre letzten Haltungen sichtbar.
+10-25 | WRONG | The gag is that you let him finish his lesson without interrupting. | Zum ersten Mal lässt du ihn in Geschichte ausreden.
+11-01 | LOSS | The reveal calls back to the friends from last night. | Erst viel später sagt er, wer die Freunde von letzter Nacht waren.
+11-03 | LOSS | The younger Plinius and his mother live at his uncle’s home. | Mit etwa siebzehn wohnte er mit seiner Mutter beim Onkel in Misenum, im Nordwesten der Bucht.
+11-04 | UNNATURAL | Lebte der Ältere wie immer sounds broad for an ordinary daily routine, and dann lesen sits awkwardly in the list. | Für den Älteren ein Tag wie immer: Sonnenbad, kaltes Bad, einfaches Essen, Lesen im Liegen.
+11-05 | UNNATURAL | Nach Mittag sounds unnatural as a time marker here. | Kurz nach zwölf eilt seine Mutter zum Onkel: Am Himmel steht eine seltsame Wolke.
+11-06 | LOSS | He crosses the bay with the fleet to rescue people. | Der Ältere überquerte die Bucht mit der Flotte, um Leute zu retten. Er starb in Stabiae.
+11-08 | UNNATURAL | Keine trübe is an unclear shorthand for a cloudy night. | Er schrieb: dunkler als Nächte ohne Mond oder mit Wolken. Wie ein verriegeltes Zimmer, plötzlich ohne Licht.
+11-09 | UNNATURAL | Nach seinem Namen is unidiomatic and leaves the namesake vague. | Nach dem Jüngeren benannten Vulkanologen die plinianische Eruptionssäule.
+11-10 | LOSS | The callback contrasts one friend rushing into the ash with the other writing the day into history. | Du siehst ihn an. Zwei Freunde: Einer eilte in die Asche, einer schrieb den Tag in die Geschichte.
+11-12 | LOSS | The sixteen kilometers are measured from Pompeji. | Nuceria, rund sechzehn Kilometer östlich von Pompeji im Inland, blieb heil. Überlebende zogen später hin.
+11-13 | LOSS | He buys stock for resale, and the ending echoes the promised discount. | Er kauft sackweise Sandalen zum Weiterverkauf. Ohne Sonderpreis. (pause)
+12-01 | UNNATURAL | Ein Blinzeln is awkward as a standalone time marker. | Du drückst den Knopf und schon seid ihr im Labor. Diesmal spurt der Knopf.
+12-02 | LOSS | The scattered chips are the visual callback to the opening. | Auf dem ollen Sofa liegen noch die verstreuten Chips.
+12-04 | LOSS | The estimate for the people living around the volcano needs a hedge. | Zuletzt neunzehnhundertvierundvierzig. Heute rund sechshunderttausend bis siebenhunderttausend in der Gefahrenzone.
+12-05 | LOSS | The US geological agency volcanologist is retired. | Ein Vulkanologe der US Geologiebehörde im Ruhestand riet: Am besten lebt man gar nicht erst am Vulkan.
+12-06 | WRONG | You judge it the most sensible scientific advice you have heard. Rat der Forschung makes it advice issued by research itself. | Der vernünftigste Rat, den du je gehört hast.
+12-09 | LOSS | The ending explicitly returns to Loki’s Pompeji documentary. | Du sagst nichts. Zurück zu National Geographic und Lokis Pompejidoku, von vorn.
+DONE 111 problems

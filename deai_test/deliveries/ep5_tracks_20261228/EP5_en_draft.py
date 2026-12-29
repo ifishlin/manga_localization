@@ -51,7 +51,7 @@ D = {
 "3-12": "Pressure builds until one day magma bursts through the rock above and shoots out the summit vent at huge speed.",
 "3-13": "Hearing that, you quietly scoot a little further from the mountain.",
 "3-14": "He adds: everyone fears lava, but lava is the easiest thing to dodge.",
-"3-15": "Lava's about ten thousand to a hundred million times thicker than water. The runniest? Room temperature honey. Unless it's steep, you usually outrun it.",
+"3-15": "Lava's about ten thousand to a hundred million times thicker than water. Runniest? Like honey. Except on very steep slopes, you usually outrun it.",
 "3-16": "A UC Berkeley volcanologist once said lava flows flatten things that can't move, like houses. People can step aside.",
 "3-17": "You breathe out, and ask what's really dangerous then.",
 "3-18": "He thinks. You'll find out soon, he says. (pause)",
