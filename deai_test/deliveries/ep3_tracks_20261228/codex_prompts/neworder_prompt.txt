@@ -1,0 +1,112 @@
+Context: the episode's story order was changed by the producer. Playback order around these cells is now: 11-08 (the Doc starts the time machine and follows you) -> 15-01 (the Doc bursts into camp) -> 15-03 (he sees you eating noodles; mammoth? how are you alive?) -> 15-04 (he lowers baton and wrench) -> 12-01 (rewind to what happened on the plain) -> 12-02 ... 13-06 (the chief asks where your dad is) -> 15-05 (back at camp; the chief realises the Doc is the kid's dad) -> 15-06. Only the four cells 12-01, 15-01, 15-03, 15-05 were rewritten; the neighbouring cells are given for continuity and are NOT to be reviewed.
+
+==================== en ====================
+You are reviewing an American English TTS dub script (ElevenLabs) of a Traditional-Chinese comic narration, episode 3 (ice age Moravia, 25,000 years ago). Second person "you" = the part-time student helper (computer science, overstayed his degree, very short, wearing a green monster jacket, mistaken for a child by the hunters); "the Doc" = his boss, a grumpy, stingy professor. Neither character has spoken lines; everything is narration. The hunters call the university "the University Tribe" (they think it is a tribe name).
+
+Fixed spellings: the Pavlovian culture, the Pavlovians, Dolni Vestonice, Pavlov, Moravia, Czech Republic, Scandinavia, Greenland, Antarctica, woolly mammoth, reindeer, T. rex, Ice Age (the film), the survival guide, the home button, the time machine, condensed milk, instant noodles, shaved ice. Numbers, units and years stay as in the Chinese. Hedges in the Chinese (archaeologists think, probably, scientists still argue, not every time) must stay hedged.
+
+The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native speaker would say it, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 11-08 (context only, limit 84 chars)
+  zh: 嘴上罵得最兇的人，腳步卻最快。博士啟動時光機，追著你穿越了過去。
+  en: Loudest to grumble, fastest to move. The Doc fires up the machine and follows you.
+- 15-01 (REVIEW, limit 147 chars)
+  zh: 一穿越過去，博士就直接衝進了營地。他頭上頂著鍋子，一手舉著電擊棒，一手舉著扳手，表情像是準備跟整個冰河時期決鬥。
+  en: The moment he lands, the Doc storms into camp. Pot on his head, stun baton in one hand, wrench in the other, ready to duel the whole ice age.
+- 15-03 (REVIEW, limit 94 chars)
+  zh: 然後他看見了：你好端端地坐在火堆旁邊，捧著麵在吃，旁邊還圍著一圈人。長毛象呢？你到底是怎麼活下來的？（停）
+  en: Then he sees you: safe by the fire, eating noodles with a crowd. Mammoth? How are you alive? (pause)
+- 15-04 (context only, limit 55 chars)
+  zh: 博士舉著電擊棒和扳手的手，慢慢地放了下來。
+  en: The Doc slowly lowers the baton and the wrench.
+- 12-01 (REVIEW, limit 84 chars)
+  zh: 先倒回去，講講草原上發生的事。長毛象低頭看著你，你抬頭看著長毛象，時間好像停住了。
+  en: Rewind to the plain. The mammoth looks down at you, you look up. Time seems to stop.
+- 13-06 (context only, limit 79 chars)
+  zh: 接著，族長又問你：你爸爸在哪裡？怎麼會讓一個小孩子自己先跑來？（停）
+  en: Then the chief asks: where's your dad? Who lets a little kid come ahead alone? (pause)
+- 15-05 (REVIEW, limit 120 chars)
+  zh: 回到營地。博士還頂著鍋子站在那裡。族長看看他，又看看你，恍然大悟，走上前去，熱情地握住博士的手：小朋友的爸爸，終於來接他了。
+  en: Back in camp. Doc still there, pot on. The chief eyes him, then you. It clicks. Warm handshake: the kid's dad, at last.
+- 15-06 (context only, limit 44 chars)
+  zh: 博士張了張嘴，最後決定，不解釋了。
+  en: The Doc opens his mouth, then drops it.
+
+==================== ja ====================
+You are reviewing a Japanese TTS dub script (ElevenLabs, voice reads Japanese) of a Traditional-Chinese comic narration, episode 3 (氷河期のモラビア、2万5千年前). Second person 君 = the part-time student helper (情報工学の留年生, very short, wearing a green 怪獣ジャケット, mistaken for a child by the hunters); はかせ (written in kana on purpose) = his boss, a grumpy, stingy professor. Neither character has spoken lines; everything is narration in a storyteller's plain style (常体). The hunters call the university ダイガク族 (they think it is a tribe name).
+
+Script conventions (do not flag these): はかせ in kana; ふたり, みっか readings; Arabic digits fine; no 、 directly between two numbers. Fixed spellings: パヴロフ文化, パヴロフ人, ドルニ・ヴェストニツェ, パヴロフ, モラビア, チェコ, スカンジナビア, グリーンランド, 南極, マンモス, トナカイ, 生存ガイド, 帰宅ボタン, タイムマシン, 練乳, インスタント麺, アイス・エイジ (the film). Hedges in the Chinese must stay hedged.
+
+The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native speaker would say it, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 11-08 (context only, limit 28 chars)
+  zh: 嘴上罵得最兇的人，腳步卻最快。博士啟動時光機，追著你穿越了過去。
+  ja: 怒鳴る人ほど動きは早い。はかせはタイムマシンで君を追う。
+- 15-01 (REVIEW, limit 51 chars)
+  zh: 一穿越過去，博士就直接衝進了營地。他頭上頂著鍋子，一手舉著電擊棒，一手舉著扳手，表情像是準備跟整個冰河時期決鬥。
+  ja: 着いた途端、はかせは野営地に突っ込む。頭に鍋、両手にスタンガンとレンチ。氷河期と決闘する顔だ。
+- 15-03 (REVIEW, limit 32 chars)
+  zh: 然後他看見了：你好端端地坐在火堆旁邊，捧著麵在吃，旁邊還圍著一圈人。長毛象呢？你到底是怎麼活下來的？（停）
+  ja: 火のそばで麺をすする君と皆が見えた。マンモスは？なぜ無事？(pause)
+- 15-04 (context only, limit 18 chars)
+  zh: 博士舉著電擊棒和扳手的手，慢慢地放了下來。
+  ja: 武器を掲げた手が、ゆっくり下がる。
+- 12-01 (REVIEW, limit 28 chars)
+  zh: 先倒回去，講講草原上發生的事。長毛象低頭看著你，你抬頭看著長毛象，時間好像停住了。
+  ja: 少し前の草原。見下ろすマンモス、見上げる君。時が止まる。
+- 13-06 (context only, limit 27 chars)
+  zh: 接著，族長又問你：你爸爸在哪裡？怎麼會讓一個小孩子自己先跑來？（停）
+  ja: 族長はさらに聞く。父さんはどこ？なぜ子供ひとりで来た？(pause)
+- 15-05 (REVIEW, limit 41 chars)
+  zh: 回到營地。博士還頂著鍋子站在那裡。族長看看他，又看看你，恍然大悟，走上前去，熱情地握住博士的手：小朋友的爸爸，終於來接他了。
+  ja: 野営地。はかせは鍋のまま。族長は見比べて悟り、握手。坊やの父さん、やっと迎えに。
+- 15-06 (context only, limit 15 chars)
+  zh: 博士張了張嘴，最後決定，不解釋了。
+  ja: はかせは説明しかけ、やめた。
+
+==================== de ====================
+You are reviewing a German TTS dub script (ElevenLabs, voice reads German) of a Traditional-Chinese comic narration, episode 3 (Eiszeit, Mähren, vor 25.000 Jahren). Second person "du" = the part-time student helper (Informatik, overstayed his degree, very short, wearing a green Monsterjacke, mistaken for a child by the hunters); "der Doc" = his boss, a grumpy, stingy professor. Neither character has spoken lines; everything is narration. The hunters call the university "der Stamm Universität" (they think it is a tribe name).
+
+Script conventions (do not flag these): informal du throughout, never Sie; all numbers and years spelled out in words; no hyphens anywhere, compounds written solid or as separate words; no German quotation marks; "ppm" written as "p p m"; Kilometer kept. Fixed spellings: die Pavlov Kultur, die Leute von Pavlov, Dolní Věstonice, Pavlov, Mähren, Tschechien, Skandinavien, Grönland, die Antarktis, das Mammut, Rentier, T. rex, Ice Age (the film), das Überlebenshandbuch, der Knopf nach Hause, die Zeitmaschine, Kondensmilch, Instantnudeln. Hedges in the Chinese must stay hedged.
+
+The audio must fit the Chinese video timing, so each line is deliberately condensed; each item shows the character limit, and a fix must not exceed it. "(pause)" marks a pause and must stay where it is.
+
+Report PROBLEMS ONLY, one per line, format:
+id | WRONG or LOSS or UNNATURAL or TTS | what is wrong | suggested fix (within the limit, same or shorter)
+
+WRONG = meaning differs from zh; LOSS = information, joke or callback in zh is missing; UNNATURAL = not how a native speaker would say it, or reads like machine text; TTS = likely misread by ElevenLabs. Do not rewrite lines that are fine. End with a line "DONE n problems".
+
+- 11-08 (context only, limit 78 chars)
+  zh: 嘴上罵得最兇的人，腳步卻最快。博士啟動時光機，追著你穿越了過去。
+  de: Wer laut schimpft, ist schnell. Der Doc startet die Zeitmaschine, dir nach.
+- 15-01 (REVIEW, limit 137 chars)
+  zh: 一穿越過去，博士就直接衝進了營地。他頭上頂著鍋子，一手舉著電擊棒，一手舉著扳手，表情像是準備跟整個冰河時期決鬥。
+  de: Kaum gelandet, stürmt der Doc ins Lager. Topf als Helm, Elektroschocker und Schraubenschlüssel erhoben, Miene: Duell mit der Eiszeit.
+- 15-03 (REVIEW, limit 88 chars)
+  zh: 然後他看見了：你好端端地坐在火堆旁邊，捧著麵在吃，旁邊還圍著一圈人。長毛象呢？你到底是怎麼活下來的？（停）
+  de: Da sieht er dich: heil am Feuer, Nudeln, Leute ringsum. Mammut? Wie hast du überlebt? (pause)
+- 15-04 (context only, limit 51 chars)
+  zh: 博士舉著電擊棒和扳手的手，慢慢地放了下來。
+  de: Langsam sinken Schocker und Schraubenschlüssel.
+- 12-01 (REVIEW, limit 79 chars)
+  zh: 先倒回去，講講草原上發生的事。長毛象低頭看著你，你抬頭看著長毛象，時間好像停住了。
+  de: Kurz zurück zur Steppe. Das Mammut sieht runter, du hoch. Die Zeit steht still.
+- 13-06 (context only, limit 73 chars)
+  zh: 接著，族長又問你：你爸爸在哪裡？怎麼會讓一個小孩子自己先跑來？（停）
+  de: Er fragt noch: Wo ist dein Vater? Ein Kind, ganz allein vorgeschickt? (pause)
+- 15-05 (REVIEW, limit 113 chars)
+  zh: 回到營地。博士還頂著鍋子站在那裡。族長看看他，又看看你，恍然大悟，走上前去，熱情地握住博士的手：小朋友的爸爸，終於來接他了。
+  de: Zurück im Lager. Doc mit Topf. Der Häuptling sieht ihn, dann dich. Aha. Händedruck: Papa des Kleinen, endlich da.
+- 15-06 (context only, limit 41 chars)
+  zh: 博士張了張嘴，最後決定，不解釋了。
+  de: Der Doc setzt an. Erklärt doch nichts.

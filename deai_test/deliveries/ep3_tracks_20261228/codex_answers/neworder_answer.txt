@@ -1,0 +1,13 @@
+15-01 | LOSS | EN: Both tools are raised, and the duel is a joke about the look on the Doc’s face. | The Doc lands and storms into camp, pot on his head, stun baton and wrench raised, looking ready to duel the whole ice age.
+15-03 | WRONG | EN: “Eating noodles with a crowd” can make the people around you sound like they’re eating too. | You eat noodles by the fire, people all around. Woolly mammoth? How’d you survive? (pause)
+12-01 | LOSS | EN: The mammoth and the helper are looking directly at each other. Use the fixed term “woolly mammoth.” | Rewind to the plain. You and the woolly mammoth lock eyes. Time seems to stop.
+15-05 | LOSS | EN: “At last” conveys the dad’s arrival but drops the chief’s assumption that he came to pick you up. | Back in camp. Pot still on. The chief looks from the Doc to you, beams, shakes his hand. Dad’s finally here for you.
+15-01 | LOSS | JA: スタンガン leaves out the baton shape, and the tools are held up. | 着くなりはかせは野営地へ突進。頭に鍋、電撃棒とレンチを掲げ、氷河期と決闘する気満々の顔だ。
+15-03 | LOSS | JA: 君と皆が見えた loses the ring of people around the helper and reads like a list of who the Doc saw. | 火を囲む輪で麺をすする君。マンモスは？なぜ無事？(pause)
+12-01 | WRONG | JA: 時が止まる states that time stops. The Chinese says it only seems to stop. | 草原に戻る。マンモスと見つめ合う。時が止まったようだ。
+15-05 | UNNATURAL | JA: 野営地。 leaves the return implicit, and 鍋のまま makes it sound as if the Doc is still a pot. | 野営地に戻る。鍋をかぶったはかせに族長がにっこり握手。坊やの父さん、やっと迎えに。
+15-01 | LOSS | DE: Elektroschocker leaves out the baton shape. | Kaum da, stürmt der Doc ins Lager. Topf auf dem Kopf, Elektroschlagstock und Schraubenschlüssel hoch. Miene: Duell mit der Eiszeit.
+15-03 | LOSS | DE: The bare noun “Nudeln” drops the action of eating. | Du isst Nudeln am Feuer, Leute um dich. Das Mammut? Wie hast du überlebt? (pause)
+12-01 | WRONG | DE: “Die Zeit steht still” drops the hedge. | Zurück zur Steppe. Das Mammut guckt runter, du hoch. Als stünde die Zeit still.
+15-05 | LOSS | DE: “Endlich da” drops the pickup joke, and “Händedruck” alone loses the warmth of the greeting. | Zurück im Lager. Topf noch auf. Der Häuptling strahlt und schüttelt dem Doc die Hand. Papa holt dich endlich ab.
+DONE 12 problems
