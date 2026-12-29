@@ -1,0 +1,76 @@
+0-01 | LOSS | Drops high noon and the lab’s location on the ground floor of the research hut. | 真夏の正午。研究小屋の1階の実験室は蒸し風呂だ。じっとしていても汗が流れ、服が背中に張り付く。
+0-03 | LOSS | The ban explains why the air conditioner is so clean. The Japanese leaves the connection unstated. | 壁のエアコンはほこりひとつない。はかせが使用禁止にしているからだ。(pause)
+0-04 | UNNATURAL | 若者の汗は体にいい sounds as if sweat itself is healthy. | はかせいわく、若者は汗をかくと体にいい。電気代にはもっといい。
+0-07 | LOSS | Drops 君 slumped in the chair staring at the poster. | 椅子でぐったり、壁のアイス・エイジを見つめる。題名だけのポスターだが、アイスの字で1度涼む気がする。
+0-08 | LOSS | Drops the conviction that it must be cool and the idea that even a casual dig might turn up ice. | 暑さで頭に残るはひとつ。氷河期ならきっと涼しい。そこらを掘れば氷も食べられるかも。
+1-02 | WRONG | 給料どころか leaves the pay cut unstated. The extra year is a possible penalty on top of it. | 無断使用がはかせにばれたら、給料を引かれ、留年がもう1年延びかねない。
+1-05 | LOSS | Drops the oversized eyes and the row of pointed teeth, which recur in the mammoth scene. | オリーブ色でつるつる。恐竜のフードに怒った大きな目と白い牙の列。どう見ても子供のハロウィン用の怪獣服だ。
+1-06 | UNNATURAL | それしか入らない is awkward for a jacket being the only garment that fits. | 着られるのはこれだけ。中2から背が伸びていないのだ。触れたくない話だ。
+1-07 | UNNATURAL | これはもっと触れたくない is stiff and weakens the repeated ぴったり joke. | 袖までぴったり。子供服がぴったりだなんて、ますます言いたくない。
+1-09 | LOSS | 六つ loses the packet count that recurs at dinner. | 麺を6袋取り、練乳1缶とライター、小鍋も持つ。氷河期の氷に練乳をかける。献立はもう決めた。
+2-02 | LOSS | The sound effects omit the explicit start-button press and the flash. | 起動ボタンを押す。ブーンと鳴り、青く光って君が消えた。
+2-05 | UNNATURAL | 全校がエアコンをつけ makes the school itself the actor, and 回路がパンク sounds mechanical here. | タイムマシンは無関係。猛暑で皆が冷房をつけ、電気が落ちた。
+3-01 | LOSS | Drops 君 arriving on the spot and the fact that チェコ is the present-day location. | 青い光が消え、君は2万5000年前の夏、今のチェコのモラビア、パヴロフ丘陵に立つ。
+3-02 | LOSS | Drops the archaeologists’ classification and weakens “best-known sites” to merely “famous.” | 約3万年から2万5000年前、ここに狩人がいた。考古学ではパヴロフ文化。代表的な遺跡はドルニ・ヴェストニツェとパヴロフだ。
+3-03 | WRONG | 銀世界を迎える makes it sound as if the snowy landscape actually appears. | 両手を広げ、雪景色を期待する。そこにあったのは草。(pause)
+3-07 | LOSS | Presents the summer temperature as exact and leaves the point about freezing vague. | 少し涼しい。夏はたぶん10度ちょい。昼は涼しく夜は冷えるが、凍るには程遠い。
+3-08 | LOSS | ずっと寒く leaves the comparison with the present implicit. | 当時の地球は今よりずっと寒く、北半球の広い土地が厚い氷床に覆われていた。
+4-01 | UNNATURAL | 一時停止 sounds like a playback instruction, and 氷河期の由来 is stiff for the storyteller. | 君がぼうっとしてる間に、氷河期がどう始まったか話そう。
+4-05 | LOSS | Omits that the collision brought the rock to the surface and leaves “same cause” unclear. | なぜ薄くなった？有力な説では、熱帯で大陸が火山島にぶつかり、二酸化炭素を吸う岩が地表に出た。これも一説で、薄くなる原因は毎回同じとは限らない。
+4-07 | UNNATURAL | 寒い側の端 reads like a literal translation of the swing metaphor. | 2万5000年前はちょうど寒さの底だ。二酸化炭素は産業革命前の約3分の2しかなかった。
+4-08 | LOSS | Omits that the six-degree difference is in the global average. | 当時の世界平均は今より約6度低い。冷房の部屋から廊下へ出る程度に聞こえるが、この6度で北方の大半を氷床が覆った。
+5-03 | WRONG | 槍に引っ掛けて握る blurs which end hooks onto the spear and which end the hunter holds. | 短い平たい棒の片端に槍をかけ、反対を握る。これがとうそう器だ。腕を延ばすように槍を遠くへ飛ばせる。
+5-04 | LOSS | The dating is for the oldest European finds so far. The Japanese makes it an absolute claim. | 欧州で見つかった最古のとうそう器は約2万年から1万7000年前。パヴロフ人が使ったかは、槍先と傷跡から考古学者が推測している。
+5-06 | UNNATURAL | 草を這う and 膝はすり切れ寸前 sound awkward when describing knees nearly scraped raw. | 今夜は宴で、近くの部族も来る。この鹿が主菜だ。狩人は草むらを1時間近くはい、膝はすりむけそうだ。
+5-08 | LOSS | The riverside lowland is specifically a floodplain, and the animals favor it. | 川があふれる平地は草が茂り、バイソン、ウマ、マンモスが好む。
+5-09 | LOSS | Drops the nearby grass and the leopard’s slow, stealthy approach. | 近くの草むらからヒョウが身を低くして忍び寄る。チーターじゃない。チーターは何十万年も前に欧州から消えた。
+5-12 | LOSS | 氷はどこ drops the joke that there was supposed to be ice. The line also reads like direct speech. | よりによって君は草原に長い悲鳴を上げる。あるはずの氷はどこだ、とでもいうように。
+5-13 | UNNATURAL | 練習済み sounds like a checklist status and weakens the rehearsed-escape gag. | 鹿は一斉に顔を上げ、向きを変え、谷の向こうへ消えた。まるで打ち合わせたようだ。
+5-14 | UNNATURAL | 十数組の目 is an awkward way to count the hunters’ eyes. | 草むらの十数人が、ゆっくり君に目を向ける。(pause)
+6-02 | LOSS | 学者は揉めている leaves out what is disputed. It is the exact height estimate. | パヴロフ人は背が高い。男は平均約180センチで、世界一背が高い今のオランダ人並み。正確な数字には諸説あるが、どのみち君より高い。
+6-04 | LOSS | Drops the sudden reach and turns rehearsing last words into merely thinking them up. | 脚が震え、心で遺言を唱えていると、先頭の狩人が不意に手を伸ばし、上着をつまんだ。
+6-06 | UNNATURAL | 背丈で納得した implies confirming an explanation. The hunters are jumping to a conclusion. | 背丈を見て狩人は合点がいった。隣の部族の子だ。宴に早く来た小さな客で、家で一番いい毛皮を着ている。
+6-07 | LOSS | Drops the apology and renders the explanation as a spoken line. | 謝りながら身ぶりで必死に、上着は本物の獣皮じゃないと伝える。
+6-07b | WRONG | The opening reads as a spoken line for 君. | 君は子供じゃなく大学生だと伝える。彼らはうなずき、ダイガクを別の部族名だと思った。
+6-09 | WRONG | カートゥーン becomes マンガ, and 虎の皮と棍棒 leaves out that the caricature wears one and swings the other. | 君を迎えた人々は、虎の皮を着て棍棒を振り回すアニメの野人とは別物だ。考古学者が何千年も後に現れると見ていた技術を、もう持っていた。
+6-12 | LOSS | The hedge lands only on the gathering-place interpretation. Both explanations are tentative. | パヴロフほどの野営地には、通年で人がいた可能性も、近くの集団の定期的な集会所だった可能性もある。今夜の宴がそうだ。
+6-13 | WRONG | 見えたはず is stronger than “probably looked like dancing.” | 180センチの大男に囲まれ、野営地へ歩く。脚はまだ震え、遠目には踊っているように見えただろう。
+7-06 | UNNATURAL | 肉も脂もある物 sounds generic and translated in a line about filling food. | 寒くて体力を使う土地では、脂の多い肉が一番腹持ちする。ここではマンモスだ。
+7-09 | WRONG | Makes weakness or injury a requirement and treats it as confirmed. The Chinese says to preferably pick one that looks weak or hurt. | 群れから一頭、できれば弱ったかけがをしたように見えるのを引き離す。岩壁やくぼ地、峡谷で三方がふさがった場所へ追い込む。
+7-11 | WRONG | 槍で突いた specifies a thrust. The evidence in the Chinese establishes that a spear hit the mammoth. | ポーランドで2万年以上前のマンモスの肋骨が見つかった。折れた火打ち石の槍先が刺さっていた。死骸を拾っただけじゃなく、人が槍を当てた証拠だ。
+7-12 | UNNATURAL | 今日中 suggests a deadline at the end of the day, and 探すのは、間に合わない is awkward. | 客は夕方に着く。それまでに人手をそろえ、都合のいい袋小路まで探す時間はない。
+7-13 | LOSS | Drops the mammoth looking back, which is the comic beat. | みながマンモスを見る。マンモスもちらりと見返し、また草を食べる。この案はそれきり。(pause)
+8-03 | UNNATURAL | 野ウサギと鳥が数羽 makes it unclear whether 数羽 applies to both. The Chinese gives several of each. | 今日は野ウサギ数匹、鳥数羽、キツネ1匹。パヴロフの出土骨も、鳥、野ウサギ、キツネ、トナカイが主で、マンモスは少ない。
+8-04 | UNNATURAL | 切り出す sounds as if the hunters cut a piece of material out. They cut the net to free 君. | 網をほどくつもりが、背中のトゲが先に絡まる。狩人ふたりが火打ち石で網を切って助けた。
+8-06 | WRONG | Adds silence in place of the other person watching the mishap before taking back the stone. | 石を受け取るが、地面をたたき、指までたたく。隣の人はそれを見て石を取り返す。
+8-08 | UNNATURAL | 火花を狙う and よその後期旧石器時代の遺跡 sound translated. | ひとりが火花を出そうと、火打ち石で鉱石を強く打つ。考古学者の推測で、証拠は後期旧石器時代の別の遺跡で見つかり、パヴロフにはない。
+8-12 | UNNATURAL | 目が変わる sounds as if their eyes physically change. | でも10分もせず、指を打ち、網に絡まった君を思い出す。目つきが変わる。ダイガク族なのに、なんで何もできない？
+9-04 | WRONG | 野莓 is unspecified wild berries. 野いちご narrows it to wild strawberries. | たぶん完熟の野生のベリーが一番甘かった。練乳はそのベリーを100粒重ねたような甘さだ。
+9-05 | WRONG | Compares the boy’s eyes to fire itself. The Chinese compares his reaction to seeing fire for the first time. | 初めて火を見たように目が輝く。おいしいから皆にもと、缶を指す。君はうなずく。
+10-03 | WRONG | かぎ分ける means distinguishing smells. The point here is detecting food from far away. | アフリカゾウの嗅覚遺伝子は約2000個。調べた哺乳類で最多で、遠くの餌もにおう。近縁のマンモスも鼻が利くはずだ。
+10-04 | WRONG | 人の家まで implies elephants enter houses. The Chinese says they venture into inhabited areas. | しかもゾウは甘党だ。熟した果物やサトウキビをかぎつけ、畑どころか人里にまで入り込む。
+10-10b | WRONG | Gives 君 a direct spoken line and drops the reason the boy cannot hear him. | 捨てろと二度叫ぶ。言葉も通じず、恐怖で固まった少年の耳にも届かない。
+10-14 | LOSS | Omits that Bell’s test of courage is facing an elephant charging straight at you. | 20世紀初め、スコットランドの象狩り猟師ウォルター・ベルは、1923年刊の回想録『ワンダリングス・オブ・アン・エレファント・ハンター』に、ゾウが自分めがけて突進してくる時こそ度胸が最も試されると書いた。
+10-16 | LOSS | 怒ったオスゾウも同じ？ leaves out the explicit conclusion that he should probably run from this animal too. | 頭はショート寸前。生存ガイドにあったのは、ティラノを見たら走れ。怒ったオスのゾウからも走って逃げるべきか？
+10-13 | UNNATURAL | 左右にジグザグに is redundant, and the final が leaves the thought hanging. | あの巨体じゃ君ほど小回りは利かない。ジグザグに走るが、時間稼ぎにすぎないと分かっている。
+11-01 | LOSS | Drops that the rest of the school had already regained power and only the research hut was still dark. | 同じ頃、2万5000年後の夜。はかせはかき氷を手に戻る。学校の電気はとっくに復旧し、研究小屋だけ暗い。
+11-02 | LOSS | Omits the door opening and shortens the fixed term タイムマシン. | 扉を開けると三つ。タイムマシンの記録は2万5000年前、帰宅ボタンは暗く、
+11-02b | UNNATURAL | 生存ガイドを敷いた suggests the fan laid out the book and obscures the shim callback. | 生存ガイドで脚を支えた、止まった扇風機。
+11-08 | WRONG | 怒鳴る人ほど足が速い turns the joke about the professor rushing to help into a claim about running speed. | 口では怒っても、行動は早い。はかせはタイムマシンで君を追う。
+12-01 | WRONG | 時が止まる removes the “as if” hedge and makes time stop literally. | 草原へ。マンモスは見下ろし、君は見上げる。時が止まったようだ。
+12-03b | UNNATURAL | なさそうだと分かり mixes a tentative impression with certainty. | 襲う気はなさそうなので、練乳を缶ごと差し出した。
+13-07 | LOSS | 気づく and 六つ weaken the callback that 君 remembers the six packets he brought. | 練乳はない。そこで思い出す。インスタント麺がまだ6袋ある。
+14-08 | UNNATURAL | 実際ある穴 and 焼き穴 sound translated and omit the archaeologists’ discovery. | パヴロフの遺跡で考古学者が見つけた。中央には幅約1.2メートルの調理用の穴。その周りに直径15から25センチ、深さ約15センチの小穴が並び、熱した石で湯を沸かした。
+14-04 | LOSS | 麺は六つ loses the six-packet quantity that makes the shortage clear. | 麺は6袋。今夜は約20人だ。とても足りない。
+15-03 | UNNATURAL | 麺を食べる人の輪 reads stiffly and blurs the visual joke that everyone around 君 is eating noodles too. | 火のそばで君は無事に麺をすすっている。周りのみんなも麺をすすっている。(pause)
+15-05 | LOSS | Drops the chief’s enthusiastic approach and his assumption that the father has come to pick the child up. | 族長はふたりを見比べ、はかせに歩み寄って熱く握手する。坊やの父親がやっと迎えに来たのだ。
+15-07 | WRONG | 君は言う introduces a spoken line, and 六つ omits the packet count. | 麺は大好評だが6袋しかない、と伝える。
+15-09 | WRONG | 踊らされ implies coercion. The chief pulls him into the dance, and he unexpectedly keeps up. | 夜は歌と踊り。族長に手を引かれ、はかせも踊る。顔はこわばるが、意外にも足は合っている。
+15-10 | LOSS | 一日遊んで drops how much fun 君 had before remembering why he came. | 楽しく遊んでふと思い出す。氷を食べに来たのに、ひと口も食べていない。
+17-02 | UNNATURAL | 電気は来た and エアコンは消えたまま sound translated. The fan’s oscillation also disappears. | 電気は戻った。冷房はまだ切ったまま。扇風機は生存ガイドをかませてカタカタ首を振る。
+17-07 | LOSS | 無断使用 alone drops the explicit callback to sneaking a trip in the タイムマシン. | タイムマシン無断使用の話は明日だ。(pause)
+18-02 | UNNATURAL | 半分以上厚い sounds as if the blanket is over half thick. It became over 50 percent thicker. | 石炭、石油、天然ガスを燃やし、今は420ピーピーエム超。厚みは5割以上増えた。
+18-03 | UNNATURAL | 地球が熱くなった is awkward for climate warming. この12年は観測史上最も暑い also blurs the comparison between individual years. | 地球は産業革命前より約1.4度暖まった。観測史上最も暑い12年が、直近の12年だ。
+18-04 | LOSS | 毎年 drops the averaging qualifier, and 五輪プール5杯分 is awkward aloud. | グリーンランドと南極の氷は年平均約4000億トン減る。毎秒、五輪のプール5つ分だ。
+18-06 | LOSS | うちの宝 leaves the closing reference to the narrator’s own children implicit. | 地球はひとつ、うちの愛しい子はふたり。
+DONE 75 problems

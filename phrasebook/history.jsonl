@@ -648,41 +648,6 @@
 {"ep": "EP3", "lang": "de", "cat": "REP", "phrase": "etwa eins komma", "lines": ["14-08", "18-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:46", "ingested": "2026-12-28T23:46"}
 {"ep": "EP3", "lang": "de", "cat": "REP", "phrase": "p p m", "lines": ["18-01", "18-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:46", "ingested": "2026-12-28T23:46"}
 {"ep": "EP3", "lang": "de", "cat": "SIM", "phrase": "Kreisel", "full": "wie ein Kreisel", "lines": ["4-06"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:46", "ingested": "2026-12-28T23:46"}
-{"ep": "EP3", "lang": "ja", "cat": "A", "tier": 2, "phrase": "(んだ|のだ)。", "tic": "ja-A-002", "lines": ["1-06", "6-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "A", "tier": 2, "phrase": "つまり", "tic": "ja-A-005", "lines": ["7-06"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ひと月分の夜食", "lines": ["1-08", "15-07c"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "エアコンをつけ", "lines": ["2-05", "17-06"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "スカンジナビア", "lines": ["3-09", "3-10"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "も私たちと同じ", "lines": ["6-10", "15-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "りが火打ち石で", "lines": ["8-04", "8-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "考えはひとつ", "lines": ["0-08", "6-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "も食べられる", "lines": ["0-08", "7-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "触れたくない", "lines": ["1-06", "1-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "パヴロフ文化", "lines": ["3-02", "6-10"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "野ウサギと鳥", "lines": ["8-03", "13-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ピーピーエム", "lines": ["18-01", "18-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "悲鳴を上げ", "lines": ["0-02", "1-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "エアコンは", "lines": ["0-03", "17-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ひとつない", "lines": ["0-03", "3-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "袋を開ける", "lines": ["1-08", "15-07c"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "けじゃない", "lines": ["2-04", "4-06"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "見えたのは", "lines": ["3-03", "15-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "酸化炭素は", "lines": ["4-03", "4-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "に聞こえる", "lines": ["4-08", "7-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "た火打ち石", "lines": ["5-02", "7-11"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "とうそう器", "lines": ["5-03", "5-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ヨーロッパ", "lines": ["5-04", "5-09"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "学者の推測", "lines": ["5-04", "8-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "草を食べる", "lines": ["5-05", "7-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "考えている", "lines": ["6-04", "12-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "人は黙って", "lines": ["7-03", "8-06"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "背中のトゲ", "lines": ["8-04", "10-09"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "を思い出し", "lines": ["8-12", "15-07b"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "大きな影が", "lines": ["10-01", "10-19"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "をかぎつけ", "lines": ["10-04", "10-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ブレーカー", "lines": ["11-04", "11-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "SIM", "phrase": "地球は首を振るコマ", "full": "地球は首を振るコマのよう", "lines": ["4-06"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
-{"ep": "EP3", "lang": "ja", "cat": "SIM", "phrase": "目は初めての火", "full": "目は初めての火のよう", "lines": ["9-05"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-28T23:51", "ingested": "2026-12-28T23:51"}
 {"ep": "EP5", "lang": "ja", "cat": "A", "tier": 2, "phrase": "(んだ|のだ)。", "tic": "ja-A-002", "lines": ["0-09", "1-03", "4-12"], "n": 3, "kind": "fit", "draft": true, "finished_at": "2026-12-29T19:49", "ingested": "2026-12-29T19:49"}
 {"ep": "EP5", "lang": "ja", "cat": "A", "tier": 2, "phrase": "実は", "tic": "ja-A-004", "lines": ["3-14"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T19:49", "ingested": "2026-12-29T19:49"}
 {"ep": "EP5", "lang": "ja", "cat": "A", "tier": 2, "phrase": "つまり", "tic": "ja-A-005", "lines": ["0-01"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T19:49", "ingested": "2026-12-29T19:49"}
@@ -771,3 +736,34 @@
 {"ep": "EP3", "lang": "en", "cat": "SIM", "phrase": "bargain", "full": "like a bargain", "lines": ["7-07"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:07", "ingested": "2026-12-29T20:07"}
 {"ep": "EP3", "lang": "en", "cat": "SIM", "phrase": "hundred of them stacked up", "full": "like a hundred of them stacked up", "lines": ["9-04"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:07", "ingested": "2026-12-29T20:07"}
 {"ep": "EP3", "lang": "en", "cat": "SIM", "phrase": "feast", "full": "like a feast", "lines": ["13-03"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:07", "ingested": "2026-12-29T20:07"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ひと月分の夜食", "lines": ["1-08", "15-07c"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "はパヴロフ文化", "lines": ["3-02", "6-10"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "スカンジナビア", "lines": ["3-09", "3-10"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "も私たちと同じ", "lines": ["6-10", "15-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ガイドをかませ", "lines": ["11-02b", "17-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "考えはひとつ", "lines": ["0-08", "6-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "も食べられる", "lines": ["0-08", "7-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "触れたくない", "lines": ["1-06", "1-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ピーピーエム", "lines": ["18-01", "18-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "悲鳴を上げ", "lines": ["0-02", "1-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ひとつない", "lines": ["0-03", "3-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "をかませた", "lines": ["0-05", "11-02b"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "袋を開ける", "lines": ["1-08", "15-07c"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "を開けると", "lines": ["1-08", "11-02"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "けじゃない", "lines": ["2-04", "4-06"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "見えたのは", "lines": ["3-03", "15-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "酸化炭素は", "lines": ["4-03", "4-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "に聞こえる", "lines": ["4-08", "7-07"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "た火打ち石", "lines": ["5-02", "7-11"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "とうそう器", "lines": ["5-03", "5-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "学者の推測", "lines": ["5-04", "8-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "草を食べる", "lines": ["5-05", "7-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "考古学者が", "lines": ["6-09", "14-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "背中のトゲ", "lines": ["8-04", "10-09"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "火打ち石で", "lines": ["8-04", "8-08"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "大きな影が", "lines": ["10-01", "10-19"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "をかぎつけ", "lines": ["10-04", "10-05"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "ブレーカー", "lines": ["11-04", "11-04"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "REP", "phrase": "麺をすする", "lines": ["15-03", "15-03"], "n": 2, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "SIM", "phrase": "地球は首を振るコマ", "full": "地球は首を振るコマのよう", "lines": ["4-06"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
+{"ep": "EP3", "lang": "ja", "cat": "SIM", "phrase": "練習した", "full": "練習したみたい", "lines": ["5-13"], "n": 1, "kind": "fit", "draft": true, "finished_at": "2026-12-29T20:18", "ingested": "2026-12-29T20:18"}
