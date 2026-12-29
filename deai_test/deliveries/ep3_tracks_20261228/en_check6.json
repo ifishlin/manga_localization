@@ -1,0 +1,141 @@
+{
+ "ep": "EP3",
+ "lang": "en",
+ "summary": {
+  "callbacks": 0,
+  "tic_hits": 4,
+  "tic_over": 0,
+  "repeat_over": 0,
+  "cross": 0,
+  "cross_rep": 0,
+  "cross_draft": 0,
+  "recent_eps": [
+   "EP2",
+   "EP1"
+  ],
+  "draft_eps": [
+   "EP5"
+  ],
+  "lines": 180,
+  "sentences": 386,
+  "pause_lines": 24,
+  "pause_short": 1,
+  "pause_short_ratio": 0.04,
+  "opener_ratio": 0.09,
+  "sent_len_sd": 4.9,
+  "triple": 0,
+  "pass": true
+ },
+ "verdict": {
+  "tic_hits ≤ 999": true,
+  "tic_over_quota = 0": true,
+  "repeat_over = 0": true,
+  "cross = 0": true,
+  "pause_short_ratio ≤ 60%": true,
+  "opener_ratio ≤ 10%": true
+ },
+ "flagged": {},
+ "callbacks": {},
+ "c_flags": [],
+ "cross": [],
+ "cross_rep": [],
+ "cross_draft": [],
+ "tic_counts": [
+  {
+   "id": "en-A-002",
+   "pattern": "\\b[Tt]hat means\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    81
+   ]
+  },
+  {
+   "id": "en-A-005",
+   "pattern": "\\b[Oo]f course\\b",
+   "tier": 2,
+   "cat": "A",
+   "total": 1,
+   "quota": 1,
+   "lids": [
+    25
+   ]
+  },
+  {
+   "id": "en-B-006",
+   "pattern": "\\b[Rr]ight now\\b",
+   "tier": 2,
+   "cat": "B",
+   "total": 2,
+   "quota": 2,
+   "lids": [
+    64,
+    126
+   ]
+  }
+ ],
+ "repeats": {
+  "his late night snacks": [
+   17,
+   163
+  ],
+  "the pavlovian culture": [
+   27,
+   72
+  ],
+  "hundreds of thousands": [
+   56,
+   179
+  ],
+  "thousand years old": [
+   51,
+   86
+  ],
+  "the hunters stand": [
+   62,
+   85
+  ],
+  "you'd rather not": [
+   15,
+   126
+  ],
+  "one meter eighty": [
+   63,
+   75
+  ],
+  "the main course": [
+   53,
+   78
+  ],
+  "roots and seeds": [
+   93,
+   145
+  ],
+  "right in front": [
+   85,
+   128
+  ],
+  "the whole camp": [
+   114,
+   143
+  ],
+  "tug your hood": [
+   79,
+   147
+  ],
+  "the two eyes": [
+   79,
+   139
+  ],
+  "two eyes on": [
+   79,
+   139
+  ],
+  "a dead end": [
+   84,
+   87
+  ]
+ }
+}

@@ -174,7 +174,7 @@ D = {
 "17-06": "The Doc says nothing. He goes and turns on the AC.",
 "17-07": "The time machine talk? Tomorrow. (pause)",
 "18-01": "Remember the carbon dioxide blanket? In the ice age it was thin. Before the industrial revolution, about 278 ppm.",
-"18-02": "Then we burned coal, oil and gas. Now it's past 420 ppm, more than half again as thick.",
+"18-02": "Then we burned coal, oil and gas. Now past 420 ppm, thicker by over half.",
 "18-03": "Earth has warmed too, about 1.4 degrees Celsius above pre industrial levels. The last twelve years, the hottest on record.",
 "18-04": "Greenland and Antarctica lose about four hundred billion tons of ice a year. That's five Olympic pools every second.",
 "18-05": "Earth does lock carbon back into rock. That takes hundreds of thousands of years.",
