@@ -1,0 +1,99 @@
+0-01 | LOSS | The shirt sticks specifically to your back | It's midsummer, right at noon. The downstairs lab is hot as a sauna. You sit still, but sweat keeps pouring till your shirt sticks to your back.
+0-04 | UNNATURAL | “Good for the young” sounds stiff in this joke | The Doc says a little sweat is good for young people. Even better for his power bill.
+0-07 | WRONG | The word makes you feel cooler by a degree | You slump and stare at the Ice Age poster. It's just the title, but the word ice alone makes you feel a degree cooler.
+0-09 | UNNATURAL | “But this hot, the brain crashes” sounds translated | You know your history. But in this heat, your brain crashes. Only one word is left. Ice.
+1-02 | LOSS | The Doc might extend an already overdue degree, on top of docking your pay | If the Doc catches you using the time machine, he could dock your pay and push graduation back yet another year.
+1-07 | UNNATURAL | “Even harder to discuss” turns the embarrassment into difficulty speaking | Perfect fit. Even the sleeves. A kid's costume fits you perfectly. Now you really don't want to talk about it.
+1-08 | LOSS | The student is guessing what the noodles are for | You open the Doc's bag in the kitchen. It's stuffed with instant noodles. Looks like a month's worth of his late-night snacks.
+2-02 | UNNATURAL | “The machine hums, a blue flash” makes the action hard to follow aloud | You hit start. The time machine hums. A flash of blue, and you're gone.
+2-05 | WRONG | “The grid” suggests a broader outage than the overloaded campus circuits | The time machine had nothing to do with it. It's so hot everyone's running the AC, and the campus circuits give out.
+2-07 | WRONG | “Never” overstates your failure to try the button at this point | You have no idea, of course. You don't even try it. Too busy dreaming of ice. (pause)
+3-01 | LOSS | The location is identified by its modern name | The blue light fades. Summer, twenty-five thousand years ago. The Pavlov Hills in what is now Moravia, Czech Republic.
+3-02 | LOSS | These are the best-known sites, and the spoken range should make both endpoints clear | About thirty thousand to twenty-five thousand years ago, hunters lived here. Archaeologists call them the Pavlovian culture. Its best-known sites are Dolni Vestonice and Pavlov.
+3-03 | UNNATURAL | “What you see is” sounds stiff before the reveal | You spread your arms, ready for a world of ice and snow. What do you get? Grass. (pause)
+3-07 | LOSS | The summer temperature is approximate, and “ten Celsius” is awkward aloud | It's a little cooler. Summer here is roughly ten degrees Celsius, maybe a bit more. Cool days, cold nights. Nowhere near freezing.
+3-11 | UNNATURAL | “The big herds crowd the water” is awkward and shifts the focus from the valleys | Barely any animals on the dry highlands. The river valleys are greener and livelier, with big herds crowding in along the banks.
+3-12 | WRONG | “Minus ten or worse” loses the sustained range in the teens below zero | In winter, it's in the teens below zero Celsius for weeks on end, dipping to nearly minus twenty.
+4-05 | WRONG | “Each thinning may have its own cause” suggests a different cause for every instance | Why did the blanket thin? Many scientists think tropical continents collided with volcanic islands, exposing rock that absorbs carbon dioxide. That's one theory, and the cause isn't always the same.
+4-06 | WRONG | The forty thousand years cover one full back-and-forth cycle | Even in an ice age, Earth warms and cools. Like a slowly nodding top, it rocks back and forth. One full cycle takes about forty thousand years.
+4-08 | LOSS | The six-degree difference is relative to today's global average | Earth averaged about six degrees Celsius colder than today. Sounds like stepping from an air-conditioned room into the hall. But that's enough to ice over much of the north.
+5-04 | LOSS | The dates are approximate, and archaeologists are making the inference | The oldest spear throwers found in Europe are roughly twenty thousand to seventeen thousand years old, later than the Pavlovians. Archaeologists infer their use from spear tips and wounds.
+5-06 | WRONG | Their knees are nearly rubbed raw. “Knees raw” makes that definite | Tonight's feast brings nearby tribes to camp, and these deer are the main course. The hunters have crawled through grass for nearly an hour. Knees almost raw.
+5-07 | LOSS | The animal list omits the specified “woolly” | It's a busy plain. Humans share it with hyenas, bears, wolves, reindeer, woolly rhinos, woolly mammoths, and lions.
+5-08 | LOSS | The pasture line omits the specified “woolly” | The lush floodplain is prime pasture for bison, horses, and woolly mammoths.
+5-09 | WRONG | “Left Europe” sounds like migration. The cheetahs disappeared from Europe | A leopard creeps low through the grass. Leopard, not cheetah. Cheetahs vanished from Europe hundreds of thousands of years ago.
+5-11 | LOSS | The hunters raise their spears slowly | The hunters hold their breath and slowly raise their spears. Three more seconds, and dinner is theirs. (pause)
+5-14 | WRONG | The Chinese gives an approximate count in the teens | Over ten pairs of eyes in the grass slowly turn to you. (pause)
+6-02 | WRONG | The source uses centimeters, and “argue the exact number” is awkward | The Pavlovians were tall. Men averaged about a hundred and eighty centimeters, like today's Dutch, the world's tallest. Scientists still debate the exact figure. Either way, taller than you.
+6-04 | LOSS | The lead hunter unexpectedly pinches the jacket fabric | Your legs shake as you rehearse your last words. Then the lead hunter reaches out and pinches your jacket fabric.
+6-06 | UNNATURAL | “Size up your height” sounds translated | One look at how short you are, and they're sure. A kid from the next tribe, early for tonight's feast, wearing the family's finest hide.
+6-07 | UNNATURAL | “You flail” suggests thrashing, and “sorry” breaks into direct speech | You gesture wildly, trying to apologize and explain that the jacket isn't real hide.
+6-07b | WRONG | The first-person line gives the helper direct dialogue | You insist you're a university student, hardly a kid. They nod and take university for your tribe's name.
+6-09 | LOSS | The comparison leaves out the cartoon caveman's stupidity and club-waving | Your hosts are nothing like a dumb cartoon caveman swinging a club in tiger skin. Their technology is so advanced, archaeologists once thought it appeared thousands of years later.
+6-11 | WRONG | The flint came from over a hundred kilometers away, and contact could take forms other than trade | Some flint came from over a hundred kilometers away. They either traveled far or had contact with distant groups.
+6-12 | UNNATURAL | “May have been lived in” is clunky aloud | People may have lived at big camps like Pavlov year-round, or nearby groups may have met there regularly. Tonight's feast is one of those gatherings.
+6-13 | WRONG | The source uses centimeters | A crowd of giants, a hundred and eighty centimeters tall, walks you to camp. Your legs still shake. From afar, it probably looks like dancing.
+7-01 | WRONG | The camp overlooks the whole river valley | The camp sits high above the valley. You can see the whole plain and river valley, who's grazing, who's moving, all of it.
+7-02 | WRONG | The source suggests fires inside the huts. It specifies no pits | A few round huts. Archaeologists think there may have been fires inside.
+7-03 | LOSS | The tribe crowds around the returning hunters, and the hunters are the ones who turn | The tribe crowds around the hunters, asking about the main course. The hunters just turn and look at you. (pause)
+7-04 | UNNATURAL | Eyes “hang their heads” gives the hood eyes heads of their own | You tug your hood down. The two eyes on it dip right along with yours.
+7-05 | LOSS | The reveal calls for “woolly mammoth” | Someone points down at a woolly mammoth taking its time grazing in the valley.
+7-06 | UNNATURAL | “In cold like this, burning this much energy” is awkward aloud | When it's this cold and you work this hard, meat and fat keep you full longest. Here, that means woolly mammoth.
+7-07 | LOSS | The main-course calculation drops the specified “woolly” | One woolly mammoth could feed every guest for days. Main course solved in one go. Sounds like a bargain.
+7-08 | LOSS | The hunting line drops the specified “woolly” | Hunting a woolly mammoth takes a whole team.
+7-09 | LOSS | “Split one off” leaves the herd implicit, and “blocked three ways” is awkward | First, split one off from the herd, ideally a weak or injured one. Drive it into a dead end, say with a rock wall on one side, a hollow on another, and a ravine on the third.
+7-10 | LOSS | The hunters explicitly throw the spears one after another | Several hunters stand right in front of it and throw one spear after another to bring it down.
+7-11 | LOSS | The evidence concerns a woolly mammoth rib | In Poland, archaeologists found a woolly mammoth rib over twenty thousand years old with a broken flint spear tip lodged in it. Proof people speared one, instead of just scavenging a carcass.
+7-13 | LOSS | The woolly mammoth goes back to eating grass, completing the visual gag | The tribe looks at the woolly mammoth. It looks up at them, then goes back to grazing. Nobody mentions it again. (pause)
+8-01 | WRONG | “Tag along” makes you a bystander when you actively help | No main course, so everyone fans out to rustle up what they can. You go along to help. You did scare off the deer.
+8-02 | UNNATURAL | “The pelts become clothes as warm as a coat” sounds translated | The first group checks the traps and nets for small animals. They use the pelts to make warm, coatlike clothes.
+8-03 | LOSS | The bone comparison drops the specified “woolly” | Today's haul is a few hares, a few birds, and a fox. At Pavlov, archaeologists mostly found bones from birds, hares, foxes, and reindeer. Few from woolly mammoths.
+8-05 | LOSS | The plant list drops stems, and the starch is surviving residue | Back at camp, the second group crushes roots, stems, and seeds on stones to eat. Starch traces still survive in their dental plaque and on the stones.
+8-06 | WRONG | The Chinese leaves the bystander's gender unspecified | You take the stone, hit the ground, then your own finger. Someone beside you watches, then takes it back.
+8-11 | UNNATURAL | “University Tribe, amazing” sounds like a literal gloss | Silence. Then everyone stares in awe. The University Tribe can do anything.
+8-12 | LOSS | “The finger and the net” blunts both callbacks, and “the look becomes” sounds translated | Less than ten minutes later, they remember how you smashed your finger and got caught in the net. Now they wonder if the University Tribe can do anything at all.
+9-05 | UNNATURAL | “Like his first sight of fire” is stiff, and “You say sure” gives the helper direct wording | His eyes light up like he's seeing fire for the first time. He points at the can, asking if he can share it. You nod.
+9-06 | UNNATURAL | You can cradle a can while walking, but “cradles the can toward” sounds wrong | He cradles the can and heads to the river, where his dad is getting water.
+10-02 | LOSS | The reveal drops the specified “woolly” | The woolly mammoth lifts its trunk and sniffs, again and again.
+10-03 | UNNATURAL | “Smell genes” and “close kin” are awkward here | African elephants have about two thousand genes for smell, the most of any mammal studied. They can smell food from far away. Their close relatives, woolly mammoths, probably could too.
+10-04 | WRONG | The Chinese says elephants enter places where people live, with no claim that they enter houses | Elephants love sweet things. One whiff of ripe fruit or sugar cane can draw them into fields and even into villages.
+10-05 | LOSS | “Sweet milk” drops the condensed milk callback | Even that far off, it smells the sweet condensed milk. (pause)
+10-06 | WRONG | “Tons” can imply U.S. short tons, and “shoulders about three meters up” is awkward | The woolly mammoth climbs step by step. Up close, it's about three meters at the shoulder, taller than a hut roof, and weighs about six metric tons.
+10-07 | LOSS | The boy is holding condensed milk, and “one way” adds a clumsy lead-in | It looks around, then points its trunk at the boy holding the condensed milk.
+10-09 | UNNATURAL | The comma and repeated “shake” make the line stumble aloud | Your legs shake so hard even the spikes on your back tremble. (pause)
+10-10 | LOSS | You were paying attention, and the joke calls back to both facts about elephants | Good thing you listened. Elephants smell well and love sweets. It has to be the condensed milk!
+10-10b | WRONG | The helper's repeated warning is presented as direct dialogue | You shout twice for him to drop it. The boy can't understand or even hear you. He's frozen with fear.
+10-11 | UNNATURAL | “Swings to you” is awkward for a trunk changing direction | You snatch the can from the boy. Following the sweet smell, the trunk swings around to point at you.
+10-12 | LOSS | The speed comparison drops the specified “woolly” | For all its bulk, a charging woolly mammoth is about as fast as you at a full sprint. It has way more stamina. You'll never outrun it.
+10-17 | UNNATURAL | “Gore with its tusks, or stomp” leaves both actions hanging | If a woolly mammoth knocks someone down, it'll probably gore them with its tusks or trample them. You'd rather not review that now.
+10-19 | LOSS | The shadow's size and the specified “woolly” are missing | A huge shadow falls over you. The woolly mammoth looms. (pause)
+11-01 | LOSS | “One night” breaks the simultaneous cut, and the bowl is missing | Meanwhile, that night, twenty-five thousand years later. The Doc brings back a bowl of shaved ice. Campus power is back. Only the shack is dark.
+11-02 | LOSS | The Doc opens the lab door before seeing the three clues | He opens the lab door. Three things. The log stuck at twenty-five thousand years ago, the home button dark,
+11-04 | LOSS | The Doc sets the shaved ice on the table and shoves the breaker back on | Nobody reset the tripped breaker. He sets the shaved ice on the table, rushes over, and shoves the breaker on. The lights and the home button light up.
+11-06 | UNNATURAL | “Claps a medium pot” sounds odd in American English | He puts a medium-sized pot on his head for a helmet.
+11-08 | LOSS | The Doc explicitly starts the time machine and follows you through time | For all his grumbling, the Doc moves fast. He fires up the time machine and follows you.
+12-01 | LOSS | The face-off drops the specified “woolly” | Back on the plain. The woolly mammoth looks down. You look up at it. Time seems to stop.
+12-03 | LOSS | The first offer is specifically condensed milk | You scoop up some condensed milk by hand and hold it to its trunk. That's what it wants.
+12-04 | UNNATURAL | The last sentence runs together and drops the condensed milk callback | It licks the can clean and walks off happy. No ice here, so who needs condensed milk? (pause)
+13-04 | LOSS | You scared the deer off, which is why the meal makes you feel guilty | You look at the food, remember the deer you scared off, and guiltily tug your hood a little lower.
+13-07 | LOSS | Both the condensed milk and instant noodles are named callbacks | No condensed milk left to share. Then you remember you still have six packs of instant noodles.
+14-07 | WRONG | The stones are very hot. The source gives no indication that they're glowing red | They dig a small pit, fill it with water, and drop in piping hot stones one by one. Soon the water is bubbling.
+14-08 | LOSS | The depth should explicitly be in centimeters, and the dimensions should read cleanly aloud | At Pavlov, archaeologists found a roasting pit about one point two meters wide, ringed by small pits for boiling water with hot rocks. They were fifteen to twenty-five centimeters across and about fifteen centimeters deep.
+14-01 | LOSS | “Noodles” and “your own pot” lose the instant noodles and small pot callbacks | Instant noodles wouldn't taste right that way, so you cook them in your little pot.
+13-05 | UNNATURAL | “A child, you only get one” sounds stilted and reads like a general rule about children | The chief pats your shoulder and looks at the boy. You know what he means. Deer come back. There's only one of this kid.
+13-06 | LOSS | The chief asks why the father let a small child come ahead on his own | The chief asks where Dad is. Why'd he let a little kid come early alone? (pause)
+15-03 | UNNATURAL | “A circle of noodle eaters” sounds like a label | Then he sees you by the fire, safe, bowl in hand. Everyone around you is eating noodles too. (pause)
+15-04 | UNNATURAL | “The Doc's arms, baton and wrench” is a broken apposition | The Doc slowly lowers the stun baton and wrench.
+15-05 | LOSS | The chief thinks the father has come to pick the child up | The chief looks from the Doc to you. It clicks. He steps up and shakes the Doc's hand warmly. Dad's finally here to pick up his kid.
+15-06 | LOSS | “Lets it go” obscures his deliberate decision to skip the explanation | The Doc opens his mouth, then opts not to explain.
+15-07 | LOSS | The helper reports that instant noodles were a hit and he brought only six packs | You say six packs of instant noodles were a hit, but too few.
+15-07d | LOSS | The Doc takes off the pot and hands over the whole bag of instant noodles | Without a word, he hands you the whole bag of instant noodles. Then he takes off his pot and hands you that too. It's bigger than yours. Now everyone gets some.
+15-09 | UNNATURAL | “Drags the Doc in” and “Stiff face” obscure the dance gag | That night the camp sings and dances. The chief pulls the Doc into the dance. His face is stiff, but his feet keep up.
+17-02 | WRONG | The fan swings side to side. “Turns” can sound like the blades | Power's back. The AC stays off. The fan still rattles as it swings, propped on your survival guide.
+17-03 | LOSS | The Doc specifically bought the shaved ice for you on his way back | On the table, the bowl of shaved ice the Doc bought you on his way back.
+17-07 | LOSS | “The time machine talk” loses the callback to the unauthorized trip | That unauthorized trip? Tomorrow. (pause)
+18-01 | TTS | Spell out the concentration and unit for a predictable read | Remember the carbon dioxide blanket? Thin back then. Before the Industrial Revolution, about two hundred seventy-eight parts per million.
+18-02 | LOSS | “Gas” is ambiguous in American English. The Chinese specifies natural gas | Then we burned coal, oil, and natural gas. Now it's over four hundred twenty parts per million, over half thicker.
+18-03 | UNNATURAL | “Pre industrial” is split, and the last phrase reads like a headline | Earth is about one point four degrees Celsius warmer than before the Industrial Revolution. The past twelve years were the hottest on record.
+18-04 | LOSS | The annual figure is an average, and “metric tons” preserves the unit for a U.S. audience | Greenland and Antarctica lose about four hundred billion metric tons of ice a year on average. That's five Olympic pools every second.
+DONE 98 problems
